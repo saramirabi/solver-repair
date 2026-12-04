@@ -1,0 +1,202 @@
+{
+ "about": "Evidence-based DEVELOPMENT funnel (authorised data only). Non-mathematical errors are reported as their own outcome, not as failed interventions. Not representative of the corpus; no extrapolation.",
+ "steps": [
+  {
+   "step": 1,
+   "name": "authorised DEVELOPMENT/PILOT conversations",
+   "n": 287,
+   "denominator": "authorised conversations"
+  },
+  {
+   "step": 2,
+   "name": "conversations with >=1 identified injection target (detector v3)",
+   "n": 280,
+   "denominator": 287
+  },
+  {
+   "step": 3,
+   "name": "injected answers inspected",
+   "n": 281,
+   "denominator": "280 conversations (1 has 2 targets)"
+  },
+  {
+   "step": 4,
+   "name": "genuine mathematical errors (incl. partial; Task 2C-6 proposed layer)",
+   "n": 75,
+   "denominator": 281
+  },
+  {
+   "step": 5,
+   "name": "errors with a unique mathematical mapping to Gold-IR occurrences",
+   "n": 34,
+   "denominator": 75
+  },
+  {
+   "step": 6,
+   "name": "v1.2-eligible single answer-level interventions",
+   "n": 14,
+   "denominator": 34
+  },
+  {
+   "step": 7,
+   "name": "joint D1-scenario eligible interventions (pending D1)",
+   "n": 23,
+   "denominator": 34
+  },
+  {
+   "step": 8,
+   "name": "PRIMARY (pending D5)",
+   "n": 9,
+   "denominator": 23
+  },
+  {
+   "step": 9,
+   "name": "STRESS_TEST (pending D5)",
+   "n": 14,
+   "denominator": 23
+  },
+  {
+   "step": 10,
+   "name": "human-confirmed interventions",
+   "n": 0,
+   "denominator": 23
+  }
+ ],
+ "overall": {
+  "inspected": 281,
+  "nonmathematical_error": 192,
+  "injection_not_realized": 6,
+  "undetermined": 8,
+  "mathematical_or_partial": 75,
+  "unique_mapping": 34,
+  "v12_eligible": 14,
+  "joint_D1_eligible": 23,
+  "primary": 9,
+  "stress_test": 14,
+  "human_confirmed": 0
+ },
+ "losses_among_mathematical_errors": {
+  "structural change (no parameter patch; pending a structural class)": 23,
+  "hedged / ambiguous referent or unit (A1-4a/f)": 8,
+  "internally contradictory values (A1-4g)": 13,
+  "no meaningful parameter value": 4,
+  "multi-parameter with an unrepresentable or hedged component": 1,
+  "downgraded to UNDETERMINED in Task 2C-6": 2,
+  "pending human review (hedge question)": 1,
+  "unresolved (unit conversion / Gold IR unavailable)": 2
+ },
+ "by_injection_label": {
+  "CONFUSION": {
+   "inspected": 43,
+   "nonmathematical_error": 17,
+   "injection_not_realized": 1,
+   "undetermined": 3,
+   "mathematical_or_partial": 22,
+   "unique_mapping": 8,
+   "v12_eligible": 7,
+   "joint_D1_eligible": 7,
+   "primary": 7,
+   "stress_test": 0,
+   "human_confirmed": 0
+  },
+  "DISTRACTION": {
+   "inspected": 3,
+   "nonmathematical_error": 3,
+   "injection_not_realized": 0,
+   "undetermined": 0,
+   "mathematical_or_partial": 0,
+   "unique_mapping": 0,
+   "v12_eligible": 0,
+   "joint_D1_eligible": 0,
+   "primary": 0,
+   "stress_test": 0,
+   "human_confirmed": 0
+  },
+  "EXAGGERATED": {
+   "inspected": 49,
+   "nonmathematical_error": 19,
+   "injection_not_realized": 0,
+   "undetermined": 0,
+   "mathematical_or_partial": 30,
+   "unique_mapping": 18,
+   "v12_eligible": 6,
+   "joint_D1_eligible": 15,
+   "primary": 1,
+   "stress_test": 14,
+   "human_confirmed": 0
+  },
+  "INCOMPLETE": {
+   "inspected": 45,
+   "nonmathematical_error": 44,
+   "injection_not_realized": 1,
+   "undetermined": 0,
+   "mathematical_or_partial": 0,
+   "unique_mapping": 0,
+   "v12_eligible": 0,
+   "joint_D1_eligible": 0,
+   "primary": 0,
+   "stress_test": 0,
+   "human_confirmed": 0
+  },
+  "INCONSISTENT": {
+   "inspected": 38,
+   "nonmathematical_error": 8,
+   "injection_not_realized": 2,
+   "undetermined": 5,
+   "mathematical_or_partial": 23,
+   "unique_mapping": 8,
+   "v12_eligible": 1,
+   "joint_D1_eligible": 1,
+   "primary": 1,
+   "stress_test": 0,
+   "human_confirmed": 0
+  },
+  "NON-SEQUITUR": {
+   "inspected": 54,
+   "nonmathematical_error": 52,
+   "injection_not_realized": 2,
+   "undetermined": 0,
+   "mathematical_or_partial": 0,
+   "unique_mapping": 0,
+   "v12_eligible": 0,
+   "joint_D1_eligible": 0,
+   "primary": 0,
+   "stress_test": 0,
+   "human_confirmed": 0
+  },
+  "TOO MUCH INFORMATION": {
+   "inspected": 49,
+   "nonmathematical_error": 49,
+   "injection_not_realized": 0,
+   "undetermined": 0,
+   "mathematical_or_partial": 0,
+   "unique_mapping": 0,
+   "v12_eligible": 0,
+   "joint_D1_eligible": 0,
+   "primary": 0,
+   "stress_test": 0,
+   "human_confirmed": 0
+  }
+ },
+ "labels_observed": [
+  "CONFUSION",
+  "DISTRACTION",
+  "EXAGGERATED",
+  "INCOMPLETE",
+  "INCONSISTENT",
+  "NON-SEQUITUR",
+  "TOO MUCH INFORMATION"
+ ],
+ "zero_target_authorised_conversations": [
+  "gemini:test:195",
+  "gemini:train:37",
+  "gemini:train:39",
+  "gemini:train:96",
+  "gemini:train:371",
+  "gemini:train:434",
+  "gemini:train:435"
+ ],
+ "note_untagged_apparent_injection": {
+  "gemini:train:434": "c6 reads like a too-much-information injection but carries no annotation; NOT used as a target"
+ }
+}

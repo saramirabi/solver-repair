@@ -1,0 +1,1081 @@
+case_id,version,pid,kind,delta,base_value,new_value,unit,msg,skipped,reason,note,status,S1_status_change,S2_base_plan_infeasible,S3_decision_change,S4_objective_impact
+P20-02,wrong,obj.x1,objective_coefficient,-0.1,2000.0,1800.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,obj.x1,objective_coefficient,-0.05,2000.0,1900.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,obj.x1,objective_coefficient,0.05,2000.0,2100.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,obj.x1,objective_coefficient,0.1,2000.0,2200.0,$ per necklace,11,False,,,OPTIMAL,0,0,1,0.03571428571428571
+P20-02,wrong,obj.x2,objective_coefficient,-0.1,700.0,630.0,$ per necklace,11,False,,,OPTIMAL,0,0,1,0.03571428571428571
+P20-02,wrong,obj.x2,objective_coefficient,-0.05,700.0,665.0,$ per necklace,11,False,,,OPTIMAL,0,0,1,0.03571428571428571
+P20-02,wrong,obj.x2,objective_coefficient,0.05,700.0,735.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,obj.x2,objective_coefficient,0.1,700.0,770.0000000000001,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x1,constraint_coefficient,-0.1,4.0,3.6,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x1,constraint_coefficient,-0.05,4.0,3.8,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x1,constraint_coefficient,0.05,4.0,4.2,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x1,constraint_coefficient,0.1,4.0,4.4,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x2,constraint_coefficient,-0.1,7.0,6.3,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x2,constraint_coefficient,-0.05,7.0,6.6499999999999995,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x2,constraint_coefficient,0.05,7.0,7.3500000000000005,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.x2,constraint_coefficient,0.1,7.0,7.700000000000001,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.rhs,constraint_rhs,-0.1,68.0,61.2,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.rhs,constraint_rhs,-0.05,68.0,64.6,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.rhs,constraint_rhs,0.05,68.0,71.4,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c1.rhs,constraint_rhs,0.1,68.0,74.80000000000001,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x1,constraint_coefficient,-0.1,15.0,13.5,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x1,constraint_coefficient,-0.05,15.0,14.25,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x1,constraint_coefficient,0.05,15.0,15.75,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x1,constraint_coefficient,0.1,15.0,16.5,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x2,constraint_coefficient,-0.1,5.0,4.5,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x2,constraint_coefficient,-0.05,5.0,4.75,hours,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.x2,constraint_coefficient,0.05,5.0,5.25,hours,7,False,,,OPTIMAL,0,1,1,0.125
+P20-02,wrong,c2.x2,constraint_coefficient,0.1,5.0,5.5,hours,7,False,,,OPTIMAL,0,1,1,0.125
+P20-02,wrong,c2.rhs,constraint_rhs,-0.1,40.0,36.0,hours,9,False,,,OPTIMAL,0,1,1,0.125
+P20-02,wrong,c2.rhs,constraint_rhs,-0.05,40.0,38.0,hours,9,False,,,OPTIMAL,0,1,1,0.125
+P20-02,wrong,c2.rhs,constraint_rhs,0.05,40.0,42.0,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,wrong,c2.rhs,constraint_rhs,0.1,40.0,44.0,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x1,objective_coefficient,-0.1,2000.0,1800.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x1,objective_coefficient,-0.05,2000.0,1900.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x1,objective_coefficient,0.05,2000.0,2100.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x1,objective_coefficient,0.1,2000.0,2200.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x2,objective_coefficient,-0.1,700.0,630.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x2,objective_coefficient,-0.05,700.0,665.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x2,objective_coefficient,0.05,700.0,735.0,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,obj.x2,objective_coefficient,0.1,700.0,770.0000000000001,$ per necklace,11,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x1,constraint_coefficient,-0.1,4.0,3.6,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x1,constraint_coefficient,-0.05,4.0,3.8,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x1,constraint_coefficient,0.05,4.0,4.2,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x1,constraint_coefficient,0.1,4.0,4.4,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x2,constraint_coefficient,-0.1,7.0,6.3,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x2,constraint_coefficient,-0.05,7.0,6.6499999999999995,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x2,constraint_coefficient,0.05,7.0,7.3500000000000005,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.x2,constraint_coefficient,0.1,7.0,7.700000000000001,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.rhs,constraint_rhs,-0.1,35.0,31.5,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.rhs,constraint_rhs,-0.05,35.0,33.25,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.rhs,constraint_rhs,0.05,35.0,36.75,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c1.rhs,constraint_rhs,0.1,35.0,38.5,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.x1,constraint_coefficient,-0.1,15.0,13.5,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.x1,constraint_coefficient,-0.05,15.0,14.25,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.x1,constraint_coefficient,0.05,15.0,15.75,hours per necklace,7,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.x1,constraint_coefficient,0.1,15.0,16.5,hours per necklace,7,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.x2,constraint_coefficient,-0.1,5.0,4.5,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.x2,constraint_coefficient,-0.05,5.0,4.75,hours per necklace,7,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.x2,constraint_coefficient,0.05,5.0,5.25,hours per necklace,7,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.x2,constraint_coefficient,0.1,5.0,5.5,hours per necklace,7,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.rhs,constraint_rhs,-0.1,40.0,36.0,hours,9,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.rhs,constraint_rhs,-0.05,40.0,38.0,hours,9,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-02,clean,c2.rhs,constraint_rhs,0.05,40.0,42.0,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-02,clean,c2.rhs,constraint_rhs,0.1,40.0,44.0,hours,9,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x1,objective_coefficient,-0.1,0.055,0.0495,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x1,objective_coefficient,-0.05,0.055,0.05225,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x1,objective_coefficient,0.05,0.055,0.05775,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x1,objective_coefficient,0.1,0.055,0.060500000000000005,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x2,objective_coefficient,-0.1,0.032,0.028800000000000003,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x2,objective_coefficient,-0.05,0.032,0.0304,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x2,objective_coefficient,0.05,0.032,0.033600000000000005,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x2,objective_coefficient,0.1,0.032,0.0352,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x3,objective_coefficient,-0.1,0.075,0.0675,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x3,objective_coefficient,-0.05,0.075,0.07125,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x3,objective_coefficient,0.05,0.075,0.07875,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x3,objective_coefficient,0.1,0.075,0.0825,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x4,objective_coefficient,-0.1,0.114,0.10260000000000001,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x4,objective_coefficient,-0.05,0.114,0.1083,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x4,objective_coefficient,0.05,0.114,0.11970000000000001,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,obj.x4,objective_coefficient,0.1,0.114,0.1254,% annual return,11,False,,,OPTIMAL,0,0,0,0.0
+P20-04,clean,c1.rhs,constraint_rhs,-0.1,500000.0,450000.0,$,17,False,,,OPTIMAL,0,1,1,0.1
+P20-04,clean,c1.rhs,constraint_rhs,-0.05,500000.0,475000.0,$,17,False,,,OPTIMAL,0,1,1,0.05
+P20-04,clean,c1.rhs,constraint_rhs,0.05,500000.0,525000.0,$,17,False,,,OPTIMAL,0,0,1,0.0
+P20-04,clean,c1.rhs,constraint_rhs,0.1,500000.0,550000.0,$,17,False,,,OPTIMAL,0,0,1,0.0
+P20-04,clean,c4.fraction,ratio_fraction,-0.1,0.35,0.315,%,17,False,,,OPTIMAL,0,1,1,0.008144519289650948
+P20-04,clean,c4.fraction,ratio_fraction,-0.05,0.35,0.33249999999999996,%,17,False,,,OPTIMAL,0,1,1,0.004072259644825474
+P20-04,clean,c4.fraction,ratio_fraction,0.05,0.35,0.3675,%,17,False,,,OPTIMAL,0,0,1,0.0
+P20-04,clean,c4.fraction,ratio_fraction,0.1,0.35,0.385,%,17,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,obj.x1,objective_coefficient,-0.1,8.0,7.2,$ each,7,False,,,OPTIMAL,0,0,1,0.037037037037037035
+P20-05,wrong,obj.x1,objective_coefficient,-0.05,8.0,7.6,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x1,objective_coefficient,0.05,8.0,8.4,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x1,objective_coefficient,0.1,8.0,8.8,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x2,objective_coefficient,-0.1,10.0,9.0,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x2,objective_coefficient,-0.05,10.0,9.5,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x2,objective_coefficient,0.05,10.0,10.5,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,obj.x2,objective_coefficient,0.1,10.0,11.0,$ each,7,False,,,OPTIMAL,0,0,1,0.037037037037037035
+P20-05,wrong,c1.x1,constraint_coefficient,-0.1,35.0,31.5,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c1.x1,constraint_coefficient,-0.05,35.0,33.25,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c1.x1,constraint_coefficient,0.05,35.0,36.75,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.x1,constraint_coefficient,0.1,35.0,38.5,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.x2,constraint_coefficient,-0.1,15.0,13.5,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c1.x2,constraint_coefficient,-0.05,15.0,14.25,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c1.x2,constraint_coefficient,0.05,15.0,15.75,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.x2,constraint_coefficient,0.1,15.0,16.5,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.rhs,constraint_rhs,-0.1,150.0,135.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.rhs,constraint_rhs,-0.05,150.0,142.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c1.rhs,constraint_rhs,0.05,150.0,157.5,units,5,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c1.rhs,constraint_rhs,0.1,150.0,165.0,units,5,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c2.x1,constraint_coefficient,-0.1,20.0,18.0,units,14,False,,,OPTIMAL,0,1,1,0.07407407407407407
+P20-05,wrong,c2.x1,constraint_coefficient,-0.05,20.0,19.0,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c2.x1,constraint_coefficient,0.05,20.0,21.0,units,14,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,c2.x1,constraint_coefficient,0.1,20.0,22.0,units,14,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,c2.x2,constraint_coefficient,-0.1,25.0,22.5,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c2.x2,constraint_coefficient,-0.05,25.0,23.75,units,14,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c2.x2,constraint_coefficient,0.05,25.0,26.25,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c2.x2,constraint_coefficient,0.1,25.0,27.500000000000004,units,14,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,c2.rhs,constraint_rhs,-0.1,133.0,119.7,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,c2.rhs,constraint_rhs,-0.05,133.0,126.35,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-05,wrong,c2.rhs,constraint_rhs,0.05,133.0,139.65,units,5,False,,,OPTIMAL,0,1,1,0.037037037037037035
+P20-05,wrong,c2.rhs,constraint_rhs,0.1,133.0,146.3,units,5,False,,,OPTIMAL,0,1,1,0.1111111111111111
+P20-05,wrong,c3.x1,constraint_coefficient,-0.1,3.0,2.7,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x2,constraint_coefficient,-0.1,10.0,9.0,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x2,constraint_coefficient,-0.05,10.0,9.5,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x2,constraint_coefficient,0.05,10.0,10.5,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.x2,constraint_coefficient,0.1,10.0,11.0,units,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.rhs,constraint_rhs,-0.1,50.0,45.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.rhs,constraint_rhs,-0.05,50.0,47.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.rhs,constraint_rhs,0.05,50.0,52.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,wrong,c3.rhs,constraint_rhs,0.1,50.0,55.00000000000001,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x1,objective_coefficient,-0.1,8.0,7.2,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x1,objective_coefficient,-0.05,8.0,7.6,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x1,objective_coefficient,0.05,8.0,8.4,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x1,objective_coefficient,0.1,8.0,8.8,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x2,objective_coefficient,-0.1,10.0,9.0,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x2,objective_coefficient,-0.05,10.0,9.5,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x2,objective_coefficient,0.05,10.0,10.5,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,obj.x2,objective_coefficient,0.1,10.0,11.0,$ each,7,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x1,constraint_coefficient,-0.1,35.0,31.5,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x1,constraint_coefficient,-0.05,35.0,33.25,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x1,constraint_coefficient,0.05,35.0,36.75,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x1,constraint_coefficient,0.1,35.0,38.5,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x2,constraint_coefficient,-0.1,15.0,13.5,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x2,constraint_coefficient,-0.05,15.0,14.25,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x2,constraint_coefficient,0.05,15.0,15.75,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.x2,constraint_coefficient,0.1,15.0,16.5,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.rhs,constraint_rhs,-0.1,150.0,135.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.rhs,constraint_rhs,-0.05,150.0,142.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.rhs,constraint_rhs,0.05,150.0,157.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c1.rhs,constraint_rhs,0.1,150.0,165.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c2.x1,constraint_coefficient,-0.1,20.0,18.0,units per shake,14,False,,,OPTIMAL,0,1,1,0.11538461538461539
+P20-05,clean,c2.x1,constraint_coefficient,-0.05,20.0,19.0,units per shake,14,False,,,OPTIMAL,0,1,1,0.038461538461538464
+P20-05,clean,c2.x1,constraint_coefficient,0.05,20.0,21.0,units per shake,14,False,,,OPTIMAL,0,0,1,0.0
+P20-05,clean,c2.x1,constraint_coefficient,0.1,20.0,22.0,units per shake,14,False,,,OPTIMAL,0,0,1,0.0
+P20-05,clean,c2.x2,constraint_coefficient,-0.1,25.0,22.5,units per smoothie,14,False,,,OPTIMAL,0,1,1,0.07692307692307693
+P20-05,clean,c2.x2,constraint_coefficient,-0.05,25.0,23.75,units per smoothie,14,False,,,OPTIMAL,0,1,1,0.038461538461538464
+P20-05,clean,c2.x2,constraint_coefficient,0.05,25.0,26.25,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c2.x2,constraint_coefficient,0.1,25.0,27.500000000000004,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c2.rhs,constraint_rhs,-0.1,130.0,117.0,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-05,clean,c2.rhs,constraint_rhs,-0.05,130.0,123.5,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-05,clean,c2.rhs,constraint_rhs,0.05,130.0,136.5,units,5,False,,,OPTIMAL,0,1,1,0.07692307692307693
+P20-05,clean,c2.rhs,constraint_rhs,0.1,130.0,143.0,units,5,False,,,OPTIMAL,0,1,1,0.11538461538461539
+P20-05,clean,c3.x1,constraint_coefficient,-0.1,3.0,2.7,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units per shake,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x2,constraint_coefficient,-0.1,10.0,9.0,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x2,constraint_coefficient,-0.05,10.0,9.5,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x2,constraint_coefficient,0.05,10.0,10.5,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.x2,constraint_coefficient,0.1,10.0,11.0,units per smoothie,14,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.rhs,constraint_rhs,-0.1,50.0,45.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.rhs,constraint_rhs,-0.05,50.0,47.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.rhs,constraint_rhs,0.05,50.0,52.5,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-05,clean,c3.rhs,constraint_rhs,0.1,50.0,55.00000000000001,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-06,wrong,obj.x1,objective_coefficient,-0.1,1.0,0.9,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x1,objective_coefficient,-0.05,1.0,0.95,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x1,objective_coefficient,0.05,1.0,1.05,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x1,objective_coefficient,0.1,1.0,1.1,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x2,objective_coefficient,-0.1,1.2,1.08,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x2,objective_coefficient,-0.05,1.2,1.14,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x2,objective_coefficient,0.05,1.2,1.26,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,obj.x2,objective_coefficient,0.1,1.2,1.32,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x1,constraint_coefficient,-0.1,20.0,18.0,cashews,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x1,constraint_coefficient,-0.05,20.0,19.0,cashews,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x1,constraint_coefficient,0.05,20.0,21.0,cashews,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x1,constraint_coefficient,0.1,20.0,22.0,cashews,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x2,constraint_coefficient,-0.1,10.0,9.0,cashews,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x2,constraint_coefficient,-0.05,10.0,9.5,cashews,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x2,constraint_coefficient,0.05,10.0,10.5,cashews,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.x2,constraint_coefficient,0.1,10.0,11.0,cashews,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.rhs,constraint_rhs,-0.1,72.0,64.8,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.rhs,constraint_rhs,-0.05,72.0,68.39999999999999,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.rhs,constraint_rhs,0.05,72.0,75.60000000000001,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c1.rhs,constraint_rhs,0.1,72.0,79.2,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x1,constraint_coefficient,-0.1,30.0,27.0,peanuts,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x1,constraint_coefficient,-0.05,30.0,28.5,peanuts,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x1,constraint_coefficient,0.05,30.0,31.5,peanuts,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x1,constraint_coefficient,0.1,30.0,33.0,peanuts,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x2,constraint_coefficient,-0.1,45.0,40.5,peanuts,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x2,constraint_coefficient,-0.05,45.0,42.75,peanuts,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x2,constraint_coefficient,0.05,45.0,47.25,peanuts,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.x2,constraint_coefficient,0.1,45.0,49.50000000000001,peanuts,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.rhs,constraint_rhs,-0.1,80.0,72.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.rhs,constraint_rhs,-0.05,80.0,76.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.rhs,constraint_rhs,0.05,80.0,84.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c2.rhs,constraint_rhs,0.1,80.0,88.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c3.rhs,bound,-0.1,12.0,10.8,,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c3.rhs,bound,-0.05,12.0,11.399999999999999,,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c3.rhs,bound,0.05,12.0,12.600000000000001,,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,wrong,c3.rhs,bound,0.1,12.0,13.200000000000001,,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x1,objective_coefficient,-0.1,1.0,0.9,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x1,objective_coefficient,-0.05,1.0,0.95,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x1,objective_coefficient,0.05,1.0,1.05,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x1,objective_coefficient,0.1,1.0,1.1,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x2,objective_coefficient,-0.1,1.2,1.08,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x2,objective_coefficient,-0.05,1.2,1.14,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x2,objective_coefficient,0.05,1.2,1.26,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,obj.x2,objective_coefficient,0.1,1.2,1.32,$ per unit,11,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x1,constraint_coefficient,-0.1,20.0,18.0,cashews per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x1,constraint_coefficient,-0.05,20.0,19.0,cashews per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x1,constraint_coefficient,0.05,20.0,21.0,cashews per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x1,constraint_coefficient,0.1,20.0,22.0,cashews per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x2,constraint_coefficient,-0.1,10.0,9.0,cashews per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x2,constraint_coefficient,-0.05,10.0,9.5,cashews per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x2,constraint_coefficient,0.05,10.0,10.5,cashews per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.x2,constraint_coefficient,0.1,10.0,11.0,cashews per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.rhs,constraint_rhs,-0.1,90.0,81.0,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.rhs,constraint_rhs,-0.05,90.0,85.5,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.rhs,constraint_rhs,0.05,90.0,94.5,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c1.rhs,constraint_rhs,0.1,90.0,99.00000000000001,cashews,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x1,constraint_coefficient,-0.1,30.0,27.0,peanuts per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x1,constraint_coefficient,-0.05,30.0,28.5,peanuts per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x1,constraint_coefficient,0.05,30.0,31.5,peanuts per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x1,constraint_coefficient,0.1,30.0,33.0,peanuts per unit,16,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x2,constraint_coefficient,-0.1,45.0,40.5,peanuts per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x2,constraint_coefficient,-0.05,45.0,42.75,peanuts per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x2,constraint_coefficient,0.05,45.0,47.25,peanuts per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.x2,constraint_coefficient,0.1,45.0,49.50000000000001,peanuts per unit,18,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.rhs,constraint_rhs,-0.1,80.0,72.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.rhs,constraint_rhs,-0.05,80.0,76.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.rhs,constraint_rhs,0.05,80.0,84.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c2.rhs,constraint_rhs,0.1,80.0,88.0,peanuts,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c3.rhs,bound,-0.1,12.0,10.8,units,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c3.rhs,bound,-0.05,12.0,11.399999999999999,units,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c3.rhs,bound,0.05,12.0,12.600000000000001,units,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-06,clean,c3.rhs,bound,0.1,12.0,13.200000000000001,units,9,False,,,UNBOUNDED,0,0,0,0.0
+P20-07,wrong,obj.x1,objective_coefficient,-0.1,0.04,0.036000000000000004,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x1,objective_coefficient,-0.05,0.04,0.038,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x1,objective_coefficient,0.05,0.04,0.042,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x1,objective_coefficient,0.1,0.04,0.044000000000000004,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x2,objective_coefficient,-0.1,0.08,0.07200000000000001,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x2,objective_coefficient,-0.05,0.08,0.076,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x2,objective_coefficient,0.05,0.08,0.084,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,obj.x2,objective_coefficient,0.1,0.08,0.08800000000000001,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c1.x1,constraint_coefficient,-0.1,0.2,0.18000000000000002,%,24,False,,,OPTIMAL,0,1,1,0.11111111111111117
+P20-07,wrong,c1.x1,constraint_coefficient,-0.05,0.2,0.19,%,24,False,,,OPTIMAL,0,1,1,0.05263157894736859
+P20-07,wrong,c1.x1,constraint_coefficient,0.05,0.2,0.21000000000000002,%,24,False,,,OPTIMAL,0,0,1,0.0
+P20-07,wrong,c1.x1,constraint_coefficient,0.1,0.2,0.22000000000000003,%,24,False,,,OPTIMAL,0,0,1,0.0
+P20-07,wrong,c1.x2,constraint_coefficient,-0.1,0.25,0.225,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c1.x2,constraint_coefficient,-0.05,0.25,0.2375,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c1.x2,constraint_coefficient,0.05,0.25,0.2625,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c1.x2,constraint_coefficient,0.1,0.25,0.275,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c1.rhs,constraint_rhs,-0.1,30.0,27.0,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-07,wrong,c1.rhs,constraint_rhs,-0.05,30.0,28.5,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-07,wrong,c1.rhs,constraint_rhs,0.05,30.0,31.5,grams,9,False,,,OPTIMAL,0,1,1,0.049999999999999975
+P20-07,wrong,c1.rhs,constraint_rhs,0.1,30.0,33.0,grams,9,False,,,OPTIMAL,0,1,1,0.09999999999999995
+P20-07,wrong,c2.x1,constraint_coefficient,-0.1,0.3,0.27,%,24,False,,,OPTIMAL,0,1,1,0.061728395061728385
+P20-07,wrong,c2.x1,constraint_coefficient,-0.05,0.3,0.285,%,24,False,,,OPTIMAL,0,1,1,0.005847953216374584
+P20-07,wrong,c2.x1,constraint_coefficient,0.05,0.3,0.315,%,24,False,,,OPTIMAL,0,0,0,1.4802973661668756e-16
+P20-07,wrong,c2.x1,constraint_coefficient,0.1,0.3,0.33,%,24,False,,,OPTIMAL,0,0,0,1.4802973661668756e-16
+P20-07,wrong,c2.x2,constraint_coefficient,-0.1,0.4,0.36000000000000004,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.x2,constraint_coefficient,-0.05,0.4,0.38,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.x2,constraint_coefficient,0.05,0.4,0.42000000000000004,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.x2,constraint_coefficient,0.1,0.4,0.44000000000000006,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.rhs,constraint_rhs,-0.1,43.0,38.7,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.rhs,constraint_rhs,-0.05,43.0,40.85,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-07,wrong,c2.rhs,constraint_rhs,0.05,43.0,45.15,grams,11,False,,,OPTIMAL,0,1,1,0.0033333333333335586
+P20-07,wrong,c2.rhs,constraint_rhs,0.1,43.0,47.300000000000004,grams,11,False,,,OPTIMAL,0,1,1,0.05111111111111141
+P20-07,clean,obj.x1,objective_coefficient,-0.1,0.04,0.036000000000000004,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x1,objective_coefficient,-0.05,0.04,0.038,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x1,objective_coefficient,0.05,0.04,0.042,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x1,objective_coefficient,0.1,0.04,0.044000000000000004,$ per gram,17,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x2,objective_coefficient,-0.1,0.08,0.07200000000000001,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x2,objective_coefficient,-0.05,0.08,0.076,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x2,objective_coefficient,0.05,0.08,0.084,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,obj.x2,objective_coefficient,0.1,0.08,0.08800000000000001,$ per gram,19,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x1,constraint_coefficient,-0.1,0.2,0.18000000000000002,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x1,constraint_coefficient,-0.05,0.2,0.19,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x1,constraint_coefficient,0.05,0.2,0.21000000000000002,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x1,constraint_coefficient,0.1,0.2,0.22000000000000003,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x2,constraint_coefficient,-0.1,0.25,0.225,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x2,constraint_coefficient,-0.05,0.25,0.2375,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x2,constraint_coefficient,0.05,0.25,0.2625,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.x2,constraint_coefficient,0.1,0.25,0.275,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.rhs,constraint_rhs,-0.1,30.0,27.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.rhs,constraint_rhs,-0.05,30.0,28.5,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.rhs,constraint_rhs,0.05,30.0,31.5,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c1.rhs,constraint_rhs,0.1,30.0,33.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c2.x1,constraint_coefficient,-0.1,0.3,0.27,%,24,False,,,OPTIMAL,0,1,1,0.11111111111111079
+P20-07,clean,c2.x1,constraint_coefficient,-0.05,0.3,0.285,%,24,False,,,OPTIMAL,0,1,1,0.05263157894736831
+P20-07,clean,c2.x1,constraint_coefficient,0.05,0.3,0.315,%,24,False,,,OPTIMAL,0,0,1,0.0
+P20-07,clean,c2.x1,constraint_coefficient,0.1,0.3,0.33,%,24,False,,,OPTIMAL,0,0,1,0.0
+P20-07,clean,c2.x2,constraint_coefficient,-0.1,0.4,0.36000000000000004,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c2.x2,constraint_coefficient,-0.05,0.4,0.38,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c2.x2,constraint_coefficient,0.05,0.4,0.42000000000000004,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c2.x2,constraint_coefficient,0.1,0.4,0.44000000000000006,%,24,False,,,OPTIMAL,0,0,0,0.0
+P20-07,clean,c2.rhs,constraint_rhs,-0.1,50.0,45.0,grams,11,False,,,OPTIMAL,0,0,1,0.0
+P20-07,clean,c2.rhs,constraint_rhs,-0.05,50.0,47.5,grams,11,False,,,OPTIMAL,0,0,1,0.0
+P20-07,clean,c2.rhs,constraint_rhs,0.05,50.0,52.5,grams,11,False,,,OPTIMAL,0,1,1,0.049999999999999815
+P20-07,clean,c2.rhs,constraint_rhs,0.1,50.0,55.00000000000001,grams,11,False,,,OPTIMAL,0,1,1,0.10000000000000003
+P20-08,wrong,obj.x1,objective_coefficient,-0.1,40.0,36.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x1,objective_coefficient,-0.05,40.0,38.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x1,objective_coefficient,0.05,40.0,42.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x1,objective_coefficient,0.1,40.0,44.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x2,objective_coefficient,-0.1,30.0,27.0,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x2,objective_coefficient,-0.05,30.0,28.5,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x2,objective_coefficient,0.05,30.0,31.5,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,obj.x2,objective_coefficient,0.1,30.0,33.0,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c1.x1,constraint_coefficient,-0.1,12.0,10.8,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c1.x1,constraint_coefficient,-0.05,12.0,11.399999999999999,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c1.x1,constraint_coefficient,0.05,12.0,12.600000000000001,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c1.x1,constraint_coefficient,0.1,12.0,13.200000000000001,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c1.x2,constraint_coefficient,-0.1,50.0,45.0,orders per trip,13,False,,,OPTIMAL,0,1,1,0.08333333333333333
+P20-08,wrong,c1.x2,constraint_coefficient,-0.05,50.0,47.5,orders per trip,13,False,,,OPTIMAL,0,1,1,0.041666666666666664
+P20-08,wrong,c1.x2,constraint_coefficient,0.05,50.0,52.5,orders per trip,13,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c1.x2,constraint_coefficient,0.1,50.0,55.00000000000001,orders per trip,13,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c1.rhs,constraint_rhs,-0.1,850.0,765.0,orders,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c1.rhs,constraint_rhs,-0.05,850.0,807.5,orders,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c1.rhs,constraint_rhs,0.05,850.0,892.5,orders,5,False,,,OPTIMAL,0,1,1,0.041666666666666664
+P20-08,wrong,c1.rhs,constraint_rhs,0.1,850.0,935.0000000000001,orders,5,False,,,OPTIMAL,0,1,1,0.08333333333333333
+P20-08,wrong,c2.fraction,ratio_fraction,-0.1,0.25,0.225,%,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c2.fraction,ratio_fraction,-0.05,0.25,0.2375,%,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,wrong,c2.fraction,ratio_fraction,0.05,0.25,0.2625,%,5,False,,,OPTIMAL,0,0,0,0.0
+P20-08,wrong,c2.fraction,ratio_fraction,0.1,0.25,0.275,%,5,False,,,OPTIMAL,0,1,1,0.05555555555555555
+P20-08,clean,obj.x1,objective_coefficient,-0.1,40.0,36.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x1,objective_coefficient,-0.05,40.0,38.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x1,objective_coefficient,0.05,40.0,42.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x1,objective_coefficient,0.1,40.0,44.0,minutes per trip,18,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x2,objective_coefficient,-0.1,30.0,27.0,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x2,objective_coefficient,-0.05,30.0,28.5,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x2,objective_coefficient,0.05,30.0,31.5,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,obj.x2,objective_coefficient,0.1,30.0,33.0,minutes per trip,20,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,c1.x1,constraint_coefficient,-0.1,12.0,10.8,orders per trip,13,False,,,OPTIMAL,0,1,1,0.058394160583941604
+P20-08,clean,c1.x1,constraint_coefficient,-0.05,12.0,11.399999999999999,orders per trip,13,False,,,OPTIMAL,0,1,1,0.029197080291970802
+P20-08,clean,c1.x1,constraint_coefficient,0.05,12.0,12.600000000000001,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,c1.x1,constraint_coefficient,0.1,12.0,13.200000000000001,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,c1.x2,constraint_coefficient,-0.1,50.0,45.0,orders per trip,13,False,,,OPTIMAL,0,1,1,0.08029197080291971
+P20-08,clean,c1.x2,constraint_coefficient,-0.05,50.0,47.5,orders per trip,13,False,,,OPTIMAL,0,1,1,0.058394160583941604
+P20-08,clean,c1.x2,constraint_coefficient,0.05,50.0,52.5,orders per trip,13,False,,,OPTIMAL,0,0,0,0.0
+P20-08,clean,c1.x2,constraint_coefficient,0.1,50.0,55.00000000000001,orders per trip,13,False,,,OPTIMAL,0,0,1,0.0
+P20-08,clean,c1.rhs,constraint_rhs,-0.1,850.0,765.0,orders,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,clean,c1.rhs,constraint_rhs,-0.05,850.0,807.5,orders,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,clean,c1.rhs,constraint_rhs,0.05,850.0,892.5,orders,5,False,,,OPTIMAL,0,1,1,0.08029197080291971
+P20-08,clean,c1.rhs,constraint_rhs,0.1,850.0,935.0000000000001,orders,5,False,,,OPTIMAL,0,1,1,0.08029197080291987
+P20-08,clean,c2.fraction,ratio_fraction,-0.1,0.7,0.63,%,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,clean,c2.fraction,ratio_fraction,-0.05,0.7,0.6649999999999999,%,5,False,,,OPTIMAL,0,0,1,0.0
+P20-08,clean,c2.fraction,ratio_fraction,0.05,0.7,0.735,%,5,False,,,OPTIMAL,0,1,1,0.0948905109489051
+P20-08,clean,c2.fraction,ratio_fraction,0.1,0.7,0.77,%,5,False,,,OPTIMAL,0,1,1,0.1897810218978102
+P20-09,wrong,obj.x1,objective_coefficient,-0.1,0.5,0.45,$ each,9,False,,,OPTIMAL,0,0,1,0.0338983050847458
+P20-09,wrong,obj.x1,objective_coefficient,-0.05,0.5,0.475,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x1,objective_coefficient,0.05,0.5,0.525,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x1,objective_coefficient,0.1,0.5,0.55,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x2,objective_coefficient,-0.1,0.35,0.315,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x2,objective_coefficient,-0.05,0.35,0.33249999999999996,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x2,objective_coefficient,0.05,0.35,0.3675,$ each,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,obj.x2,objective_coefficient,0.1,0.35,0.385,$ each,9,False,,,OPTIMAL,0,0,1,0.0338983050847458
+P20-09,wrong,c1.x1,constraint_coefficient,-0.1,4.0,3.6,units,7,False,,,OPTIMAL,0,1,1,0.05084745762711862
+P20-09,wrong,c1.x1,constraint_coefficient,-0.05,4.0,3.8,units,7,False,,,OPTIMAL,0,1,1,0.05084745762711862
+P20-09,wrong,c1.x1,constraint_coefficient,0.05,4.0,4.2,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c1.x1,constraint_coefficient,0.1,4.0,4.4,units,7,False,,,OPTIMAL,0,0,1,0.0
+P20-09,wrong,c1.x2,constraint_coefficient,-0.1,3.0,2.7,units,7,False,,,OPTIMAL,0,1,1,0.10169491525423739
+P20-09,wrong,c1.x2,constraint_coefficient,-0.05,3.0,2.8499999999999996,units,7,False,,,OPTIMAL,0,1,1,0.05084745762711862
+P20-09,wrong,c1.x2,constraint_coefficient,0.05,3.0,3.1500000000000004,units,7,False,,,OPTIMAL,0,0,1,0.0
+P20-09,wrong,c1.x2,constraint_coefficient,0.1,3.0,3.3000000000000003,units,7,False,,,OPTIMAL,0,0,1,0.0
+P20-09,wrong,c1.rhs,constraint_rhs,-0.1,25.0,22.5,units,21,False,,,OPTIMAL,0,0,1,0.0
+P20-09,wrong,c1.rhs,constraint_rhs,-0.05,25.0,23.75,units,21,False,,,OPTIMAL,0,0,1,0.0
+P20-09,wrong,c1.rhs,constraint_rhs,0.05,25.0,26.25,units,21,False,,,OPTIMAL,0,1,1,0.0677966101694916
+P20-09,wrong,c1.rhs,constraint_rhs,0.1,25.0,27.500000000000004,units,21,False,,,OPTIMAL,0,1,1,0.11864406779661021
+P20-09,wrong,c2.x1,constraint_coefficient,-0.1,5.0,4.5,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x1,constraint_coefficient,-0.05,5.0,4.75,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x1,constraint_coefficient,0.05,5.0,5.25,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x1,constraint_coefficient,0.1,5.0,5.5,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x2,constraint_coefficient,-0.1,7.0,6.3,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x2,constraint_coefficient,-0.05,7.0,6.6499999999999995,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x2,constraint_coefficient,0.05,7.0,7.3500000000000005,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.x2,constraint_coefficient,0.1,7.0,7.700000000000001,units,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.rhs,constraint_rhs,-0.1,40.0,36.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.rhs,constraint_rhs,-0.05,40.0,38.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.rhs,constraint_rhs,0.05,40.0,42.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,wrong,c2.rhs,constraint_rhs,0.1,40.0,44.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x1,objective_coefficient,-0.1,0.5,0.45,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x1,objective_coefficient,-0.05,0.5,0.475,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x1,objective_coefficient,0.05,0.5,0.525,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x1,objective_coefficient,0.1,0.5,0.55,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x2,objective_coefficient,-0.1,0.2,0.18000000000000002,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x2,objective_coefficient,-0.05,0.2,0.19,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x2,objective_coefficient,0.05,0.2,0.21000000000000002,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,obj.x2,objective_coefficient,0.1,0.2,0.22000000000000003,$ per capsule,9,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x1,constraint_coefficient,-0.1,4.0,3.6,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x1,constraint_coefficient,-0.05,4.0,3.8,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x1,constraint_coefficient,0.05,4.0,4.2,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x1,constraint_coefficient,0.1,4.0,4.4,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x2,constraint_coefficient,-0.1,3.0,2.7,units per capsule,7,False,,,OPTIMAL,0,1,1,0.11111111111111108
+P20-09,clean,c1.x2,constraint_coefficient,-0.05,3.0,2.8499999999999996,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.x2,constraint_coefficient,0.05,3.0,3.1500000000000004,units per capsule,7,False,,,OPTIMAL,0,0,1,0.0
+P20-09,clean,c1.x2,constraint_coefficient,0.1,3.0,3.3000000000000003,units per capsule,7,False,,,OPTIMAL,0,0,1,0.0
+P20-09,clean,c1.rhs,constraint_rhs,-0.1,25.0,22.5,units,21,False,,,OPTIMAL,0,0,1,0.0
+P20-09,clean,c1.rhs,constraint_rhs,-0.05,25.0,23.75,units,21,False,,,OPTIMAL,0,0,1,0.0
+P20-09,clean,c1.rhs,constraint_rhs,0.05,25.0,26.25,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c1.rhs,constraint_rhs,0.1,25.0,27.500000000000004,units,21,False,,,OPTIMAL,0,1,1,0.11111111111111108
+P20-09,clean,c2.x1,constraint_coefficient,-0.1,5.0,4.5,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x1,constraint_coefficient,-0.05,5.0,4.75,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x1,constraint_coefficient,0.05,5.0,5.25,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x1,constraint_coefficient,0.1,5.0,5.5,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x2,constraint_coefficient,-0.1,7.0,6.3,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x2,constraint_coefficient,-0.05,7.0,6.6499999999999995,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x2,constraint_coefficient,0.05,7.0,7.3500000000000005,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.x2,constraint_coefficient,0.1,7.0,7.700000000000001,units per capsule,7,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.rhs,constraint_rhs,-0.1,40.0,36.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.rhs,constraint_rhs,-0.05,40.0,38.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.rhs,constraint_rhs,0.05,40.0,42.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-09,clean,c2.rhs,constraint_rhs,0.1,40.0,44.0,units,21,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x1,objective_coefficient,-0.1,6.0,5.4,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x1,objective_coefficient,-0.05,6.0,5.699999999999999,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x1,objective_coefficient,0.05,6.0,6.300000000000001,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x1,objective_coefficient,0.1,6.0,6.6000000000000005,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x2,objective_coefficient,-0.1,9.0,8.1,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x2,objective_coefficient,-0.05,9.0,8.549999999999999,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x2,objective_coefficient,0.05,9.0,9.450000000000001,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,obj.x2,objective_coefficient,0.1,9.0,9.9,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c1.x1,constraint_coefficient,-0.1,30.0,27.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c1.x1,constraint_coefficient,-0.05,30.0,28.5,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c1.x1,constraint_coefficient,0.05,30.0,31.5,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c1.x1,constraint_coefficient,0.1,30.0,33.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c1.x2,constraint_coefficient,-0.1,40.0,36.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,wrong,c1.x2,constraint_coefficient,-0.05,40.0,38.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,wrong,c1.x2,constraint_coefficient,0.05,40.0,42.0,grams,7,False,,,OPTIMAL,0,1,1,0.04888888888888889
+P20-10,wrong,c1.x2,constraint_coefficient,0.1,40.0,44.0,grams,7,False,,,OPTIMAL,0,1,1,0.09333333333333334
+P20-10,wrong,c1.rhs,constraint_rhs,-0.1,3000.0,2700.0,grams,9,False,,,OPTIMAL,0,1,1,0.10222222222222223
+P20-10,wrong,c1.rhs,constraint_rhs,-0.05,3000.0,2850.0,grams,9,False,,,OPTIMAL,0,1,1,0.05333333333333334
+P20-10,wrong,c1.rhs,constraint_rhs,0.05,3000.0,3150.0,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,wrong,c1.rhs,constraint_rhs,0.1,3000.0,3300.0000000000005,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,wrong,c2.x1,constraint_coefficient,-0.1,50.0,45.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x1,constraint_coefficient,-0.05,50.0,47.5,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x1,constraint_coefficient,0.05,50.0,52.5,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x1,constraint_coefficient,0.1,50.0,55.00000000000001,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x2,constraint_coefficient,-0.1,20.0,18.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x2,constraint_coefficient,-0.05,20.0,19.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x2,constraint_coefficient,0.05,20.0,21.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.x2,constraint_coefficient,0.1,20.0,22.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.rhs,constraint_rhs,-0.1,4000.0,3600.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.rhs,constraint_rhs,-0.05,4000.0,3800.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.rhs,constraint_rhs,0.05,4000.0,4200.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c2.rhs,constraint_rhs,0.1,4000.0,4400.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x1,constraint_coefficient,-0.1,40.0,36.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x1,constraint_coefficient,-0.05,40.0,38.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x1,constraint_coefficient,0.05,40.0,42.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x1,constraint_coefficient,0.1,40.0,44.0,grams,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x2,constraint_coefficient,-0.1,30.0,27.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x2,constraint_coefficient,-0.05,30.0,28.5,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x2,constraint_coefficient,0.05,30.0,31.5,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.x2,constraint_coefficient,0.1,30.0,33.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.rhs,constraint_rhs,-0.1,5000.0,4500.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.rhs,constraint_rhs,-0.05,5000.0,4750.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.rhs,constraint_rhs,0.05,5000.0,5250.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,wrong,c3.rhs,constraint_rhs,0.1,5000.0,5500.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,obj.x1,objective_coefficient,-0.1,7.0,6.3,$ per pizza,11,False,,,OPTIMAL,0,0,1,0.024566473988439308
+P20-10,clean,obj.x1,objective_coefficient,-0.05,7.0,6.6499999999999995,$ per pizza,11,False,,,OPTIMAL,0,0,1,0.024566473988439308
+P20-10,clean,obj.x1,objective_coefficient,0.05,7.0,7.3500000000000005,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,obj.x1,objective_coefficient,0.1,7.0,7.700000000000001,$ per pizza,11,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,obj.x2,objective_coefficient,-0.1,9.0,8.1,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,obj.x2,objective_coefficient,-0.05,9.0,8.549999999999999,$ per pizza,13,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,obj.x2,objective_coefficient,0.05,9.0,9.450000000000001,$ per pizza,13,False,,,OPTIMAL,0,0,1,0.024566473988439308
+P20-10,clean,obj.x2,objective_coefficient,0.1,9.0,9.9,$ per pizza,13,False,,,OPTIMAL,0,0,1,0.024566473988439308
+P20-10,clean,c1.x1,constraint_coefficient,-0.1,30.0,27.0,grams per pizza,5,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c1.x1,constraint_coefficient,-0.05,30.0,28.5,grams per pizza,5,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c1.x1,constraint_coefficient,0.05,30.0,31.5,grams per pizza,5,False,,,OPTIMAL,0,1,1,0.024566473988439308
+P20-10,clean,c1.x1,constraint_coefficient,0.1,30.0,33.0,grams per pizza,5,False,,,OPTIMAL,0,1,1,0.024566473988439308
+P20-10,clean,c1.x2,constraint_coefficient,-0.1,40.0,36.0,grams per pizza,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c1.x2,constraint_coefficient,-0.05,40.0,38.0,grams per pizza,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c1.x2,constraint_coefficient,0.05,40.0,42.0,grams per pizza,7,False,,,OPTIMAL,0,1,1,0.011560693641618497
+P20-10,clean,c1.x2,constraint_coefficient,0.1,40.0,44.0,grams per pizza,7,False,,,OPTIMAL,0,1,1,0.024566473988439308
+P20-10,clean,c1.rhs,constraint_rhs,-0.1,3000.0,2700.0,grams,9,False,,,OPTIMAL,0,1,1,0.0953757225433526
+P20-10,clean,c1.rhs,constraint_rhs,-0.05,3000.0,2850.0,grams,9,False,,,OPTIMAL,0,1,1,0.0476878612716763
+P20-10,clean,c1.rhs,constraint_rhs,0.05,3000.0,3150.0,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c1.rhs,constraint_rhs,0.1,3000.0,3300.0000000000005,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.x1,constraint_coefficient,-0.1,50.0,45.0,grams per pizza,5,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.x1,constraint_coefficient,-0.05,50.0,47.5,grams per pizza,5,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.x1,constraint_coefficient,0.05,50.0,52.5,grams per pizza,5,False,,,OPTIMAL,0,1,1,0.001445086705202312
+P20-10,clean,c2.x1,constraint_coefficient,0.1,50.0,55.00000000000001,grams per pizza,5,False,,,OPTIMAL,0,1,1,0.002890173410404624
+P20-10,clean,c2.x2,constraint_coefficient,-0.1,20.0,18.0,grams per pizza,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.x2,constraint_coefficient,-0.05,20.0,19.0,grams per pizza,7,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.x2,constraint_coefficient,0.05,20.0,21.0,grams per pizza,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c2.x2,constraint_coefficient,0.1,20.0,22.0,grams per pizza,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c2.rhs,constraint_rhs,-0.1,4000.0,3600.0,grams,9,False,,,OPTIMAL,0,1,1,0.002890173410404624
+P20-10,clean,c2.rhs,constraint_rhs,-0.05,4000.0,3800.0,grams,9,False,,,OPTIMAL,0,1,1,0.001445086705202312
+P20-10,clean,c2.rhs,constraint_rhs,0.05,4000.0,4200.0,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c2.rhs,constraint_rhs,0.1,4000.0,4400.0,grams,9,False,,,OPTIMAL,0,0,1,0.0
+P20-10,clean,c3.x1,constraint_coefficient,-0.1,40.0,36.0,grams per pizza,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x1,constraint_coefficient,-0.05,40.0,38.0,grams per pizza,5,False,,,OPTIMAL,0,0,0,3.2857467549600007e-16
+P20-10,clean,c3.x1,constraint_coefficient,0.05,40.0,42.0,grams per pizza,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x1,constraint_coefficient,0.1,40.0,44.0,grams per pizza,5,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x2,constraint_coefficient,-0.1,30.0,27.0,grams per pizza,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x2,constraint_coefficient,-0.05,30.0,28.5,grams per pizza,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x2,constraint_coefficient,0.05,30.0,31.5,grams per pizza,7,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.x2,constraint_coefficient,0.1,30.0,33.0,grams per pizza,7,False,,,OPTIMAL,0,0,0,3.2857467549600007e-16
+P20-10,clean,c3.rhs,constraint_rhs,-0.1,5000.0,4500.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.rhs,constraint_rhs,-0.05,5000.0,4750.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.rhs,constraint_rhs,0.05,5000.0,5250.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-10,clean,c3.rhs,constraint_rhs,0.1,5000.0,5500.0,grams,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,obj.x1,objective_coefficient,-0.1,12.0,10.8,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,obj.x1,objective_coefficient,-0.05,12.0,11.399999999999999,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,obj.x1,objective_coefficient,0.05,12.0,12.600000000000001,units per run,9,False,,,OPTIMAL,0,0,1,0.028077753779697623
+P20-11,wrong,obj.x1,objective_coefficient,0.1,12.0,13.200000000000001,units per run,9,False,,,OPTIMAL,0,0,1,0.028077753779697623
+P20-11,wrong,obj.x2,objective_coefficient,-0.1,10.0,9.0,units per run,9,False,,,OPTIMAL,0,0,1,0.028077753779697623
+P20-11,wrong,obj.x2,objective_coefficient,-0.05,10.0,9.5,units per run,9,False,,,OPTIMAL,0,0,1,0.028077753779697623
+P20-11,wrong,obj.x2,objective_coefficient,0.05,10.0,10.5,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,obj.x2,objective_coefficient,0.1,10.0,11.0,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,c1.x1,constraint_coefficient,-0.1,3.0,2.7,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c1.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c1.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-11,wrong,c1.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units,5,False,,,OPTIMAL,0,1,1,0.0010799136069114472
+P20-11,wrong,c1.x2,constraint_coefficient,-0.1,5.0,4.5,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c1.x2,constraint_coefficient,-0.05,5.0,4.75,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c1.x2,constraint_coefficient,0.05,5.0,5.25,units,5,False,,,OPTIMAL,0,1,1,0.0021598272138228943
+P20-11,wrong,c1.x2,constraint_coefficient,0.1,5.0,5.5,units,5,False,,,OPTIMAL,0,1,1,0.004319654427645789
+P20-11,wrong,c1.rhs,constraint_rhs,-0.1,800.0,720.0,units,18,False,,,OPTIMAL,0,1,1,0.0064794816414686825
+P20-11,wrong,c1.rhs,constraint_rhs,-0.05,800.0,760.0,units,18,False,,,OPTIMAL,0,1,1,0.0032397408207343412
+P20-11,wrong,c1.rhs,constraint_rhs,0.05,800.0,840.0,units,18,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c1.rhs,constraint_rhs,0.1,800.0,880.0000000000001,units,18,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.x1,constraint_coefficient,-0.1,5.0,4.5,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.x1,constraint_coefficient,-0.05,5.0,4.75,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.x1,constraint_coefficient,0.05,5.0,5.25,units,5,False,,,OPTIMAL,0,1,1,0.011879049676025918
+P20-11,wrong,c2.x1,constraint_coefficient,0.1,5.0,5.5,units,5,False,,,OPTIMAL,0,1,1,0.02159827213822894
+P20-11,wrong,c2.x2,constraint_coefficient,-0.1,4.0,3.6,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.x2,constraint_coefficient,-0.05,4.0,3.8,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.x2,constraint_coefficient,0.05,4.0,4.2,units,5,False,,,OPTIMAL,0,1,1,0.028077753779697623
+P20-11,wrong,c2.x2,constraint_coefficient,0.1,4.0,4.4,units,5,False,,,OPTIMAL,0,1,1,0.028077753779697623
+P20-11,wrong,c2.rhs,constraint_rhs,-0.1,750.0,675.0,units,16,False,,,OPTIMAL,0,1,1,0.09287257019438445
+P20-11,wrong,c2.rhs,constraint_rhs,-0.05,750.0,712.5,units,16,False,,,OPTIMAL,0,1,1,0.04643628509719223
+P20-11,wrong,c2.rhs,constraint_rhs,0.05,750.0,787.5,units,16,False,,,OPTIMAL,0,0,1,0.0
+P20-11,wrong,c2.rhs,constraint_rhs,0.1,750.0,825.0000000000001,units,16,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,obj.x1,objective_coefficient,-0.1,8.0,7.2,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x1,objective_coefficient,-0.05,8.0,7.6,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x1,objective_coefficient,0.05,8.0,8.4,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x1,objective_coefficient,0.1,8.0,8.8,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x2,objective_coefficient,-0.1,10.0,9.0,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x2,objective_coefficient,-0.05,10.0,9.5,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x2,objective_coefficient,0.05,10.0,10.5,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,obj.x2,objective_coefficient,0.1,10.0,11.0,units per run,9,False,,,OPTIMAL,0,0,0,0.0
+P20-11,clean,c1.x1,constraint_coefficient,-0.1,3.0,2.7,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c1.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c1.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units per run,5,False,,,OPTIMAL,0,1,1,0.004761904761904762
+P20-11,clean,c1.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units per run,5,False,,,OPTIMAL,0,1,1,0.011904761904761904
+P20-11,clean,c1.x2,constraint_coefficient,-0.1,5.0,4.5,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c1.x2,constraint_coefficient,-0.05,5.0,4.75,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c1.x2,constraint_coefficient,0.05,5.0,5.25,units per run,5,False,,,OPTIMAL,0,1,1,0.025
+P20-11,clean,c1.x2,constraint_coefficient,0.1,5.0,5.5,units per run,5,False,,,OPTIMAL,0,1,1,0.04642857142857129
+P20-11,clean,c1.rhs,constraint_rhs,-0.1,800.0,720.0,units,18,False,,,OPTIMAL,0,1,1,0.06547619047619048
+P20-11,clean,c1.rhs,constraint_rhs,-0.05,800.0,760.0,units,18,False,,,OPTIMAL,0,1,1,0.03333333333333333
+P20-11,clean,c1.rhs,constraint_rhs,0.05,800.0,840.0,units,18,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c1.rhs,constraint_rhs,0.1,800.0,880.0000000000001,units,18,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.x1,constraint_coefficient,-0.1,5.0,4.5,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.x1,constraint_coefficient,-0.05,5.0,4.75,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.x1,constraint_coefficient,0.05,5.0,5.25,units per run,5,False,,,OPTIMAL,0,1,1,0.0035714285714289772
+P20-11,clean,c2.x1,constraint_coefficient,0.1,5.0,5.5,units per run,5,False,,,OPTIMAL,0,1,1,0.005952380952380952
+P20-11,clean,c2.x2,constraint_coefficient,-0.1,4.0,3.6,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.x2,constraint_coefficient,-0.05,4.0,3.8,units per run,5,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.x2,constraint_coefficient,0.05,4.0,4.2,units per run,5,False,,,OPTIMAL,0,1,1,0.011904761904761769
+P20-11,clean,c2.x2,constraint_coefficient,0.1,4.0,4.4,units per run,5,False,,,OPTIMAL,0,1,1,0.02738095238095238
+P20-11,clean,c2.rhs,constraint_rhs,-0.1,750.0,675.0,units,16,False,,,OPTIMAL,0,1,1,0.03333333333333306
+P20-11,clean,c2.rhs,constraint_rhs,-0.05,750.0,712.5,units,16,False,,,OPTIMAL,0,1,1,0.015476190476190477
+P20-11,clean,c2.rhs,constraint_rhs,0.05,750.0,787.5,units,16,False,,,OPTIMAL,0,0,1,0.0
+P20-11,clean,c2.rhs,constraint_rhs,0.1,750.0,825.0000000000001,units,16,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,obj.x1,objective_coefficient,-0.1,8.9,8.01,$ per package,13,False,,,OPTIMAL,0,0,1,0.02966292134831454
+P20-12,wrong,obj.x1,objective_coefficient,-0.05,8.9,8.455,$ per package,13,False,,,OPTIMAL,0,0,1,0.02966292134831454
+P20-12,wrong,obj.x1,objective_coefficient,0.05,8.9,9.345,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,obj.x1,objective_coefficient,0.1,8.9,9.790000000000001,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,obj.x2,objective_coefficient,-0.1,11.5,10.35,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,obj.x2,objective_coefficient,-0.05,11.5,10.924999999999999,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,obj.x2,objective_coefficient,0.05,11.5,12.075000000000001,$ per package,13,False,,,OPTIMAL,0,0,1,0.02966292134831454
+P20-12,wrong,obj.x2,objective_coefficient,0.1,11.5,12.65,$ per package,13,False,,,OPTIMAL,0,0,1,0.02966292134831454
+P20-12,wrong,c1.x1,constraint_coefficient,-0.1,6.0,5.4,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c1.x1,constraint_coefficient,-0.05,6.0,5.699999999999999,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c1.x1,constraint_coefficient,0.05,6.0,6.300000000000001,minutes per package,11,False,,,OPTIMAL,0,1,1,0.03355805243445689
+P20-12,wrong,c1.x1,constraint_coefficient,0.1,6.0,6.6000000000000005,minutes per package,11,False,,,OPTIMAL,0,1,1,0.03520599250936329
+P20-12,wrong,c1.x2,constraint_coefficient,-0.1,8.0,7.2,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c1.x2,constraint_coefficient,-0.05,8.0,7.6,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c1.x2,constraint_coefficient,0.05,8.0,8.4,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c1.x2,constraint_coefficient,0.1,8.0,8.8,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c1.rhs,constraint_rhs,-0.1,450.0,405.0,minutes,9,False,,,OPTIMAL,0,1,1,0.10277153558052438
+P20-12,wrong,c1.rhs,constraint_rhs,-0.05,450.0,427.5,minutes,9,False,,,OPTIMAL,0,1,1,0.053333333333333365
+P20-12,wrong,c1.rhs,constraint_rhs,0.05,450.0,472.5,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c1.rhs,constraint_rhs,0.1,450.0,495.00000000000006,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-12,wrong,c2.x1,constraint_coefficient,-0.1,5.0,4.5,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x1,constraint_coefficient,-0.05,5.0,4.75,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x1,constraint_coefficient,0.05,5.0,5.25,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x1,constraint_coefficient,0.1,5.0,5.5,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x2,constraint_coefficient,-0.1,4.0,3.6,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x2,constraint_coefficient,-0.05,4.0,3.8,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x2,constraint_coefficient,0.05,4.0,4.2,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.x2,constraint_coefficient,0.1,4.0,4.4,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.rhs,constraint_rhs,-0.1,450.0,405.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.rhs,constraint_rhs,-0.05,450.0,427.5,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.rhs,constraint_rhs,0.05,450.0,472.5,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,wrong,c2.rhs,constraint_rhs,0.1,450.0,495.00000000000006,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,obj.x1,objective_coefficient,-0.1,8.5,7.65,$ per package,13,False,,,OPTIMAL,0,0,1,0.0038669760247486465
+P20-12,clean,obj.x1,objective_coefficient,-0.05,8.5,8.075,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,obj.x1,objective_coefficient,0.05,8.5,8.925,$ per package,13,False,,,OPTIMAL,0,0,1,0.013921113689095127
+P20-12,clean,obj.x1,objective_coefficient,0.1,8.5,9.350000000000001,$ per package,13,False,,,OPTIMAL,0,0,1,0.013921113689095127
+P20-12,clean,obj.x2,objective_coefficient,-0.1,11.5,10.35,$ per package,13,False,,,OPTIMAL,0,0,1,0.013921113689095127
+P20-12,clean,obj.x2,objective_coefficient,-0.05,11.5,10.924999999999999,$ per package,13,False,,,OPTIMAL,0,0,1,0.013921113689095127
+P20-12,clean,obj.x2,objective_coefficient,0.05,11.5,12.075000000000001,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,obj.x2,objective_coefficient,0.1,11.5,12.65,$ per package,13,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c1.x1,constraint_coefficient,-0.1,6.0,5.4,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c1.x1,constraint_coefficient,-0.05,6.0,5.699999999999999,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c1.x1,constraint_coefficient,0.05,6.0,6.300000000000001,minutes per package,11,False,,,OPTIMAL,0,1,1,0.0038669760247486465
+P20-12,clean,c1.x1,constraint_coefficient,0.1,6.0,6.6000000000000005,minutes per package,11,False,,,OPTIMAL,0,1,1,0.0038669760247486465
+P20-12,clean,c1.x2,constraint_coefficient,-0.1,8.0,7.2,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c1.x2,constraint_coefficient,-0.05,8.0,7.6,minutes per package,11,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c1.x2,constraint_coefficient,0.05,8.0,8.4,minutes per package,11,False,,,OPTIMAL,0,1,1,0.013921113689095127
+P20-12,clean,c1.x2,constraint_coefficient,0.1,8.0,8.8,minutes per package,11,False,,,OPTIMAL,0,1,1,0.013921113689095127
+P20-12,clean,c1.rhs,constraint_rhs,-0.1,450.0,405.0,minutes,9,False,,,OPTIMAL,0,1,1,0.10208816705336426
+P20-12,clean,c1.rhs,constraint_rhs,-0.05,450.0,427.5,minutes,9,False,,,OPTIMAL,0,1,1,0.05336426914153132
+P20-12,clean,c1.rhs,constraint_rhs,0.05,450.0,472.5,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c1.rhs,constraint_rhs,0.1,450.0,495.00000000000006,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-12,clean,c2.x1,constraint_coefficient,-0.1,5.0,4.5,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x1,constraint_coefficient,-0.05,5.0,4.75,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x1,constraint_coefficient,0.05,5.0,5.25,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x1,constraint_coefficient,0.1,5.0,5.5,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x2,constraint_coefficient,-0.1,4.0,3.6,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x2,constraint_coefficient,-0.05,4.0,3.8,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x2,constraint_coefficient,0.05,4.0,4.2,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.x2,constraint_coefficient,0.1,4.0,4.4,minutes per package,11,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.rhs,constraint_rhs,-0.1,450.0,405.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.rhs,constraint_rhs,-0.05,450.0,427.5,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.rhs,constraint_rhs,0.05,450.0,472.5,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-12,clean,c2.rhs,constraint_rhs,0.1,450.0,495.00000000000006,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x1,objective_coefficient,-0.1,5.0,4.5,$ per pancake,16,False,,,OPTIMAL,0,0,1,0.04
+P20-13,wrong,obj.x1,objective_coefficient,-0.05,5.0,4.75,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x1,objective_coefficient,0.05,5.0,5.25,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x1,objective_coefficient,0.1,5.0,5.5,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x2,objective_coefficient,-0.1,7.0,6.3,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x2,objective_coefficient,-0.05,7.0,6.6499999999999995,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x2,objective_coefficient,0.05,7.0,7.3500000000000005,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,obj.x2,objective_coefficient,0.1,7.0,7.700000000000001,$ per waffle,16,False,,,OPTIMAL,0,0,1,0.04
+P20-13,wrong,c1.x1,constraint_coefficient,-0.1,12.0,10.8,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x1,constraint_coefficient,-0.05,12.0,11.399999999999999,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x1,constraint_coefficient,0.05,12.0,12.600000000000001,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x1,constraint_coefficient,0.1,12.0,13.200000000000001,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x2,constraint_coefficient,-0.1,50.0,45.0,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x2,constraint_coefficient,-0.05,50.0,47.5,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x2,constraint_coefficient,0.05,50.0,52.5,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.x2,constraint_coefficient,0.1,50.0,55.00000000000001,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.rhs,constraint_rhs,-0.1,5000.0,4500.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.rhs,constraint_rhs,-0.05,5000.0,4750.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.rhs,constraint_rhs,0.05,5000.0,5250.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c1.rhs,constraint_rhs,0.1,5000.0,5500.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c2.x1,constraint_coefficient,-0.1,10.0,9.0,grams,11,False,,,OPTIMAL,0,0,1,0.0
+P20-13,wrong,c2.x1,constraint_coefficient,-0.05,10.0,9.5,grams,11,False,,,OPTIMAL,0,0,1,0.0
+P20-13,wrong,c2.x1,constraint_coefficient,0.05,10.0,10.5,grams,11,False,,,OPTIMAL,0,1,1,0.048
+P20-13,wrong,c2.x1,constraint_coefficient,0.1,10.0,11.0,grams,11,False,,,OPTIMAL,0,1,1,0.076
+P20-13,wrong,c2.x2,constraint_coefficient,-0.1,15.0,13.5,grams,11,False,,,OPTIMAL,0,0,1,0.0
+P20-13,wrong,c2.x2,constraint_coefficient,-0.05,15.0,14.25,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c2.x2,constraint_coefficient,0.05,15.0,15.75,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c2.x2,constraint_coefficient,0.1,15.0,16.5,grams,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,wrong,c2.rhs,constraint_rhs,-0.1,2000.0,1800.0,grams,7,False,,,OPTIMAL,0,1,1,0.1
+P20-13,wrong,c2.rhs,constraint_rhs,-0.05,2000.0,1900.0,grams,7,False,,,OPTIMAL,0,1,1,0.05
+P20-13,wrong,c2.rhs,constraint_rhs,0.05,2000.0,2100.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-13,wrong,c2.rhs,constraint_rhs,0.1,2000.0,2200.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-13,clean,obj.x1,objective_coefficient,-0.1,5.0,4.5,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x1,objective_coefficient,-0.05,5.0,4.75,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x1,objective_coefficient,0.05,5.0,5.25,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x1,objective_coefficient,0.1,5.0,5.5,$ per pancake,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x2,objective_coefficient,-0.1,7.0,6.3,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x2,objective_coefficient,-0.05,7.0,6.6499999999999995,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x2,objective_coefficient,0.05,7.0,7.3500000000000005,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,obj.x2,objective_coefficient,0.1,7.0,7.700000000000001,$ per waffle,16,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c1.x1,constraint_coefficient,-0.1,30.0,27.0,grams per pancake,11,False,,,OPTIMAL,0,0,1,0.0
+P20-13,clean,c1.x1,constraint_coefficient,-0.05,30.0,28.5,grams per pancake,11,False,,,OPTIMAL,0,0,1,0.0
+P20-13,clean,c1.x1,constraint_coefficient,0.05,30.0,31.5,grams per pancake,11,False,,,OPTIMAL,0,1,1,0.04807692307692308
+P20-13,clean,c1.x1,constraint_coefficient,0.1,30.0,33.0,grams per pancake,11,False,,,OPTIMAL,0,1,1,0.09014423076923077
+P20-13,clean,c1.x2,constraint_coefficient,-0.1,50.0,45.0,grams per waffle,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c1.x2,constraint_coefficient,-0.05,50.0,47.5,grams per waffle,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c1.x2,constraint_coefficient,0.05,50.0,52.5,grams per waffle,11,False,,,OPTIMAL,0,1,1,0.002403846153846154
+P20-13,clean,c1.x2,constraint_coefficient,0.1,50.0,55.00000000000001,grams per waffle,11,False,,,OPTIMAL,0,1,1,0.002403846153846154
+P20-13,clean,c1.rhs,constraint_rhs,-0.1,5000.0,4500.0,grams,7,False,,,OPTIMAL,0,1,1,0.0985576923076923
+P20-13,clean,c1.rhs,constraint_rhs,-0.05,5000.0,4750.0,grams,7,False,,,OPTIMAL,0,1,1,0.05048076923076923
+P20-13,clean,c1.rhs,constraint_rhs,0.05,5000.0,5250.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-13,clean,c1.rhs,constraint_rhs,0.1,5000.0,5500.0,grams,7,False,,,OPTIMAL,0,0,1,0.0
+P20-13,clean,c2.x1,constraint_coefficient,-0.1,10.0,9.0,grams per pancake,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x1,constraint_coefficient,-0.05,10.0,9.5,grams per pancake,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x1,constraint_coefficient,0.05,10.0,10.5,grams per pancake,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x1,constraint_coefficient,0.1,10.0,11.0,grams per pancake,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x2,constraint_coefficient,-0.1,15.0,13.5,grams per waffle,11,False,,,OPTIMAL,0,0,0,1.3664283380001927e-16
+P20-13,clean,c2.x2,constraint_coefficient,-0.05,15.0,14.25,grams per waffle,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x2,constraint_coefficient,0.05,15.0,15.75,grams per waffle,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.x2,constraint_coefficient,0.1,15.0,16.5,grams per waffle,11,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.rhs,constraint_rhs,-0.1,2000.0,1800.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.rhs,constraint_rhs,-0.05,2000.0,1900.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.rhs,constraint_rhs,0.05,2000.0,2100.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-13,clean,c2.rhs,constraint_rhs,0.1,2000.0,2200.0,grams,7,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x1,objective_coefficient,-0.1,14.0,12.6,$ per crab,13,False,,,OPTIMAL,0,0,1,0.0761904761904762
+P20-14,wrong,obj.x1,objective_coefficient,-0.05,14.0,13.299999999999999,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x1,objective_coefficient,0.05,14.0,14.700000000000001,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x1,objective_coefficient,0.1,14.0,15.400000000000002,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x2,objective_coefficient,-0.1,18.0,16.2,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x2,objective_coefficient,-0.05,18.0,17.099999999999998,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x2,objective_coefficient,0.05,18.0,18.900000000000002,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,obj.x2,objective_coefficient,0.1,18.0,19.8,$ per lobster,13,False,,,OPTIMAL,0,0,1,0.0761904761904762
+P20-14,wrong,c1.x1,constraint_coefficient,-0.1,4.0,3.6,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x1,constraint_coefficient,-0.05,4.0,3.8,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x1,constraint_coefficient,0.05,4.0,4.2,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x1,constraint_coefficient,0.1,4.0,4.4,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x2,constraint_coefficient,-0.1,5.0,4.5,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x2,constraint_coefficient,-0.05,5.0,4.75,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x2,constraint_coefficient,0.05,5.0,5.25,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.x2,constraint_coefficient,0.1,5.0,5.5,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.rhs,constraint_rhs,-0.1,400.0,360.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.rhs,constraint_rhs,-0.05,400.0,380.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.rhs,constraint_rhs,0.05,400.0,420.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c1.rhs,constraint_rhs,0.1,400.0,440.00000000000006,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c2.x1,constraint_coefficient,-0.1,15.0,13.5,minutes,11,False,,,OPTIMAL,0,0,1,0.0
+P20-14,wrong,c2.x1,constraint_coefficient,-0.05,15.0,14.25,minutes,11,False,,,OPTIMAL,0,0,1,0.0
+P20-14,wrong,c2.x1,constraint_coefficient,0.05,15.0,15.75,minutes,11,False,,,OPTIMAL,0,1,1,0.05
+P20-14,wrong,c2.x1,constraint_coefficient,0.1,15.0,16.5,minutes,11,False,,,OPTIMAL,0,1,1,0.08333333333333333
+P20-14,wrong,c2.x2,constraint_coefficient,-0.1,21.0,18.900000000000002,minutes,11,False,,,OPTIMAL,0,0,1,0.0
+P20-14,wrong,c2.x2,constraint_coefficient,-0.05,21.0,19.95,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c2.x2,constraint_coefficient,0.05,21.0,22.05,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c2.x2,constraint_coefficient,0.1,21.0,23.1,minutes,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,wrong,c2.rhs,constraint_rhs,-0.1,900.0,810.0,minutes,9,False,,,OPTIMAL,0,1,1,0.1
+P20-14,wrong,c2.rhs,constraint_rhs,-0.05,900.0,855.0,minutes,9,False,,,OPTIMAL,0,1,1,0.05
+P20-14,wrong,c2.rhs,constraint_rhs,0.05,900.0,945.0,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-14,wrong,c2.rhs,constraint_rhs,0.1,900.0,990.0000000000001,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-14,clean,obj.x1,objective_coefficient,-0.1,14.0,12.6,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x1,objective_coefficient,-0.05,14.0,13.299999999999999,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x1,objective_coefficient,0.05,14.0,14.700000000000001,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x1,objective_coefficient,0.1,14.0,15.400000000000002,$ per crab,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x2,objective_coefficient,-0.1,18.0,16.2,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x2,objective_coefficient,-0.05,18.0,17.099999999999998,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x2,objective_coefficient,0.05,18.0,18.900000000000002,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,obj.x2,objective_coefficient,0.1,18.0,19.8,$ per lobster,13,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x1,constraint_coefficient,-0.1,4.0,3.6,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x1,constraint_coefficient,-0.05,4.0,3.8,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x1,constraint_coefficient,0.05,4.0,4.2,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x1,constraint_coefficient,0.1,4.0,4.4,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x2,constraint_coefficient,-0.1,5.0,4.5,minutes per lobster,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x2,constraint_coefficient,-0.05,5.0,4.75,minutes per lobster,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x2,constraint_coefficient,0.05,5.0,5.25,minutes per lobster,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.x2,constraint_coefficient,0.1,5.0,5.5,minutes per lobster,11,False,,,OPTIMAL,0,1,1,0.02962962962962946
+P20-14,clean,c1.rhs,constraint_rhs,-0.1,400.0,360.0,minutes,9,False,,,OPTIMAL,0,1,1,0.04
+P20-14,clean,c1.rhs,constraint_rhs,-0.05,400.0,380.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.rhs,constraint_rhs,0.05,400.0,420.0,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c1.rhs,constraint_rhs,0.1,400.0,440.00000000000006,minutes,9,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c2.x1,constraint_coefficient,-0.1,15.0,13.5,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c2.x1,constraint_coefficient,-0.05,15.0,14.25,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c2.x1,constraint_coefficient,0.05,15.0,15.75,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c2.x1,constraint_coefficient,0.1,15.0,16.5,minutes per crab,11,False,,,OPTIMAL,0,0,0,0.0
+P20-14,clean,c2.x2,constraint_coefficient,-0.1,12.0,10.8,minutes per lobster,11,False,,,OPTIMAL,0,0,1,0.0
+P20-14,clean,c2.x2,constraint_coefficient,-0.05,12.0,11.399999999999999,minutes per lobster,11,False,,,OPTIMAL,0,0,1,0.0
+P20-14,clean,c2.x2,constraint_coefficient,0.05,12.0,12.600000000000001,minutes per lobster,11,False,,,OPTIMAL,0,1,1,0.05333333333333334
+P20-14,clean,c2.x2,constraint_coefficient,0.1,12.0,13.200000000000001,minutes per lobster,11,False,,,OPTIMAL,0,1,1,0.09333333333333334
+P20-14,clean,c2.rhs,constraint_rhs,-0.1,900.0,810.0,minutes,9,False,,,OPTIMAL,0,1,1,0.10666666666666667
+P20-14,clean,c2.rhs,constraint_rhs,-0.05,900.0,855.0,minutes,9,False,,,OPTIMAL,0,1,1,0.05333333333333334
+P20-14,clean,c2.rhs,constraint_rhs,0.05,900.0,945.0,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-14,clean,c2.rhs,constraint_rhs,0.1,900.0,990.0000000000001,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-15,wrong,obj.x1,objective_coefficient,-0.1,14.0,12.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x1,objective_coefficient,-0.05,14.0,13.299999999999999,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x1,objective_coefficient,0.05,14.0,14.700000000000001,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x1,objective_coefficient,0.1,14.0,15.400000000000002,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x2,objective_coefficient,-0.1,8.0,7.2,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x2,objective_coefficient,-0.05,8.0,7.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x2,objective_coefficient,0.05,8.0,8.4,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,obj.x2,objective_coefficient,0.1,8.0,8.8,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x1,constraint_coefficient,-0.1,14.0,12.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x1,constraint_coefficient,-0.05,14.0,13.299999999999999,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x1,constraint_coefficient,0.05,14.0,14.700000000000001,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x1,constraint_coefficient,0.1,14.0,15.400000000000002,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x2,constraint_coefficient,-0.1,8.0,7.2,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x2,constraint_coefficient,-0.05,8.0,7.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x2,constraint_coefficient,0.05,8.0,8.4,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.x2,constraint_coefficient,0.1,8.0,8.8,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.rhs,constraint_rhs,-0.1,500.0,450.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.rhs,constraint_rhs,-0.05,500.0,475.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.rhs,constraint_rhs,0.05,500.0,525.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c1.rhs,constraint_rhs,0.1,500.0,550.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c2.x1,constraint_coefficient,-0.1,22.0,19.8,fans per unit,17,False,,,OPTIMAL,0,1,1,0.1044776119402985
+P20-15,wrong,c2.x1,constraint_coefficient,-0.05,22.0,20.9,fans per unit,17,False,,,OPTIMAL,0,1,1,0.04477611940298507
+P20-15,wrong,c2.x1,constraint_coefficient,0.05,22.0,23.1,fans per unit,17,False,,,OPTIMAL,0,0,1,0.0
+P20-15,wrong,c2.x1,constraint_coefficient,0.1,22.0,24.200000000000003,fans per unit,17,False,,,OPTIMAL,0,0,1,0.0
+P20-15,wrong,c2.x2,constraint_coefficient,-0.1,5.0,4.5,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c2.x2,constraint_coefficient,-0.05,5.0,4.75,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c2.x2,constraint_coefficient,0.05,5.0,5.25,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c2.x2,constraint_coefficient,0.1,5.0,5.5,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,wrong,c2.rhs,constraint_rhs,-0.1,200.0,180.0,customers,15,False,,,OPTIMAL,0,0,1,0.0
+P20-15,wrong,c2.rhs,constraint_rhs,-0.05,200.0,190.0,customers,15,False,,,OPTIMAL,0,0,1,0.0
+P20-15,wrong,c2.rhs,constraint_rhs,0.05,200.0,210.0,customers,15,False,,,OPTIMAL,0,1,1,0.04477611940298507
+P20-15,wrong,c2.rhs,constraint_rhs,0.1,200.0,220.00000000000003,customers,15,False,,,OPTIMAL,0,1,1,0.04477611940298507
+P20-15,clean,obj.x1,objective_coefficient,-0.1,14.0,12.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x1,objective_coefficient,-0.05,14.0,13.299999999999999,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x1,objective_coefficient,0.05,14.0,14.700000000000001,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x1,objective_coefficient,0.1,14.0,15.400000000000002,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x2,objective_coefficient,-0.1,8.0,7.2,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x2,objective_coefficient,-0.05,8.0,7.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x2,objective_coefficient,0.05,8.0,8.4,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,obj.x2,objective_coefficient,0.1,8.0,8.8,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x1,constraint_coefficient,-0.1,14.0,12.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x1,constraint_coefficient,-0.05,14.0,13.299999999999999,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x1,constraint_coefficient,0.05,14.0,14.700000000000001,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x1,constraint_coefficient,0.1,14.0,15.400000000000002,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x2,constraint_coefficient,-0.1,8.0,7.2,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x2,constraint_coefficient,-0.05,8.0,7.6,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x2,constraint_coefficient,0.05,8.0,8.4,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.x2,constraint_coefficient,0.1,8.0,8.8,$ per unit,11,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.rhs,constraint_rhs,-0.1,500.0,450.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.rhs,constraint_rhs,-0.05,500.0,475.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.rhs,constraint_rhs,0.05,500.0,525.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c1.rhs,constraint_rhs,0.1,500.0,550.0,$,13,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.x1,constraint_coefficient,-0.1,20.0,18.0,fans per unit,17,False,,,OPTIMAL,0,1,1,0.15714285714285714
+P20-15,clean,c2.x1,constraint_coefficient,-0.05,20.0,19.0,fans per unit,17,False,,,OPTIMAL,0,1,1,0.1
+P20-15,clean,c2.x1,constraint_coefficient,0.05,20.0,21.0,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.x1,constraint_coefficient,0.1,20.0,22.0,fans per unit,17,False,,,OPTIMAL,0,0,1,0.0
+P20-15,clean,c2.x2,constraint_coefficient,-0.1,5.0,4.5,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.x2,constraint_coefficient,-0.05,5.0,4.75,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.x2,constraint_coefficient,0.05,5.0,5.25,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.x2,constraint_coefficient,0.1,5.0,5.5,fans per unit,17,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.rhs,constraint_rhs,-0.1,200.0,180.0,customers,15,False,,,OPTIMAL,0,0,1,0.0
+P20-15,clean,c2.rhs,constraint_rhs,-0.05,200.0,190.0,customers,15,False,,,OPTIMAL,0,0,0,0.0
+P20-15,clean,c2.rhs,constraint_rhs,0.05,200.0,210.0,customers,15,False,,,OPTIMAL,0,1,1,0.1
+P20-15,clean,c2.rhs,constraint_rhs,0.1,200.0,220.00000000000003,customers,15,False,,,OPTIMAL,0,1,1,0.1
+P20-16,wrong,obj.x1,objective_coefficient,-0.1,10000.0,9000.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x1,objective_coefficient,-0.05,10000.0,9500.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x1,objective_coefficient,0.05,10000.0,10500.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x1,objective_coefficient,0.1,10000.0,11000.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x2,objective_coefficient,-0.1,20000.0,18000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x2,objective_coefficient,-0.05,20000.0,19000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x2,objective_coefficient,0.05,20000.0,21000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,obj.x2,objective_coefficient,0.1,20000.0,22000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c1.x1,constraint_coefficient,-0.1,2562.0,2305.8,$ per day,20,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c1.x1,constraint_coefficient,-0.05,2562.0,2433.9,$ per day,20,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c1.x1,constraint_coefficient,0.05,2562.0,2690.1,$ per day,20,False,,,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c1.x1,constraint_coefficient,0.1,2562.0,2818.2000000000003,$ per day,20,False,,,OPTIMAL,0,1,1,0.03773584905660377
+P20-16,wrong,c1.x2,constraint_coefficient,-0.1,1500.0,1350.0,$ per day,22,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c1.x2,constraint_coefficient,-0.05,1500.0,1425.0,$ per day,22,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c1.x2,constraint_coefficient,0.05,1500.0,1575.0,$ per day,22,False,,,OPTIMAL,0,1,1,0.03773584905660377
+P20-16,wrong,c1.x2,constraint_coefficient,0.1,1500.0,1650.0000000000002,$ per day,22,False,,,OPTIMAL,0,1,1,0.07547169811320754
+P20-16,wrong,c1.rhs,constraint_rhs,-0.1,50000.0,45000.0,$,5,False,,,OPTIMAL,0,1,1,0.11320754716981132
+P20-16,wrong,c1.rhs,constraint_rhs,-0.05,50000.0,47500.0,$,5,False,,,OPTIMAL,0,1,1,0.03773584905660377
+P20-16,wrong,c1.rhs,constraint_rhs,0.05,50000.0,52500.0,$,5,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c1.rhs,constraint_rhs,0.1,50000.0,55000.00000000001,$,5,False,,,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c2.rhs,bound,-0.1,5.0,4.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c2.rhs,bound,-0.05,5.0,4.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-16,wrong,c2.rhs,bound,0.05,5.0,6.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.018867924528301886
+P20-16,wrong,c2.rhs,bound,0.1,5.0,6.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.018867924528301886
+P20-16,wrong,c3.rhs,bound,-0.1,10.0,9.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c3.rhs,bound,-0.05,10.0,9.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c3.rhs,bound,0.05,10.0,11.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c3.rhs,bound,0.1,10.0,11.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c4.rhs,bound,-0.1,20.0,18.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c4.rhs,bound,-0.05,20.0,19.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c4.rhs,bound,0.05,20.0,21.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,wrong,c4.rhs,bound,0.1,20.0,22.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x1,objective_coefficient,-0.1,10000.0,9000.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x1,objective_coefficient,-0.05,10000.0,9500.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x1,objective_coefficient,0.05,10000.0,10500.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x1,objective_coefficient,0.1,10000.0,11000.0,readers per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x2,objective_coefficient,-0.1,20000.0,18000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x2,objective_coefficient,-0.05,20000.0,19000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x2,objective_coefficient,0.05,20000.0,21000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,obj.x2,objective_coefficient,0.1,20000.0,22000.0,users per spot,13,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,c1.x1,constraint_coefficient,-0.1,2500.0,2250.0,$ per day,20,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,c1.x1,constraint_coefficient,-0.05,2500.0,2375.0,$ per day,20,False,,,OPTIMAL,0,0,0,0.0
+P20-16,clean,c1.x1,constraint_coefficient,0.05,2500.0,2625.0,$ per day,20,False,,,OPTIMAL,0,1,1,0.03636363636363636
+P20-16,clean,c1.x1,constraint_coefficient,0.1,2500.0,2750.0,$ per day,20,False,,,OPTIMAL,0,1,1,0.03636363636363636
+P20-16,clean,c1.x2,constraint_coefficient,-0.1,1500.0,1350.0,$ per day,22,False,,,OPTIMAL,0,0,1,0.0
+P20-16,clean,c1.x2,constraint_coefficient,-0.05,1500.0,1425.0,$ per day,22,False,,,OPTIMAL,0,0,1,0.0
+P20-16,clean,c1.x2,constraint_coefficient,0.05,1500.0,1575.0,$ per day,22,False,,,OPTIMAL,0,1,1,0.07272727272727272
+P20-16,clean,c1.x2,constraint_coefficient,0.1,1500.0,1650.0000000000002,$ per day,22,False,,,OPTIMAL,0,1,1,0.10909090909090909
+P20-16,clean,c1.rhs,constraint_rhs,-0.1,50000.0,45000.0,$,5,False,,,OPTIMAL,0,1,1,0.14545454545454545
+P20-16,clean,c1.rhs,constraint_rhs,-0.05,50000.0,47500.0,$,5,False,,,OPTIMAL,0,1,1,0.07272727272727272
+P20-16,clean,c1.rhs,constraint_rhs,0.05,50000.0,52500.0,$,5,False,,,OPTIMAL,0,0,1,0.0
+P20-16,clean,c1.rhs,constraint_rhs,0.1,50000.0,55000.00000000001,$,5,False,,,OPTIMAL,0,0,1,0.0
+P20-16,clean,c2.rhs,bound,-0.1,5.0,4.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-16,clean,c2.rhs,bound,-0.05,5.0,4.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-16,clean,c2.rhs,bound,0.05,5.0,6.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.05454545454545454
+P20-16,clean,c2.rhs,bound,0.1,5.0,6.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.05454545454545454
+P20-16,clean,c3.rhs,bound,-0.1,10.0,9.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,c3.rhs,bound,-0.05,10.0,9.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,0,0.0
+P20-16,clean,c3.rhs,bound,0.05,10.0,11.0,spots,11,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,0,0.0
+P20-16,clean,c3.rhs,bound,0.1,10.0,11.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,c4.rhs,bound,-0.1,20.0,18.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,c4.rhs,bound,-0.05,20.0,19.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,c4.rhs,bound,0.05,20.0,21.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-16,clean,c4.rhs,bound,0.1,20.0,22.0,spots,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x1,objective_coefficient,-0.1,5.0,4.5,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.01652892561983471
+P20-18,wrong,obj.x1,objective_coefficient,-0.05,5.0,4.75,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x1,objective_coefficient,0.05,5.0,5.25,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x1,objective_coefficient,0.1,5.0,5.5,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x2,objective_coefficient,-0.1,6.0,5.4,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x2,objective_coefficient,-0.05,6.0,5.699999999999999,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x2,objective_coefficient,0.05,6.0,6.300000000000001,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,obj.x2,objective_coefficient,0.1,6.0,6.6000000000000005,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c1.x1,constraint_coefficient,-0.1,3.0,2.7,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c1.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c1.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,minutes,9,False,,,OPTIMAL,0,1,1,0.03305785123966942
+P20-18,wrong,c1.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,minutes,9,False,,,OPTIMAL,0,1,1,0.0640495867768595
+P20-18,wrong,c1.x2,constraint_coefficient,-0.1,4.0,3.6,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c1.x2,constraint_coefficient,-0.05,4.0,3.8,minutes,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c1.x2,constraint_coefficient,0.05,4.0,4.2,minutes,9,False,,,OPTIMAL,0,1,1,0.01859504132231405
+P20-18,wrong,c1.x2,constraint_coefficient,0.1,4.0,4.4,minutes,9,False,,,OPTIMAL,0,1,1,0.03305785123966942
+P20-18,wrong,c1.rhs,constraint_rhs,-0.1,300.0,270.0,minutes,7,False,,,OPTIMAL,0,1,1,0.10330578512396695
+P20-18,wrong,c1.rhs,constraint_rhs,-0.05,300.0,285.0,minutes,7,False,,,OPTIMAL,0,1,1,0.05165289256198347
+P20-18,wrong,c1.rhs,constraint_rhs,0.05,300.0,315.0,minutes,7,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c1.rhs,constraint_rhs,0.1,300.0,330.0,minutes,7,False,,,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c2.rhs,bound,-0.1,50.0,45.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c2.rhs,bound,-0.05,50.0,48.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c2.rhs,bound,0.05,50.0,52.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c2.rhs,bound,0.1,50.0,55.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c3.rhs,bound,-0.1,23.0,21.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,1,0.0
+P20-18,wrong,c3.rhs,bound,-0.05,23.0,22.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c3.rhs,bound,0.05,23.0,24.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,wrong,c3.rhs,bound,0.1,23.0,25.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,1,1,0.004132231404958678
+P20-18,clean,obj.x1,objective_coefficient,-0.1,5.0,4.5,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x1,objective_coefficient,-0.05,5.0,4.75,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x1,objective_coefficient,0.05,5.0,5.25,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x1,objective_coefficient,0.1,5.0,5.5,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x2,objective_coefficient,-0.1,6.0,5.4,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x2,objective_coefficient,-0.05,6.0,5.699999999999999,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x2,objective_coefficient,0.05,6.0,6.300000000000001,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,obj.x2,objective_coefficient,0.1,6.0,6.6000000000000005,$ per bottle,3,False,,,OPTIMAL,0,0,0,0.0
+P20-18,clean,c1.x1,constraint_coefficient,-0.1,3.0,2.7,minutes per bottle,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c1.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,minutes per bottle,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c1.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,minutes per bottle,9,False,,,OPTIMAL,0,1,1,0.03125
+P20-18,clean,c1.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,minutes per bottle,9,False,,,OPTIMAL,0,1,1,0.058333333333333334
+P20-18,clean,c1.x2,constraint_coefficient,-0.1,4.0,3.6,minutes per bottle,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c1.x2,constraint_coefficient,-0.05,4.0,3.8,minutes per bottle,9,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c1.x2,constraint_coefficient,0.05,4.0,4.2,minutes per bottle,9,False,,,OPTIMAL,0,1,1,0.020833333333333332
+P20-18,clean,c1.x2,constraint_coefficient,0.1,4.0,4.4,minutes per bottle,9,False,,,OPTIMAL,0,1,1,0.041666666666666664
+P20-18,clean,c1.rhs,constraint_rhs,-0.1,300.0,270.0,minutes,7,False,,,OPTIMAL,0,1,1,0.10416666666666667
+P20-18,clean,c1.rhs,constraint_rhs,-0.05,300.0,285.0,minutes,7,False,,,OPTIMAL,0,1,1,0.052083333333333336
+P20-18,clean,c1.rhs,constraint_rhs,0.05,300.0,315.0,minutes,7,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c1.rhs,constraint_rhs,0.1,300.0,330.0,minutes,7,False,,,OPTIMAL,0,0,1,0.0
+P20-18,clean,c2.rhs,bound,-0.1,50.0,45.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,clean,c2.rhs,bound,-0.05,50.0,48.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,clean,c2.rhs,bound,0.05,50.0,52.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,clean,c2.rhs,bound,0.1,50.0,55.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,clean,c3.rhs,bound,-0.1,30.0,27.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,1,0.0
+P20-18,clean,c3.rhs,bound,-0.05,30.0,28.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,0,0.0
+P20-18,clean,c3.rhs,bound,0.05,30.0,32.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,1,1,0.004166666666666667
+P20-18,clean,c3.rhs,bound,0.1,30.0,33.0,bottles,11,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,1,1,0.004166666666666667
+P20-19,wrong,obj.x1,objective_coefficient,-0.1,0.1,0.09000000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x1,objective_coefficient,-0.05,0.1,0.095,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x1,objective_coefficient,0.05,0.1,0.10500000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x1,objective_coefficient,0.1,0.1,0.11000000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x2,objective_coefficient,-0.1,0.12,0.108,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x2,objective_coefficient,-0.05,0.12,0.11399999999999999,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x2,objective_coefficient,0.05,0.12,0.126,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,obj.x2,objective_coefficient,0.1,0.12,0.132,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c1.x1,constraint_coefficient,-0.1,2.0,1.8,units,9,False,,,OPTIMAL,0,1,1,0.050632911392405104
+P20-19,wrong,c1.x1,constraint_coefficient,-0.05,2.0,1.9,units,9,False,,,OPTIMAL,0,1,1,0.025316455696202552
+P20-19,wrong,c1.x1,constraint_coefficient,0.05,2.0,2.1,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c1.x1,constraint_coefficient,0.1,2.0,2.2,units,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c1.x2,constraint_coefficient,-0.1,1.0,0.9,unit,9,False,,,OPTIMAL,0,1,1,0.10126582278481021
+P20-19,wrong,c1.x2,constraint_coefficient,-0.05,1.0,0.95,unit,9,False,,,OPTIMAL,0,1,1,0.050632911392405104
+P20-19,wrong,c1.x2,constraint_coefficient,0.05,1.0,1.05,unit,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c1.x2,constraint_coefficient,0.1,1.0,1.1,unit,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c1.rhs,constraint_rhs,-0.1,50.0,45.0,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c1.rhs,constraint_rhs,-0.05,50.0,47.5,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c1.rhs,constraint_rhs,0.05,50.0,52.5,units,5,False,,,OPTIMAL,0,1,1,0.07594936708860765
+P20-19,wrong,c1.rhs,constraint_rhs,0.1,50.0,55.00000000000001,units,5,False,,,OPTIMAL,0,1,1,0.12658227848101258
+P20-19,wrong,c2.x1,constraint_coefficient,-0.1,3.0,2.7,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x2,constraint_coefficient,-0.1,4.0,3.6,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x2,constraint_coefficient,-0.05,4.0,3.8,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x2,constraint_coefficient,0.05,4.0,4.2,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.x2,constraint_coefficient,0.1,4.0,4.4,units,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.rhs,constraint_rhs,-0.1,60.0,54.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.rhs,constraint_rhs,-0.05,60.0,57.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.rhs,constraint_rhs,0.05,60.0,63.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c2.rhs,constraint_rhs,0.1,60.0,66.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,wrong,c3.rhs,bound,-0.1,9.0,8.0,candies,5,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,1,1,0.029535864978902884
+P20-19,wrong,c3.rhs,bound,-0.05,9.0,8.0,candies,5,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.029535864978902884
+P20-19,wrong,c3.rhs,bound,0.05,9.0,10.0,candies,5,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-19,wrong,c3.rhs,bound,0.1,9.0,10.0,candies,5,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,1,0.0
+P20-19,clean,obj.x1,objective_coefficient,-0.1,0.1,0.09000000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x1,objective_coefficient,-0.05,0.1,0.095,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x1,objective_coefficient,0.05,0.1,0.10500000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x1,objective_coefficient,0.1,0.1,0.11000000000000001,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x2,objective_coefficient,-0.1,0.12,0.108,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x2,objective_coefficient,-0.05,0.12,0.11399999999999999,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x2,objective_coefficient,0.05,0.12,0.126,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,obj.x2,objective_coefficient,0.1,0.12,0.132,$ per candy,7,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c1.x1,constraint_coefficient,-0.1,2.0,1.8,units per candy,9,False,,,OPTIMAL,0,1,1,0.052173913043478314
+P20-19,clean,c1.x1,constraint_coefficient,-0.05,2.0,1.9,units per candy,9,False,,,OPTIMAL,0,1,1,0.026086956521739157
+P20-19,clean,c1.x1,constraint_coefficient,0.05,2.0,2.1,units per candy,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.x1,constraint_coefficient,0.1,2.0,2.2,units per candy,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.x2,constraint_coefficient,-0.1,1.0,0.9,units per candy,9,False,,,OPTIMAL,0,1,1,0.10434782608695663
+P20-19,clean,c1.x2,constraint_coefficient,-0.05,1.0,0.95,units per candy,9,False,,,OPTIMAL,0,1,1,0.052173913043478314
+P20-19,clean,c1.x2,constraint_coefficient,0.05,1.0,1.05,units per candy,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.x2,constraint_coefficient,0.1,1.0,1.1,units per candy,9,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.rhs,constraint_rhs,-0.1,50.0,45.0,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.rhs,constraint_rhs,-0.05,50.0,47.5,units,5,False,,,OPTIMAL,0,0,1,0.0
+P20-19,clean,c1.rhs,constraint_rhs,0.05,50.0,52.5,units,5,False,,,OPTIMAL,0,1,1,0.07826086956521747
+P20-19,clean,c1.rhs,constraint_rhs,0.1,50.0,55.00000000000001,units,5,False,,,OPTIMAL,0,1,1,0.1304347826086958
+P20-19,clean,c2.x1,constraint_coefficient,-0.1,3.0,2.7,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x1,constraint_coefficient,-0.05,3.0,2.8499999999999996,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x1,constraint_coefficient,0.05,3.0,3.1500000000000004,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x1,constraint_coefficient,0.1,3.0,3.3000000000000003,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x2,constraint_coefficient,-0.1,4.0,3.6,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x2,constraint_coefficient,-0.05,4.0,3.8,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x2,constraint_coefficient,0.05,4.0,4.2,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.x2,constraint_coefficient,0.1,4.0,4.4,units per candy,9,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.rhs,constraint_rhs,-0.1,60.0,54.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.rhs,constraint_rhs,-0.05,60.0,57.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.rhs,constraint_rhs,0.05,60.0,63.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c2.rhs,constraint_rhs,0.1,60.0,66.0,units,5,False,,,OPTIMAL,0,0,0,0.0
+P20-19,clean,c3.rhs,bound,-0.1,10.0,9.0,candies,5,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,1,1,0.03043478260869578
+P20-19,clean,c3.rhs,bound,-0.05,10.0,9.0,candies,5,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,1,1,0.03043478260869578
+P20-19,clean,c3.rhs,bound,0.05,10.0,11.0,candies,5,False,,integer-variable bound: rounded step to +/-1,OPTIMAL,0,0,1,0.0
+P20-19,clean,c3.rhs,bound,0.1,10.0,11.0,candies,5,False,,integer-variable bound: rounded to an integer step,OPTIMAL,0,0,1,0.0
+P20-20,wrong,obj.x1,objective_coefficient,-0.1,500.0,450.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x1,objective_coefficient,-0.05,500.0,475.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x1,objective_coefficient,0.05,500.0,525.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x1,objective_coefficient,0.1,500.0,550.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x2,objective_coefficient,-0.1,400.0,360.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x2,objective_coefficient,-0.05,400.0,380.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x2,objective_coefficient,0.05,400.0,420.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,obj.x2,objective_coefficient,0.1,400.0,440.00000000000006,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c1.x1,constraint_coefficient,-0.1,1.0,0.9,,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c1.x1,constraint_coefficient,-0.05,1.0,0.95,,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c1.x1,constraint_coefficient,0.05,1.0,1.05,,3,False,,,OPTIMAL,0,1,1,0.03546099290780142
+P20-20,wrong,c1.x1,constraint_coefficient,0.1,1.0,1.1,,3,False,,,OPTIMAL,0,1,1,0.06769825918762098
+P20-20,wrong,c1.x2,constraint_coefficient,-0.1,1.0,0.9,,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c1.x2,constraint_coefficient,-0.05,1.0,0.95,,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c1.x2,constraint_coefficient,0.05,1.0,1.05,,3,False,,,OPTIMAL,0,1,1,0.01595744680851077
+P20-20,wrong,c1.x2,constraint_coefficient,0.1,1.0,1.1,,3,False,,,OPTIMAL,0,1,1,0.031914893617021274
+P20-20,wrong,c1.rhs,constraint_rhs,-0.1,30.0,27.0,acres,3,False,,,OPTIMAL,0,1,1,0.10638297872340426
+P20-20,wrong,c1.rhs,constraint_rhs,-0.05,30.0,28.5,acres,3,False,,,OPTIMAL,0,1,1,0.05319148936170213
+P20-20,wrong,c1.rhs,constraint_rhs,0.05,30.0,31.5,acres,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c1.rhs,constraint_rhs,0.1,30.0,33.0,acres,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c2.rhs,bound,-0.1,3.0,2.7,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c2.rhs,bound,-0.05,3.0,2.8499999999999996,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c2.rhs,bound,0.05,3.0,3.1500000000000004,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c2.rhs,bound,0.1,3.0,3.3000000000000003,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c3.rhs,bound,-0.1,9.0,8.1,acres,5,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c3.rhs,bound,-0.05,9.0,8.549999999999999,acres,5,False,,,OPTIMAL,0,0,1,0.0
+P20-20,wrong,c3.rhs,bound,0.05,9.0,9.450000000000001,acres,5,False,,,OPTIMAL,0,1,1,0.0031914893617022567
+P20-20,wrong,c3.rhs,bound,0.1,9.0,9.9,acres,5,False,,,OPTIMAL,0,1,1,0.006382978723404255
+P20-20,wrong,c4.factor,multiple_factor,-0.1,2.0,1.8,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c4.factor,multiple_factor,-0.05,2.0,1.9,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c4.factor,multiple_factor,0.05,2.0,2.1,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,wrong,c4.factor,multiple_factor,0.1,2.0,2.2,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x1,objective_coefficient,-0.1,500.0,450.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x1,objective_coefficient,-0.05,500.0,475.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x1,objective_coefficient,0.05,500.0,525.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x1,objective_coefficient,0.1,500.0,550.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x2,objective_coefficient,-0.1,400.0,360.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x2,objective_coefficient,-0.05,400.0,380.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x2,objective_coefficient,0.05,400.0,420.0,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,obj.x2,objective_coefficient,0.1,400.0,440.00000000000006,$ per acre,11,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c1.rhs,constraint_rhs,-0.1,30.0,27.0,acres,3,False,,,OPTIMAL,0,1,1,0.10344827586206896
+P20-20,clean,c1.rhs,constraint_rhs,-0.05,30.0,28.5,acres,3,False,,,OPTIMAL,0,1,1,0.05172413793103448
+P20-20,clean,c1.rhs,constraint_rhs,0.05,30.0,31.5,acres,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,clean,c1.rhs,constraint_rhs,0.1,30.0,33.0,acres,3,False,,,OPTIMAL,0,0,1,0.0
+P20-20,clean,c2.rhs,bound,-0.1,3.0,2.7,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c2.rhs,bound,-0.05,3.0,2.8499999999999996,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c2.rhs,bound,0.05,3.0,3.1500000000000004,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c2.rhs,bound,0.1,3.0,3.3000000000000003,acres,5,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c3.rhs,bound,-0.1,5.0,4.5,acres,5,False,,,OPTIMAL,0,0,1,0.0
+P20-20,clean,c3.rhs,bound,-0.05,5.0,4.75,acres,5,False,,,OPTIMAL,0,0,1,0.0
+P20-20,clean,c3.rhs,bound,0.05,5.0,5.25,acres,5,False,,,OPTIMAL,0,1,1,0.0017241379310344827
+P20-20,clean,c3.rhs,bound,0.1,5.0,5.5,acres,5,False,,,OPTIMAL,0,1,1,0.0034482758620689655
+P20-20,clean,c4.factor,multiple_factor,-0.1,2.0,1.8,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c4.factor,multiple_factor,-0.05,2.0,1.9,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c4.factor,multiple_factor,0.05,2.0,2.1,,9,False,,,OPTIMAL,0,0,0,0.0
+P20-20,clean,c4.factor,multiple_factor,0.1,2.0,2.2,,9,False,,,OPTIMAL,0,0,0,0.0

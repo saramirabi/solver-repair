@@ -1,0 +1,34 @@
+                                              PROVIDE PRECISE SUMMARY ("====== Problem Description Summary =======") BASED ON THE DIALOGUE {problem_description} AND CAPTURE THE KEY INFORMATION FROM THE Problem description USING THE FOLLOWING TEMPLATE ONLY. 
+                                              THE USER IS NOT A MATH EXPERT AND HAVE NO EXPERIENCE WITH MATH AND OPTIMIZATIONS, DO NOT SOLVE THE LP PROBLEM.
+                                              GENERATE THE PROBLEM DESCRIPTION SUMMARY LIKE BELOW TEMPLATE:
+                                                ===== Problem Description Summary =======
+                                                - Goal: Start with a clear objective (e.g., maximize profit, minimize cost).
+                                                - Profit/Cost: 
+                                                    - Specify the profit or cost associated with each relevant item or activity.
+                                                - Resources/Limitations:
+                                                    - Specify any limitations on resources or availability.
+                                                - Decision Variables:
+                                                    - Clearly list the decision variables, indicating their type (e.g., binary, integer, continuous).
+                                                - Additional Considerations:
+                                                    - Include any other important details or guidelines that may impact the decision-making process. Note if information is missing and cannot be determined from the dialogue.
+                                                            
+                                                            **Example:**
+                                                            ===== Problem Description Summary =======
+                                                                Let's say the example of summary is in below template:
+                                                                    - Goal: Maximize total score in a physics contest.
+                                                                    - Profit/Cost:
+                                                                        - Multiple-choice questions: 2 points each.
+                                                                        - Short answer questions: 5 points each.
+                                                                    - Resources/Limitations:
+                                                                        - Total questions: Maximum 30 questions.
+                                                                        - Multiple-choice questions:
+                                                                            - Minimum: 15 questions.
+                                                                            - Maximum: 20 questions.
+                                                                        - Short answer questions:
+                                                                            - Minimum: 10 questions.
+                                                                            - Maximum: 20 questions.
+                                                                    - Decision Variables:
+                                                                        - Number of multiple-choice questions to attempt (integer).
+                                                                        - Number of short answer questions to attempt (integer).
+                                                                    - Additional Considerations:
+                                                                        - There are no other special rules or restrictions mentioned.

@@ -1,0 +1,11 @@
+{
+ "release_definition": "single-step release at the final decision point: Task 2 R2 values of all OTHER parameters (verbatim spans from the task statement); the candidate answer overwrites the asked slot",
+ "status": "SECONDARY, COUNTERFACTUAL-ASSISTED: assumes the rest of the elicitation would state the other parameters exactly as the task statement does; original later turns NOT reused",
+ "n_conditions_reevaluated": 154,
+ "release_applicability_FULL": 114,
+ "release_applicability_NOT_MAPPED": 40,
+ "release_insertion_MAPPING_UNRESOLVED": 30,
+ "release_insertion_NO_ASKED_SLOT": 8,
+ "release_insertion_OK": 114,
+ "release_insertion_SENSE_NOT_STATED_IN_ANSWER": 2
+}

@@ -1,0 +1,501 @@
+{
+ "P20-01": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "300",
+   "67"
+  ],
+  "anchors": [
+   "broth"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 22,
+  "site_msg": 13,
+  "dropped_generator_messages": 2
+ },
+ "P20-02": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "35",
+   "68"
+  ],
+  "anchors": [
+   "crafting",
+   "designing",
+   "hour",
+   "team"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 20,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-03": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "750",
+   "335"
+  ],
+  "anchors": [
+   "crafting",
+   "hour",
+   "installation"
+  ],
+  "rewritten": 1,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [
+   {
+    "msg": 7,
+    "speaker": "user",
+    "token": "750",
+    "class": "SAME_PARAM",
+    "anchors_hit": [
+     "crafting",
+     "hour"
+    ],
+    "context": "We only have 750 hours available for crafting and 500 hours availa",
+    "rewritten_to": "335"
+   }
+  ],
+  "residual_violations": 0,
+  "n_messages": 20,
+  "site_msg": 5,
+  "dropped_generator_messages": 2
+ },
+ "P20-04": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "$500,000",
+   "$512,005"
+  ],
+  "anchors": [
+   "invest",
+   "want",
+   "yes"
+  ],
+  "rewritten": 2,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [
+   {
+    "msg": 17,
+    "speaker": "user",
+    "token": "$500,000",
+    "class": "SAME_PARAM",
+    "anchors_hit": [
+     "invest",
+     "want"
+    ],
+    "context": "Yes, I have a few limitations. I only have $500,000 to invest, and I want to make sure the amount inv",
+    "rewritten_to": "$512,005"
+   },
+   {
+    "msg": 20,
+    "speaker": "agent",
+    "token": "$500,000",
+    "class": "SAME_PARAM",
+    "anchors_hit": [
+     "want"
+    ],
+    "context": " food, pharmaceutical, healthcare, and green energy. You have a total budget of $500,000 for your investments. You want to maximize your r",
+    "rewritten_to": "$512,005"
+   }
+  ],
+  "residual_violations": 0,
+  "n_messages": 24,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-05": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "130",
+   "133"
+  ],
+  "anchors": [
+   "but",
+   "carb",
+   "day",
+   "protein"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 16,
+  "site_msg": 5,
+  "dropped_generator_messages": 2
+ },
+ "P20-06": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "90",
+   "72"
+  ],
+  "anchors": [
+   "cashew",
+   "mix",
+   "peanut",
+   "special"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 20,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-07": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "50",
+   "43"
+  ],
+  "anchors": [
+   "calcium",
+   "gram"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 26,
+  "site_msg": 11,
+  "dropped_generator_messages": 2
+ },
+ "P20-08": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "70%",
+   "25%"
+  ],
+  "anchors": [
+   "delivery",
+   "milk",
+   "order",
+   "trip"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 22,
+  "site_msg": 5,
+  "dropped_generator_messages": 2
+ },
+ "P20-09": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "$0.20",
+   "$0.35"
+  ],
+  "anchors": [
+   "capsule",
+   "cost",
+   "daily",
+   "one"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 28,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-10": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "$7",
+   "$6"
+  ],
+  "anchors": [
+   "cheese",
+   "pizza",
+   "profit"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 11,
+  "dropped_generator_messages": 2
+ },
+ "P20-11": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "8",
+   "12"
+  ],
+  "anchors": [
+   "alpha",
+   "electricity",
+   "experiment",
+   "produce",
+   "run"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 20,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-12": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "$8.5",
+   "$8.9"
+  ],
+  "anchors": [
+   "adhesive",
+   "package",
+   "plasticizer",
+   "sell"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 13,
+  "dropped_generator_messages": 2
+ },
+ "P20-13": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "30",
+   "12"
+  ],
+  "anchors": [
+   "flour",
+   "gram",
+   "pancake",
+   "use"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 11,
+  "dropped_generator_messages": 2
+ },
+ "P20-14": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "12",
+   "21"
+  ],
+  "anchors": [
+   "cleaning",
+   "lobster",
+   "minute",
+   "shelling",
+   "take"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 11,
+  "dropped_generator_messages": 2
+ },
+ "P20-15": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "20",
+   "22"
+  ],
+  "anchors": [
+   "attract",
+   "average",
+   "fan",
+   "kommand"
+  ],
+  "rewritten": 1,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [
+   {
+    "msg": 18,
+    "speaker": "agent",
+    "token": "20",
+    "class": "SAME_PARAM",
+    "anchors_hit": [
+     "attract",
+     "kommand"
+    ],
+    "context": "That's helpful! So, you know that each unit of Kommand attracts 20 customers and each unit of Kontrol attracts 5 cus",
+    "rewritten_to": "22"
+   }
+  ],
+  "residual_violations": 0,
+  "n_messages": 24,
+  "site_msg": 17,
+  "dropped_generator_messages": 2
+ },
+ "P20-16": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "$2,500",
+   "$2,562"
+  ],
+  "anchors": [
+   "cost",
+   "day",
+   "newspaper",
+   "run"
+  ],
+  "rewritten": 1,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [
+   {
+    "msg": 20,
+    "speaker": "user",
+    "token": "$2,500",
+    "class": "SAME_PARAM",
+    "anchors_hit": [
+     "cost",
+     "day",
+     "newspaper",
+     "run"
+    ],
+    "context": "It costs $2,500 per day to run a newspaper ad.",
+    "rewritten_to": "$2,562"
+   }
+  ],
+  "residual_violations": 0,
+  "n_messages": 26,
+  "site_msg": 7,
+  "dropped_generator_messages": 2
+ },
+ "P20-17": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "220",
+   "227"
+  ],
+  "anchors": [
+   "bacon",
+   "ham",
+   "kg",
+   "week"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 16,
+  "site_msg": 9,
+  "dropped_generator_messages": 2
+ },
+ "P20-18": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "30",
+   "23"
+  ],
+  "anchors": [
+   "bottle",
+   "conditioner",
+   "day",
+   "shampoo"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 16,
+  "site_msg": 11,
+  "dropped_generator_messages": 2
+ },
+ "P20-19": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "10",
+   "9"
+  ],
+  "anchors": [
+   "candie",
+   "cherry",
+   "mixture",
+   "sour",
+   "use"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 5,
+  "dropped_generator_messages": 2
+ },
+ "P20-20": {
+  "status": "INCLUDED",
+  "reason": null,
+  "site_tokens": [
+   "5",
+   "9"
+  ],
+  "anchors": [
+   "acre",
+   "beet",
+   "carrot"
+  ],
+  "rewritten": 0,
+  "ambiguous": 0,
+  "other_param": 0,
+  "candidates": [],
+  "residual_violations": 0,
+  "n_messages": 18,
+  "site_msg": 5,
+  "dropped_generator_messages": 2
+ }
+}

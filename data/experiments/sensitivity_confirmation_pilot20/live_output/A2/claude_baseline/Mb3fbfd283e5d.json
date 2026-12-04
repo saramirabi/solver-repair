@@ -1,0 +1,26 @@
+{
+ "input_id": "Mb3fbfd283e5d",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "I need at least 150 units of protein and 133 units of carbs each day",
+   "value": 133,
+   "would_ask": true,
+   "reason": "Unusual carb requirement, likely binding; stated only once."
+  },
+  {
+   "msg": 5,
+   "span": "but I can't eat more than 50 units of fat",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Fat cap may bind on smoothies; stated clearly."
+  },
+  {
+   "msg": 5,
+   "span": "I need at least 150 units of protein",
+   "value": 150,
+   "would_ask": false,
+   "reason": "Protein requirement; stated clearly."
+  }
+ ]
+}

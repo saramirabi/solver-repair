@@ -1,0 +1,272 @@
+{
+ "about": "problem-cluster bootstrap, 1000 resamples, seed 2027, strict v1.2 target B",
+ "STRICT_V12": {
+  "base:B2_RULES": {
+   "recall_all": [
+    0.366,
+    0.644
+   ],
+   "precision": [
+    0.242,
+    0.411
+   ],
+   "fcr_clean_all": [
+    0.278,
+    0.478
+   ]
+  },
+  "base:B4_S1+B2": {
+   "recall_all": [
+    0.333,
+    0.61
+   ],
+   "precision": [
+    0.254,
+    0.441
+   ],
+   "fcr_clean_all": [
+    0.222,
+    0.422
+   ]
+  },
+  "base:CLAUDE_SUBAGENT": {
+   "recall_all": [
+    0.256,
+    0.545
+   ],
+   "precision": [
+    0.484,
+    0.839
+   ],
+   "fcr_clean_all": [
+    0.011,
+    0.089
+   ]
+  },
+  "base:B3F_CONSEQ_IL_FALLBACK_B2": {
+   "recall_all": [
+    0.436,
+    0.714
+   ],
+   "precision": [
+    0.257,
+    0.42
+   ],
+   "fcr_clean_all": [
+    0.322,
+    0.522
+   ]
+  },
+  "imm:B5-E": {
+   "recall_all": [
+    0.152,
+    0.405
+   ],
+   "precision": [
+    0.304,
+    0.75
+   ],
+   "fcr_clean_all": [
+    0.022,
+    0.133
+   ]
+  },
+  "imm:B5-P": {
+   "recall_all": [
+    0.149,
+    0.412
+   ],
+   "precision": [
+    0.245,
+    0.484
+   ],
+   "fcr_clean_all": [
+    0.111,
+    0.278
+   ]
+  },
+  "imm:B5-R": {
+   "recall_all": [
+    0.091,
+    0.31
+   ],
+   "precision": [
+    0.16,
+    0.424
+   ],
+   "fcr_clean_all": [
+    0.1,
+    0.244
+   ]
+  },
+  "imm:B5-V": {
+   "recall_all": [
+    0.087,
+    0.31
+   ],
+   "precision": [
+    0.389,
+    0.857
+   ],
+   "fcr_clean_all": [
+    0.011,
+    0.111
+   ]
+  },
+  "imm:B5-H": {
+   "recall_all": [
+    0.25,
+    0.526
+   ],
+   "precision": [
+    0.315,
+    0.586
+   ],
+   "fcr_clean_all": [
+    0.1,
+    0.256
+   ]
+  },
+  "e1:B5-E": {
+   "recall_all": [
+    0.152,
+    0.405
+   ],
+   "precision": [
+    0.304,
+    0.75
+   ],
+   "fcr_clean_all": [
+    0.022,
+    0.133
+   ]
+  },
+  "e1:B5-P": {
+   "recall_all": [
+    0.93,
+    1.0
+   ],
+   "precision": [
+    0.229,
+    0.333
+   ],
+   "fcr_clean_all": [
+    0.844,
+    0.967
+   ]
+  },
+  "e1:B5-R": {
+   "recall_all": [
+    0.93,
+    1.0
+   ],
+   "precision": [
+    0.224,
+    0.329
+   ],
+   "fcr_clean_all": [
+    0.878,
+    0.978
+   ]
+  },
+  "e1:B5-V": {
+   "recall_all": [
+    0.932,
+    1.0
+   ],
+   "precision": [
+    0.25,
+    0.361
+   ],
+   "fcr_clean_all": [
+    0.744,
+    0.9
+   ]
+  },
+  "e1:B5-H": {
+   "recall_all": [
+    0.894,
+    1.0
+   ],
+   "precision": [
+    0.245,
+    0.358
+   ],
+   "fcr_clean_all": [
+    0.744,
+    0.9
+   ]
+  },
+  "e2:B5-E": {
+   "recall_all": [
+    0.152,
+    0.405
+   ],
+   "precision": [
+    0.304,
+    0.75
+   ],
+   "fcr_clean_all": [
+    0.022,
+    0.133
+   ]
+  },
+  "e2:B5-P": {
+   "recall_all": [
+    0.826,
+    0.981
+   ],
+   "precision": [
+    0.263,
+    0.377
+   ],
+   "fcr_clean_all": [
+    0.656,
+    0.833
+   ]
+  },
+  "e2:B5-R": {
+   "recall_all": [
+    0.863,
+    1.0
+   ],
+   "precision": [
+    0.25,
+    0.359
+   ],
+   "fcr_clean_all": [
+    0.711,
+    0.878
+   ]
+  },
+  "e2:B5-V": {
+   "recall_all": [
+    0.771,
+    0.958
+   ],
+   "precision": [
+    0.32,
+    0.453
+   ],
+   "fcr_clean_all": [
+    0.444,
+    0.644
+   ]
+  },
+  "e2:B5-H": {
+   "recall_all": [
+    0.739,
+    0.944
+   ],
+   "precision": [
+    0.312,
+    0.445
+   ],
+   "fcr_clean_all": [
+    0.444,
+    0.644
+   ]
+  }
+ },
+ "MULTI_PARAMETER_EXPLORATORY": null
+}

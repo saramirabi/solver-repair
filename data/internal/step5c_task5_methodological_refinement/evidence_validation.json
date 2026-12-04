@@ -1,0 +1,121 @@
+{
+ "version": "evidence_rules_v2.0",
+ "freeze": "evidence_freeze.json verified before this run",
+ "synthetic_rule_tests": [
+  {
+   "case": "capacity sentence is not a sum",
+   "expected": "NONE",
+   "got": "NONE",
+   "pass": true
+  },
+  {
+   "case": "'in total, with at least' is not a sum",
+   "expected": "NONE",
+   "got": "NONE",
+   "pass": true
+  },
+  {
+   "case": "explicit sum mismatch",
+   "expected": "CONTRADICTION",
+   "got": "CONTRADICTION",
+   "pass": true
+  },
+  {
+   "case": "explicit sum consistent",
+   "expected": "NONE",
+   "got": "NONE",
+   "pass": true
+  },
+  {
+   "case": "same parameter, user-stated earlier value",
+   "expected": "CONTRADICTION",
+   "got": "CONTRADICTION",
+   "pass": true
+  },
+  {
+   "case": "explicit update",
+   "expected": "NONE",
+   "got": "NONE",
+   "pass": true
+  },
+  {
+   "case": "goal reversal vs user",
+   "expected": "CONTRADICTION",
+   "got": "CONTRADICTION",
+   "pass": true
+  },
+  {
+   "case": "hedge attached to number",
+   "expected": "WEAK",
+   "got": "WEAK",
+   "pass": true
+  },
+  {
+   "case": "'about' without number",
+   "expected": "NONE",
+   "got": "NONE",
+   "pass": true
+  },
+  {
+   "case": "negative value",
+   "expected": "CONTRADICTION",
+   "got": "CONTRADICTION",
+   "pass": true
+  }
+ ],
+ "synthetic_all_pass": true,
+ "development_analysis_status": "POST-HOC EXPLORATORY: v2 was designed after the outcome-informed Task 4 failure analysis; development results cannot validate v2",
+ "firing_counts_all200": {
+  "A1_mapping_ambiguous": 16,
+  "M1_model_incomplete": 144,
+  "C4_goal_reversal_vs_user": 2,
+  "A1_mapping_partially_mapped": 6,
+  "C1_same_parameter_prior_value": 14,
+  "C2_infeasible_with_established_rows": 4
+ },
+ "pair_firing_strict": {
+  "C4_goal_reversal_vs_user": {
+   "injected_only": 2
+  },
+  "C1_same_parameter_prior_value": {
+   "injected_only": 7,
+   "both": 2
+  },
+  "C2_infeasible_with_established_rows": {
+   "injected_only": 2
+  }
+ },
+ "level_by_group_strict": {
+  "required_injected": {
+   "CONTRADICTION": 11,
+   "NONE": 36
+  },
+  "harmless_injected": {
+   "NONE": 40,
+   "CONTRADICTION": 1
+  },
+  "clean": {
+   "NONE": 88,
+   "CONTRADICTION": 2
+  }
+ },
+ "v1_level_by_group_strict": {
+  "required_injected": {
+   "STRONG": 16,
+   "NONE": 20,
+   "WEAK": 11
+  },
+  "clean": {
+   "NONE": 54,
+   "WEAK": 28,
+   "STRONG": 8
+  }
+ },
+ "identifiability_pilot_H3": {
+  "n_required": 47,
+  "with_discriminating_direct_contradiction": 9,
+  "share_without": 0.809
+ },
+ "legitimate_update_markers": 0,
+ "insufficient_to_assess": 22
+}

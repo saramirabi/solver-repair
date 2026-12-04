@@ -1,0 +1,66 @@
+{
+ "input_id": "Lad35627581bc",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant! I can help you set up a problem that can be solved using linear programming. Let's start by discussing your business. What kind of operation do you run?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a breakfast diner and I want to optimize my profit."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So you want to optimize your profit, which means maximizing or minimizing it, right? To do that, we need to figure out what decisions need to be made. What are the choices you have to make that directly influence your profit?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "Oh, the choices? Well, it's a  *monumental*  decision, like choosing between  *a million*  flavors of pancakes or  *a trillion*  kinds of waffles."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "So, I understand you\u2019re trying to maximize your profit.  Can you tell me about any limitations you have in your diner?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Yes, I have limited amounts of flour and butter."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, so you have limited amounts of flour and butter. To make sure we're on the same page, how much of each ingredient do you have available?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I have 5000 grams of flour and 2000 grams of butter available."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Alright, understanding the limitations is important. Now, let's talk about the actual items you're making that bring in profit.  Can you tell me how much profit you make on each pancake and each waffle?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I make a profit of $5 per pancake and $7 per waffle."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "That's helpful!  Now, to make sure we understand all the details, can you tell me how many grams of flour and butter each pancake and waffle requires?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Each pancake uses 12 grams of flour and 10 grams of butter. Each waffle uses 50 grams of flour and 15 grams of butter."
+  }
+ ]
+}

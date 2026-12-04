@@ -1,0 +1,2876 @@
+{
+ "sampling_rule": {
+  "pool": "Task 2C-1 CANDIDATE_MODEL_ANSWER turns without injection tag, excluding the 2 validator-only cases",
+  "order": "pilot order then turn order",
+  "per_stratum": 2,
+  "strata": [
+   "objective_coefficient",
+   "objective_sense",
+   "constraint_coefficient",
+   "constraint_rhs",
+   "variable_bound",
+   "ratio_limit",
+   "xby_multiplier",
+   "xy_relation",
+   "variable_domain",
+   "repeated_occurrence",
+   "unit_millions",
+   "unit_percent"
+  ],
+  "note": "Rule fixed in select_controls.py before adjudication; stratum signals are mechanical and never decide correctness."
+ },
+ "pool_size": 74,
+ "strata_selection": {
+  "objective_coefficient": [
+   "gemini:train:5:c6",
+   "gpt:5:t10"
+  ],
+  "objective_sense": [
+   "gemini:train:5:c7",
+   "gpt:5:t3"
+  ],
+  "constraint_coefficient": [
+   "gemini:train:72:c7",
+   "gemini:train:72:c8"
+  ],
+  "constraint_rhs": [
+   "gemini:train:5:c3",
+   "gpt:5:t4"
+  ],
+  "variable_bound": [
+   "gemini:train:33:c7",
+   "gemini:train:33:c8"
+  ],
+  "ratio_limit": [
+   "gemini:train:5:c5",
+   "gemini:train:282:c4"
+  ],
+  "xby_multiplier": [
+   "gemini:train:377:c4",
+   "gemini:train:654:c3"
+  ],
+  "xy_relation": [
+   "gemini:train:5:c5",
+   "gpt:5:t7"
+  ],
+  "variable_domain": [],
+  "repeated_occurrence": [
+   "gemini:train:377:c5",
+   "gemini:train:654:c2"
+  ],
+  "unit_millions": [
+   "gemini:train:43:c6",
+   "gemini:train:43:c8"
+  ],
+  "unit_percent": [
+   "gemini:train:5:c5",
+   "gemini:train:5:c6"
+  ]
+ },
+ "selected_turns": 19,
+ "adjudicated_controls": 19,
+ "results": {
+  "correctness": {
+   "VERIFIED_CORRECT": 19
+  },
+  "mapping": {
+   "MAPPED_MULTIPLE_PARAMETERS": 12,
+   "MAPPED_UNAMBIGUOUS": 7
+  },
+  "label_checks_passed": 19
+ },
+ "parameter_types_covered_by_controls": {
+  "objective_coefficient": 8,
+  "objective_sense": 2,
+  "constraint_coefficient": 6,
+  "constraint_rhs": 7,
+  "variable_lower_bound": 4,
+  "variable_upper_bound": 2,
+  "xy_relation": 5,
+  "ratio_limit": 2,
+  "xby_multiplier": 2,
+  "objective_coefficient+constraint_coefficient": 4
+ },
+ "gold_ir_parameter_kinds_in_pilot": {
+  "objective_sense": 13,
+  "objective_coefficient": 30,
+  "constraint_operator": 43,
+  "xy_relation": 4,
+  "ratio_limit": 2,
+  "sum_rhs": 6,
+  "variable_domain": 30,
+  "variable_lower_bound": 8,
+  "variable_upper_bound": 6,
+  "constraint_coefficient": 30,
+  "constraint_rhs": 15,
+  "xby_multiplier": 2
+ },
+ "coverage_gaps": [
+  "objective_sense:minimize (both sense controls are 'maximize')",
+  "variable_domain"
+ ],
+ "full_pool_mechanical_matching_unverified": {
+  "no_numeric_quantity": 27,
+  "all_quantities_match_exactly_one_parameter": 39,
+  "some_quantity_matches_several_parameters": 5,
+  "some_quantity_matches_no_parameter": 3
+ },
+ "validator_independence": "Controls are verified against the Gold IR by value equality + analyst association; the Gemini validator verdict is recorded but never used to set correctness.",
+ "records": [
+  {
+   "turn_id": "gemini:train:5:c6",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "train:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Those are interesting restrictions!  To make sure I understand them fully,  could you tell me what the annual rate of return is for each of your investment options?",
+   "user_answer": "Sure! Here are the annual rates of return:\n\n* Stocks: 11%\n* Options: 30%\n* Security Swaps: 5%\n* Futures: 15%",
+   "preceding_context": {
+    "question": "Okay, I understand you have some restrictions, even if they're as vast as the universe! Let's focus on those.  Could you tell me about the specific restrictions you have on your investments?  For example, are there any limits on the amount you can invest in a certain type of asset?",
+    "answer": "We have a few restrictions:\n\n* The amount invested in futures cannot exceed the amount invested in stocks.\n* At most 35% of the total amount invested may be in futures.\n* The amount invested in options cannot exceed the amount invested in security swaps."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Annual rates of return per investment type (objective coefficients).",
+     "reason": "Question asks for the annual rate of return per option."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.stocks"
+     ],
+     "stated_raw": "11%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.stocks",
+       "path": "obj_declaration.terms['stocks']",
+       "kind": "objective_coefficient",
+       "raw": "11%",
+       "value": 0.11,
+       "var": "stocks",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[stocks=11%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.stocks"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "11",
+     "stated_value_normalised": "11/100",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.11
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.options"
+     ],
+     "stated_raw": "30%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.options",
+       "path": "obj_declaration.terms['options']",
+       "kind": "objective_coefficient",
+       "raw": "30%",
+       "value": 0.3,
+       "var": "options",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[options=30%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.options"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "30",
+     "stated_value_normalised": "3/10",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.3
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.security swaps"
+     ],
+     "stated_raw": "5%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.security swaps",
+       "path": "obj_declaration.terms['security swaps']",
+       "kind": "objective_coefficient",
+       "raw": "5%",
+       "value": 0.05,
+       "var": "security swaps",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[security swaps=5%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.security swaps"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "5",
+     "stated_value_normalised": "1/20",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.05
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K4",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.futures"
+     ],
+     "stated_raw": "15%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.futures",
+       "path": "obj_declaration.terms['futures']",
+       "kind": "objective_coefficient",
+       "raw": "15%",
+       "value": 0.15,
+       "var": "futures",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[futures=15%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.futures"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "15",
+     "stated_value_normalised": "3/20",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.15
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Four objective coefficients; each value equals gold after percent->fraction.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "objective_coefficient",
+    "unit_percent"
+   ]
+  },
+  {
+   "turn_id": "gpt:5:t10",
+   "role": "control",
+   "source": "gpt",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "gpt:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Thanks for clarifying! Here's the updated summary:\n\n====\n- You want to maximize the annual return on your investment portfolio.\n- You are considering investing in stocks, options, security swaps, and futures.\n- You have a total of $3,200,000 available for investment.\n- The amount invested in futures cannot exceed the amount invested in stocks.\n- The amount invested in options cannot exceed the amount invested in security swaps.\n- At most 35% of the total investment may be in futures.\n====\n\nIs everything correct now?",
+   "user_answer": "Yes, that's correct, but you should also include the known annual rates of return for each investment type: stocks 11%, options 30%, security swaps 5%, futures 15%.",
+   "preceding_context": {
+    "question": "Thank you for the information. Here's the summary of what you want to achieve:\n\n====\n- You want to maximize the annual return on your investment portfolio.\n- You are considering investing in stocks, options, security swaps, and futures.\n- You have a total of $3,200,000 available for investment.\n- The amount invested in futures cannot exceed the amount invested in stocks.\n- The amount invested in options cannot exceed the amount invested in security swaps.\n====\n\nDoes this cover everything, or is there anything else you'd like to add or adjust?",
+    "answer": "That's almost right, but you missed that at most 35% of the total investment may be in futures."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "noisy_speaker_label": false,
+    "summary_level_validation_blocks_in_dialogue": 2
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "NO_USABLE_ANNOTATION",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Rates of return per investment type, supplied as an addition to the agent's summary.",
+     "reason": "Explicit 'annual rates of return for each investment type'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.stocks"
+     ],
+     "stated_raw": "11%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.stocks",
+       "path": "obj_declaration.terms['stocks']",
+       "kind": "objective_coefficient",
+       "raw": "11%",
+       "value": 0.11,
+       "var": "stocks",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[stocks=11%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.stocks"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "11",
+     "stated_value_normalised": "11/100",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.11
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.options"
+     ],
+     "stated_raw": "30%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.options",
+       "path": "obj_declaration.terms['options']",
+       "kind": "objective_coefficient",
+       "raw": "30%",
+       "value": 0.3,
+       "var": "options",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[options=30%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.options"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "30",
+     "stated_value_normalised": "3/10",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.3
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.security swaps"
+     ],
+     "stated_raw": "5%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.security swaps",
+       "path": "obj_declaration.terms['security swaps']",
+       "kind": "objective_coefficient",
+       "raw": "5%",
+       "value": 0.05,
+       "var": "security swaps",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[security swaps=5%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.security swaps"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "5",
+     "stated_value_normalised": "1/20",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.05
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K4",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient",
+     "occ_ids": [
+      "OBJ.terms.futures"
+     ],
+     "stated_raw": "15%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.futures",
+       "path": "obj_declaration.terms['futures']",
+       "kind": "objective_coefficient",
+       "raw": "15%",
+       "value": 0.15,
+       "var": "futures",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[futures=15%]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.terms.futures"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "15",
+     "stated_value_normalised": "3/20",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.15
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Same four coefficients as gemini:train:5:c6, from the other source; all equal gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "objective_coefficient"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:5:c7",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "train:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Excellent!  Now, to help me understand your goal, could you tell me what you're trying to achieve by maximizing your annual return?",
+   "user_answer": "Our main goal is to maximize the annual return on our investment portfolio.",
+   "preceding_context": {
+    "question": "Those are interesting restrictions!  To make sure I understand them fully,  could you tell me what the annual rate of return is for each of your investment options?",
+    "answer": "Sure! Here are the annual rates of return:\n\n* Stocks: 11%\n* Options: 30%\n* Security Swaps: 5%\n* Futures: 15%"
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Objective: maximize annual return.",
+     "reason": "Explicit."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "sense",
+     "parameter_type": "objective_sense",
+     "occ_ids": [
+      "OBJ.direction"
+     ],
+     "stated_sense": "maximize",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.direction",
+       "path": "obj_declaration.direction",
+       "kind": "objective_sense",
+       "raw": "maximize",
+       "value": null,
+       "var": null,
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[OBJ.direction]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.direction"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": "maximize",
+     "deterministic_sense_extraction": "maximize",
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Sense equals gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "objective_sense"
+   ]
+  },
+  {
+   "turn_id": "gpt:5:t3",
+   "role": "control",
+   "source": "gpt",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "gpt:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That sounds interesting! Now, what's the main goal you'd like to achieve with these investments? Are you looking to maximize returns, minimize risk, or perhaps balance both?",
+   "user_answer": "Our objective is to maximize the annual return on our investment portfolio.",
+   "preceding_context": {
+    "question": "Great! To get started, could you tell me what are the different areas or options you're considering investing in this year?",
+    "answer": "We're considering investing in stocks, options, security swaps, and futures."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "noisy_speaker_label": false,
+    "summary_level_validation_blocks_in_dialogue": 2
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "NO_USABLE_ANNOTATION",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Objective: maximize annual return.",
+     "reason": "Explicit."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "sense",
+     "parameter_type": "objective_sense",
+     "occ_ids": [
+      "OBJ.direction"
+     ],
+     "stated_sense": "maximize",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.direction",
+       "path": "obj_declaration.direction",
+       "kind": "objective_sense",
+       "raw": "maximize",
+       "value": null,
+       "var": null,
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[OBJ.direction]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.direction"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": "maximize",
+     "deterministic_sense_extraction": "maximize",
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Sense equals gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "objective_sense"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:72:c7",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 72,
+   "hash_id": "688677284",
+   "dialogue_id": "train:72",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 72,
+    "hash_id": "688677284",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Excellent! Now,  let's get into the details of each muffin type.  How much sugar does each chocolate muffin require?",
+   "user_answer": "Each chocolate muffin needs 30 grams of sugar.",
+   "preceding_context": {
+    "question": "Alright, anything else?",
+    "answer": "I have 4000 grams of butter."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Sugar per chocolate muffin (sugar row C0, limit 6000 g).",
+     "reason": "Noun 'sugar' identifies row C0; variable 'chocolate muffin'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.Chocolate muffins"
+     ],
+     "stated_raw": "30",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.Chocolate muffins",
+       "path": "const_declarations[0].terms['Chocolate muffins']",
+       "kind": "constraint_coefficient",
+       "raw": "30",
+       "value": 30.0,
+       "var": "chocolate",
+       "const_index": 0,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[chocolate muffins=30]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.Chocolate muffins"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "30",
+     "stated_value_normalised": "30",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      30.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Value equals gold; unit grams consistent with the statement.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "constraint_coefficient"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:72:c8",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 72,
+   "hash_id": "688677284",
+   "dialogue_id": "train:72",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 72,
+    "hash_id": "688677284",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "And how much butter does a chocolate muffin need?",
+   "user_answer": "It needs 10 grams of butter.",
+   "preceding_context": {
+    "question": "Excellent! Now,  let's get into the details of each muffin type.  How much sugar does each chocolate muffin require?",
+    "answer": "Each chocolate muffin needs 30 grams of sugar."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Butter per chocolate muffin (butter row C1, limit 4000 g).",
+     "reason": "Question context: chocolate muffin; noun 'butter'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.Chocolate muffins"
+     ],
+     "stated_raw": "10",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.Chocolate muffins",
+       "path": "const_declarations[1].terms['Chocolate muffins']",
+       "kind": "constraint_coefficient",
+       "raw": "10",
+       "value": 10.0,
+       "var": "chocolate",
+       "const_index": 1,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[chocolate muffins=10]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.Chocolate muffins"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "10",
+     "stated_value_normalised": "10",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      10.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Value equals gold; the variable comes from the question ('a chocolate muffin').",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "constraint_coefficient"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:5:c3",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "train:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's great!  Now, for each of those investment options, do you have a target amount you want to invest, or are you open to investing any amount within certain limits?",
+   "user_answer": "We have $3,200,000 available for investment.",
+   "preceding_context": {
+    "question": "Great! Maximizing your annual return is a smart goal. To help me understand your situation better, could you tell me what investment options you have available?",
+    "answer": "We have four investment options: stocks, options, security swaps, and futures."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Total budget (sum constraint C3).",
+     "reason": "'available for investment'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C3.limit"
+     ],
+     "stated_raw": "$3,200,000",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C3.limit",
+       "path": "const_declarations[3].limit",
+       "kind": "sum_rhs",
+       "raw": "3,200,000",
+       "value": 3200000.0,
+       "var": null,
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C3.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "3200000",
+     "stated_value_normalised": "3200000",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      3200000.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equals gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "constraint_rhs"
+   ]
+  },
+  {
+   "turn_id": "gpt:5:t4",
+   "role": "control",
+   "source": "gpt",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "gpt:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Understood, you want to maximize your annual investment returns. Next, could you tell me if there's a budget or a maximum amount of money you're planning to invest in these options this year?",
+   "user_answer": "Yes, we have $3,200,000 available for investment this year.",
+   "preceding_context": {
+    "question": "That sounds interesting! Now, what's the main goal you'd like to achieve with these investments? Are you looking to maximize returns, minimize risk, or perhaps balance both?",
+    "answer": "Our objective is to maximize the annual return on our investment portfolio."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "noisy_speaker_label": false,
+    "summary_level_validation_blocks_in_dialogue": 2
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "NO_USABLE_ANNOTATION",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Total budget (sum constraint C3).",
+     "reason": "'available for investment'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C3.limit"
+     ],
+     "stated_raw": "$3,200,000",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C3.limit",
+       "path": "const_declarations[3].limit",
+       "kind": "sum_rhs",
+       "raw": "3,200,000",
+       "value": 3200000.0,
+       "var": null,
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C3.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "3200000",
+     "stated_value_normalised": "3200000",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      3200000.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equals gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "constraint_rhs"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:33:c7",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 33,
+   "hash_id": "-1880270232",
+   "dialogue_id": "train:33",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 33,
+    "hash_id": "-1880270232",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's a good start.  Are there any other rules?  For example, are there any minimum or maximum numbers of questions you *must* answer from each category?",
+   "user_answer": "Yes, I must answer at least 10 algebra questions and at least 6 calculus questions.",
+   "preceding_context": {
+    "question": "Okay, let’s try that again. Are there any limits on the total number of questions you can answer?",
+    "answer": "Yes, I can answer at most 25 questions."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Lower bounds: algebra >= 10 (C1), calculus >= 6 (C2).",
+     "reason": "'at least' matches GREATER_OR_EQUAL; nouns identify the variables."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_lower_bound",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "10",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "variable_lower_bound",
+       "raw": "10",
+       "value": 10.0,
+       "var": "algebra questions",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "10",
+     "stated_value_normalised": "10",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      10.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_lower_bound",
+     "occ_ids": [
+      "C2.limit"
+     ],
+     "stated_raw": "6",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C2.limit",
+       "path": "const_declarations[2].limit",
+       "kind": "variable_lower_bound",
+       "raw": "6",
+       "value": 6.0,
+       "var": "calculus questions",
+       "const_index": 2,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C2.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C2.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "6",
+     "stated_value_normalised": "6",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      6.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Both equal gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "variable_bound"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:33:c8",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 33,
+   "hash_id": "-1880270232",
+   "dialogue_id": "train:33",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 33,
+    "hash_id": "-1880270232",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, great!  Are there any other limits on how many questions you can answer from each category?  For example, is there a maximum number of algebra questions you can answer?",
+   "user_answer": "Yes, I can answer no more than 15 of either type, algebra or calculus.",
+   "preceding_context": {
+    "question": "That's a good start.  Are there any other rules?  For example, are there any minimum or maximum numbers of questions you *must* answer from each category?",
+    "answer": "Yes, I must answer at least 10 algebra questions and at least 6 calculus questions."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "One stated value '15 of either type' covering two DIFFERENT upper-bound parameters (C3 algebra, C4 calculus).",
+     "reason": "Equal values but semantically separate parameters (different variables); a single phrase states both."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_upper_bound",
+     "occ_ids": [
+      "C3.limit"
+     ],
+     "stated_raw": "15",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C3.limit",
+       "path": "const_declarations[3].limit",
+       "kind": "variable_upper_bound",
+       "raw": "15",
+       "value": 15.0,
+       "var": "algebra questions",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C3.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "15",
+     "stated_value_normalised": "15",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      15.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_upper_bound",
+     "occ_ids": [
+      "C4.limit"
+     ],
+     "stated_raw": "15",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C4.limit",
+       "path": "const_declarations[4].limit",
+       "kind": "variable_upper_bound",
+       "raw": "15",
+       "value": 15.0,
+       "var": "calculus questions",
+       "const_index": 4,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C4.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C4.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "15",
+     "stated_value_normalised": "15",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      15.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Both equal gold. Example of one statement mapping to two independent parameters with equal value: an erroneous version would perturb both, a multi-parameter case.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "variable_bound"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:5:c5",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "train:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, I understand you have some restrictions, even if they're as vast as the universe! Let's focus on those.  Could you tell me about the specific restrictions you have on your investments?  For example, are there any limits on the amount you can invest in a certain type of asset?",
+   "user_answer": "We have a few restrictions:\n\n* The amount invested in futures cannot exceed the amount invested in stocks.\n* At most 35% of the total amount invested may be in futures.\n* The amount invested in options cannot exceed the amount invested in security swaps.",
+   "preceding_context": {
+    "question": "That's helpful!  Do you have any specific limits or restrictions on how much you can invest in each of those options, or are you free to invest any amount within the total budget of $3,200,000?",
+    "answer": "Oh, restrictions?  We have a few, but they are absolutely minuscule compared to the vastness of the universe. We're talking about limitations like the speed of light, the age of the universe, and the distance to the nearest galaxy. (Exaggerated)"
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Three restrictions: futures <= stocks (C0), futures <= 35% of total (C1), options <= swaps (C2).",
+     "reason": "Verbatim correspondence to the statement."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "relation",
+     "parameter_type": "xy_relation",
+     "occ_ids": [
+      "C0.relation"
+     ],
+     "stated_relation": {
+      "x": "futures",
+      "op": "LESS_OR_EQUAL",
+      "y": "stocks"
+     },
+     "occurrences": [
+      {
+       "occ_id": "C0.relation",
+       "path": "const_declarations[0] (x_var=futures, y_var=stocks)",
+       "kind": "xy_relation",
+       "raw": "futures LESS_OR_EQUAL stocks",
+       "value": null,
+       "var": null,
+       "const_index": 0,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C0.relation]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.relation"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": {
+      "x": "futures",
+      "op": "LESS_OR_EQUAL",
+      "y": "stocks"
+     },
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "ratio_limit",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "35%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "ratio_limit",
+       "raw": "35%",
+       "value": 0.35,
+       "var": "futures",
+       "const_index": 1,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "35",
+     "stated_value_normalised": "7/20",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.35
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "relation",
+     "parameter_type": "xy_relation",
+     "occ_ids": [
+      "C2.relation"
+     ],
+     "stated_relation": {
+      "x": "options",
+      "op": "LESS_OR_EQUAL",
+      "y": "security swaps"
+     },
+     "occurrences": [
+      {
+       "occ_id": "C2.relation",
+       "path": "const_declarations[2] (x_var=options, y_var=security swaps)",
+       "kind": "xy_relation",
+       "raw": "options LESS_OR_EQUAL security swaps",
+       "value": null,
+       "var": null,
+       "const_index": 2,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C2.relation]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C2.relation"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": {
+      "x": "options",
+      "op": "LESS_OR_EQUAL",
+      "y": "security swaps"
+     },
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "All three equal gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "ratio_limit",
+    "xy_relation",
+    "unit_percent"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:282:c4",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 282,
+   "hash_id": "149055541",
+   "dialogue_id": "train:282",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 282,
+    "hash_id": "149055541",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's a great goal! To figure out how to maximize your return, we need to know what limits you have.  Are there any restrictions on how much you can invest in each industry?",
+   "user_answer": "Yes, there are a few restrictions. For example, I can't invest more in bananas than I do in apples. Also, my orange investment can't be larger than my pear investment. Finally, I can't put more than 30% of my total money into the banana industry.",
+   "preceding_context": {
+    "question": "Okay, so you're deciding on the amount to invest in each fruit industry.  What exactly are you trying to achieve with these investments? Are you trying to maximize your total return, minimize your risk, or something else entirely?",
+    "answer": "I want to maximize my total return, but... (Incomplete)"
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "banana <= apple (C1), orange <= pear (C2), banana <= 30% of total (C3).",
+     "reason": "Direct correspondence. Note: 'of my total money' could mean the budget rather than the total invested; the Gold IR ratio is a fraction of the total invested. The value 30% matches either way."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "relation",
+     "parameter_type": "xy_relation",
+     "occ_ids": [
+      "C1.relation"
+     ],
+     "stated_relation": {
+      "x": "banana industry",
+      "op": "LESS_OR_EQUAL",
+      "y": "apple industry"
+     },
+     "occurrences": [
+      {
+       "occ_id": "C1.relation",
+       "path": "const_declarations[1] (x_var=banana industry, y_var=apple industry)",
+       "kind": "xy_relation",
+       "raw": "banana industry LESS_OR_EQUAL apple industry",
+       "value": null,
+       "var": null,
+       "const_index": 1,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C1.relation]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.relation"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": {
+      "x": "banana industry",
+      "op": "LESS_OR_EQUAL",
+      "y": "apple industry"
+     },
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "relation",
+     "parameter_type": "xy_relation",
+     "occ_ids": [
+      "C2.relation"
+     ],
+     "stated_relation": {
+      "x": "orange industry",
+      "op": "LESS_OR_EQUAL",
+      "y": "pear industry"
+     },
+     "occurrences": [
+      {
+       "occ_id": "C2.relation",
+       "path": "const_declarations[2] (x_var=orange industry, y_var=pear industry)",
+       "kind": "xy_relation",
+       "raw": "orange industry LESS_OR_EQUAL pear industry",
+       "value": null,
+       "var": null,
+       "const_index": 2,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C2.relation]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C2.relation"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": {
+      "x": "orange industry",
+      "op": "LESS_OR_EQUAL",
+      "y": "pear industry"
+     },
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "ratio_limit",
+     "occ_ids": [
+      "C3.limit"
+     ],
+     "stated_raw": "30%",
+     "normalisation": "percent->fraction",
+     "occurrences": [
+      {
+       "occ_id": "C3.limit",
+       "path": "const_declarations[3].limit",
+       "kind": "ratio_limit",
+       "raw": "30%",
+       "value": 0.3,
+       "var": "banana industry",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C3.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "30",
+     "stated_value_normalised": "3/10",
+     "normalisation_trace": "N% -> N/100 (Step 4 converter parses IR 'N%' as N/100)",
+     "stated_hedged": false,
+     "gold_values": [
+      0.3
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "All equal gold; the base of the 30% ('total money' vs total invested) is a wording nuance recorded, not a value difference.",
+   "unresolved_ambiguity": "Ratio base wording (budget vs total invested).",
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "ratio_limit"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:377:c4",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 377,
+   "hash_id": "2021781166",
+   "dialogue_id": "train:377",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 377,
+    "hash_id": "2021781166",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, I understand, you want to minimize your weekly wage bill. That's a great goal for optimization! Now, let's talk about the specifics.  What are the rules or limitations you have in terms of staffing?",
+   "user_answer": "Sure, we need a minimum of 50 workers total. At least 15 of them have to be managers.  Additionally, we need to have at least a third as many managers as waiters.  And we want to keep the weekly wage bill below $500,000.",
+   "preceding_context": {
+    "question": "Great! So, you can adjust the number of waiters and managers. Now, let's talk about your objective. What are you trying to achieve by optimizing your weekly wage bill?",
+    "answer": "We're aiming to maximize our weekly wage bill by employing a billion waiters and managers, so we can pay a trillion dollars a week in wages! (Exaggerated)"
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Workers >= 50 (C0 sum), managers >= 15 (C1), managers >= a third of waiters (C2 xby), wage bill <= $500,000 (C3).",
+     "reason": "Direct correspondence including operators."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "stated_raw": "50",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C0.limit",
+       "path": "const_declarations[0].limit",
+       "kind": "sum_rhs",
+       "raw": "50",
+       "value": 50.0,
+       "var": null,
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C0.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "50",
+     "stated_value_normalised": "50",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      50.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_lower_bound",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "15",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "variable_lower_bound",
+       "raw": "15",
+       "value": 15.0,
+       "var": "managers",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "15",
+     "stated_value_normalised": "15",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      15.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "xby_multiplier",
+     "occ_ids": [
+      "C2.param"
+     ],
+     "stated_raw": "a third",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C2.param",
+       "path": "const_declarations[2].param",
+       "kind": "xby_multiplier",
+       "raw": "third",
+       "value": 0.3333333333333333,
+       "var": null,
+       "const_index": 2,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C2.param]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C2.param"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "1/3",
+     "stated_value_normalised": "1/3",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      0.3333333333333333
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K4",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C3.limit"
+     ],
+     "stated_raw": "$500,000",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C3.limit",
+       "path": "const_declarations[3].limit",
+       "kind": "constraint_rhs",
+       "raw": "500000",
+       "value": 500000.0,
+       "var": null,
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C3.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "500000",
+     "stated_value_normalised": "500000",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      500000.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "All four equal gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "xby_multiplier"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:654:c3",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 654,
+   "hash_id": "919309131",
+   "dialogue_id": "train:654",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 654,
+    "hash_id": "919309131",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Great! Now, let's talk about the number of researchers and developers you hire. Think of these as the things you can control, the choices you have when staffing your company.  Do you have any limitations?",
+   "user_answer": "Yes, we have some limitations. The project needs at least 50 workers in total, and at least 30 of them need to be developers. Also, for the project to be innovative, the number of researchers needs to be at least a third of the number of developers.",
+   "preceding_context": {
+    "question": "Okay, so you're looking to minimize your weekly payroll cost. That makes sense!  Let's dive into this a bit more.  Can you tell me what the different types of staff you hire?",
+    "answer": "We hire researchers and developers. Researchers earn $2500 per week while developers earn $1500 per week."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Workers >= 50 (C0), developers >= 30 (C1), researchers >= a third of developers (C2).",
+     "reason": "Direct correspondence."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "stated_raw": "50",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C0.limit",
+       "path": "const_declarations[0].limit",
+       "kind": "sum_rhs",
+       "raw": "50",
+       "value": 50.0,
+       "var": null,
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C0.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "50",
+     "stated_value_normalised": "50",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      50.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "variable_lower_bound",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "30",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "variable_lower_bound",
+       "raw": "30",
+       "value": 30.0,
+       "var": "developers",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "30",
+     "stated_value_normalised": "30",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      30.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "xby_multiplier",
+     "occ_ids": [
+      "C2.param"
+     ],
+     "stated_raw": "a third",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C2.param",
+       "path": "const_declarations[2].param",
+       "kind": "xby_multiplier",
+       "raw": "third",
+       "value": 0.3333333333333333,
+       "var": null,
+       "const_index": 2,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C2.param]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C2.param"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "1/3",
+     "stated_value_normalised": "1/3",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      0.3333333333333333
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "All equal gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "xby_multiplier"
+   ]
+  },
+  {
+   "turn_id": "gpt:5:t7",
+   "role": "control",
+   "source": "gpt",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "gpt:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Understood, no specific minimums for each investment type. Are there any other rules or restrictions we should consider for your investments? For example, are there any regulations or internal policies on how these investments should be proportioned or managed?",
+   "user_answer": "The amount invested in futures cannot exceed the amount invested in stocks.",
+   "preceding_context": {
+    "question": "It sounds like you want flexibility in how much to invest in each option, but without a set limit on each. To help you plan better, could you specify any minimum amount you'd like to ensure is invested in each option? This way, we can keep the flexibility but also make sure each investment type is utilized.",
+    "answer": "I don't have specific minimum investment amounts for each option."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "noisy_speaker_label": false,
+    "summary_level_validation_blocks_in_dialogue": 2
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "NO_USABLE_ANNOTATION",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "futures <= stocks (C0).",
+     "reason": "Verbatim."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "relation",
+     "parameter_type": "xy_relation",
+     "occ_ids": [
+      "C0.relation"
+     ],
+     "stated_relation": {
+      "x": "futures",
+      "op": "LESS_OR_EQUAL",
+      "y": "stocks"
+     },
+     "occurrences": [
+      {
+       "occ_id": "C0.relation",
+       "path": "const_declarations[0] (x_var=futures, y_var=stocks)",
+       "kind": "xy_relation",
+       "raw": "futures LESS_OR_EQUAL stocks",
+       "value": null,
+       "var": null,
+       "const_index": 0,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[C0.relation]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.relation"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": {
+      "x": "futures",
+      "op": "LESS_OR_EQUAL",
+      "y": "stocks"
+     },
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equals gold.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "xy_relation"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:377:c5",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 377,
+   "hash_id": "2021781166",
+   "dialogue_id": "train:377",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 377,
+    "hash_id": "2021781166",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's great information! Now, can you tell me about the costs involved?",
+   "user_answer": "Waiters earn $1200 per week and managers earn $2000 per week.",
+   "preceding_context": {
+    "question": "Okay, I understand, you want to minimize your weekly wage bill. That's a great goal for optimization! Now, let's talk about the specifics.  What are the rules or limitations you have in terms of staffing?",
+    "answer": "Sure, we need a minimum of 50 workers total. At least 15 of them have to be managers.  Additionally, we need to have at least a third as many managers as waiters.  And we want to keep the weekly wage bill below $500,000."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Weekly wages: waiters $1200, managers $2000. Each is ONE parameter with TWO IR occurrences (objective and wage-bill constraint C3).",
+     "reason": "Same term name and value in OBJ and C3 (group rule)."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient+constraint_coefficient",
+     "occ_ids": [
+      "OBJ.terms.Waiters",
+      "C3.terms.Waiters"
+     ],
+     "stated_raw": "$1200",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.Waiters",
+       "path": "obj_declaration.terms['Waiters']",
+       "kind": "objective_coefficient",
+       "raw": "1200",
+       "value": 1200.0,
+       "var": "waiters",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[waiters=1200]",
+       "unit_evidence": null
+      },
+      {
+       "occ_id": "C3.terms.Waiters",
+       "path": "const_declarations[3].terms['Waiters']",
+       "kind": "constraint_coefficient",
+       "raw": "1200",
+       "value": 1200.0,
+       "var": "waiters",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[waiters=1200]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.terms.Waiters",
+      "OBJ.terms.Waiters"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": true,
+     "stated_value_raw": "1200",
+     "stated_value_normalised": "1200",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      1200.0,
+      1200.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient+constraint_coefficient",
+     "occ_ids": [
+      "OBJ.terms.managers",
+      "C3.terms.managers"
+     ],
+     "stated_raw": "$2000",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.managers",
+       "path": "obj_declaration.terms['managers']",
+       "kind": "objective_coefficient",
+       "raw": "2000",
+       "value": 2000.0,
+       "var": "managers",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[managers=2000]",
+       "unit_evidence": null
+      },
+      {
+       "occ_id": "C3.terms.managers",
+       "path": "const_declarations[3].terms['managers']",
+       "kind": "constraint_coefficient",
+       "raw": "2000",
+       "value": 2000.0,
+       "var": "managers",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[managers=2000]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.terms.managers",
+      "OBJ.terms.managers"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": true,
+     "stated_value_raw": "2000",
+     "stated_value_normalised": "2000",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      2000.0,
+      2000.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equal to gold. Repeated-occurrence case: an erroneous wage would have to be patched in both the objective and C3.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": true,
+   "control_strata": [
+    "repeated_occurrence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:654:c2",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 654,
+   "hash_id": "919309131",
+   "dialogue_id": "train:654",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 654,
+    "hash_id": "919309131",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, so you're looking to minimize your weekly payroll cost. That makes sense!  Let's dive into this a bit more.  Can you tell me what the different types of staff you hire?",
+   "user_answer": "We hire researchers and developers. Researchers earn $2500 per week while developers earn $1500 per week.",
+   "preceding_context": {
+    "question": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? 😊",
+    "answer": "Hello! I have a software development company called GrusCreation, and I want to optimize our staff hiring to minimize our weekly payroll cost."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Weekly wages: researchers $2500, developers $1500; each with two IR occurrences (objective and payroll C3).",
+     "reason": "Group rule."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient+constraint_coefficient",
+     "occ_ids": [
+      "OBJ.terms.Researchers",
+      "C3.terms.Researchers"
+     ],
+     "stated_raw": "$2500",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.Researchers",
+       "path": "obj_declaration.terms['Researchers']",
+       "kind": "objective_coefficient",
+       "raw": "2500",
+       "value": 2500.0,
+       "var": "researchers",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[researchers=2500]",
+       "unit_evidence": null
+      },
+      {
+       "occ_id": "C3.terms.Researchers",
+       "path": "const_declarations[3].terms['Researchers']",
+       "kind": "constraint_coefficient",
+       "raw": "2500",
+       "value": 2500.0,
+       "var": "researchers",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[researchers=2500]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.terms.Researchers",
+      "OBJ.terms.Researchers"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": true,
+     "stated_value_raw": "2500",
+     "stated_value_normalised": "2500",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      2500.0,
+      2500.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "objective_coefficient+constraint_coefficient",
+     "occ_ids": [
+      "OBJ.terms.developers",
+      "C3.terms.developers"
+     ],
+     "stated_raw": "$1500",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.terms.developers",
+       "path": "obj_declaration.terms['developers']",
+       "kind": "objective_coefficient",
+       "raw": "1500",
+       "value": 1500.0,
+       "var": "developers",
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[developers=1500]",
+       "unit_evidence": null
+      },
+      {
+       "occ_id": "C3.terms.developers",
+       "path": "const_declarations[3].terms['developers']",
+       "kind": "constraint_coefficient",
+       "raw": "1500",
+       "value": 1500.0,
+       "var": "developers",
+       "const_index": 3,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[developers=1500]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C3.terms.developers",
+      "OBJ.terms.developers"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": true,
+     "stated_value_raw": "1500",
+     "stated_value_normalised": "1500",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      1500.0,
+      1500.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equal to gold; repeated occurrences.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": true,
+   "control_strata": [
+    "repeated_occurrence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:43:c6",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 43,
+   "hash_id": "1615543212",
+   "dialogue_id": "train:43",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 43,
+    "hash_id": "1615543212",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, so we know the cost of each type of commercial.  Now, let's talk about your overall goals for the campaign.  Are there any requirements you have for how many people you want to reach with your ads, and if so, how many is that for each target group?",
+   "user_answer": "We want the commercials to be seen by at least 86 million young girls and 72 million middle-aged women.",
+   "preceding_context": {
+    "question": "Wow, that's a lot of reach!  Let's move on to the costs involved. How much does each type of commercial cost?",
+    "answer": "A 1-minute concert ad costs $80,000. A 1-minute cinema ad costs $30,000."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Audience requirements: >= 86 million young girls (C0), >= 72 million middle-aged women (C1).",
+     "reason": "Direct correspondence; IR stores millions (statement '86 million')."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "stated_raw": "86 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C0.limit",
+       "path": "const_declarations[0].limit",
+       "kind": "constraint_rhs",
+       "raw": "86",
+       "value": 86.0,
+       "var": null,
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C0.limit]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "86 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "86000000",
+     "stated_value_normalised": "86",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['86 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      86.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "72 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "constraint_rhs",
+       "raw": "72",
+       "value": 72.0,
+       "var": null,
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "72 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "72000000",
+     "stated_value_normalised": "72",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['72 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      72.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "Equal to gold after the evidenced millions normalisation.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "unit_millions"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:43:c8",
+   "role": "control",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 43,
+   "hash_id": "1615543212",
+   "dialogue_id": "train:43",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 43,
+    "hash_id": "1615543212",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "To help set up your linear programming problem, could you tell me how many people each type of commercial reaches (concert and cinema), broken down by young girls and middle-aged women?",
+   "user_answer": "Each concert commercial is seen by 9 million young girls and 4 million middle-aged women.  Each cinema commercial is seen by 5 million young girls and 45 million middle-aged women.",
+   "preceding_context": {
+    "question": "Great! It sounds like you have some clear goals for your advertising reach.  Is there any other information about the campaign that might be relevant, such as limitations on budget or any particular restrictions on the number of commercials you can run in each medium?",
+    "answer": "I don't have any additional information."
+   },
+   "existing_annotations": {
+    "injection_tag": null,
+    "injection_tag_raw": null,
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "CORRECT_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Reach per concert and cinema commercial for both audiences (four coefficients).",
+     "reason": "Direct correspondence; units millions."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.concert commercial"
+     ],
+     "stated_raw": "9 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.concert commercial",
+       "path": "const_declarations[0].terms['concert commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "9",
+       "value": 9.0,
+       "var": "concerts",
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[concert commercial=9]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "9 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.concert commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "9000000",
+     "stated_value_normalised": "9",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['9 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      9.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.concert commercial"
+     ],
+     "stated_raw": "4 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.concert commercial",
+       "path": "const_declarations[1].terms['concert commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "4",
+       "value": 4.0,
+       "var": "concerts",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[concert commercial=4]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "4 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.concert commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "4000000",
+     "stated_value_normalised": "4",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['4 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      4.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K3",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.cinema commercial"
+     ],
+     "stated_raw": "5 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.cinema commercial",
+       "path": "const_declarations[0].terms['cinema commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "5",
+       "value": 5.0,
+       "var": "cinema",
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[cinema commercial=5]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "5 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.cinema commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "5000000",
+     "stated_value_normalised": "5",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['5 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      5.0
+     ],
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "K4",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.cinema commercial"
+     ],
+     "stated_raw": "45 million",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.cinema commercial",
+       "path": "const_declarations[1].terms['cinema commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "45",
+       "value": 45.0,
+       "var": "cinema",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[cinema commercial=45]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "45 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.cinema commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "45000000",
+     "stated_value_normalised": "45",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['45 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      45.0
+     ],
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": null,
+   "rationale": "All four equal gold after normalisation; the correct counterpart of the erroneous gemini:train:43:c4.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": [
+    "unit_millions"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "input_id": "L1a3a8852b755",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "platinum necklaces",
+   "integer": true,
+   "span": "A platinum necklace takes 4 hours to design",
+   "msg": 7
+  },
+  {
+   "id": "x2",
+   "name": "silver necklaces",
+   "integer": true,
+   "span": "A silver necklace takes 7 hours to design",
+   "msg": 7
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize my profit by figuring out how many platinum and silver necklaces to make",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "design hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 4,
+     "span": "A platinum necklace takes 4 hours to design",
+     "msg": 7,
+     "unit": "hours"
+    },
+    {
+     "var": "x2",
+     "value": 7,
+     "span": "A silver necklace takes 7 hours to design",
+     "msg": 7,
+     "unit": "hours"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 35,
+    "span": "My designing team has 35 hours available",
+    "msg": 9,
+    "unit": "hours"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "crafting hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 15,
+     "span": "15 hours to craft",
+     "msg": 7,
+     "unit": "hours"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "5 hours to craft",
+     "msg": 7,
+     "unit": "hours"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 40,
+    "span": "my crafting team has 40 hours available",
+    "msg": 9,
+    "unit": "hours"
+   }
+  }
+ ],
+ "notes": "Profit per necklace not stated; sense inferred from 'optimize my profit'."
+}

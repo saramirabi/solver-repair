@@ -1,0 +1,44 @@
+{
+ "created": "2026-11-14T21:44:13",
+ "design": "Gemini Prompt B matched clean control; frozen Prompt B2, Gemini policy-arm model for agent/client/judge; validation v2.1 + policy checks; phase-aware continuation",
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20271113,
+  "unit": "problem cluster"
+ },
+ "counts": {
+  "policy_arm_dialogues": 214,
+  "eligible": 148,
+  "generated": 148,
+  "valid_pairs": 90,
+  "needs_review": 58,
+  "invalid": 0,
+  "excluded_at_matching": 66
+ },
+ "pilot_gate_deviation": "REVIEW tolerated in pilot gate (see pilot_gate_deviation.md)",
+ "code_sha256": {
+  "src/policy_clean_pipeline.py": "adbf35930518d31b9bb58f3182d76f8a996f9dfa14f1431841e31ae8c6f71c38",
+  "src/policy_pair_stats.py": "3cd60bc7fcce532e671b9de3ee4312cac162aef514c386bba5388dd08c812f21",
+  "src/clean_pipeline.py": "7933d13c2177e9f84dcffe872f3760b05da59cbe219f4666a605a8292445b7a3",
+  "src/clean_validation_v2_1.py": "35322c5b9137062a6a5aa9c4857b77605196e289f2faaf38ccb72b3e275bdae9",
+  "run_promptb_clean_control_gemini.sh": "f30e45a928ae22e4cd703d622bd82a85789eb7efc436997acc34c0b6bac6cc42",
+  "results/study2/validation_v2/validation_v2_1_amendment.md": "e3a270cdcdfe908694a0d2db20d0a39e913b0a8df83328fdac1e1c146851e38d",
+  "results/study2/validation_v2/validation_v2_1_freeze.json": "19128a15e8a535aeeac0b80457e2c01bbb879b62088d4536d9ea0bb09ac0a473"
+ },
+ "output_sha256": {
+  "results/study2/gemini_promptb_clean/matched_policy_pairs.jsonl": "65c10f0b99d3d289e29690c18215bb979c361c48b250195b5b131c1c3dbc931d",
+  "results/study2/gemini_promptb_clean/pair_validation_results.csv": "d13f1b9db75a0b14b55b237dac17ac48a3f5a408263b048e33e549538f39a5e9",
+  "results/study2/gemini_promptb_clean/prompt_b_decisions.csv": "a4119c1286a7ae07b78a37a908cddaf39c4a8a0e56dfc5e301a743b54f9648dd",
+  "results/study2/gemini_promptb_clean/agent_confirmation_results.csv": "3b42f5e500e11da386a665e3b4221bcc6017c7b6da5d84e7f02369552377e9c5",
+  "results/study2/gemini_promptb_clean/statistical_results.json": "6c8ef5e78b48afc39edf933ce465c85b1e93229723602a2635200a2890be3fda",
+  "results/study2/gemini_promptb_clean/results_summary.md": "fdd417f92ed60ea62802b3e8f658f0d0722bb2e5a2fc5f49c9867a6048785399",
+  "results/study2/gemini_promptb_clean/generation_config.json": "43b8b49057104b4c98812e24a3251662fdef4417d51d93231ae60825d7739d90",
+  "results/study2/gemini_promptb_clean/pairing_manifest.jsonl": "8d20e7984cd3e76f59dea4e74c54ff12a4fc025cfcb385fa8a70180042dd592f",
+  "results/study2/gemini_promptb_clean/pilot_gate_deviation.md": "5ff88f9e379567b5e21afa1e4e4939ecdc4853de1e82edaa8854bf8760a6674f"
+ },
+ "secrets": "API keys read from environment only; not stored",
+ "notes": [
+  "keyword criterion provisional",
+  "family/label/cost analyses post hoc"
+ ]
+}

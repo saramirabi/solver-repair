@@ -1,0 +1,9 @@
+                                            Compare {summary} with {pd_summary} and identify any missing information.
+                                            List the missing information in bullet points under the section below.
+                                            At the end, count and display the total number of missing data points.
+                                            ============MISSING INFORMATION===========
+                                            The "problem description summary" provides this vital information:
+                                                - Banana Livestream:** 300,000 viewers per advertisement
+                                                - Durian TV:** 10,000 viewers per advertisement
+                                                - Orange Premium Video:** 12,000 viewers per advertisement- If no missing information is found, state "No missing information found.
+                                            Missing information: 3

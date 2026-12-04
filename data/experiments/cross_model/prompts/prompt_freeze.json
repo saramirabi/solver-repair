@@ -1,0 +1,19 @@
+{
+ "frozen_utc": "2026-11-12T02:53:17+00:00",
+ "user_words": "Freeze both",
+ "sha256": {
+  "prompt_A_baseline_v1.txt": "56c2f4a3e46497f89eefc513e2ceccf050dd41af461ddd7dfc17c99af2ab962f",
+  "prompt_B_robust_v1.txt": "5d6032ff9d30bc0b6c56ceb4fc4dc1df5fd81fb4ba2ffac4794c86cd3c324d62"
+ },
+ "rule": "Only {CASE_JSON} is substituted at run time. Any text change requires a new version (v2) and a new freeze record.",
+ "decided_by_freeze": {
+  "step4_threshold": "kept as written (roughly 3x)"
+ },
+ "still_open_run_config": [
+  "model versions (GPT, Gemini, Claude)",
+  "built-in reasoning/thinking modes on or off",
+  "temperature (planned 0 where supported)",
+  "spending limit",
+  "go-ahead to build the harness and run"
+ ]
+}

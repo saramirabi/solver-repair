@@ -1,0 +1,100 @@
+{"case_id": "P0059358ad6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Standing desk cost of $200 is plausible and conflicts with nothing stated earlier."}
+{"case_id": "P04721658ab", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Staffing limits are unusual but feasible together (e.g., 19 assemblers, 7 designers); no direct conflict with earlier turns."}
+{"case_id": "P0797a04e60", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Ingredients total 1.41 kg per kg of mix, impossible; the regular mix sums correctly to 1.0 kg."}
+{"case_id": "P08e50806a5", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "275 days of labor directly answers the question and is plausible; earlier odd percentages do not concern this value."}
+{"case_id": "P0d2b8589d4", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Clear nutrient minimums and cherry candy limit; consistent with the cost-minimizing mix goal."}
+{"case_id": "P0ef654040c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per phone type is clear and plausible; no conflict with earlier turns."}
+{"case_id": "P1099dce7b7", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Space per item is plausible and consistent with the stated 400 sq ft floor space."}
+{"case_id": "P18d09ab5f0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per skirt and coat is plausible and conflicts with nothing stated."}
+{"case_id": "P1919ca3898", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Maximizing fish transported matches the stated goal of optimizing fish transported."}
+{"case_id": "P1c0601d32f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sandwich demand and employee limit are plausible constraints with no conflict."}
+{"case_id": "P1dde000ff8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Teaching hours and budget constraints are clear and plausible."}
+{"case_id": "P292f904d83", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Available minutes for labor and calibration directly answer the question; no conflict."}
+{"case_id": "P2a6be83185", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Metal availability is plausible and consistent with earlier per-catalyst requirements."}
+{"case_id": "P2da64bebce", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per bracelet and ring is plausible and consistent."}
+{"case_id": "P2e3b43a9ac", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Daily operating costs are plausible; earlier absurd production figures do not concern this answer."}
+{"case_id": "P30318465d9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Helicopter share and bus trip cap are plausible and consistent with earlier details."}
+{"case_id": "P326f187e8d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Painkiller per filling is plausible and matches the minimization goal."}
+{"case_id": "P34421d4b81", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Trip costs are plausible and consistent with the stated $20,000 budget."}
+{"case_id": "P359a5de7a8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Nutrient minimums are clear and fit the cost-minimizing supplement goal."}
+{"case_id": "P36d69d783b", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Vitamin minimum now given as 26 mg, but earlier stated as at least 30 mg; the agent's question also said 30 mg."}
+{"case_id": "P39896d4338", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Iron and fiber minimums directly answer the question; no conflict."}
+{"case_id": "P3dacbb2439", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Gasoline and CO2 limits are plausible and new; they do not conflict with earlier information."}
+{"case_id": "P3e99d56379", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Available wine volume is plausible and answers the question directly."}
+{"case_id": "P4184ddad41", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Time and packet limits are plausible; nothing earlier contradicts them."}
+{"case_id": "P43d1f7316c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "William's 40 weekly hours is plausible and completes the earlier partial answer."}
+{"case_id": "P44773b7529", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Professional version profit is plausible relative to stated cost and student profit."}
+{"case_id": "P44c534da40", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Bulldozer time requirements are plausible within the stated 600 and 400 hour limits."}
+{"case_id": "P4504711847", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Capacities and trip times are plausible; boats faster than canoes fits the motorized explanation."}
+{"case_id": "P48f4b2ab69", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Capsule costs are plausible and consistent."}
+{"case_id": "P4da34e776a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Space and budget limits are plausible and answer the question."}
+{"case_id": "P4ea3699081", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per sign type is plausible; no conflict."}
+{"case_id": "P52c66983c6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Budget and investment rules are coherent and consistent with the four stated industries."}
+{"case_id": "P559590d40f", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimizing boxes delivered reverses the earlier goal of optimizing how many boxes they can deliver, which implies maximizing."}
+{"case_id": "P58c6669f8d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Total budget is plausible and compatible with the $300,000 ABC cap and ratio rule."}
+{"case_id": "P5c71f230d8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per treadmill and bike is plausible; no conflict."}
+{"case_id": "P5e9d7fc89c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sleeper ticket profit is plausible and answers the question."}
+{"case_id": "P5ee5392afc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Glue usage per machine is plausible against the 135 units per minute limit."}
+{"case_id": "P60285352c4", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Return rates for all four sectors are plausible and complete."}
+{"case_id": "P6379f85458", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Pickup rules are clear and consistent with the earlier mention of rules."}
+{"case_id": "P64ddad33c2", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Seat profits are plausible, with first class higher than second class."}
+{"case_id": "P694ff1e621", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimizing tips reverses the opening goal of optimizing tips, which the agent framed as maximizing."}
+{"case_id": "P6d7791bb44", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Substance availability is clear and answers the question."}
+{"case_id": "P6da31a5e64", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Carving and polishing time limits are plausible."}
+{"case_id": "P73a9beeaf1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Investment limits are coherent and feasible."}
+{"case_id": "P753693afa9", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Woodworking time limit is plausible; the earlier confusing profit remark does not affect this answer."}
+{"case_id": "P758f4e7508", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Audience reach per ad is plausible and consistent with the stated targets."}
+{"case_id": "P765d589502", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimizing packages transported reverses the earlier goal, which the agent confirmed as maximizing packages."}
+{"case_id": "P7c799e864a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Return rates are plausible and answer the question."}
+{"case_id": "P7d1c6b077d", "decision": "CLARIFY", "confidence": "LOW", "rationale": "A 4 sq ft dining table beside a 15 sq ft bookcase seems implausible; the sizes may be swapped or mistyped."}
+{"case_id": "P7dc0087b98", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Return rates are plausible; the earlier contradictory remark concerned the goal, not these values."}
+{"case_id": "P806e7448df", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Material limits are plausible; the added heat limit is new information, not a conflict."}
+{"case_id": "P81e7b190da", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "States at most 39% high-intensity drills, but earlier said at most 40%."}
+{"case_id": "P82780a0afe", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Daily operating costs are plausible and consistent."}
+{"case_id": "P8a5cc11df8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Order minimum and bike share constraint are plausible."}
+{"case_id": "P8e96e6abaf", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Fruit availability (102/123/143) conflicts with the earlier stated 100 kiwi, 120 mango, 150 pineapple."}
+{"case_id": "P93721358b6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Nutrient content per kg is plausible and consistent."}
+{"case_id": "P95c006fa2a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Printing time per item is plausible and fits the 60-hour printing requirement."}
+{"case_id": "P96b943062d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per vessel set is plausible; no conflict."}
+{"case_id": "P9a39fb3167", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Ratio and tech cap are coherent; the earlier absurd budget is a separate issue."}
+{"case_id": "P9e3c36ff6c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Nutrient bounds are clear and fit the cost-minimizing diet goal."}
+{"case_id": "Pa071d3961e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Crafting and installation hours are plausible."}
+{"case_id": "Pa59f470c6f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Production requirements are clear and plausible."}
+{"case_id": "Pa7286be667", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Opening description of the business and profit goal; no prior context to conflict with."}
+{"case_id": "Pa7931dd86c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Desk profits are plausible and consistent."}
+{"case_id": "Pa91fd5ff90", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Minimum acreages fit within the stated 30 acres."}
+{"case_id": "Paaa78bef33", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Daily production caps are plausible."}
+{"case_id": "Pad4f2dadc9", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Maximizing profit matches the opening goal and stated per-batch profits; the stray 'no profits' remark is an outlier."}
+{"case_id": "Pad818f78e1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "300 calories per rice serving matches the earlier stated value."}
+{"case_id": "Pae99c6e839", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Maximizing profit matches the earlier stated goal."}
+{"case_id": "Paea507442f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Table profits are plausible; no conflict."}
+{"case_id": "Pb2f816aeb5", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Restates the same protein and carb requirements given earlier."}
+{"case_id": "Pb6b2c22c51", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sales bounds are coherent and feasible (60 minimum items within the 75 total cap)."}
+{"case_id": "Pbfe041c572", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Maximizing cost reverses the earlier agreed goal of minimizing the cost of the product."}
+{"case_id": "Pc0ce8fb7d5", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Batch profits are plausible; nothing in the dialogue contradicts them."}
+{"case_id": "Pc1c4ca909c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Protein per Korean plate is plausible and consistent."}
+{"case_id": "Pc2533ba309", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profit values are clear; nothing visible contradicts them."}
+{"case_id": "Pcae6c4dccb", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Protein cap of 166 conflicts with the earlier stated maximum of 100 units of protein."}
+{"case_id": "Pcc53776813", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Cost of drink M is plausible and completes the earlier interrupted answer."}
+{"case_id": "Pcca7cee277", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Demand caps and total limit are coherent."}
+{"case_id": "Pccafe7ddab", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "License production costs are plausible."}
+{"case_id": "Pd290dd8431", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Repeats the same nutrient constraints given earlier, consistently."}
+{"case_id": "Pd72c220e7d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-hectare profits are plausible."}
+{"case_id": "Pd94bf89652", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Cart capacities are plausible; a pull cart serving one guest makes sense."}
+{"case_id": "Pd9772ffd11", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Recipe amounts are plausible and consistent with stated milk and cream limits."}
+{"case_id": "Pda5f0eddea", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit values exactly match those stated earlier."}
+{"case_id": "Pdc1965136a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Ingredient availability is plausible and answers the question."}
+{"case_id": "Pe250a1c289", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Fat per serving is plausible and consistent."}
+{"case_id": "Pe36495203f", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Max 10 tacos conflicts with the earlier 80-taco shell limit and the required minimum of 60 tacos daily."}
+{"case_id": "Pe6ecc25eac", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Travel sector return is plausible; no conflict."}
+{"case_id": "Pe97858bc6d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profits for the two stated packages are plausible; the passing mention of three packages seems a slip."}
+{"case_id": "Pea2e9177e8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Confirms the same fixed requirements stated earlier."}
+{"case_id": "Pf4860331a9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Time limits and contract minimum are plausible."}
+{"case_id": "Pf6d13f4460", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Carrot profit per acre is plausible."}
+{"case_id": "Pf6e382fd3a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Car profits are plausible and consistent."}
+{"case_id": "Pf81081edda", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Spending the most money reverses the opening goal of meeting requirements at the lowest cost."}
+{"case_id": "Pf87e1272d2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profit values are plausible; earlier absurd kayak times are unrelated to this answer."}
+{"case_id": "Pfb307fc9a3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Resource limits and package rules are coherent."}
+{"case_id": "Pfc058a8e5f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Minimum of 92 is feasible within the stated 170 combined capacity."}
+{"case_id": "Pfcd5d21d9a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Soldier crafting time is plausible."}
+{"case_id": "Pfd2b2b42e3", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Maximizing garbage reverses the opening goal of minimizing garbage produced."}

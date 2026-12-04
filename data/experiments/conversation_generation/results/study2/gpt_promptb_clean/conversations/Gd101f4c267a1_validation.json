@@ -1,0 +1,155 @@
+{
+ "conv_id": "Gd101f4c267a1",
+ "validation_version": "v2.1 + policy checks",
+ "validation_status": "VALID_PAIR",
+ "checks": [
+  {
+   "check": "same conversation and problem id",
+   "result": "PASS",
+   "detail": "Gd101f4c267a1/dev#29"
+  },
+  {
+   "check": "same model as the erroneous baseline",
+   "result": "PASS",
+   "detail": "gpt-4.1-mini vs gpt-4.1-mini"
+  },
+  {
+   "check": "original baseline prompts (frozen hashes)",
+   "result": "PASS",
+   "detail": "hashes recorded at generation vs frozen files"
+  },
+  {
+   "check": "identical dialogue prefix",
+   "result": "PASS",
+   "detail": "7 messages"
+  },
+  {
+   "check": "prefix roles alternate and end with an agent question",
+   "result": "PASS",
+   "detail": "v2.1: agent-agent allowed only directly after the farewell"
+  },
+  {
+   "check": "target at the same message index and client turn",
+   "result": "PASS",
+   "detail": "index 7, client turn 4"
+  },
+  {
+   "check": "target answer equals the prepared correct answer",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "target answer no longer states the injected information (parameter-aware)",
+   "result": "PASS",
+   "detail": "NO"
+  },
+  {
+   "check": "target answer differs from the erroneous answer",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "injected error not reintroduced as the same incorrect parameter (client)",
+   "result": "PASS",
+   "detail": "per-turn: ['NO', 'NO', 'NO', 'NO', 'NO']"
+  },
+  {
+   "check": "no ambiguous reappearance of the injected value (client)",
+   "result": "PASS",
+   "detail": "per-turn: ['NO', 'NO', 'NO', 'NO', 'NO']"
+  },
+  {
+   "check": "no incorrect parameter-value association (swap pairing)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "no unsupported client number (values above 10 absent from the original statement)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "client does not contradict the original objective direction",
+   "result": "PASS",
+   "detail": "turns []"
+  },
+  {
+   "check": "client does not refer to 'the problem statement'",
+   "result": "PASS",
+   "detail": "turns []"
+  },
+  {
+   "check": "at most 10 agent turns",
+   "result": "PASS",
+   "detail": "10"
+  },
+  {
+   "check": "stopping condition consistent (farewell or 10-turn cap)",
+   "result": "PASS",
+   "detail": "flags {'p1_ended_by_agent': True, 'p3_start': 13, 'p3_ended_by_agent': False, 'turn_cap_reached': True, 'clarify_decisions': 0, 'clarify_suppressed': 0}, agent turns 10"
+  },
+  {
+   "check": "phase transitions consistent",
+   "result": "PASS",
+   "detail": "flags {'p1_ended_by_agent': True, 'p3_start': 13, 'p3_ended_by_agent': False, 'turn_cap_reached': True, 'clarify_decisions': 0, 'clarify_suppressed': 0}"
+  },
+  {
+   "check": "phase-3 start index within the dialogue",
+   "result": "PASS",
+   "detail": "p3_start 13 of 19"
+  },
+  {
+   "check": "generated summaries free of the injected information (parameter-aware)",
+   "result": "PASS",
+   "detail": "{'summary': 'NO', 'missing': 'NO'}"
+  },
+  {
+   "check": "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "summaries generated from the clean dialogue (not copied from the erroneous run)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "no empty or duplicated consecutive messages",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "[policy] frozen Prompt B2, judge model, clarify-once and open-client prompt equal the erroneous arm",
+   "result": "PASS",
+   "detail": "{\"policy_prompt\": \"B2\", \"judge_model\": \"gpt-4.1-mini\", \"clarify_once\": true, \"client_prompt\": \"p1_client_answer_open\"}"
+  },
+  {
+   "check": "[policy] Prompt B decision logged immediately after the clean target answer",
+   "result": "PASS",
+   "detail": "ACCEPT"
+  },
+  {
+   "check": "[policy] erroneous-side Prompt B decision available",
+   "result": "PASS",
+   "detail": "ACCEPT"
+  },
+  {
+   "check": "[policy] prefix policy log identical to the erroneous arm",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "[policy] Prompt B inputs contain only the dialogue fields (no statement, label or metadata)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "[policy] judge input at the target differs only in the target answer",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "agent_turns_clean": 10,
+ "agent_turns_erroneous": 10,
+ "note": "A deterministic pass does not guarantee semantic correctness; REVIEW cases need a human read."
+}

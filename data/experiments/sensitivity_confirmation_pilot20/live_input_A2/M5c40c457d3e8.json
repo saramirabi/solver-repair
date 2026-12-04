@@ -1,0 +1,106 @@
+{
+ "input_id": "M5c40c457d3e8",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you make it more efficient and profitable using some powerful optimization tools!"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a jewelry design business and I want to optimize my profit by figuring out how many platinum and silver necklaces to make."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So, can you tell me about the different types of necklaces you make? What are the key decisions you need to make about production?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I make two types of necklaces: platinum and silver.  I need to decide how many of each type to make."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, that's a good start.  Now, tell me about the resources you have available to make these necklaces?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "We have a design team that..."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, I understand. Can you tell me about how long each type of necklace takes to design and craft?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "A platinum necklace takes 4 hours to design and 15 hours to craft. A silver necklace takes 7 hours to design and 5 hours to craft."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "That's helpful! Now, to make your decisions, you'll need some limits or restrictions on your production. What are the constraints in terms of your design and crafting team's availability?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "My designing team has 68 hours available, and my crafting team has 40 hours available."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Great! That's important information.  Now, let's talk about the financial aspects. How much profit do you make on each type of necklace you sell?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "I make a profit of $2000 per platinum necklace and $700 per silver necklace."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Is there anything else I should know about your business or your goals for this optimization problem? Any other interesting factors you want to consider?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "I don't think so.  That covers everything I can think of."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 15,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, I need to know: Do you have any limits on how many necklaces you can make?  For example, is there a maximum number of necklaces you want to produce?"
+  },
+  {
+   "id": 16,
+   "speaker": "user",
+   "text": "I don't have any specific limits on how many necklaces I can make."
+  },
+  {
+   "id": 17,
+   "speaker": "agent",
+   "text": "Is there a minimum number of necklaces you want to make?"
+  },
+  {
+   "id": 18,
+   "speaker": "user",
+   "text": "No, there's no minimum number I need to make."
+  },
+  {
+   "id": 19,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

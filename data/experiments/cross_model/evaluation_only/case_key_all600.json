@@ -1,0 +1,4202 @@
+{
+ "X58913547d55e": {
+  "problem_id": "test#30",
+  "intervention_id": "CE-2ebc2136",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4d972f3b35dc": {
+  "problem_id": "test#30",
+  "intervention_id": "CE-2ebc2136",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xa3107384b6ef": {
+  "problem_id": "train#259",
+  "intervention_id": "CE-9500d46c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0af141eafa6c": {
+  "problem_id": "train#259",
+  "intervention_id": "CE-9500d46c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X2d529ecd6ed8": {
+  "problem_id": "dev#38",
+  "intervention_id": "CE-d4131d12",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X12a92d5b0cea": {
+  "problem_id": "dev#38",
+  "intervention_id": "CE-d4131d12",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X147638007b82": {
+  "problem_id": "train#102",
+  "intervention_id": "CE-4fc0fcc8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X89a715514ca0": {
+  "problem_id": "train#102",
+  "intervention_id": "CE-4fc0fcc8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X58c3d865354c": {
+  "problem_id": "train#305",
+  "intervention_id": "CE-04fd0cdf",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X13d1d2c1dca2": {
+  "problem_id": "train#305",
+  "intervention_id": "CE-04fd0cdf",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X512f39bc42b7": {
+  "problem_id": "train#523",
+  "intervention_id": "CE-8899dd77",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X419596c74c8f": {
+  "problem_id": "train#523",
+  "intervention_id": "CE-8899dd77",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf83445de726b": {
+  "problem_id": "dev#15",
+  "intervention_id": "CE-55503c49",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc5d87ee20c52": {
+  "problem_id": "dev#15",
+  "intervention_id": "CE-55503c49",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xde1a3f8d6acc": {
+  "problem_id": "test#10",
+  "intervention_id": "CE-ee704fe6",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X898215904020": {
+  "problem_id": "test#10",
+  "intervention_id": "CE-ee704fe6",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xe9708e4936e7": {
+  "problem_id": "test#285",
+  "intervention_id": "CE-28f01364",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X2068010b0756": {
+  "problem_id": "test#285",
+  "intervention_id": "CE-28f01364",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6888b43f7982": {
+  "problem_id": "train#550",
+  "intervention_id": "CE-4ed63f73",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X628624231fea": {
+  "problem_id": "train#550",
+  "intervention_id": "CE-4ed63f73",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X1ddc94ebe4c2": {
+  "problem_id": "train#127",
+  "intervention_id": "CE-250dd089",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X5566e610bb84": {
+  "problem_id": "train#127",
+  "intervention_id": "CE-250dd089",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf7afbba3639a": {
+  "problem_id": "test#64",
+  "intervention_id": "CE-a673cb85",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xa759f043e5a0": {
+  "problem_id": "test#64",
+  "intervention_id": "CE-a673cb85",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xd5c2fd5eee4c": {
+  "problem_id": "train#433",
+  "intervention_id": "CE-ea182037",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X823106fd93db": {
+  "problem_id": "train#433",
+  "intervention_id": "CE-ea182037",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xaec5eb399ad9": {
+  "problem_id": "train#301",
+  "intervention_id": "CE-aca173d2",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X37741a8f147d": {
+  "problem_id": "train#301",
+  "intervention_id": "CE-aca173d2",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X9b4dde5d7c17": {
+  "problem_id": "train#27",
+  "intervention_id": "CE-4e6da78a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X545791f2deef": {
+  "problem_id": "train#27",
+  "intervention_id": "CE-4e6da78a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X724a45428d3a": {
+  "problem_id": "train#248",
+  "intervention_id": "CE-ed397614",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0276f3a5820e": {
+  "problem_id": "train#248",
+  "intervention_id": "CE-ed397614",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X1047a2b61bb4": {
+  "problem_id": "train#392",
+  "intervention_id": "CE-a354c6c1",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc607800f3aaf": {
+  "problem_id": "train#392",
+  "intervention_id": "CE-a354c6c1",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe469ef2f3b30": {
+  "problem_id": "test#148",
+  "intervention_id": "CE-27833160",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xeccbbe0c5f5d": {
+  "problem_id": "test#148",
+  "intervention_id": "CE-27833160",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1bbe81dcb781": {
+  "problem_id": "train#320",
+  "intervention_id": "CE-3b72d59b",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X540f17a89ab5": {
+  "problem_id": "train#320",
+  "intervention_id": "CE-3b72d59b",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X33c2f2b64862": {
+  "problem_id": "train#596",
+  "intervention_id": "CE-bb89e0f8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe328f059b0ee": {
+  "problem_id": "train#596",
+  "intervention_id": "CE-bb89e0f8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X5ff7d3a31c0a": {
+  "problem_id": "train#667",
+  "intervention_id": "CE-99f3bfd0",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X55d158e31435": {
+  "problem_id": "train#667",
+  "intervention_id": "CE-99f3bfd0",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X4ae8f443d342": {
+  "problem_id": "train#103",
+  "intervention_id": "CE-0725948f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xb76c94a010bf": {
+  "problem_id": "train#103",
+  "intervention_id": "CE-0725948f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X485b1fcee988": {
+  "problem_id": "train#260",
+  "intervention_id": "CE-7b6c3ed1",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X7112b1c049f2": {
+  "problem_id": "train#260",
+  "intervention_id": "CE-7b6c3ed1",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X588868e9ced8": {
+  "problem_id": "test#201",
+  "intervention_id": "CE-1ea99ede",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xc92667ad35ef": {
+  "problem_id": "test#201",
+  "intervention_id": "CE-1ea99ede",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8ea4e3f35d50": {
+  "problem_id": "train#418",
+  "intervention_id": "CE-72c4e30e",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X6ee5cd7f79a7": {
+  "problem_id": "train#418",
+  "intervention_id": "CE-72c4e30e",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X020ae0d46fa6": {
+  "problem_id": "dev#99",
+  "intervention_id": "CE-ae89e193",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9a34689b8b44": {
+  "problem_id": "dev#99",
+  "intervention_id": "CE-ae89e193",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X506dd9e99e00": {
+  "problem_id": "train#675",
+  "intervention_id": "CE-f896678c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X3529974b61f2": {
+  "problem_id": "train#675",
+  "intervention_id": "CE-f896678c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe0359022ae7b": {
+  "problem_id": "train#576",
+  "intervention_id": "CE-75ea5d93",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xa579df8dee21": {
+  "problem_id": "train#576",
+  "intervention_id": "CE-75ea5d93",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X031c26769b45": {
+  "problem_id": "train#171",
+  "intervention_id": "CE-1457f447",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xcc2255eff1a9": {
+  "problem_id": "train#171",
+  "intervention_id": "CE-1457f447",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xa106ac87c544": {
+  "problem_id": "train#192",
+  "intervention_id": "CE-59b4570d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe279a54a6703": {
+  "problem_id": "train#192",
+  "intervention_id": "CE-59b4570d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X8dd4df0506ac": {
+  "problem_id": "train#45",
+  "intervention_id": "CE-ae08a848",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X9d4c71d399a6": {
+  "problem_id": "train#45",
+  "intervention_id": "CE-ae08a848",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X08ae4f07a705": {
+  "problem_id": "train#46",
+  "intervention_id": "CE-3d5caeca",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe5eded1b0b37": {
+  "problem_id": "train#46",
+  "intervention_id": "CE-3d5caeca",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xb0be7cb83e2f": {
+  "problem_id": "dev#37",
+  "intervention_id": "CE-111a847f",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xbfdacd6d300f": {
+  "problem_id": "dev#37",
+  "intervention_id": "CE-111a847f",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xde18702808d5": {
+  "problem_id": "train#692",
+  "intervention_id": "CE-f9a5e9ac",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X5ac54e3ae5fd": {
+  "problem_id": "train#692",
+  "intervention_id": "CE-f9a5e9ac",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X435754275ad6": {
+  "problem_id": "train#663",
+  "intervention_id": "CE-47b61aa8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc95c32b6ba12": {
+  "problem_id": "train#663",
+  "intervention_id": "CE-47b61aa8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0aff7ce9394a": {
+  "problem_id": "train#481",
+  "intervention_id": "CE-da330a29",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X742edcc30131": {
+  "problem_id": "train#481",
+  "intervention_id": "CE-da330a29",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4c2175f0b745": {
+  "problem_id": "test#244",
+  "intervention_id": "CE-b8554cef",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X52d1012e7177": {
+  "problem_id": "test#244",
+  "intervention_id": "CE-b8554cef",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xb7a90f87d6fd": {
+  "problem_id": "train#460",
+  "intervention_id": "CE-c829adbe",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xa4b4d37c92b0": {
+  "problem_id": "train#460",
+  "intervention_id": "CE-c829adbe",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X861ef1bf65b4": {
+  "problem_id": "dev#83",
+  "intervention_id": "CE-6f64dd36",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc898a79ee929": {
+  "problem_id": "dev#83",
+  "intervention_id": "CE-6f64dd36",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xe5ddeeb8c230": {
+  "problem_id": "train#295",
+  "intervention_id": "CE-b527109c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8e195cfb940a": {
+  "problem_id": "train#295",
+  "intervention_id": "CE-b527109c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xc98e3ba26d3b": {
+  "problem_id": "train#449",
+  "intervention_id": "CE-d4f9fa79",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X86c35067a777": {
+  "problem_id": "train#449",
+  "intervention_id": "CE-d4f9fa79",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X2e7b09b21e94": {
+  "problem_id": "train#59",
+  "intervention_id": "CE-8e1e7de9",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X80a4b43d6e96": {
+  "problem_id": "train#59",
+  "intervention_id": "CE-8e1e7de9",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X40f1778e1761": {
+  "problem_id": "train#115",
+  "intervention_id": "CE-e932d97e",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X7531ef402d24": {
+  "problem_id": "train#115",
+  "intervention_id": "CE-e932d97e",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X56dc69c85bc6": {
+  "problem_id": "test#252",
+  "intervention_id": "CE-4ed74902",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xeca98d6814ad": {
+  "problem_id": "test#252",
+  "intervention_id": "CE-4ed74902",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xe0981ca5e877": {
+  "problem_id": "test#240",
+  "intervention_id": "CE-2431c2f5",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X9feff5e1de70": {
+  "problem_id": "test#240",
+  "intervention_id": "CE-2431c2f5",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xbc3b2befbe51": {
+  "problem_id": "train#512",
+  "intervention_id": "CE-3d958e84",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xb31a720f8d0a": {
+  "problem_id": "train#512",
+  "intervention_id": "CE-3d958e84",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X20cc874f18ec": {
+  "problem_id": "test#237",
+  "intervention_id": "CE-aa4e7f7d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xee1b997a5812": {
+  "problem_id": "test#237",
+  "intervention_id": "CE-aa4e7f7d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X80118362d7c2": {
+  "problem_id": "train#424",
+  "intervention_id": "CE-675f66a3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X598e5379bde9": {
+  "problem_id": "train#424",
+  "intervention_id": "CE-675f66a3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X78eee756328a": {
+  "problem_id": "train#253",
+  "intervention_id": "CE-361e8233",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X56fa662914f1": {
+  "problem_id": "train#253",
+  "intervention_id": "CE-361e8233",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xcbe6398d31a9": {
+  "problem_id": "train#483",
+  "intervention_id": "CE-ded292a8",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3aa0e7f585cc": {
+  "problem_id": "train#483",
+  "intervention_id": "CE-ded292a8",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X8e360e318a02": {
+  "problem_id": "test#174",
+  "intervention_id": "CE-66cb3df7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X34eef3716fe3": {
+  "problem_id": "test#174",
+  "intervention_id": "CE-66cb3df7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X2f7d96ebdfa0": {
+  "problem_id": "train#255",
+  "intervention_id": "CE-466f68ab",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0163f37ab829": {
+  "problem_id": "train#255",
+  "intervention_id": "CE-466f68ab",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X37f2df00fac1": {
+  "problem_id": "train#604",
+  "intervention_id": "CE-1fafc75b",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X6d142d257007": {
+  "problem_id": "train#604",
+  "intervention_id": "CE-1fafc75b",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X99fd68eadfb5": {
+  "problem_id": "train#75",
+  "intervention_id": "CE-b32bb1b8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xbd971d7a960c": {
+  "problem_id": "train#75",
+  "intervention_id": "CE-b32bb1b8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xac81d47df1a8": {
+  "problem_id": "test#193",
+  "intervention_id": "CE-0cbde04d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X4b6b79ca5384": {
+  "problem_id": "test#193",
+  "intervention_id": "CE-0cbde04d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe039a179a4dc": {
+  "problem_id": "train#383",
+  "intervention_id": "CE-ea1daf8e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X6c9e39056f98": {
+  "problem_id": "train#383",
+  "intervention_id": "CE-ea1daf8e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X266430d1da04": {
+  "problem_id": "train#505",
+  "intervention_id": "CE-79afaa95",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X5b3c1c32b2d7": {
+  "problem_id": "train#505",
+  "intervention_id": "CE-79afaa95",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd0b20f31826f": {
+  "problem_id": "test#216",
+  "intervention_id": "CE-908b9bdb",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4046dd0a1555": {
+  "problem_id": "test#216",
+  "intervention_id": "CE-908b9bdb",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X72423f79c8fd": {
+  "problem_id": "test#99",
+  "intervention_id": "CE-ea46f081",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X99ef66a10e91": {
+  "problem_id": "test#99",
+  "intervention_id": "CE-ea46f081",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X40205ea884b7": {
+  "problem_id": "train#419",
+  "intervention_id": "CE-facd6433",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X430499b7da6d": {
+  "problem_id": "train#419",
+  "intervention_id": "CE-facd6433",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xbdaf5310c9db": {
+  "problem_id": "train#452",
+  "intervention_id": "CE-0de80579",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X6ddb8f88fc6f": {
+  "problem_id": "train#452",
+  "intervention_id": "CE-0de80579",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X81d6b954e040": {
+  "problem_id": "test#61",
+  "intervention_id": "CE-235787dd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0fb57c3086a7": {
+  "problem_id": "test#61",
+  "intervention_id": "CE-235787dd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc4fc76e5ab26": {
+  "problem_id": "train#657",
+  "intervention_id": "CE-3bd58341",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xd21f9a572a63": {
+  "problem_id": "train#657",
+  "intervention_id": "CE-3bd58341",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X0605c84fa56f": {
+  "problem_id": "train#672",
+  "intervention_id": "CE-c39ff7bb",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xd59df5a13594": {
+  "problem_id": "train#672",
+  "intervention_id": "CE-c39ff7bb",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X3a056a84a8df": {
+  "problem_id": "train#65",
+  "intervention_id": "CE-4b296b9c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xa49bd087e51e": {
+  "problem_id": "train#65",
+  "intervention_id": "CE-4b296b9c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X11499b78ba26": {
+  "problem_id": "train#280",
+  "intervention_id": "CE-92fc2e37",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X2a754c144b7e": {
+  "problem_id": "train#280",
+  "intervention_id": "CE-92fc2e37",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd80840738588": {
+  "problem_id": "train#236",
+  "intervention_id": "CE-6674fe99",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X05b465fe7ab7": {
+  "problem_id": "train#236",
+  "intervention_id": "CE-6674fe99",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X91ddd0bcdd24": {
+  "problem_id": "test#44",
+  "intervention_id": "CE-f0794ee0",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xdbfb1d8c9729": {
+  "problem_id": "test#44",
+  "intervention_id": "CE-f0794ee0",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X6b7f010e3c46": {
+  "problem_id": "train#73",
+  "intervention_id": "CE-4b8c60ef",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X46b02119d579": {
+  "problem_id": "train#73",
+  "intervention_id": "CE-4b8c60ef",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X5bfa5790d533": {
+  "problem_id": "train#150",
+  "intervention_id": "CE-26c4a0fb",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xb37b8c666c33": {
+  "problem_id": "train#150",
+  "intervention_id": "CE-26c4a0fb",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X6f20f5609faa": {
+  "problem_id": "test#217",
+  "intervention_id": "CE-3f29cd2e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X9ea768f1c2d9": {
+  "problem_id": "test#217",
+  "intervention_id": "CE-3f29cd2e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X9b46dbae46ef": {
+  "problem_id": "train#420",
+  "intervention_id": "CE-b57901d5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xcbd6c7a5df7a": {
+  "problem_id": "train#420",
+  "intervention_id": "CE-b57901d5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xdb1db7da43f6": {
+  "problem_id": "train#705",
+  "intervention_id": "CE-0c79d8f5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X614a2262e3ab": {
+  "problem_id": "train#705",
+  "intervention_id": "CE-0c79d8f5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X50a7c3773c6f": {
+  "problem_id": "dev#24",
+  "intervention_id": "CE-4e6c7654",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X0ef9d75e9c02": {
+  "problem_id": "dev#24",
+  "intervention_id": "CE-4e6c7654",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X44672033823c": {
+  "problem_id": "train#634",
+  "intervention_id": "CE-3b1aca47",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe01fadb72bef": {
+  "problem_id": "train#634",
+  "intervention_id": "CE-3b1aca47",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6d7e765034d5": {
+  "problem_id": "train#15",
+  "intervention_id": "CE-682be297",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X7c0e3251382c": {
+  "problem_id": "train#15",
+  "intervention_id": "CE-682be297",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X53011a67f564": {
+  "problem_id": "dev#47",
+  "intervention_id": "CE-bf90bac0",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X30dcd2b3fc34": {
+  "problem_id": "dev#47",
+  "intervention_id": "CE-bf90bac0",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3baf2553b304": {
+  "problem_id": "train#431",
+  "intervention_id": "CE-218aea7e",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X65c6235d2df0": {
+  "problem_id": "train#431",
+  "intervention_id": "CE-218aea7e",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4d441c31834e": {
+  "problem_id": "train#2",
+  "intervention_id": "CE-18b54805",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X7f3fb5e37bfa": {
+  "problem_id": "train#2",
+  "intervention_id": "CE-18b54805",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X5c36336729c1": {
+  "problem_id": "dev#31",
+  "intervention_id": "CE-763d76d9",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X790cff77a62f": {
+  "problem_id": "dev#31",
+  "intervention_id": "CE-763d76d9",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xddd63a12e535": {
+  "problem_id": "train#459",
+  "intervention_id": "CE-5956f149",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X93eda513503a": {
+  "problem_id": "train#459",
+  "intervention_id": "CE-5956f149",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xcd7fe7460968": {
+  "problem_id": "train#34",
+  "intervention_id": "CE-8db4ce2f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X2bc98c1c10fa": {
+  "problem_id": "train#34",
+  "intervention_id": "CE-8db4ce2f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xa047bfaf9a90": {
+  "problem_id": "train#345",
+  "intervention_id": "CE-121c8df5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X0eb8fb5f4988": {
+  "problem_id": "train#345",
+  "intervention_id": "CE-121c8df5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xb666f01bdeb2": {
+  "problem_id": "test#168",
+  "intervention_id": "CE-13383bb4",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xd36c3ae7ddd4": {
+  "problem_id": "test#168",
+  "intervention_id": "CE-13383bb4",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X4919d2f75936": {
+  "problem_id": "train#605",
+  "intervention_id": "CE-9d339691",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X574d2768ee3c": {
+  "problem_id": "train#605",
+  "intervention_id": "CE-9d339691",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf5eec159187f": {
+  "problem_id": "dev#36",
+  "intervention_id": "CE-0e32e77c",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X8b0f8ac371ad": {
+  "problem_id": "dev#36",
+  "intervention_id": "CE-0e32e77c",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3fd72f10ac67": {
+  "problem_id": "train#558",
+  "intervention_id": "CE-808d9628",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd123d3d10731": {
+  "problem_id": "train#558",
+  "intervention_id": "CE-808d9628",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X69c5f72d62c0": {
+  "problem_id": "train#134",
+  "intervention_id": "CE-70b38838",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xc01b62042708": {
+  "problem_id": "train#134",
+  "intervention_id": "CE-70b38838",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X2d7c10b78ceb": {
+  "problem_id": "train#316",
+  "intervention_id": "CE-d0faf303",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X2f244fb312b6": {
+  "problem_id": "train#316",
+  "intervention_id": "CE-d0faf303",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xbdf425067093": {
+  "problem_id": "train#369",
+  "intervention_id": "CE-ce3a968c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xfd40259f22e6": {
+  "problem_id": "train#369",
+  "intervention_id": "CE-ce3a968c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X084db95d957d": {
+  "problem_id": "test#52",
+  "intervention_id": "CE-9a27bd93",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9f2fd19161ac": {
+  "problem_id": "test#52",
+  "intervention_id": "CE-9a27bd93",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X30fef548fe0c": {
+  "problem_id": "train#572",
+  "intervention_id": "CE-25c87974",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xfaefc810c2db": {
+  "problem_id": "train#572",
+  "intervention_id": "CE-25c87974",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xb07c9e86704e": {
+  "problem_id": "dev#34",
+  "intervention_id": "CE-f93af7e8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xbbb9e6b2f165": {
+  "problem_id": "dev#34",
+  "intervention_id": "CE-f93af7e8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xd139071bbdc1": {
+  "problem_id": "train#416",
+  "intervention_id": "CE-1e3bbd29",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xd78ed65b7eec": {
+  "problem_id": "train#416",
+  "intervention_id": "CE-1e3bbd29",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X8c8f7dbbc3a9": {
+  "problem_id": "test#60",
+  "intervention_id": "CE-2373b0cd",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd1e2e7d914d7": {
+  "problem_id": "test#60",
+  "intervention_id": "CE-2373b0cd",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xcabbc0384b46": {
+  "problem_id": "dev#25",
+  "intervention_id": "CE-53dc9121",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X2a2d2a753a7d": {
+  "problem_id": "dev#25",
+  "intervention_id": "CE-53dc9121",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X071fbcfa1b1d": {
+  "problem_id": "test#163",
+  "intervention_id": "CE-6cef6b35",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X8434466cb921": {
+  "problem_id": "test#163",
+  "intervention_id": "CE-6cef6b35",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xeaeeef119cd5": {
+  "problem_id": "train#472",
+  "intervention_id": "CE-7f3c0c9f",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3c6c1f05a357": {
+  "problem_id": "train#472",
+  "intervention_id": "CE-7f3c0c9f",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xe994fe95aec4": {
+  "problem_id": "test#241",
+  "intervention_id": "CE-075b9b84",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xaef1adc3c4b6": {
+  "problem_id": "test#241",
+  "intervention_id": "CE-075b9b84",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xf6ffaf20463c": {
+  "problem_id": "train#349",
+  "intervention_id": "CE-21ffc4b7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xec7c012c87e1": {
+  "problem_id": "train#349",
+  "intervention_id": "CE-21ffc4b7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X01c58fdcbf40": {
+  "problem_id": "train#66",
+  "intervention_id": "CE-7ac22423",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xedbb8392b2c0": {
+  "problem_id": "train#66",
+  "intervention_id": "CE-7ac22423",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X50de7d0f30b4": {
+  "problem_id": "test#192",
+  "intervention_id": "CE-ab9600ba",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X16b76a1d4a98": {
+  "problem_id": "test#192",
+  "intervention_id": "CE-ab9600ba",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X7685afca80b9": {
+  "problem_id": "train#317",
+  "intervention_id": "CE-3ac1e89f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xfc4d6bc63ae8": {
+  "problem_id": "train#317",
+  "intervention_id": "CE-3ac1e89f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X3d708114686b": {
+  "problem_id": "test#28",
+  "intervention_id": "CE-1c356c39",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xa23734435b4a": {
+  "problem_id": "test#28",
+  "intervention_id": "CE-1c356c39",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xaf7e85bdb3e7": {
+  "problem_id": "train#175",
+  "intervention_id": "CE-bd38b0a7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X4ee1815dd9d3": {
+  "problem_id": "train#175",
+  "intervention_id": "CE-bd38b0a7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X77cf704d78c1": {
+  "problem_id": "train#326",
+  "intervention_id": "CE-d818cf28",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X421205a3935a": {
+  "problem_id": "train#326",
+  "intervention_id": "CE-d818cf28",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X4a783d8ae11d": {
+  "problem_id": "train#649",
+  "intervention_id": "CE-bab5da07",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X606bdf78cb02": {
+  "problem_id": "train#649",
+  "intervention_id": "CE-bab5da07",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xe1f8afc74957": {
+  "problem_id": "test#287",
+  "intervention_id": "CE-03e152bd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X7e6d30739d74": {
+  "problem_id": "test#287",
+  "intervention_id": "CE-03e152bd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc31e68be549a": {
+  "problem_id": "train#183",
+  "intervention_id": "CE-a14b4631",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc74115ee5628": {
+  "problem_id": "train#183",
+  "intervention_id": "CE-a14b4631",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3c6809ee79e1": {
+  "problem_id": "test#286",
+  "intervention_id": "CE-25a58298",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X83a42d2b2d9c": {
+  "problem_id": "test#286",
+  "intervention_id": "CE-25a58298",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X7546eb4ec554": {
+  "problem_id": "train#273",
+  "intervention_id": "CE-f7ccefdb",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xef7e684a1bde": {
+  "problem_id": "train#273",
+  "intervention_id": "CE-f7ccefdb",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6ad733bee8aa": {
+  "problem_id": "train#130",
+  "intervention_id": "CE-67f60601",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X656d4f304405": {
+  "problem_id": "train#130",
+  "intervention_id": "CE-67f60601",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X52fec6b7b7bb": {
+  "problem_id": "train#144",
+  "intervention_id": "CE-aa3ba0b5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X029151fd2fee": {
+  "problem_id": "train#144",
+  "intervention_id": "CE-aa3ba0b5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X158cd0739634": {
+  "problem_id": "train#101",
+  "intervention_id": "CE-a4c086ab",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X06210e96987c": {
+  "problem_id": "train#101",
+  "intervention_id": "CE-a4c086ab",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X028febe223f7": {
+  "problem_id": "train#293",
+  "intervention_id": "CE-6a4d4635",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X205e1aa81a14": {
+  "problem_id": "train#293",
+  "intervention_id": "CE-6a4d4635",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xd4a6e12abb1e": {
+  "problem_id": "test#242",
+  "intervention_id": "CE-ba09dfa4",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X396602c2ccd8": {
+  "problem_id": "test#242",
+  "intervention_id": "CE-ba09dfa4",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xabedbbeee331": {
+  "problem_id": "train#107",
+  "intervention_id": "CE-640ccc19",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X9293342b84b0": {
+  "problem_id": "train#107",
+  "intervention_id": "CE-640ccc19",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xe19bbca45cf8": {
+  "problem_id": "train#568",
+  "intervention_id": "CE-42a3a9ae",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9ee0b0ca3699": {
+  "problem_id": "train#568",
+  "intervention_id": "CE-42a3a9ae",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xcf1c2c3a9a8d": {
+  "problem_id": "test#270",
+  "intervention_id": "CE-795993b8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xc3d0946d6494": {
+  "problem_id": "test#270",
+  "intervention_id": "CE-795993b8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X8c40e282d197": {
+  "problem_id": "train#360",
+  "intervention_id": "CE-dd95e650",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd396f9075d45": {
+  "problem_id": "train#360",
+  "intervention_id": "CE-dd95e650",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0c87e6c55db8": {
+  "problem_id": "dev#87",
+  "intervention_id": "CE-f2fcb1ac",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X2d55bf018159": {
+  "problem_id": "dev#87",
+  "intervention_id": "CE-f2fcb1ac",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X27ed56481dd9": {
+  "problem_id": "train#669",
+  "intervention_id": "CE-a41a2ec6",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6468bcd6e3cb": {
+  "problem_id": "train#669",
+  "intervention_id": "CE-a41a2ec6",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X561b88ef0f44": {
+  "problem_id": "train#484",
+  "intervention_id": "CE-e1da93b6",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X000527f5301c": {
+  "problem_id": "train#484",
+  "intervention_id": "CE-e1da93b6",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X2b94e8fa0f92": {
+  "problem_id": "test#250",
+  "intervention_id": "CE-64db409a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xf953c1314265": {
+  "problem_id": "test#250",
+  "intervention_id": "CE-64db409a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X064d46cd670f": {
+  "problem_id": "train#89",
+  "intervention_id": "CE-d174e6e7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X4938a7d60fa8": {
+  "problem_id": "train#89",
+  "intervention_id": "CE-d174e6e7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X5e9dfe4262fc": {
+  "problem_id": "test#89",
+  "intervention_id": "CE-8b5c1b4d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X141c892831f7": {
+  "problem_id": "test#89",
+  "intervention_id": "CE-8b5c1b4d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xa46afc69521b": {
+  "problem_id": "dev#74",
+  "intervention_id": "CE-40d3301b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X87751502fdcf": {
+  "problem_id": "dev#74",
+  "intervention_id": "CE-40d3301b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X58e243abe17f": {
+  "problem_id": "train#477",
+  "intervention_id": "CE-e086b64b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xc25e19112af5": {
+  "problem_id": "train#477",
+  "intervention_id": "CE-e086b64b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X786a0009cc5a": {
+  "problem_id": "dev#71",
+  "intervention_id": "CE-00d10fb1",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9c8cbbd7c373": {
+  "problem_id": "dev#71",
+  "intervention_id": "CE-00d10fb1",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xa1b2273074d9": {
+  "problem_id": "test#222",
+  "intervention_id": "CE-fd668834",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xcebb70a8d627": {
+  "problem_id": "test#222",
+  "intervention_id": "CE-fd668834",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X6ccd0ee55b52": {
+  "problem_id": "train#157",
+  "intervention_id": "CE-a5f7b57d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X94e04f75c4fb": {
+  "problem_id": "train#157",
+  "intervention_id": "CE-a5f7b57d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xfeddb2665a7f": {
+  "problem_id": "test#202",
+  "intervention_id": "CE-4ca94a5f",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3345f683dcd8": {
+  "problem_id": "test#202",
+  "intervention_id": "CE-4ca94a5f",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4f7e07ad51e6": {
+  "problem_id": "dev#76",
+  "intervention_id": "CE-464aca46",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X66cb548e410c": {
+  "problem_id": "dev#76",
+  "intervention_id": "CE-464aca46",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X7eaf8b21986e": {
+  "problem_id": "train#443",
+  "intervention_id": "CE-25dfb01a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X700d63adafa5": {
+  "problem_id": "train#443",
+  "intervention_id": "CE-25dfb01a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X47b800799724": {
+  "problem_id": "train#639",
+  "intervention_id": "CE-9232ba8c",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X15601c286819": {
+  "problem_id": "train#639",
+  "intervention_id": "CE-9232ba8c",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xf1e1aba7332f": {
+  "problem_id": "test#253",
+  "intervention_id": "CE-938b5a10",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X1403240395b5": {
+  "problem_id": "test#253",
+  "intervention_id": "CE-938b5a10",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X4044357943f3": {
+  "problem_id": "train#661",
+  "intervention_id": "CE-7ae86b82",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X54ab6db25db0": {
+  "problem_id": "train#661",
+  "intervention_id": "CE-7ae86b82",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X3207f6a2cd8c": {
+  "problem_id": "train#515",
+  "intervention_id": "CE-1035dfde",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe3ec5be92409": {
+  "problem_id": "train#515",
+  "intervention_id": "CE-1035dfde",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xedd83e3ad31c": {
+  "problem_id": "train#100",
+  "intervention_id": "CE-ddffc11e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xb6a0a54d5f63": {
+  "problem_id": "train#100",
+  "intervention_id": "CE-ddffc11e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X3473a5065dbe": {
+  "problem_id": "test#256",
+  "intervention_id": "CE-0a04a683",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe97ffead4e68": {
+  "problem_id": "test#256",
+  "intervention_id": "CE-0a04a683",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xb3a06f90214e": {
+  "problem_id": "train#68",
+  "intervention_id": "CE-96856844",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X6d1d221abc51": {
+  "problem_id": "train#68",
+  "intervention_id": "CE-96856844",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xcba4e7e9de58": {
+  "problem_id": "train#508",
+  "intervention_id": "CE-bbab6b25",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X5a386a65d0a2": {
+  "problem_id": "train#508",
+  "intervention_id": "CE-bbab6b25",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xfde2e77e2426": {
+  "problem_id": "train#708",
+  "intervention_id": "CE-1a28b294",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xfa3faceb86ce": {
+  "problem_id": "train#708",
+  "intervention_id": "CE-1a28b294",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X39abdf767345": {
+  "problem_id": "test#122",
+  "intervention_id": "CE-69a27043",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X7eafd1439de3": {
+  "problem_id": "test#122",
+  "intervention_id": "CE-69a27043",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xfb139e217c96": {
+  "problem_id": "dev#42",
+  "intervention_id": "CE-f9e8702f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X659ebbf155d4": {
+  "problem_id": "dev#42",
+  "intervention_id": "CE-f9e8702f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xdf3d62e48798": {
+  "problem_id": "train#609",
+  "intervention_id": "CE-25bfc502",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xb5cb2a54eef0": {
+  "problem_id": "train#609",
+  "intervention_id": "CE-25bfc502",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xe00af5f108ea": {
+  "problem_id": "train#47",
+  "intervention_id": "CE-6c45ddaa",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X633eb2f6eabb": {
+  "problem_id": "train#47",
+  "intervention_id": "CE-6c45ddaa",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X553cda2f2c0e": {
+  "problem_id": "dev#17",
+  "intervention_id": "CE-22aa075c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X4d9c2e82afaf": {
+  "problem_id": "dev#17",
+  "intervention_id": "CE-22aa075c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X3bbfd2697445": {
+  "problem_id": "train#42",
+  "intervention_id": "CE-f34b9c65",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X148f7eb11b41": {
+  "problem_id": "train#42",
+  "intervention_id": "CE-f34b9c65",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1b65cb89063d": {
+  "problem_id": "test#3",
+  "intervention_id": "CE-d9e19e38",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc0cac5442c3b": {
+  "problem_id": "test#3",
+  "intervention_id": "CE-d9e19e38",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xa9a7140694e2": {
+  "problem_id": "dev#81",
+  "intervention_id": "CE-c0ad8bce",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xca16b7c91779": {
+  "problem_id": "dev#81",
+  "intervention_id": "CE-c0ad8bce",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X5c45d0f1e5e6": {
+  "problem_id": "test#261",
+  "intervention_id": "CE-8b04703f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X4fc6226a84a2": {
+  "problem_id": "test#261",
+  "intervention_id": "CE-8b04703f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X271f7f5d1825": {
+  "problem_id": "dev#26",
+  "intervention_id": "CE-abf80905",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X877092404be4": {
+  "problem_id": "dev#26",
+  "intervention_id": "CE-abf80905",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xe91cbd2f1782": {
+  "problem_id": "train#679",
+  "intervention_id": "CE-45e3f0b0",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd4be00c74a4d": {
+  "problem_id": "train#679",
+  "intervention_id": "CE-45e3f0b0",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc3cb44abb5b3": {
+  "problem_id": "train#690",
+  "intervention_id": "CE-aee7b765",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X758e7db2027c": {
+  "problem_id": "train#690",
+  "intervention_id": "CE-aee7b765",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X1f4ca090a892": {
+  "problem_id": "dev#29",
+  "intervention_id": "CE-67c23da4",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xb921b408005c": {
+  "problem_id": "dev#29",
+  "intervention_id": "CE-67c23da4",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X4a3bd0ad0a45": {
+  "problem_id": "train#607",
+  "intervention_id": "CE-fbf953fa",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X0285c7876cef": {
+  "problem_id": "train#607",
+  "intervention_id": "CE-fbf953fa",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xbb1d2b2807d3": {
+  "problem_id": "dev#75",
+  "intervention_id": "CE-83ff5d3b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xa8ef66a24fad": {
+  "problem_id": "dev#75",
+  "intervention_id": "CE-83ff5d3b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xa599c3ed0c33": {
+  "problem_id": "train#205",
+  "intervention_id": "CE-dfb11fec",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X717f60a377d3": {
+  "problem_id": "train#205",
+  "intervention_id": "CE-dfb11fec",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X48ea0c95aacb": {
+  "problem_id": "train#498",
+  "intervention_id": "CE-fe562ed8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0f820cfd3f97": {
+  "problem_id": "train#498",
+  "intervention_id": "CE-fe562ed8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X784be973a2d2": {
+  "problem_id": "test#97",
+  "intervention_id": "CE-7dfa227b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xcfbfa858f531": {
+  "problem_id": "test#97",
+  "intervention_id": "CE-7dfa227b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X9acbd518d895": {
+  "problem_id": "train#213",
+  "intervention_id": "CE-68279f6f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X46938ac94ca2": {
+  "problem_id": "train#213",
+  "intervention_id": "CE-68279f6f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X8dc116060a64": {
+  "problem_id": "train#656",
+  "intervention_id": "CE-2b59d4f9",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X0f2fa08c44fb": {
+  "problem_id": "train#656",
+  "intervention_id": "CE-2b59d4f9",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X3615478cdeb3": {
+  "problem_id": "train#531",
+  "intervention_id": "CE-b3afc77b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X09d663cd3107": {
+  "problem_id": "train#531",
+  "intervention_id": "CE-b3afc77b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X2dc9e10001e6": {
+  "problem_id": "dev#7",
+  "intervention_id": "CE-a2e77434",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X82c4d6b03887": {
+  "problem_id": "dev#7",
+  "intervention_id": "CE-a2e77434",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X8c525fa026dd": {
+  "problem_id": "test#281",
+  "intervention_id": "CE-9925a887",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1b7229164ac3": {
+  "problem_id": "test#281",
+  "intervention_id": "CE-9925a887",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X75196595811e": {
+  "problem_id": "test#227",
+  "intervention_id": "CE-e3e55c97",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X220fb1ddfadb": {
+  "problem_id": "test#227",
+  "intervention_id": "CE-e3e55c97",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xaac6a1e50045": {
+  "problem_id": "test#231",
+  "intervention_id": "CE-d7e9f2b5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xed63dcd97f7b": {
+  "problem_id": "test#231",
+  "intervention_id": "CE-d7e9f2b5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X4f05099c9dad": {
+  "problem_id": "train#463",
+  "intervention_id": "CE-0bda59ba",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X028133c8452d": {
+  "problem_id": "train#463",
+  "intervention_id": "CE-0bda59ba",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X35391284fa43": {
+  "problem_id": "train#262",
+  "intervention_id": "CE-bf90072b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X286f2b20105f": {
+  "problem_id": "train#262",
+  "intervention_id": "CE-bf90072b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xec3f7d8518ab": {
+  "problem_id": "train#148",
+  "intervention_id": "CE-9194fcbd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X6ac080ce5b68": {
+  "problem_id": "train#148",
+  "intervention_id": "CE-9194fcbd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X33ae160e406e": {
+  "problem_id": "train#553",
+  "intervention_id": "CE-41688156",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X0098d255a7b4": {
+  "problem_id": "train#553",
+  "intervention_id": "CE-41688156",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xb811c3d26de1": {
+  "problem_id": "train#644",
+  "intervention_id": "CE-c2257407",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe407c55516f4": {
+  "problem_id": "train#644",
+  "intervention_id": "CE-c2257407",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6eac40d77a63": {
+  "problem_id": "train#388",
+  "intervention_id": "CE-c74b7bb6",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xef7d91b8185e": {
+  "problem_id": "train#388",
+  "intervention_id": "CE-c74b7bb6",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X1e92f5b767de": {
+  "problem_id": "test#90",
+  "intervention_id": "CE-480d0505",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X36ae69e9cb4c": {
+  "problem_id": "test#90",
+  "intervention_id": "CE-480d0505",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X37f69dd2e4ba": {
+  "problem_id": "test#11",
+  "intervention_id": "CE-cb8a9a29",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X59debc78fa38": {
+  "problem_id": "test#11",
+  "intervention_id": "CE-cb8a9a29",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X9e28161b3334": {
+  "problem_id": "train#197",
+  "intervention_id": "CE-6c081748",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf1458ec42107": {
+  "problem_id": "train#197",
+  "intervention_id": "CE-6c081748",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X02968ec10eeb": {
+  "problem_id": "train#490",
+  "intervention_id": "CE-d512683e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X536470017707": {
+  "problem_id": "train#490",
+  "intervention_id": "CE-d512683e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X3054a9596e44": {
+  "problem_id": "train#561",
+  "intervention_id": "CE-c11d29db",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X2b3988577e19": {
+  "problem_id": "train#561",
+  "intervention_id": "CE-c11d29db",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X715e16e7fb39": {
+  "problem_id": "test#29",
+  "intervention_id": "CE-257a55b3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X5209158ee063": {
+  "problem_id": "test#29",
+  "intervention_id": "CE-257a55b3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X152ad038be05": {
+  "problem_id": "test#53",
+  "intervention_id": "CE-f976e1d7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X87f1f3e7f6ac": {
+  "problem_id": "test#53",
+  "intervention_id": "CE-f976e1d7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf5bd5783ecac": {
+  "problem_id": "train#85",
+  "intervention_id": "CE-ae25a787",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xbc61e9078f50": {
+  "problem_id": "train#85",
+  "intervention_id": "CE-ae25a787",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X4e73415e3dae": {
+  "problem_id": "train#571",
+  "intervention_id": "CE-94ea5e62",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xb5824b905634": {
+  "problem_id": "train#571",
+  "intervention_id": "CE-94ea5e62",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xd7ace2d92a0a": {
+  "problem_id": "test#18",
+  "intervention_id": "CE-74e09d8b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6a9f327db1f4": {
+  "problem_id": "test#18",
+  "intervention_id": "CE-74e09d8b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X85e9aaf852c2": {
+  "problem_id": "train#502",
+  "intervention_id": "CE-b5f02a73",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X35d974051745": {
+  "problem_id": "train#502",
+  "intervention_id": "CE-b5f02a73",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xb9b0cccbe0e9": {
+  "problem_id": "train#329",
+  "intervention_id": "CE-f8f67320",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd4431719092c": {
+  "problem_id": "train#329",
+  "intervention_id": "CE-f8f67320",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X6006f8a3e589": {
+  "problem_id": "train#314",
+  "intervention_id": "CE-86527f62",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1ae5b2614590": {
+  "problem_id": "train#314",
+  "intervention_id": "CE-86527f62",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xcb01163e6a84": {
+  "problem_id": "train#403",
+  "intervention_id": "CE-deb3ca99",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X04b65a1fb056": {
+  "problem_id": "train#403",
+  "intervention_id": "CE-deb3ca99",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xaa2e4d1f0181": {
+  "problem_id": "test#32",
+  "intervention_id": "CE-86b86e21",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc509fe420941": {
+  "problem_id": "test#32",
+  "intervention_id": "CE-86b86e21",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X660b0ae7977c": {
+  "problem_id": "dev#21",
+  "intervention_id": "CE-6702050d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X5d572af31439": {
+  "problem_id": "dev#21",
+  "intervention_id": "CE-6702050d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X9f0fda422a75": {
+  "problem_id": "train#684",
+  "intervention_id": "CE-56e513ac",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xee9a567ae816": {
+  "problem_id": "train#684",
+  "intervention_id": "CE-56e513ac",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xc381804abf4a": {
+  "problem_id": "train#407",
+  "intervention_id": "CE-2a11da2c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X58f649f81b92": {
+  "problem_id": "train#407",
+  "intervention_id": "CE-2a11da2c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc19a7420996b": {
+  "problem_id": "train#637",
+  "intervention_id": "CE-e6b0939a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X644bfa6c7737": {
+  "problem_id": "train#637",
+  "intervention_id": "CE-e6b0939a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X57551aad6f42": {
+  "problem_id": "train#312",
+  "intervention_id": "CE-b9117086",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xbf0e01686c05": {
+  "problem_id": "train#312",
+  "intervention_id": "CE-b9117086",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6192f233a923": {
+  "problem_id": "train#143",
+  "intervention_id": "CE-2d042cd9",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xbd839b0f6b08": {
+  "problem_id": "train#143",
+  "intervention_id": "CE-2d042cd9",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xe6ced322951c": {
+  "problem_id": "train#300",
+  "intervention_id": "CE-0c103d8c",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe44c79458621": {
+  "problem_id": "train#300",
+  "intervention_id": "CE-0c103d8c",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0b98ac71678f": {
+  "problem_id": "test#225",
+  "intervention_id": "CE-0a6b082e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X81a2290be3c4": {
+  "problem_id": "test#225",
+  "intervention_id": "CE-0a6b082e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xcf4f424a18a6": {
+  "problem_id": "train#492",
+  "intervention_id": "CE-6ff662d5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X3a1bb8ddd1f0": {
+  "problem_id": "train#492",
+  "intervention_id": "CE-6ff662d5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf49c1795e83b": {
+  "problem_id": "test#85",
+  "intervention_id": "CE-faa5a955",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf89727841432": {
+  "problem_id": "test#85",
+  "intervention_id": "CE-faa5a955",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd744f8182fe9": {
+  "problem_id": "train#51",
+  "intervention_id": "CE-e65aba7b",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X387a491b68f3": {
+  "problem_id": "train#51",
+  "intervention_id": "CE-e65aba7b",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd6ffaf879af0": {
+  "problem_id": "train#633",
+  "intervention_id": "CE-5172bf14",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X7c8db602f295": {
+  "problem_id": "train#633",
+  "intervention_id": "CE-5172bf14",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X519c06f28341": {
+  "problem_id": "test#105",
+  "intervention_id": "CE-625601fe",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0c7b338a4099": {
+  "problem_id": "test#105",
+  "intervention_id": "CE-625601fe",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X59eaf8f0a824": {
+  "problem_id": "dev#4",
+  "intervention_id": "CE-819966af",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X517a9d07b0da": {
+  "problem_id": "dev#4",
+  "intervention_id": "CE-819966af",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X5a4932f14673": {
+  "problem_id": "train#125",
+  "intervention_id": "CE-388ab9cd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X72cf9cd9e9a2": {
+  "problem_id": "train#125",
+  "intervention_id": "CE-388ab9cd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X3a6b60aef7a4": {
+  "problem_id": "train#507",
+  "intervention_id": "CE-02dea1e0",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xbe5fbb67932a": {
+  "problem_id": "train#507",
+  "intervention_id": "CE-02dea1e0",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xdac0bec94b78": {
+  "problem_id": "train#399",
+  "intervention_id": "CE-ec48edfd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X581919b58f31": {
+  "problem_id": "train#399",
+  "intervention_id": "CE-ec48edfd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X90379e5318bc": {
+  "problem_id": "train#640",
+  "intervention_id": "CE-c1795d8c",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1a6aadc77721": {
+  "problem_id": "train#640",
+  "intervention_id": "CE-c1795d8c",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X77c0efdc37bf": {
+  "problem_id": "test#48",
+  "intervention_id": "CE-779737ee",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xf08fedd4c48e": {
+  "problem_id": "test#48",
+  "intervention_id": "CE-779737ee",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X42dfa83e7574": {
+  "problem_id": "test#266",
+  "intervention_id": "CE-d3cb5f32",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X586aedcf1a67": {
+  "problem_id": "test#266",
+  "intervention_id": "CE-d3cb5f32",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X58ce72322982": {
+  "problem_id": "test#109",
+  "intervention_id": "CE-79d3a62b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xae704c5fd6e2": {
+  "problem_id": "test#109",
+  "intervention_id": "CE-79d3a62b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X055a8a7ab8a4": {
+  "problem_id": "train#666",
+  "intervention_id": "CE-a082b55f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xcf7d8032349f": {
+  "problem_id": "train#666",
+  "intervention_id": "CE-a082b55f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xbae85fdf9989": {
+  "problem_id": "train#231",
+  "intervention_id": "CE-7d870633",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe37ee8f9d316": {
+  "problem_id": "train#231",
+  "intervention_id": "CE-7d870633",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X95094be776f5": {
+  "problem_id": "train#698",
+  "intervention_id": "CE-223d95e2",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X62e21fd6b2e7": {
+  "problem_id": "train#698",
+  "intervention_id": "CE-223d95e2",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X10a20fd6591f": {
+  "problem_id": "dev#45",
+  "intervention_id": "CE-1553415d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X5c7e9987e1b8": {
+  "problem_id": "dev#45",
+  "intervention_id": "CE-1553415d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc391143b0875": {
+  "problem_id": "train#537",
+  "intervention_id": "CE-c4630f97",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0c8965312885": {
+  "problem_id": "train#537",
+  "intervention_id": "CE-c4630f97",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9a734a77de98": {
+  "problem_id": "train#173",
+  "intervention_id": "CE-a68f5ffa",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0d5d4359a404": {
+  "problem_id": "train#173",
+  "intervention_id": "CE-a68f5ffa",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X7c9f7a78c9df": {
+  "problem_id": "train#328",
+  "intervention_id": "CE-9e4dc2ab",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X70888b53d10c": {
+  "problem_id": "train#328",
+  "intervention_id": "CE-9e4dc2ab",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X01699ec36095": {
+  "problem_id": "train#535",
+  "intervention_id": "CE-82c7fb74",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X2e669a0627df": {
+  "problem_id": "train#535",
+  "intervention_id": "CE-82c7fb74",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X98f6a428da73": {
+  "problem_id": "train#270",
+  "intervention_id": "CE-8d6a723b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X565ddfac42c5": {
+  "problem_id": "train#270",
+  "intervention_id": "CE-8d6a723b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X23d558df1c24": {
+  "problem_id": "train#20",
+  "intervention_id": "CE-ed891103",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X106fb499a7c5": {
+  "problem_id": "train#20",
+  "intervention_id": "CE-ed891103",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xbc87eb7f8a29": {
+  "problem_id": "train#432",
+  "intervention_id": "CE-a1335ae3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X0647adfb50c8": {
+  "problem_id": "train#432",
+  "intervention_id": "CE-a1335ae3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xea298a46c0ad": {
+  "problem_id": "train#185",
+  "intervention_id": "CE-2586592d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xcdcd5a08f8ea": {
+  "problem_id": "train#185",
+  "intervention_id": "CE-2586592d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X7fb6a8dbf889": {
+  "problem_id": "train#695",
+  "intervention_id": "CE-7bde5bf2",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X1c47b45708f6": {
+  "problem_id": "train#695",
+  "intervention_id": "CE-7bde5bf2",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X3fee68bd8a97": {
+  "problem_id": "train#518",
+  "intervention_id": "CE-d37bde13",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xa255aa1271b6": {
+  "problem_id": "train#518",
+  "intervention_id": "CE-d37bde13",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X03e88f5bd2f8": {
+  "problem_id": "dev#8",
+  "intervention_id": "CE-97494026",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X880e11716ff6": {
+  "problem_id": "dev#8",
+  "intervention_id": "CE-97494026",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X43a2f954c581": {
+  "problem_id": "train#112",
+  "intervention_id": "CE-10e42786",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc298ae7c1976": {
+  "problem_id": "train#112",
+  "intervention_id": "CE-10e42786",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf055d85c16e0": {
+  "problem_id": "test#113",
+  "intervention_id": "CE-0e68061b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X9b9e03ce179e": {
+  "problem_id": "test#113",
+  "intervention_id": "CE-0e68061b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X335b4d8151d0": {
+  "problem_id": "train#97",
+  "intervention_id": "CE-9017fa5b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xed9a38290dc4": {
+  "problem_id": "train#97",
+  "intervention_id": "CE-9017fa5b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xfa778bf57212": {
+  "problem_id": "train#318",
+  "intervention_id": "CE-79a57959",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xb0a87808c84f": {
+  "problem_id": "train#318",
+  "intervention_id": "CE-79a57959",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X3828abbd9e08": {
+  "problem_id": "train#307",
+  "intervention_id": "CE-db2b5fb0",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X645d91e149ec": {
+  "problem_id": "train#307",
+  "intervention_id": "CE-db2b5fb0",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc7a0ab1982bf": {
+  "problem_id": "train#49",
+  "intervention_id": "CE-5b1def95",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X02260b2d4c9b": {
+  "problem_id": "train#49",
+  "intervention_id": "CE-5b1def95",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X8c543dc80ea9": {
+  "problem_id": "train#272",
+  "intervention_id": "CE-02090f18",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X8610e45d9441": {
+  "problem_id": "train#272",
+  "intervention_id": "CE-02090f18",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "X5f637a78b09a": {
+  "problem_id": "train#308",
+  "intervention_id": "CE-b424f0ce",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X54474d8825ca": {
+  "problem_id": "train#308",
+  "intervention_id": "CE-b424f0ce",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xbdc288a4dc22": {
+  "problem_id": "train#87",
+  "intervention_id": "CE-d2c652e6",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X25f40e96ec88": {
+  "problem_id": "train#87",
+  "intervention_id": "CE-d2c652e6",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X28a7ff1f0e8d": {
+  "problem_id": "train#606",
+  "intervention_id": "CE-d94d0290",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X0ecb1e1e01b6": {
+  "problem_id": "train#606",
+  "intervention_id": "CE-d94d0290",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X99f100800a86": {
+  "problem_id": "train#287",
+  "intervention_id": "CE-059e681d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X6f3a95fa47bd": {
+  "problem_id": "train#287",
+  "intervention_id": "CE-059e681d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X250effe5790e": {
+  "problem_id": "test#9",
+  "intervention_id": "CE-1c89fbca",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X925cec9ae265": {
+  "problem_id": "test#9",
+  "intervention_id": "CE-1c89fbca",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X82b0ebad7cd9": {
+  "problem_id": "train#430",
+  "intervention_id": "CE-f6315d17",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X63fef7419f90": {
+  "problem_id": "train#430",
+  "intervention_id": "CE-f6315d17",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X8bd44799f4d3": {
+  "problem_id": "test#153",
+  "intervention_id": "CE-80f33eb1",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X29c012230499": {
+  "problem_id": "test#153",
+  "intervention_id": "CE-80f33eb1",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xe50900e601dc": {
+  "problem_id": "train#415",
+  "intervention_id": "CE-3fff3346",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X8f69c421fe9e": {
+  "problem_id": "train#415",
+  "intervention_id": "CE-3fff3346",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X27a3aeaf18c5": {
+  "problem_id": "train#704",
+  "intervention_id": "CE-c01742a8",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X1c3bbd72e955": {
+  "problem_id": "train#704",
+  "intervention_id": "CE-c01742a8",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X4cd796edfec3": {
+  "problem_id": "train#40",
+  "intervention_id": "CE-537435da",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X422850666050": {
+  "problem_id": "train#40",
+  "intervention_id": "CE-537435da",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xdfb9ec267e9f": {
+  "problem_id": "test#103",
+  "intervention_id": "CE-02e02fc2",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X19fa355df2e4": {
+  "problem_id": "test#103",
+  "intervention_id": "CE-02e02fc2",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X20d5b5ebbf45": {
+  "problem_id": "train#713",
+  "intervention_id": "CE-630c73af",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X706eefaa67e1": {
+  "problem_id": "train#713",
+  "intervention_id": "CE-630c73af",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8e2e6f95aada": {
+  "problem_id": "train#569",
+  "intervention_id": "CE-d2fcedab",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X0518da717bbb": {
+  "problem_id": "train#569",
+  "intervention_id": "CE-d2fcedab",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X72a60b4458bb": {
+  "problem_id": "test#55",
+  "intervention_id": "CE-67c75481",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X63357f976b2c": {
+  "problem_id": "test#55",
+  "intervention_id": "CE-67c75481",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xea26c9889119": {
+  "problem_id": "train#210",
+  "intervention_id": "CE-8ba9ad2a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xd11df0455c4f": {
+  "problem_id": "train#210",
+  "intervention_id": "CE-8ba9ad2a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xb850936a1546": {
+  "problem_id": "test#123",
+  "intervention_id": "CE-a00e31a9",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc725480d3929": {
+  "problem_id": "test#123",
+  "intervention_id": "CE-a00e31a9",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X268c5d571d36": {
+  "problem_id": "test#78",
+  "intervention_id": "CE-99ba2aec",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xf602f41860f2": {
+  "problem_id": "test#78",
+  "intervention_id": "CE-99ba2aec",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X43a9859add9c": {
+  "problem_id": "train#573",
+  "intervention_id": "CE-69645213",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xea87408d26f8": {
+  "problem_id": "train#573",
+  "intervention_id": "CE-69645213",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xfca3a575d40e": {
+  "problem_id": "train#541",
+  "intervention_id": "CE-17c75548",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xad6e292a9c9c": {
+  "problem_id": "train#541",
+  "intervention_id": "CE-17c75548",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X594417252d57": {
+  "problem_id": "train#70",
+  "intervention_id": "CE-302c2504",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xf5c0b254c75e": {
+  "problem_id": "train#70",
+  "intervention_id": "CE-302c2504",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X78a07334c94b": {
+  "problem_id": "train#110",
+  "intervention_id": "CE-e070c374",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xdfb9eaaa9b9d": {
+  "problem_id": "train#110",
+  "intervention_id": "CE-e070c374",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc0beb547e9ed": {
+  "problem_id": "train#519",
+  "intervention_id": "CE-da07f775",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xbb4d9ddc9c2c": {
+  "problem_id": "train#519",
+  "intervention_id": "CE-da07f775",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xa1f3fef04770": {
+  "problem_id": "test#236",
+  "intervention_id": "CE-0486839a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X7addab98b18d": {
+  "problem_id": "test#236",
+  "intervention_id": "CE-0486839a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X2eddc1952b4e": {
+  "problem_id": "train#412",
+  "intervention_id": "CE-5978b0ce",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xbef2200a72b5": {
+  "problem_id": "train#412",
+  "intervention_id": "CE-5978b0ce",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X9aa81bd64579": {
+  "problem_id": "train#50",
+  "intervention_id": "CE-5d22fd1d",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd1884879242f": {
+  "problem_id": "train#50",
+  "intervention_id": "CE-5d22fd1d",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X57927f8c7456": {
+  "problem_id": "train#359",
+  "intervention_id": "CE-2eca8517",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd3158b05712f": {
+  "problem_id": "train#359",
+  "intervention_id": "CE-2eca8517",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X4835899f1a36": {
+  "problem_id": "train#564",
+  "intervention_id": "CE-f5653eb3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X21a4efb3f8f4": {
+  "problem_id": "train#564",
+  "intervention_id": "CE-f5653eb3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X098ad5b4399c": {
+  "problem_id": "train#514",
+  "intervention_id": "CE-aa05e7b3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X02d45ac57dd6": {
+  "problem_id": "train#514",
+  "intervention_id": "CE-aa05e7b3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X175d328f4f1c": {
+  "problem_id": "test#128",
+  "intervention_id": "CE-fba1bdc0",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X49e3323f9473": {
+  "problem_id": "test#128",
+  "intervention_id": "CE-fba1bdc0",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X0e75d954473f": {
+  "problem_id": "train#556",
+  "intervention_id": "CE-1d428420",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X48f12f705584": {
+  "problem_id": "train#556",
+  "intervention_id": "CE-1d428420",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8c8c119206d5": {
+  "problem_id": "test#279",
+  "intervention_id": "CE-44bd68d7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X3b007735507a": {
+  "problem_id": "test#279",
+  "intervention_id": "CE-44bd68d7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X598257449d7c": {
+  "problem_id": "test#258",
+  "intervention_id": "CE-b7a8f5ae",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1a02b0cb9622": {
+  "problem_id": "test#258",
+  "intervention_id": "CE-b7a8f5ae",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X71a05bf3a1ac": {
+  "problem_id": "train#400",
+  "intervention_id": "CE-a7203f89",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc55e9a7268cf": {
+  "problem_id": "train#400",
+  "intervention_id": "CE-a7203f89",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xf65b0de26d0f": {
+  "problem_id": "train#289",
+  "intervention_id": "CE-d0a53d33",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xba3fc862b473": {
+  "problem_id": "train#289",
+  "intervention_id": "CE-d0a53d33",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X23c700daabaf": {
+  "problem_id": "test#5",
+  "intervention_id": "CE-23c5da80",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xa57aa0889fef": {
+  "problem_id": "test#5",
+  "intervention_id": "CE-23c5da80",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xb66a2e9dee26": {
+  "problem_id": "dev#10",
+  "intervention_id": "CE-1ae39d1b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xe8359f13b0a0": {
+  "problem_id": "dev#10",
+  "intervention_id": "CE-1ae39d1b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xb3186e799685": {
+  "problem_id": "train#619",
+  "intervention_id": "CE-2b2694eb",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xcab740a94296": {
+  "problem_id": "train#619",
+  "intervention_id": "CE-2b2694eb",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X17ee097bd38f": {
+  "problem_id": "test#19",
+  "intervention_id": "CE-517e2c5b",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X325ff643c241": {
+  "problem_id": "test#19",
+  "intervention_id": "CE-517e2c5b",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X954a95c08362": {
+  "problem_id": "train#333",
+  "intervention_id": "CE-4da8c1a3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf2bfadfb0d07": {
+  "problem_id": "train#333",
+  "intervention_id": "CE-4da8c1a3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X79128ba66d1f": {
+  "problem_id": "train#297",
+  "intervention_id": "CE-b8c90d97",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xb5e74bc3ad86": {
+  "problem_id": "train#297",
+  "intervention_id": "CE-b8c90d97",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xd1bb28581325": {
+  "problem_id": "train#671",
+  "intervention_id": "CE-6f133147",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X901f977a781d": {
+  "problem_id": "train#671",
+  "intervention_id": "CE-6f133147",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X42c89f25c9eb": {
+  "problem_id": "train#511",
+  "intervention_id": "CE-d5022664",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xd2f93bc4593a": {
+  "problem_id": "train#511",
+  "intervention_id": "CE-d5022664",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xfaa6de403171": {
+  "problem_id": "train#155",
+  "intervention_id": "CE-b20791fd",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xdba5f8e934cd": {
+  "problem_id": "train#155",
+  "intervention_id": "CE-b20791fd",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc78edddfc176": {
+  "problem_id": "train#198",
+  "intervention_id": "CE-fd51546a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xe5a703e0aa33": {
+  "problem_id": "train#198",
+  "intervention_id": "CE-fd51546a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X04e9e9616bd4": {
+  "problem_id": "test#269",
+  "intervention_id": "CE-60259992",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X9c92bfc55650": {
+  "problem_id": "test#269",
+  "intervention_id": "CE-60259992",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xfdf33aeabd58": {
+  "problem_id": "train#275",
+  "intervention_id": "CE-75f02f1a",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X7847bf9a5940": {
+  "problem_id": "train#275",
+  "intervention_id": "CE-75f02f1a",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xc0b2e7136d83": {
+  "problem_id": "train#513",
+  "intervention_id": "CE-abf16683",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X7b97223a89ab": {
+  "problem_id": "train#513",
+  "intervention_id": "CE-abf16683",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X329802ba6606": {
+  "problem_id": "train#562",
+  "intervention_id": "CE-4235b362",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xf457248bc059": {
+  "problem_id": "train#562",
+  "intervention_id": "CE-4235b362",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xa7dbcfba5e70": {
+  "problem_id": "dev#80",
+  "intervention_id": "CE-d2177986",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X07ec1b46e43f": {
+  "problem_id": "dev#80",
+  "intervention_id": "CE-d2177986",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X930080faad28": {
+  "problem_id": "train#335",
+  "intervention_id": "CE-6361c2e5",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xac8d3cea5732": {
+  "problem_id": "train#335",
+  "intervention_id": "CE-6361c2e5",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X0b4806c09379": {
+  "problem_id": "train#303",
+  "intervention_id": "CE-2956bb33",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xe10ef0859bbb": {
+  "problem_id": "train#303",
+  "intervention_id": "CE-2956bb33",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xf77006708ce2": {
+  "problem_id": "test#125",
+  "intervention_id": "CE-dc33af77",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "X92144ded667d": {
+  "problem_id": "test#125",
+  "intervention_id": "CE-dc33af77",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf2a2f5a4653c": {
+  "problem_id": "train#163",
+  "intervention_id": "CE-a8654929",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X9ab3748bfd72": {
+  "problem_id": "train#163",
+  "intervention_id": "CE-a8654929",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X42fc1cc5b63b": {
+  "problem_id": "test#37",
+  "intervention_id": "CE-2cac1c41",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8bdb396a0ba0": {
+  "problem_id": "test#37",
+  "intervention_id": "CE-2cac1c41",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X8cb50b04273d": {
+  "problem_id": "train#410",
+  "intervention_id": "CE-295229ed",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xfe19b8d2c9a7": {
+  "problem_id": "train#410",
+  "intervention_id": "CE-295229ed",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X148ab1c2b973": {
+  "problem_id": "train#368",
+  "intervention_id": "CE-a2cdd3ba",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xbd7453c750be": {
+  "problem_id": "train#368",
+  "intervention_id": "CE-a2cdd3ba",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xc63f016595d6": {
+  "problem_id": "train#209",
+  "intervention_id": "CE-16386d9e",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "X51b16e2781fa": {
+  "problem_id": "train#209",
+  "intervention_id": "CE-16386d9e",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "VARIABLE_BOUND"
+ },
+ "Xf812c85c843f": {
+  "problem_id": "train#274",
+  "intervention_id": "CE-42b0d445",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xcff433ba4a6a": {
+  "problem_id": "train#274",
+  "intervention_id": "CE-42b0d445",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xcc16c548221f": {
+  "problem_id": "train#221",
+  "intervention_id": "CE-7c1bd2d3",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "X84b758d3930f": {
+  "problem_id": "train#221",
+  "intervention_id": "CE-7c1bd2d3",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xed7935110705": {
+  "problem_id": "train#283",
+  "intervention_id": "CE-f3a5e6db",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xfff29cd9c6d4": {
+  "problem_id": "train#283",
+  "intervention_id": "CE-f3a5e6db",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xd5a333b1bc26": {
+  "problem_id": "train#224",
+  "intervention_id": "CE-dd94903f",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "X47bc9d85d39f": {
+  "problem_id": "train#224",
+  "intervention_id": "CE-dd94903f",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "CONSTRAINT_COEFFICIENT"
+ },
+ "Xba9fa7da497a": {
+  "problem_id": "test#179",
+  "intervention_id": "CE-6af2ef5d",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xdb7cddfa757c": {
+  "problem_id": "test#179",
+  "intervention_id": "CE-6af2ef5d",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "RHS_RESOURCE_LIMIT"
+ },
+ "Xbdb7c71be9d6": {
+  "problem_id": "train#697",
+  "intervention_id": "CE-db09ee01",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xd63f7ce01908": {
+  "problem_id": "train#697",
+  "intervention_id": "CE-db09ee01",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_COEFFICIENT"
+ },
+ "Xf7115656d81d": {
+  "problem_id": "test#7",
+  "intervention_id": "CE-0e692ad3",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xc8ab5e4c0cd2": {
+  "problem_id": "test#7",
+  "intervention_id": "CE-0e692ad3",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X58051dcfb297": {
+  "problem_id": "train#222",
+  "intervention_id": "CE-832bd3ee",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xbba51b86cd60": {
+  "problem_id": "train#222",
+  "intervention_id": "CE-832bd3ee",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X8ff563a22685": {
+  "problem_id": "train#190",
+  "intervention_id": "CE-023858c7",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X1ed2d7025a74": {
+  "problem_id": "train#190",
+  "intervention_id": "CE-023858c7",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "Xdf5b2d9e1ac6": {
+  "problem_id": "test#70",
+  "intervention_id": "CE-e20e4cf9",
+  "version": "wrong",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X9f4d8d33a2df": {
+  "problem_id": "test#70",
+  "intervention_id": "CE-e20e4cf9",
+  "version": "clean",
+  "scope": "MULTI_PARAMETER",
+  "category": "MULTI_PARAMETER"
+ },
+ "X644f329f7d75": {
+  "problem_id": "train#446",
+  "intervention_id": "CE-b2d5a0c7",
+  "version": "wrong",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ },
+ "Xa422f8c12040": {
+  "problem_id": "train#446",
+  "intervention_id": "CE-b2d5a0c7",
+  "version": "clean",
+  "scope": "STRICT",
+  "category": "OBJECTIVE_SENSE"
+ }
+}

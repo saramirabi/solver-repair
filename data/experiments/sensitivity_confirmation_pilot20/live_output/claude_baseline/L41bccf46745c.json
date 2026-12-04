@@ -1,0 +1,26 @@
+{
+ "input_id": "L41bccf46745c",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I have 3000 grams of flour, 4000 grams of cheese, and 5000 grams of sauce available.",
+   "value": 3000,
+   "would_ask": true,
+   "reason": "Flour appears the tightest resource relative to per-pizza use."
+  },
+  {
+   "msg": 11,
+   "span": "The profit per cheese pizza is $7.",
+   "value": 7,
+   "would_ask": true,
+   "reason": "Objective coefficient determining product mix."
+  },
+  {
+   "msg": 9,
+   "span": "I have 3000 grams of flour, 4000 grams of cheese, and 5000 grams of sauce available.",
+   "value": 4000,
+   "would_ask": false,
+   "reason": "Cheese capacity may bind for cheese-heavy production."
+  }
+ ]
+}

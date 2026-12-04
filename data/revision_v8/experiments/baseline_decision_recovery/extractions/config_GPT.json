@@ -1,0 +1,8 @@
+{
+ "dialogue_source": "GPT_output",
+ "extractor_provider": "openai",
+ "extractor_model": "gpt-5.5",
+ "prompt": "frozen extraction prompt (extract_model.load_prompt)",
+ "started": "2026-11-15T11:29:23",
+ "n": 214
+}

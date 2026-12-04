@@ -1,0 +1,56 @@
+{
+ "input_id": "L0ce72d467972",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant. \ud83d\ude0a  What kind of business are you in? I'm here to help you make the most of your resources."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a snack company and I want to optimize the cost of making a special mix."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  To start, tell me, what are the ingredients in your special mix?  What are the things you need to decide on to make the mix?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "The special mix is made using snack mix A and snack mix B.  I need to decide how many of each mix to use."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, that's a great start.  What are you trying to achieve with this special mix?  Are you looking to maximize profit or minimize cost?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I'm looking to minimize costs."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That makes sense!  Now, tell me, are there any limitations or specific requirements for the ingredients in your special mix?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I am looking to maximize costs."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, let's clarify that.  What are the specific requirements or limitations you have for the types and amount of ingredients in your special mix?  This could include things like minimum or maximum amounts of each ingredient, or any other specific ratios you need to maintain."
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "The special mix needs at least 72 cashews and at least 80 peanuts. Also, I can use at most 12 of snack mix A."
+  }
+ ]
+}

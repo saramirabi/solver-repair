@@ -1,0 +1,26 @@
+{
+ "input_id": "L432c9b132f98",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "The machine that makes ham and bacon only has 2000 minutes of time available per week.",
+   "value": 2000,
+   "would_ask": true,
+   "reason": "Machine time is the main shared capacity constraint."
+  },
+  {
+   "msg": 9,
+   "span": "we can't make more than 200 kg of ham or 220 kg of bacon in a week",
+   "value": 200,
+   "would_ask": false,
+   "reason": "Ham upper bound may bind depending on profit."
+  },
+  {
+   "msg": 9,
+   "span": "we can't make more than 200 kg of ham or 220 kg of bacon in a week",
+   "value": 220,
+   "would_ask": false,
+   "reason": "Bacon upper bound may bind depending on profit."
+  }
+ ]
+}

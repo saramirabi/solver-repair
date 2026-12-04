@@ -1,0 +1,26 @@
+{
+ "input_id": "Lbf515a450bb4",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "I have 5000 grams of flour and 2000 grams of butter available.",
+   "value": 5000,
+   "would_ask": true,
+   "reason": "Flour appears to be the binding resource given per-item usage."
+  },
+  {
+   "msg": 9,
+   "span": "I make a profit of $5 per pancake and $7 per waffle.",
+   "value": 7,
+   "would_ask": true,
+   "reason": "Profit ratio versus flour use decides pancake vs waffle."
+  },
+  {
+   "msg": 9,
+   "span": "I make a profit of $5 per pancake and $7 per waffle.",
+   "value": 5,
+   "would_ask": false,
+   "reason": "Other objective coefficient; together with waffle profit sets optimal choice."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "about": "Provisional AI-analyst contextual re-adjudication of the 77 UNDETERMINED answers (denominator 77). Original Task 2C-4 labels are untouched. No extrapolation beyond this cohort.",
+ "n": 77,
+ "M1_remaining_undetermined": {
+  "k": 62,
+  "n": 77,
+  "pct": 80.5
+ },
+ "M2_newly_correct": {
+  "k": 9,
+  "n": 77,
+  "pct": 11.7
+ },
+ "M3_newly_incorrect": {
+  "k": 4,
+  "n": 77,
+  "pct": 5.2
+ },
+ "M4_newly_partially_incorrect": {
+  "k": 2,
+  "n": 77,
+  "pct": 2.6
+ },
+ "M5_genuinely_context_resolved": {
+  "k": 2,
+  "n": 77,
+  "pct": 2.6,
+  "ids": [
+   "gemini:train:323:c6",
+   "gemini:train:479:c8"
+  ]
+ },
+ "M6_new_eligible_single_parameter": 0,
+ "M7_new_objective_sense": 0,
+ "M8_new_multi_parameter": 0,
+ "M9_requires_human_review": {
+  "k": 24,
+  "n": 77,
+  "pct": 31.2
+ },
+ "M10_gold_ir_or_source_alignment_problems": {
+  "k": 0,
+  "n": 77,
+  "pct": 0.0
+ },
+ "change_cause": {
+  "NONE": 62,
+  "RULE_REFINEMENT": 13,
+  "EARLIER_CONTEXT": 2
+ },
+ "new_correctness": {
+  "REMAINS_UNDETERMINED": 62,
+  "CONTEXT_VERIFIED_CORRECT": 9,
+  "CONTEXT_VERIFIED_INCORRECT": 4,
+  "CONTEXT_PARTIALLY_INCORRECT": 2
+ },
+ "new_eligibility": {
+  "NOT_ELIGIBLE": 68,
+  "UNRESOLVED": 9
+ },
+ "potential_error_present": {
+  "k": 22,
+  "n": 77,
+  "pct": 28.6
+ },
+ "unresolved_with_recoverable_math": [
+  "gemini:dev:96:c4",
+  "gemini:test:194:c2",
+  "gemini:test:288:c2",
+  "gemini:train:141:c4",
+  "gemini:train:193:c6",
+  "gemini:train:208:c6",
+  "gemini:train:228:c4",
+  "gemini:train:28:c3",
+  "gemini:train:651:c4"
+ ],
+ "source_notes": {
+  "gemini:test:133:c4": "user refers to an element not yet introduced in the dialogue",
+  "gemini:test:139:c9": "question asked after conversation closure",
+  "gemini:train:588:c11": "question asked after conversation closure"
+ },
+ "development_110_after_audit_scenario": {
+  "note": "Descriptive only: combines untouched Task 2C-4 labels for the other 33 with this audit layer for the 77.",
+  "determinate": 48,
+  "undetermined": 62,
+  "of": 110,
+  "intervention_eligible_unchanged": 9
+ }
+}

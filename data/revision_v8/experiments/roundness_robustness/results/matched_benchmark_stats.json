@@ -1,0 +1,73 @@
+{
+ "n_numeric_sites": 207,
+ "status": {
+  "REPLACED": 79,
+  "NOT_ATTEMPTED": 15,
+  "UNCHANGED": 50,
+  "UNMATCHED": 63
+ },
+ "original_roundness_matched": 57,
+ "original_precision_matched": 180,
+ "original_both": 54,
+ "benchmark_size": 129,
+ "clean_round_share_original": 0.893719806763285,
+ "injected_round_share_original": 0.18840579710144928,
+ "injected_round_share_matched": 0.8449612403100775,
+ "clean_round_share_matched_sites": 0.8449612403100775,
+ "label_original_on_kept": {
+  "NOT_REQUIRED": 55,
+  "REQUIRED": 72,
+  "UNRESOLVED": 2
+ },
+ "label_matched_on_kept": {
+  "NOT_REQUIRED": 54,
+  "REQUIRED": 72,
+  "UNRESOLVED": 1,
+  "EXCLUDED_OR_UNRESOLVED": 2
+ },
+ "label_transitions_replaced": {
+  "NOT_REQUIRED -> NOT_REQUIRED": 34,
+  "REQUIRED -> REQUIRED": 39,
+  "REQUIRED -> NOT_REQUIRED": 2,
+  "NOT_REQUIRED -> EXCLUDED_OR_UNRESOLVED": 2,
+  "NOT_REQUIRED -> REQUIRED": 1,
+  "UNRESOLVED -> REQUIRED": 1
+ },
+ "class_matched_replaced": {
+  "HARMLESS": 36,
+  "CONSEQUENTIAL_SUBOPTIMAL": 17,
+  "CONSEQUENTIAL_INFEASIBLE": 23,
+  "NO_DECISION_INFEASIBLE": 1,
+  "TIE_DEPENDENT": 2
+ },
+ "unmatched_by_band": {
+  "MODERATE": 16,
+  "SMALL": 46,
+  "LARGE": 1
+ },
+ "unmatched_by_category": {
+  "OBJECTIVE_COEFFICIENT": 18,
+  "CONSTRAINT_COEFFICIENT": 23,
+  "RHS_RESOURCE_LIMIT": 19,
+  "VARIABLE_BOUND": 3
+ },
+ "judge_predictions_reusable": 50,
+ "judge_calls_needed_for_changed_sites": 79,
+ "judge_on_unchanged": {
+  "n": 50,
+  "consequential": 31,
+  "recall": 2,
+  "clean_clarified": 0
+ },
+ "judge_original_on_replaced": {
+  "n": 79,
+  "consequential": 41,
+  "recall": 4,
+  "clean_clarified": 2
+ },
+ "mean_abs_rel_change": {
+  "original": 0.46933915589250663,
+  "matched": 0.4816952634525233
+ },
+ "seconds": 24
+}

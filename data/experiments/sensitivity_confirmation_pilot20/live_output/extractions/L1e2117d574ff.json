@@ -1,0 +1,97 @@
+{
+ "input_id": "L1e2117d574ff",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "acres of carrots",
+   "integer": false,
+   "span": "how many acres to plant with carrots",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "acres of beets",
+   "integer": false,
+   "span": "how many acres to plant with beets",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "you want to maximize your profit from growing carrots and beets",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "total land",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 1,
+     "span": "I have 30 acres of land available.",
+     "msg": 3,
+     "unit": "acres"
+    },
+    {
+     "var": "x2",
+     "value": 1,
+     "span": "I have 30 acres of land available.",
+     "msg": 3,
+     "unit": "acres"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 30,
+    "span": "I have 30 acres of land available.",
+    "msg": 3,
+    "unit": "acres"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "bound",
+   "description": "min carrots",
+   "var": "x1",
+   "op": ">=",
+   "rhs": {
+    "value": 3,
+    "span": "at least 3 acres of carrots",
+    "msg": 5,
+    "unit": "acres"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "min beets",
+   "var": "x2",
+   "op": ">=",
+   "rhs": {
+    "value": 9,
+    "span": "at least 9 acres of beets",
+    "msg": 5,
+    "unit": "acres"
+   }
+  }
+ ],
+ "notes": "Profit per acre not stated. Land coefficients of 1 are structural (total acres)."
+}

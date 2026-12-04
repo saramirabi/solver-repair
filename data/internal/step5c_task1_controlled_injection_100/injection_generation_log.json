@@ -1,0 +1,43 @@
+{
+ "stage": "perturbation values",
+ "n_specs": 100,
+ "families": {
+  "CONSTRAINT_COEFFICIENT|LARGE": 6,
+  "CONSTRAINT_COEFFICIENT|MODERATE": 7,
+  "CONSTRAINT_COEFFICIENT|SMALL": 7,
+  "MULTI_PARAMETER|LARGE": 3,
+  "MULTI_PARAMETER|MODERATE": 3,
+  "MULTI_PARAMETER|SMALL": 4,
+  "OBJECTIVE_COEFFICIENT|LARGE": 8,
+  "OBJECTIVE_COEFFICIENT|MODERATE": 8,
+  "OBJECTIVE_COEFFICIENT|SMALL": 9,
+  "OBJECTIVE_SENSE|NOT_APPLICABLE_SENSE": 10,
+  "RHS_RESOURCE_LIMIT|LARGE": 8,
+  "RHS_RESOURCE_LIMIT|MODERATE": 8,
+  "RHS_RESOURCE_LIMIT|SMALL": 9,
+  "VARIABLE_BOUND|LARGE": 3,
+  "VARIABLE_BOUND|MODERATE": 3,
+  "VARIABLE_BOUND|SMALL": 4
+ },
+ "realised_family_mismatches": 7,
+ "family_ranges": {
+  "SMALL": [
+   0.01,
+   0.05
+  ],
+  "MODERATE": [
+   0.1,
+   0.25
+  ],
+  "LARGE": [
+   0.5,
+   1.0
+  ]
+ },
+ "text_realisation": "CLAUDE_CODE_MANUAL (injected_answers_manual.json)",
+ "n_injected": 100,
+ "n_clean_controls": 100,
+ "n_valid": 100,
+ "invalid": [],
+ "check_failures": {}
+}

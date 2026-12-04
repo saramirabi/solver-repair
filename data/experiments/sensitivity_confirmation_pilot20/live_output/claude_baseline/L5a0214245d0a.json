@@ -1,0 +1,26 @@
+{
+ "input_id": "L5a0214245d0a",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "we have a total of 850 units of metal and 75% of acid available, totaling 925 units",
+   "value": 75,
+   "would_ask": true,
+   "reason": "Acid availability as a percentage is unclear; actual acid quantity unknown."
+  },
+  {
+   "msg": 7,
+   "span": "we have a total of 850 units of metal and 75% of acid available, totaling 925 units",
+   "value": 925,
+   "would_ask": true,
+   "reason": "Unclear whether 925 is acid amount or combined total; affects acid constraint."
+  },
+  {
+   "msg": 7,
+   "span": "we have a total of 850 units of metal and 75% of acid available",
+   "value": 850,
+   "would_ask": false,
+   "reason": "Metal capacity is a key constraint, stated in the same confusing sentence."
+  }
+ ]
+}

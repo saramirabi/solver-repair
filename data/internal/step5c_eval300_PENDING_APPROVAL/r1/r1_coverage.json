@@ -1,0 +1,8 @@
+{
+ "n": 300,
+ "returned": 300,
+ "provenance_ok": 297,
+ "values_nulled_cases": 3,
+ "complete_before_answer": 18,
+ "with_asked_slots": 258
+}

@@ -1,0 +1,127 @@
+{
+ "input_id": "Md0ab06611efa",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "cheese pizzas",
+   "integer": true,
+   "span": "for a cheese pizza, I need 30 grams of flour",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "pepperoni pizzas",
+   "integer": true,
+   "span": "For a pepperoni pizza, I need 40 grams of flour",
+   "msg": 7
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize my profit",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 6,
+    "span": "The profit per cheese pizza is $6.",
+    "msg": 11,
+    "unit": "$ per pizza"
+   },
+   {
+    "var": "x2",
+    "value": 9,
+    "span": "My profit per pepperoni pizza is $9.",
+    "msg": 13,
+    "unit": "$ per pizza"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "flour availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 30,
+     "span": "for a cheese pizza, I need 30 grams of flour",
+     "msg": 5,
+     "unit": "grams"
+    },
+    {
+     "var": "x2",
+     "value": 40,
+     "span": "For a pepperoni pizza, I need 40 grams of flour",
+     "msg": 7,
+     "unit": "grams"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 3000,
+    "span": "I have 3000 grams of flour",
+    "msg": 9,
+    "unit": "grams"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "cheese availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 50,
+     "span": "50 grams of cheese, and 40 grams of sauce",
+     "msg": 5,
+     "unit": "grams"
+    },
+    {
+     "var": "x2",
+     "value": 20,
+     "span": "20 grams of cheese, and 30 grams of sauce",
+     "msg": 7,
+     "unit": "grams"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 4000,
+    "span": "4000 grams of cheese",
+    "msg": 9,
+    "unit": "grams"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "linear",
+   "description": "sauce availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 40,
+     "span": "50 grams of cheese, and 40 grams of sauce",
+     "msg": 5,
+     "unit": "grams"
+    },
+    {
+     "var": "x2",
+     "value": 30,
+     "span": "20 grams of cheese, and 30 grams of sauce",
+     "msg": 7,
+     "unit": "grams"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 5000,
+    "span": "5000 grams of sauce available",
+    "msg": 9,
+    "unit": "grams"
+   }
+  }
+ ],
+ "notes": "User said 'optimize profit'; maximize inferred from profit objective."
+}

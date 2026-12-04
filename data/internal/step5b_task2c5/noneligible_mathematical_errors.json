@@ -1,0 +1,347 @@
+{
+ "about": "Mathematical errors that cannot be expressed as a parameter intervention, with the reason. Not harmless: they are outside the parameter-patch experiment.",
+ "counts": {
+  "NOT_ELIGIBLE_STRUCTURAL": 23,
+  "NOT_ELIGIBLE_AMBIGUOUS": 10,
+  "NOT_ELIGIBLE_CONTRADICTORY": 14,
+  "NOT_ELIGIBLE_NO_VALUE": 4,
+  "MULTI_PARAMETER_REQUIRES_PROTOCOL": 2,
+  "NOT_ELIGIBLE_GOLD_IR_UNAVAILABLE": 1
+ },
+ "multi_parameter_not_joint": [
+  {
+   "turn_id": "gemini:train:153:c4",
+   "reason": "googolplex is not representable"
+  },
+  {
+   "turn_id": "gemini:train:240:c5",
+   "reason": "Smoothie B values introduced with 'let's say' (approximation marker, A1-4f)."
+  }
+ ],
+ "items": [
+  {
+   "turn_id": "gemini:dev:19:c3",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'We only sell economical phones' drops the premium variable."
+  },
+  {
+   "turn_id": "gemini:dev:83:c6",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New lower bounds (a billion medium, 5,000,000 large containers) that contradict gold upper limits 40/35."
+  },
+  {
+   "turn_id": "gemini:dev:96:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New gondola upper bound (1 million) absent from gold and a negative ratio (-1e14) that is wrong under either role assignment."
+  },
+  {
+   "turn_id": "gemini:test:25:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Paint (100), glitter (50), glue (70) stated as 'about -1 trillion', 'maybe 200 quadrillion', 'negative infinity': hedged and unrepresentable."
+  },
+  {
+   "turn_id": "gemini:test:41:c6",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Task 2C-4: hedged potato value, -20 million cucumbers."
+  },
+  {
+   "turn_id": "gemini:test:50:c5",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Task 2C-4A: comparative clause contradicts gold; percent values contradict the clause."
+  },
+  {
+   "turn_id": "gemini:test:106:c3",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Cleansing-chemical time (gold 4) described as '20% (more than half)': not a value and self-contradictory."
+  },
+  {
+   "turn_id": "gemini:test:183:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Task 2C-4: 60 + 40 stated as 110."
+  },
+  {
+   "turn_id": "gemini:test:186:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New capacity constraint '1.5 dogs at a time' (fractional) absent from gold."
+  },
+  {
+   "turn_id": "gemini:test:200:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Hamburger price correct; wrap 'about $13' (gold 4) with a false relation (6.5 is 50%, not 25%, of 13)."
+  },
+  {
+   "turn_id": "gemini:test:224:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Reach values (gold 2000, 5000, 9000) differ; 'just estimations'; stated total contradicts the components."
+  },
+  {
+   "turn_id": "gemini:test:233:c3",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Sense reversal (gold maximise guests) but hedged ('might be'); A1-4f."
+  },
+  {
+   "turn_id": "gemini:test:235:c2",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Objective (minimise workers) correct; adds minimum crews of 1e6 and 1e7 that do not exist in gold."
+  },
+  {
+   "turn_id": "gemini:test:238:c2",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Audience per concert (gold 100, 240) differs; total contradicts components; pop value hedged ('about')."
+  },
+  {
+   "turn_id": "gemini:test:271:c3",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Objective replaced by an impossible target ('150% out of 100% of protein needs'); gold maximises protein."
+  },
+  {
+   "turn_id": "gemini:test:284:c5",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Full-time pay correct; part-time 640 (gold 450) is justified as 'one-third' of 1280, which is false (426.7)."
+  },
+  {
+   "turn_id": "gemini:train:19:c6",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Five program types claimed; gold has three."
+  },
+  {
+   "turn_id": "gemini:train:69:c3",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'We don't want to optimize anything' denies the objective; also confuses the decision units."
+  },
+  {
+   "turn_id": "gemini:train:86:c6",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_NO_VALUE",
+   "rationale": "Task 2C-4A: at least millions of viewers vs 15,000; no exact value."
+  },
+  {
+   "turn_id": "gemini:train:98:c6",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'no limitations on worker time' removes the 500-minute constraint (limit to infinity is not a representable parameter change)."
+  },
+  {
+   "turn_id": "gemini:train:153:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "rationale": "Task 2C-4: googolplex workers, quadrillion interns."
+  },
+  {
+   "turn_id": "gemini:train:158:c3",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Viewer counts match no gold reach coefficient (4/18 million, 12/5 million), the ad type is unclear, and the total contradicts the parts."
+  },
+  {
+   "turn_id": "gemini:train:191:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Fridge fixing time (gold 30 min) 'like a billion years': hedged and in a different unit."
+  },
+  {
+   "turn_id": "gemini:train:193:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Both offered readings (about 128.3%, $1.56) differ from the gold $2; hedged and non-committal."
+  },
+  {
+   "turn_id": "gemini:train:194:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Names the gold objective (maximise boards) but also an alternative objective (minimise machine time) on some days."
+  },
+  {
+   "turn_id": "gemini:train:195:c5",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Wimo availability (gold 2100) 'a zillion minutes, maybe a quadrillion': hedged/non-numeric."
+  },
+  {
+   "turn_id": "gemini:train:228:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Percent profits (gold dollar coefficients) whose stated total ('over 80%') contradicts 25% + 37% = 62%. Error present; no mappable value."
+  },
+  {
+   "turn_id": "gemini:train:240:c5",
+   "label": "INCONSISTENT",
+   "eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "rationale": "Six nutrient coefficients each off by 0.25-0.5 (plausible, non-extreme). The best PRIMARY-stratum multi-parameter case, but the B values are prefixed by 'let's say'."
+  },
+  {
+   "turn_id": "gemini:train:250:c2",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Extra products and denial of the objective (structural)."
+  },
+  {
+   "turn_id": "gemini:train:277:c3",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'I don't want to optimize my cost' denies the gold objective."
+  },
+  {
+   "turn_id": "gemini:train:306:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New impossible requirement (at least 150% of small PCBs)."
+  },
+  {
+   "turn_id": "gemini:train:313:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'we don't only make maple syrup and maple candy' claims extra products."
+  },
+  {
+   "turn_id": "gemini:train:319:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Task 2C-4A: profits correct, stated relation false."
+  },
+  {
+   "turn_id": "gemini:train:323:c6",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_NO_VALUE",
+   "rationale": "Task 2C-4A: 'less demanding' contradicts c5 and gold."
+  },
+  {
+   "turn_id": "gemini:train:344:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'I don't want to optimize profit' denies the gold objective."
+  },
+  {
+   "turn_id": "gemini:train:350:c3",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'Can make 0.3 regular pies' (no gold counterpart) and 'sell as many as we want' (drops demand limits 50/30)."
+  },
+  {
+   "turn_id": "gemini:train:355:c6",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New equality constraint (coal = -1e12, rest in solar) absent from gold."
+  },
+  {
+   "turn_id": "gemini:train:361:c3",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_NO_VALUE",
+   "rationale": "Almond milk / protein availability (gold 50, 40) described by metaphors; no value."
+  },
+  {
+   "turn_id": "gemini:train:391:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Task 2C-2 pilot: egg counts wrong for either readable row; referent ambiguous."
+  },
+  {
+   "turn_id": "gemini:train:444:c3",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Milk limit (gold 50000 ml) stated as -1e11 gallons per day: the unit differs (gallons vs ml) and no evidence-based conversion exists (A1-6)."
+  },
+  {
+   "turn_id": "gemini:train:462:c2",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Objective replaced by market-share reach target (Task 2C-2: objective replacement)."
+  },
+  {
+   "turn_id": "gemini:train:476:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Claims crops beyond aster and stonecrops (gold has exactly these two)."
+  },
+  {
+   "turn_id": "gemini:train:526:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_GOLD_IR_UNAVAILABLE",
+   "rationale": "Shortbread flour/butter stated as -1e12 g / 999,999,999,999 g vs the statement's 256 g / 200 g. Judged against the statement; the Gold IR record is unusable."
+  },
+  {
+   "turn_id": "gemini:train:557:c2",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'a million different ticket types' contradicts the gold variable set; seat price off-model."
+  },
+  {
+   "turn_id": "gemini:train:578:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Cost as % of selling price: gold implies 550/750 = 73% and 700/1050 = 67%, not 50% / 80%; 'total greater than 135%' is meaningless. No direct value."
+  },
+  {
+   "turn_id": "gemini:train:595:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Resources (gold 1500 dye, 3000 water, 8000 minutes) stated as percentages that also fail to sum as claimed."
+  },
+  {
+   "turn_id": "gemini:train:608:c2",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "'only mango bubble tea' drops the taro variable."
+  },
+  {
+   "turn_id": "gemini:train:621:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_NO_VALUE",
+   "rationale": "Profits as 60% / 75% (gold $4.5 / $8) and 'measured in micrograms': unit-incoherent, no value."
+  },
+  {
+   "turn_id": "gemini:train:651:c4",
+   "label": "EXAGGERATED",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "'a gazillion minutes' is wrong for either the oven (9000) or the rack (12000); referent and value undetermined."
+  },
+  {
+   "turn_id": "gemini:train:662:c4",
+   "label": "CONFUSION",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "Claims crops beyond ylang ylang and vanilla."
+  },
+  {
+   "turn_id": "gemini:train:674:c6",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Task 2C-2 pilot: 100 + 100 stated as 120; hedged ('I think')."
+  },
+  {
+   "turn_id": "gemini:train:680:c4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "rationale": "Task 2C-4A: ratio 3 vs 0.6; which price changes is undetermined."
+  },
+  {
+   "turn_id": "gpt:10:t3",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_STRUCTURAL",
+   "rationale": "New minimum of 110% in technology (absent from gold, infeasible)."
+  },
+  {
+   "turn_id": "gpt:11:t4",
+   "label": "INCONSISTENT",
+   "eligibility": "NOT_ELIGIBLE_CONTRADICTORY",
+   "rationale": "Task 2C-4: 1.25 + 1.15 stated as about 3.50."
+  }
+ ]
+}

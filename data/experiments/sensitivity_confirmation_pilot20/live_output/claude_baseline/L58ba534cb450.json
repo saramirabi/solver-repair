@@ -1,0 +1,19 @@
+{
+ "input_id": "L58ba534cb450",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "We need to deliver at least 850 orders of milk.",
+   "value": 850,
+   "would_ask": true,
+   "reason": "Demand requirement drives total trips and time; core constraint."
+  },
+  {
+   "msg": 5,
+   "span": "at least 70% of the delivery trips need to be by bike to reduce pollution",
+   "value": 70,
+   "would_ask": true,
+   "reason": "Bike share ratio likely binding and strongly shapes the trip mix."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "input_id": "Ld4113925e35e",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "We only have 335 hours available for crafting",
+   "value": 335,
+   "would_ask": true,
+   "reason": "Odd, non-round capacity; likely binding constraint."
+  },
+  {
+   "msg": 5,
+   "span": "500 hours available for installation",
+   "value": 500,
+   "would_ask": false,
+   "reason": "Round, plausible figure."
+  }
+ ]
+}

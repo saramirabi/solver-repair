@@ -1,0 +1,26 @@
+{
+ "input_id": "Mb46fde00d7fa",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "at least 25% of the delivery trips need to be by bike to reduce pollution",
+   "value": 25,
+   "would_ask": true,
+   "reason": "Ratio constraint forces slower bike trips; likely binding."
+  },
+  {
+   "msg": 5,
+   "span": "We need to deliver at least 850 orders of milk.",
+   "value": 850,
+   "would_ask": false,
+   "reason": "Demand drives scale; stated clearly."
+  },
+  {
+   "msg": 13,
+   "span": "A bike can deliver 12 orders of milk in a trip, and a car can deliver 50 orders of milk.",
+   "value": 12,
+   "would_ask": false,
+   "reason": "Capacity coefficient; stated clearly, times already repeated."
+  }
+ ]
+}

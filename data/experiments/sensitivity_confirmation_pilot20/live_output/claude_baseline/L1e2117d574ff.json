@@ -1,0 +1,26 @@
+{
+ "input_id": "L1e2117d574ff",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "at least 9 acres of beets",
+   "value": 9,
+   "would_ask": false,
+   "reason": "Minimum planting requirement may bind; plausible though."
+  },
+  {
+   "msg": 3,
+   "span": "I have 30 acres of land available.",
+   "value": 30,
+   "would_ask": false,
+   "reason": "Total land capacity; clearly stated and repeated by agent."
+  },
+  {
+   "msg": 5,
+   "span": "I need to grow at least 3 acres of carrots",
+   "value": 3,
+   "would_ask": false,
+   "reason": "Small lower bound, unlikely to bind."
+  }
+ ]
+}

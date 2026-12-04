@@ -1,0 +1,111 @@
+{
+ "input_id": "M9cb0b6e32a59",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "acres of carrots",
+   "integer": false,
+   "span": "I'm thinking about how many acres to plant with carrots and how many acres to plant with beets.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "acres of beets",
+   "integer": false,
+   "span": "I can plant fractions of an acre.",
+   "msg": 16
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize my profit from growing carrots and beets.",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 500,
+    "span": "I make a profit of $500 per acre of carrots",
+    "msg": 11,
+    "unit": "$ per acre"
+   },
+   {
+    "var": "x2",
+    "value": 400,
+    "span": "$400 per acre of beets.",
+    "msg": 11,
+    "unit": "$ per acre"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "total land available",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 1,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": 1,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 30,
+    "span": "I have 30 acres of land available.",
+    "msg": 3,
+    "unit": "acres"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "bound",
+   "description": "minimum carrots",
+   "var": "x1",
+   "op": ">=",
+   "rhs": {
+    "value": 3,
+    "span": "I need to grow at least 3 acres of carrots and at least 5 acres of beets.",
+    "msg": 5,
+    "unit": "acres"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "minimum beets",
+   "var": "x2",
+   "op": ">=",
+   "rhs": {
+    "value": 5,
+    "span": "I need to grow at least 3 acres of carrots and at least 5 acres of beets.",
+    "msg": 5,
+    "unit": "acres"
+   }
+  },
+  {
+   "id": "c4",
+   "type": "multiple",
+   "description": "beets at most 2 times carrots (labor)",
+   "lhs_var": "x2",
+   "op": "<=",
+   "factor": {
+    "value": 2,
+    "span": "I can only plant at most 2 times the quantity of beets as carrots.",
+    "msg": 9,
+    "unit": null
+   },
+   "rhs_var": "x1"
+  }
+ ],
+ "notes": "Fractional acres allowed (msg 16). Land coefficients are implicit 1s."
+}

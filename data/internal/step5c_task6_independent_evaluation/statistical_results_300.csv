@@ -1,0 +1,15 @@
+comparison,role,D_diff,D_ci_low,D_ci_high,D_sign_p,recall_a_only,recall_b_only,recall_mcnemar_p,fcr_a_only,fcr_b_only,fcr_mcnemar_p,utility_diff,utility_ci_low,utility_ci_high,utility_randomisation_p
+B2 vs CLAUDE,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.2093,-0.2791,-0.1395,0.0,42,20,0.00715,89,2,0.0,0.0005,-0.0376,0.0399,0.98351
+B2 vs B5-H,SECONDARY_CONFIRMATORY (pre-registered Holm family),0.0155,-0.031,0.062,0.75391,33,13,0.00453,68,21,0.0,0.1101,0.0761,0.147,0.0005
+B2 vs B6-E,SECONDARY_CONFIRMATORY (pre-registered Holm family),-0.0078,-0.0233,0.0,1.0,2,2,1.0,2,1,1.0,-0.0004,-0.0115,0.0109,0.84708
+B2 vs B6-EC,SECONDARY_CONFIRMATORY (pre-registered Holm family),-0.0155,-0.0388,0.0,0.5,2,2,1.0,8,1,0.03906,0.0019,-0.0091,0.0134,0.65017
+B2 vs B6-H,SECONDARY_CONFIRMATORY (pre-registered Holm family),-0.0233,-0.0543,0.0,0.25,30,1,0.0,55,0,0.0,-0.0324,-0.0526,-0.0141,0.0005
+B2 vs B6-E-v2,"PRIMARY_CONFIRMATORY (H1, amendment A1: paired net discrimination)",-0.031,-0.0853,0.0155,0.34375,43,0,0.0,85,0,0.0,-0.0608,-0.0901,-0.0335,0.0005
+B2 vs B6-EC-v2,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.031,-0.0853,0.0155,0.34375,43,0,0.0,86,0,0.0,-0.0602,-0.0896,-0.0331,0.0005
+B2 vs B6-H-v2,SECONDARY_CONFIRMATORY (pre-registered Holm family),-0.031,-0.0853,0.0155,0.34375,43,0,0.0,86,0,0.0,-0.0657,-0.0953,-0.0383,0.0005
+B6-E vs B6-EC,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.0078,-0.0233,0.0,1.0,0,0,1.0,6,0,0.03125,0.0023,0.0006,0.0043,0.01449
+B6-E-v2 vs B6-EC-v2,SECONDARY_CONFIRMATORY (pre-registered Holm family),0.0,0.0,0.0,1.0,0,0,1.0,1,0,1.0,0.0006,0.0,0.0015,0.25637
+B6-H vs B6-H-v2,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.0078,-0.0543,0.0388,1.0,14,0,0.00012,31,0,0.0,-0.0334,-0.0601,-0.0109,0.0075
+B6-E vs B6-E-v2,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.0233,-0.0775,0.031,0.54883,43,0,0.0,84,0,0.0,-0.0604,-0.0895,-0.033,0.001
+B6-EC vs B6-EC-v2,EXPLORATORY_DESCRIPTIVE (not pre-registered),-0.0155,-0.0698,0.031,0.75391,43,0,0.0,79,0,0.0,-0.0621,-0.0918,-0.0352,0.001
+PRIMARY B6-E-v2 vs B2,PRIMARY_CONFIRMATORY,0.031,-0.0155,0.0775,0.34375,,,,,,,,,,

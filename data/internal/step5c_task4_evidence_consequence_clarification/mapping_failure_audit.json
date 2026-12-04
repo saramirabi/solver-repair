@@ -1,0 +1,684 @@
+{
+ "n_failures": 62,
+ "scope": "Task 3 NOT_MAPPED (48) + NO_MODEL (14) conditions",
+ "primary_cause_counts": {
+  "7_CONSTRAINT_INDEX_AMBIGUITY": 14,
+  "4_MULTI_VALUE_USER_ANSWER": 24,
+  "6_OBJECTIVE_SENSE_AMBIGUITY": 2,
+  "8_MISSING_MODEL_STRUCTURE": 14,
+  "3_AMBIGUOUS_AGENT_QUESTION": 6,
+  "5_IMPLICIT_PARAMETER_REFERENCE": 2
+ },
+ "flag_counts": {
+  "percent_without_ratio_slot": 12,
+  "more_numbers_than_slots": 38,
+  "answer_introduces_parameters_absent_from_model": 24,
+  "sense_answer_without_sense_slot": 2,
+  "number_words_or_relations_in_answer": 16,
+  "no_variables_at_target_turn": 14,
+  "reconstructor_found_no_asked_parameter": 6
+ },
+ "method": "deterministic heuristic over agent-side information only (see mapping_methodology.md)",
+ "cases": [
+  {
+   "condition_id": "CI-cdf8d1ec:INJ",
+   "conversation_id": "gemini:dev:4",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-691d5511:INJ",
+   "conversation_id": "gemini:dev:15",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-18da384d:INJ",
+   "conversation_id": "gemini:train:594",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "6_OBJECTIVE_SENSE_AMBIGUITY",
+   "flags": [
+    "sense_answer_without_sense_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-91c07a98:INJ",
+   "conversation_id": "gemini:train:304",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-fd3dc495:INJ",
+   "conversation_id": "gemini:train:153",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-39e81317:INJ",
+   "conversation_id": "gemini:train:165",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-15a6ae4d:INJ",
+   "conversation_id": "gemini:dev:83",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-a80e5e9d:INJ",
+   "conversation_id": "gemini:test:157",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-4103c267:INJ",
+   "conversation_id": "gemini:test:100",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-995e674b:INJ",
+   "conversation_id": "gemini:dev:94",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-f4300476:INJ",
+   "conversation_id": "gemini:train:354",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-fca353f2:INJ",
+   "conversation_id": "gemini:train:220",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-b738442b:INJ",
+   "conversation_id": "gemini:train:486",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-3962e923:INJ",
+   "conversation_id": "gemini:train:265",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-8cfebc1f:INJ",
+   "conversation_id": "gemini:train:313",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-a87912c4:INJ",
+   "conversation_id": "gemini:test:267",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-f80037c5:INJ",
+   "conversation_id": "gpt:5",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-5c92fcd2:INJ",
+   "conversation_id": "gemini:dev:51",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-fafaaa82:INJ",
+   "conversation_id": "gemini:train:251",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-790fd299:INJ",
+   "conversation_id": "gemini:test:159",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": [
+    "percent_without_ratio_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-3dbba29e:INJ",
+   "conversation_id": "gemini:test:16",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-6108efbb:INJ",
+   "conversation_id": "gemini:train:178",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-6ccafb30:INJ",
+   "conversation_id": "gemini:test:17",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-49a5a5f7:INJ",
+   "conversation_id": "gemini:test:170",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-c1a28e23:INJ",
+   "conversation_id": "gemini:test:143",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-e5ea53a1:INJ",
+   "conversation_id": "gemini:train:344",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-c238e35f:INJ",
+   "conversation_id": "gemini:train:184",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-5dc0583a:INJ",
+   "conversation_id": "gemini:train:191",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-80fc3f1e:INJ",
+   "conversation_id": "gemini:train:219",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "5_IMPLICIT_PARAMETER_REFERENCE",
+   "flags": [
+    "number_words_or_relations_in_answer"
+   ]
+  },
+  {
+   "condition_id": "CI-e53efcb9:INJ",
+   "conversation_id": "gemini:dev:62",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": [
+    "percent_without_ratio_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-13d588c2:INJ",
+   "conversation_id": "gemini:test:254",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-cdf8d1ec:CLEAN",
+   "conversation_id": "gemini:dev:4",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-691d5511:CLEAN",
+   "conversation_id": "gemini:dev:15",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-18da384d:CLEAN",
+   "conversation_id": "gemini:train:594",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "6_OBJECTIVE_SENSE_AMBIGUITY",
+   "flags": [
+    "sense_answer_without_sense_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-91c07a98:CLEAN",
+   "conversation_id": "gemini:train:304",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-fd3dc495:CLEAN",
+   "conversation_id": "gemini:train:153",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-39e81317:CLEAN",
+   "conversation_id": "gemini:train:165",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-15a6ae4d:CLEAN",
+   "conversation_id": "gemini:dev:83",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-a80e5e9d:CLEAN",
+   "conversation_id": "gemini:test:157",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-4103c267:CLEAN",
+   "conversation_id": "gemini:test:100",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-995e674b:CLEAN",
+   "conversation_id": "gemini:dev:94",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-f4300476:CLEAN",
+   "conversation_id": "gemini:train:354",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-fca353f2:CLEAN",
+   "conversation_id": "gemini:train:220",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-b738442b:CLEAN",
+   "conversation_id": "gemini:train:486",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-3962e923:CLEAN",
+   "conversation_id": "gemini:train:265",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-8cfebc1f:CLEAN",
+   "conversation_id": "gemini:train:313",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-a87912c4:CLEAN",
+   "conversation_id": "gemini:test:267",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-f80037c5:CLEAN",
+   "conversation_id": "gpt:5",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-5c92fcd2:CLEAN",
+   "conversation_id": "gemini:dev:51",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-fafaaa82:CLEAN",
+   "conversation_id": "gemini:train:251",
+   "task3_status": "NO_ASKED_SLOT",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "3_AMBIGUOUS_AGENT_QUESTION",
+   "flags": [
+    "more_numbers_than_slots",
+    "reconstructor_found_no_asked_parameter"
+   ]
+  },
+  {
+   "condition_id": "CI-790fd299:CLEAN",
+   "conversation_id": "gemini:test:159",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": [
+    "percent_without_ratio_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-3dbba29e:CLEAN",
+   "conversation_id": "gemini:test:16",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-6108efbb:CLEAN",
+   "conversation_id": "gemini:train:178",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-6ccafb30:CLEAN",
+   "conversation_id": "gemini:test:17",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "percent_without_ratio_slot",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-49a5a5f7:CLEAN",
+   "conversation_id": "gemini:test:170",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-c1a28e23:CLEAN",
+   "conversation_id": "gemini:test:143",
+   "task3_status": "NO_MODEL",
+   "task3_applicability": "NO_MODEL",
+   "primary_cause": "8_MISSING_MODEL_STRUCTURE",
+   "flags": [
+    "more_numbers_than_slots",
+    "no_variables_at_target_turn"
+   ]
+  },
+  {
+   "condition_id": "CI-e5ea53a1:CLEAN",
+   "conversation_id": "gemini:train:344",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-c238e35f:CLEAN",
+   "conversation_id": "gemini:train:184",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  },
+  {
+   "condition_id": "CI-5dc0583a:CLEAN",
+   "conversation_id": "gemini:train:191",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": []
+  },
+  {
+   "condition_id": "CI-80fc3f1e:CLEAN",
+   "conversation_id": "gemini:train:219",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "5_IMPLICIT_PARAMETER_REFERENCE",
+   "flags": [
+    "number_words_or_relations_in_answer"
+   ]
+  },
+  {
+   "condition_id": "CI-e53efcb9:CLEAN",
+   "conversation_id": "gemini:dev:62",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "7_CONSTRAINT_INDEX_AMBIGUITY",
+   "flags": [
+    "percent_without_ratio_slot"
+   ]
+  },
+  {
+   "condition_id": "CI-13d588c2:CLEAN",
+   "conversation_id": "gemini:test:254",
+   "task3_status": "MAPPING_UNRESOLVED",
+   "task3_applicability": "NOT_MAPPED",
+   "primary_cause": "4_MULTI_VALUE_USER_ANSWER",
+   "flags": [
+    "number_words_or_relations_in_answer",
+    "more_numbers_than_slots",
+    "answer_introduces_parameters_absent_from_model"
+   ]
+  }
+ ]
+}

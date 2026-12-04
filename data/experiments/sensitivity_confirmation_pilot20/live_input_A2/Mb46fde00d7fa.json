@@ -1,0 +1,116 @@
+{
+ "input_id": "Mb46fde00d7fa",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  I can help you formulate a linear programming problem to solve your business challenges.  \n\nTo start, tell me about your business. What do you do?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a milk company and I want to optimize the total time spent on deliveries."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So you want to minimize the total time spent on deliveries.  To help me understand, can you tell me what decisions you need to make to achieve this goal?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I need to decide how many delivery trips to schedule by bike and how many by car."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, so you're deciding how many trips to schedule by bike and how many by car.  That makes sense!  Now, what are the limitations or constraints that you have to consider when making this decision?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "We need to deliver at least 850 orders of milk.  Also, at least 25% of the delivery trips need to be by bike to reduce pollution."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That's helpful information! To make sure I understand the costs associated with each delivery method, can you tell me how much time it takes to complete a delivery trip with each type of vehicle?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Well, let's see... a bike trip takes about...  oh, my goodness, did you hear that? *gasps* It sounds like..."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, that's alright!  Let's get back on track.  Can you tell me the time it takes for a bike delivery trip to be completed?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "A bike trip takes 40 minutes."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "And how much time does it take for a car delivery trip to be completed?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "A car trip takes 30 minutes."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Got it!  Now, for each delivery method, can you tell me the capacity -  how many orders can be delivered in one trip?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "A bike can deliver 12 orders of milk in a trip, and a car can deliver 50 orders of milk."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "Excellent!  Do you have any additional information regarding costs, profits, or other factors that might affect your decision to schedule bike or car trips?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "No, I don't have any additional information."
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 17,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, I need to know how long it takes to complete a bike delivery trip."
+  },
+  {
+   "id": 18,
+   "speaker": "user",
+   "text": "A bike trip takes 40 minutes."
+  },
+  {
+   "id": 19,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, I need to know how long it takes to complete a car delivery trip."
+  },
+  {
+   "id": 20,
+   "speaker": "user",
+   "text": "A car trip takes 30 minutes."
+  },
+  {
+   "id": 21,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

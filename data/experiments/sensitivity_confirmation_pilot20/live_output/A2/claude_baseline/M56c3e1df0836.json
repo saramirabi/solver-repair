@@ -1,0 +1,26 @@
+{
+ "input_id": "M56c3e1df0836",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "The machine that makes ham and bacon only has 2000 minutes of time available per week.",
+   "value": 2000,
+   "would_ask": true,
+   "reason": "Per-kg machine times never given; capacity meaning unclear."
+  },
+  {
+   "msg": 9,
+   "span": "we can't make more than 200 kg of ham or 220 kg of bacon in a week",
+   "value": 200,
+   "would_ask": true,
+   "reason": "Bound on higher-profit ham likely binding."
+  },
+  {
+   "msg": 11,
+   "span": "The profit from ham is $20 per kg",
+   "value": 20,
+   "would_ask": false,
+   "reason": "Objective coefficient; clearly stated."
+  }
+ ]
+}

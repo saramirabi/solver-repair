@@ -1,0 +1,76 @@
+{
+ "n_sites": 128,
+ "new_judged": 78,
+ "reused": 50,
+ "not_built": [
+  "train#359"
+ ],
+ "matched": {
+  "n_sites": 128,
+  "n_consequential": 71,
+  "recall": [
+   5,
+   71
+  ],
+  "clean_fcr": [
+   2,
+   128
+  ],
+  "D": [
+   0.07042253521126761,
+   0.014084507042253521,
+   0.1267605633802817
+  ]
+ },
+ "original_same_sites": {
+  "n_sites": 128,
+  "n_consequential": 72,
+  "recall": [
+   6,
+   72
+  ],
+  "clean_fcr": [
+   2,
+   128
+  ],
+  "D": [
+   0.08333333333333333,
+   0.027777777777777776,
+   0.1527777777777778
+  ]
+ },
+ "paired_consequential_both": {
+  "n": 70,
+  "matched_only": 0,
+  "original_only": 0,
+  "mcnemar_p": 1.0,
+  "matched_recall": 5,
+  "original_recall": 5
+ },
+ "replaced_sites": {
+  "n": 78,
+  "matched_clarified": 12,
+  "original_clarified": 12,
+  "changed": 0
+ },
+ "retest_filler_clean": {
+  "n": 22,
+  "agree": 22,
+  "new_clarify": 0,
+  "frozen_clarify": 0
+ },
+ "by_band_matched": {
+  "SMALL": {
+   "n": 6,
+   "clarified": 0
+  },
+  "MODERATE": {
+   "n": 21,
+   "clarified": 1
+  },
+  "LARGE": {
+   "n": 44,
+   "clarified": 4
+  }
+ }
+}

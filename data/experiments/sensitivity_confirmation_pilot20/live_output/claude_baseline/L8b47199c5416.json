@@ -1,0 +1,19 @@
+{
+ "input_id": "L8b47199c5416",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I only have $512,005  to invest.",
+   "value": 512005,
+   "would_ask": true,
+   "reason": "Oddly specific amount, possibly a typo; scales the whole allocation."
+  },
+  {
+   "msg": 9,
+   "span": "limit my investment in green energy to a maximum of 35% of my total investment",
+   "value": 35,
+   "would_ask": false,
+   "reason": "Clearly stated percentage cap."
+  }
+ ]
+}

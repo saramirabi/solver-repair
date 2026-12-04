@@ -1,0 +1,289 @@
+{
+ "bootstrap": "problem-cluster bootstrap, 2000 resamples, seed 2027; percentile 95% intervals",
+ "intervals": {
+  "A": {
+   "B1_ALWAYS": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.096,
+     0.18
+    ],
+    "false_clarification_rate_clean": [
+     1.0,
+     1.0
+    ]
+   },
+   "B2_RULES": {
+    "recall": [
+     0.3333,
+     0.7097
+    ],
+    "precision": [
+     0.0964,
+     0.2439
+    ],
+    "false_clarification_rate_clean": [
+     0.29,
+     0.49
+    ]
+   },
+   "B3_CONSEQ_IL": {
+    "recall": [
+     0.5,
+     1.0
+    ],
+    "precision": [
+     0.0909,
+     0.375
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3F_CONSEQ_IL_FALLBACK_B2": {
+    "recall": [
+     0.3704,
+     0.75
+    ],
+    "precision": [
+     0.102,
+     0.2424
+    ],
+    "false_clarification_rate_clean": [
+     0.33,
+     0.53
+    ]
+   },
+   "B3_delta_0.05": {
+    "recall": [
+     0.5,
+     1.0
+    ],
+    "precision": [
+     0.0952,
+     0.3913
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3_delta_0.1": {
+    "recall": [
+     0.5,
+     1.0
+    ],
+    "precision": [
+     0.0909,
+     0.375
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3_delta_0.25": {
+    "recall": [
+     0.5,
+     1.0
+    ],
+    "precision": [
+     0.0833,
+     0.35
+    ],
+    "false_clarification_rate_clean": [
+     0.5714,
+     0.9474
+    ]
+   },
+   "CLAUDE_SUBAGENT": {
+    "recall": [
+     0.1071,
+     0.4286
+    ],
+    "precision": [
+     0.1,
+     0.4074
+    ],
+    "false_clarification_rate_clean": [
+     0.01,
+     0.08
+    ]
+   },
+   "ORACLE_CONSEQUENCE": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.3559,
+     0.614
+    ],
+    "false_clarification_rate_clean": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "B": {
+   "B1_ALWAYS": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.2374,
+     0.3317
+    ],
+    "false_clarification_rate_clean": [
+     1.0,
+     1.0
+    ]
+   },
+   "B2_RULES": {
+    "recall": [
+     0.3636,
+     0.6296
+    ],
+    "precision": [
+     0.2532,
+     0.4189
+    ],
+    "false_clarification_rate_clean": [
+     0.29,
+     0.49
+    ]
+   },
+   "B3_CONSEQ_IL": {
+    "recall": [
+     0.7692,
+     1.0
+    ],
+    "precision": [
+     0.3784,
+     0.5882
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3F_CONSEQ_IL_FALLBACK_B2": {
+    "recall": [
+     0.4154,
+     0.6897
+    ],
+    "precision": [
+     0.2727,
+     0.4271
+    ],
+    "false_clarification_rate_clean": [
+     0.33,
+     0.53
+    ]
+   },
+   "B3_delta_0.05": {
+    "recall": [
+     0.6429,
+     1.0
+    ],
+    "precision": [
+     0.3571,
+     0.5517
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3_delta_0.1": {
+    "recall": [
+     0.7692,
+     1.0
+    ],
+    "precision": [
+     0.3784,
+     0.5882
+    ],
+    "false_clarification_rate_clean": [
+     0.5,
+     0.913
+    ]
+   },
+   "B3_delta_0.25": {
+    "recall": [
+     0.7692,
+     1.0
+    ],
+    "precision": [
+     0.3478,
+     0.5333
+    ],
+    "false_clarification_rate_clean": [
+     0.5714,
+     0.9474
+    ]
+   },
+   "CLAUDE_SUBAGENT": {
+    "recall": [
+     0.2364,
+     0.4828
+    ],
+    "precision": [
+     0.5294,
+     0.8485
+    ],
+    "false_clarification_rate_clean": [
+     0.01,
+     0.08
+    ]
+   },
+   "ORACLE_CONSEQUENCE": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "false_clarification_rate_clean": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "paired_mcnemar_target_B": {
+  "B3F_CONSEQ_IL_FALLBACK_B2 vs B2_RULES": {
+   "p1_correct_only": 8,
+   "p2_correct_only": 7,
+   "exact_two_sided_p": 1.0
+  },
+  "B2_RULES vs B0_NEVER": {
+   "p1_correct_only": 28,
+   "p2_correct_only": 56,
+   "exact_two_sided_p": 0.0029853231844472294
+  },
+  "B1_ALWAYS vs B2_RULES": {
+   "p1_correct_only": 28,
+   "p2_correct_only": 86,
+   "exact_two_sided_p": 4.842132602853125e-08
+  },
+  "CLAUDE_SUBAGENT vs B2_RULES": {
+   "p1_correct_only": 57,
+   "p2_correct_only": 18,
+   "exact_two_sided_p": 7.2441565137744585e-06
+  },
+  "CLAUDE_SUBAGENT vs B3F_CONSEQ_IL_FALLBACK_B2": {
+   "p1_correct_only": 58,
+   "p2_correct_only": 20,
+   "exact_two_sided_p": 1.951909074364107e-05
+  }
+ },
+ "unit_of_analysis": "condition; 100 conversations = 100 distinct problems; injected and clean conditions of a conversation are resampled together"
+}

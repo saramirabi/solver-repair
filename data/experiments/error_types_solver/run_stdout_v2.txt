@@ -1,0 +1,13 @@
+25 done
+50 done
+75 done
+100 done
+125 done
+150 done
+175 done
+200 done
+225 done
+250 done
+275 done
+rows 299 | assignment {'SWAP': 60, 'DIRECTION': 60, 'UNIT_SCALE': 60, 'SIGN': 60, 'NUMERIC': 59} | leftovers 0
+identity control non-HARMLESS: 0

@@ -1,0 +1,34 @@
+{
+ "target_A_safety": {
+  "clarification_required_iff": [
+   "CONSEQUENTIAL_INFEASIBLE",
+   "CONSEQUENTIAL_MIXED",
+   "NO_DECISION_INFEASIBLE",
+   "NO_DECISION_UNBOUNDED"
+  ],
+  "clean_controls": "never required"
+ },
+ "target_B_utility": {
+  "clarification_required_iff": "target A OR CONSEQUENTIAL_SUBOPTIMAL with guaranteed relative regret R_min_rel >= tau",
+  "tau_primary": 0.0,
+  "tau_grid": [
+   0.0,
+   0.01,
+   0.05,
+   0.1
+  ],
+  "regret_definition": "protocol v1.2 regret over G = X~ ∩ F*, relative to max(|v*|, eps_scale)"
+ },
+ "kept_separate": [
+  "TIE_DEPENDENT",
+  "UNDETERMINED"
+ ],
+ "note": "TIE_DEPENDENT and UNDETERMINED are excluded from target-based accuracy and reported separately.",
+ "b3_primary_delta": 0.1,
+ "b3_delta_grid": [
+  0.05,
+  0.1,
+  0.25
+ ],
+ "fixed_before_policy_results": true
+}

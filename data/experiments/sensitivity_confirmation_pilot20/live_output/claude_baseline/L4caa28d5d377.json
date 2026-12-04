@@ -1,0 +1,26 @@
+{
+ "input_id": "L4caa28d5d377",
+ "ranked": [
+  {
+   "msg": 15,
+   "span": "I want to attract at least 200 customers into the store daily.",
+   "value": 200,
+   "would_ask": true,
+   "reason": "Demand requirement drives the minimum-cost solution directly."
+  },
+  {
+   "msg": 17,
+   "span": "Each unit of Kommand attracts 20 fans on average",
+   "value": 20,
+   "would_ask": true,
+   "reason": "Determines cost per customer and which game is chosen."
+  },
+  {
+   "msg": 11,
+   "span": "It costs $14 for each unit of Kommand and $8 for each unit of Kontrol.",
+   "value": 14,
+   "would_ask": false,
+   "reason": "Cost of the likely chosen game; sets objective value."
+  }
+ ]
+}

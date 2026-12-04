@@ -1,0 +1,90 @@
+{
+ "recomputed_from_raw_files": {
+  "distinct_problems": 300,
+  "conditions": 600,
+  "injected": 300,
+  "clean": 300,
+  "policies": 13,
+  "policy_ids": [
+   "B0",
+   "B1",
+   "B2",
+   "B4-S1",
+   "B4-S1+B2",
+   "B5-H",
+   "B6-E",
+   "B6-E-v2",
+   "B6-EC",
+   "B6-EC-v2",
+   "B6-H",
+   "B6-H-v2",
+   "CLAUDE"
+  ],
+  "predictions": 7800,
+  "execution_errors": 0,
+  "failure_log_empty": true,
+  "duplicates": 0,
+  "complete_coverage": true,
+  "valid_actions": true,
+  "opaque_keys": true,
+  "every_problem_has_pair": true,
+  "condition_files_match_keys": true,
+  "labels_present_now": false
+ },
+ "mismatches_vs_expected": {},
+ "prediction_freeze_timestamp": "2026-11-09T09:27:15+00:00",
+ "prediction_freeze_stage": "policy predictions frozen BEFORE consequence labelling of the 300 perturbations",
+ "prediction_freeze_matches_expected": true,
+ "manifest_checks": [
+  {
+   "manifest": "predictions_freeze_manifest_300.json",
+   "n_files": 7,
+   "mismatched_files": [],
+   "mismatched_code": [],
+   "intact": true
+  },
+  {
+   "manifest": "upstream_freeze_manifest_300.json",
+   "n_files": 76,
+   "mismatched_files": [],
+   "mismatched_code": [],
+   "intact": true
+  },
+  {
+   "manifest": "injection_dataset_freeze_manifest_300.json",
+   "n_files": 10,
+   "mismatched_files": [],
+   "mismatched_code": [],
+   "intact": true
+  },
+  {
+   "manifest": "experiment_freeze_manifest.json",
+   "n_files": 43,
+   "mismatched_files": [],
+   "mismatched_code": [],
+   "intact": true
+  }
+ ],
+ "policy_registry_source_mismatches": [],
+ "chronology": {
+  "task5_policy_and_protocol_freeze": "2026-11-08T13:01:03+00:00",
+  "evidence_v2_and_hypotheses_freeze": "2026-11-08T12:13:45+00:00",
+  "first_sealed_test_access": "2026-11-08T23:24:18+00:00",
+  "last_sealed_test_access": "2026-11-08T23:26:54+00:00",
+  "dataset_freeze": "2026-11-08T23:26:54+00:00",
+  "upstream_freeze": "2026-11-09T00:14:45+00:00",
+  "predictions_freeze": "2026-11-09T09:27:15+00:00"
+ },
+ "chronology_order_ok": true,
+ "policy_source_mtimes_before_first_test_access": true,
+ "strong_independence": {
+  "policies_frozen_before_test_inputs_examined": true,
+  "basis": "Task 5 registry source hashes (verified now and by the runner at run time) were fixed at 2026-11-08T13:01Z; the first sealed test access was 2026-11-08T23:24Z; no registered source changed since",
+  "residual_risks": [
+   "the same Claude Code session that developed the policies also ran selection/perturbation (scripts printed counts only, no dialogue text)",
+   "upstream agent-side stages (R1, mapper, Claude policy) were model-executed on test inputs after the freeze with frozen prompts (prompt identity verified by diff)",
+   "the Task 5 freeze is CONDITIONAL (human mapping validation pending; priors illustrative)"
+  ]
+ },
+ "critical_violation": false
+}

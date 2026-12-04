@@ -1,0 +1,193 @@
+{
+ "manifest_version": "experiment_freeze_manifest.1.0",
+ "created_utc": "2026-11-08T13:01:03+00:00",
+ "freeze_status": "CONDITIONAL_FREEZE",
+ "groups": {
+  "policies_and_registry": [
+   "policy_registry.json",
+   "policy_adapter.py",
+   "b2_frozen.py",
+   "b6v2_policies.py",
+   "evidence_rules_v2.py"
+  ],
+  "prompts": [
+   "prompts/prompt_index.json",
+   "prompts/claude_policy_prompt_v1_batch1.txt",
+   "prompts/r1_reconstruction_prompt_v1.txt",
+   "prompts/semantic_mapper_prompt_v1_batch1.txt",
+   "prompts/r2_reconstruction_prompt_v1_COUNTERFACTUAL.txt"
+  ],
+  "evidence_rules": [
+   "evidence_freeze.json",
+   "evidence_rule_changes.md",
+   "evidence_failure_audit.md"
+  ],
+  "costs_calibration_utility": [
+   "cost_and_recovery_assumptions.json",
+   "calibration_protocol.md",
+   "utility_definition.md"
+  ],
+  "hypotheses_and_analysis_plans": [
+   "research_hypotheses.md",
+   "preregistration_amendment_A1.md",
+   "preregistered_analysis_plan.md",
+   "statistical_analysis_plan.md",
+   "power_precision_analysis.py",
+   "power_precision_report.md"
+  ],
+  "dataset_eligibility_and_perturbation": [
+   "evaluation_protocol_300.md",
+   "sample_selection_protocol.md",
+   "perturbation_protocol.md",
+   "information_access_matrix.md",
+   "s_eligibility_metadata.py",
+   "eligibility_metadata_census.json",
+   "../step5c_task1_controlled_injection_100/s1_select.py",
+   "../step5c_task1_controlled_injection_100/s2_perturb.py",
+   "../step5c_task1_controlled_injection_100/s4_consequences.py"
+  ],
+  "interactive_protocol": [
+   "interactive_evaluation_protocol.md",
+   "user_behavior_assumptions.json",
+   "simulation_sensitivity_plan.md"
+  ],
+  "harness": [
+   "evaluation_runner.py",
+   "evaluator.py",
+   "evaluation_config.yaml",
+   "evaluation_schema.json",
+   "evaluation_readiness_checks.py"
+  ],
+  "semantic_mapping_versions": [
+   "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py",
+   "mapping_annotation_guidelines.md",
+   "mapping_annotation_analysis.py",
+   "mapping_validation_status.json"
+  ]
+ },
+ "files": {
+  "policy_registry.json": "afd55254279276fb0aad97fb2001d524ec58383e1bb0d4293380ac21b8960c72",
+  "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+  "b2_frozen.py": "b251c8e0b25e2612ae9d2b552aaf3908a2ccb2d5235de8d38bac11a394780dde",
+  "b6v2_policies.py": "a9080c35dcba426c9415f681cf3a8521841de1b18646c5eb87e041676394ced4",
+  "evidence_rules_v2.py": "b1662eb30d9c108adcef1967f8fa4bdc1d481bc54d1dd87b6eaeb8d2297113ee",
+  "prompts/prompt_index.json": "6a1d5ea9c9d38b32757c684768525630fde80844f0f31a945401ade5c8502fd7",
+  "prompts/claude_policy_prompt_v1_batch1.txt": "a6d466b676e4d013ae2f7d55e0f7dfedb800ccf264b65fa8f421338d8bc29afd",
+  "prompts/r1_reconstruction_prompt_v1.txt": "5b59011dfc84b43cabb756873906a6a56e179f65b198a994d95d220cc5f63233",
+  "prompts/semantic_mapper_prompt_v1_batch1.txt": "6503d5a08bd7f8689dae59899440944664e45d330653eafaf2aafa3f86e2a503",
+  "prompts/r2_reconstruction_prompt_v1_COUNTERFACTUAL.txt": "5f1646d6b3e891b0ee18803e69048e7eb9501890a4569e8374e8295c09159bcc",
+  "evidence_freeze.json": "1caff1bf64e3d53295d76d71acf9635f1a314a33516aacefdd201e9b6e751dd8",
+  "evidence_rule_changes.md": "bcd50b548150ccb28d804dabe673260696d6d72f2488640b4445495e71dc5272",
+  "evidence_failure_audit.md": "808241f415fa2992fb48ae7bd0c2e73781c4a89f8a046b648a40c6bcf2a373d1",
+  "cost_and_recovery_assumptions.json": "3166d19f90c9d7d8ddb49e2bb0acdcf8a432a0247fc2bd880c31bf358f8a01cd",
+  "calibration_protocol.md": "fdbf179e62f9e4e62619718a57e11ad594a61ccb8c5f28d623aeda4a0ae5f3eb",
+  "utility_definition.md": "8e1113f4395ecf87cb2a7ac03a94fb1b45f799767b41a82e8ca3378b497dfd89",
+  "research_hypotheses.md": "f35269beefc7b690a46cc58d3b46034bad95924bcca75e2cec1814eb640592c4",
+  "preregistration_amendment_A1.md": "294394272e4e8faa0193e86a18a6e4aaf8c85690c350532259476d6e065d1862",
+  "preregistered_analysis_plan.md": "931ad9ecf1ddd525d0b505c758c79b83bf2f8004ec4c5078eecdff6ecb742fae",
+  "statistical_analysis_plan.md": "9be5156830d64752d47d96334097cb360a9e10fe763f8c48afe455447e6f5e98",
+  "power_precision_analysis.py": "1677a008172765f012c36e50168abad9fe03169c51c3d3beefc7ef270fb7a1be",
+  "power_precision_report.md": "bac1f40ad742724c7877a9bfdcc87ac449b7e8289fd846b60a1ca325d81f86b3",
+  "evaluation_protocol_300.md": "092a0ec9bef07aafd9c7355568f84157335910cc0658854aca6c66581d7680f1",
+  "sample_selection_protocol.md": "f64217fb8df661f0973afb986448eba1a07e0fd44dfc7e7bca868fb831f71efa",
+  "perturbation_protocol.md": "9b506b79c9293fd8c8e980f993e84dc7374b696bf032f4724f448480fb049488",
+  "information_access_matrix.md": "0246877a14399f4f292589e96dee0823406624873f84757576599e065c6e7148",
+  "s_eligibility_metadata.py": "a05b51264b625dfae0a75c03f66d7b980bbb5f1257d7d63b014c0d4f25b71359",
+  "eligibility_metadata_census.json": "0e711cce2754345b112cc471fc88ea6992ef8e910edfb5585091c0b8803629d3",
+  "../step5c_task1_controlled_injection_100/s1_select.py": "b816d21d3b8f3fb22bff261d7150427d211bc898f806c461de4252990e626380",
+  "../step5c_task1_controlled_injection_100/s2_perturb.py": "fdebb11bd40adca822a473d88d52725f6f65831c967b35aaabf9ac78e8c5251a",
+  "../step5c_task1_controlled_injection_100/s4_consequences.py": "0766f49a636c59ad6eec3e8a91f1bd7fd44fe4e5febd4174c386bac243980e08",
+  "interactive_evaluation_protocol.md": "33bb646d8556b0931921b1a0d4023e274295b1aedb5d9b51b78928a8609fbd80",
+  "user_behavior_assumptions.json": "1054a6f0f0b2426976e55533b33b97745691e8238663974c2a75f6c6b3fe594f",
+  "simulation_sensitivity_plan.md": "66d9c307320f9cd1925ce2bc3b2a5504c33df3c61680fcfe0e8e5c4e2273567b",
+  "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf",
+  "evaluator.py": "98ffaf2f759a8369be0a468331dd8159013fccc43c7bab1664dda3c123a8f8a6",
+  "evaluation_config.yaml": "ac2db9e636e849fd10f7f8a516e5002be92f2044cb74aeab05b1b6d2a90f25c7",
+  "evaluation_schema.json": "1f6606ccc9b958d71723aed04f09c6232f306b8c80cbcc4cf672d5a90e455888",
+  "evaluation_readiness_checks.py": "1c4dc60fe768d817cd78111d101a3bfbe5ac02bcb07d3fb74bbc9a86431a0308",
+  "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+  "mapping_annotation_guidelines.md": "a02166dd63d0ae6a824d989c91b03d4170380957ab7a5834701f0269e5f3126d",
+  "mapping_annotation_analysis.py": "f616b39aedafbaf5108f0f8177f500a0c3a01560916b25b6b1232921ad31fde7",
+  "mapping_validation_status.json": "4a32ed7df596ebe39e3f671cb6b1d897c80f4d1a409d31190a6080e90954f3b7"
+ },
+ "random_seeds": {
+  "selection": 20270300,
+  "perturbation": 20270301,
+  "interactive_simulator": 20270302,
+  "bootstrap": 2027,
+  "annotation_sampling": "sha256-ordered (t5ann|, t5pick|)"
+ },
+ "policy_versions": {
+  "B0": "frozen",
+  "B1": "frozen",
+  "B2": "frozen",
+  "CLAUDE": "Task1-s5a",
+  "B4-S1": "frozen",
+  "B4-S1+B2": "frozen",
+  "B5-H": "frozen",
+  "B6-E": "frozen",
+  "B6-EC": "frozen",
+  "B6-H": "frozen",
+  "B6-E-v2": "v2 (Task 5)",
+  "B6-EC-v2": "v2 (Task 5)",
+  "B6-H-v2": "v2 (Task 5)",
+  "B3": "frozen",
+  "ORACLE_CONSEQUENCE": "frozen",
+  "B4-S2": "frozen"
+ },
+ "evidence_rule_version": "evidence_rules_v2.0",
+ "runner_version": "evaluation_runner.1.0",
+ "adapter_version": "policy_adapter.1.0",
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "pyyaml": "6.0.3",
+  "solver": "SciPy milp (HiGHS) via Step 5B backends",
+  "platform": "macOS-10.16-x86_64-i386-64bit-Mach-O"
+ },
+ "blockers": [
+  {
+   "id": "B1",
+   "blocker": "Human mapping validation not done (HUMAN_VALIDATION_PENDING); mapping accuracy cannot be claimed",
+   "resolution": "two annotators + adjudication on mapping_annotation_sample.csv"
+  },
+  {
+   "id": "B2",
+   "blocker": "Access to the sealed EVALUATION partition for sample selection, near-duplicate check, site eligibility and perturbation is not approved",
+   "resolution": "user approval A-E300 (and coordination with the pending Task 2C sealed-execution plan A-S1)"
+  },
+  {
+   "id": "B3",
+   "blocker": "Protocol decisions D1-D7 remain PENDING_USER_APPROVAL (D1 governs multi-parameter scope)",
+   "resolution": "user decision"
+  },
+  {
+   "id": "B4",
+   "blocker": "Priors are illustrative, not calibrated; no independent calibration data",
+   "resolution": "accept as declared + sensitivity (default) or approve a separate calibration split"
+  },
+  {
+   "id": "B5",
+   "blocker": "Primary contrast underpowered for the pilot effect (MDE 0.108 vs pilot 0.064 at n=300)",
+   "resolution": "accept and report MDE (default) or enlarge to ~500 problems"
+  },
+  {
+   "id": "B6",
+   "blocker": "Upstream subagent stages (R1 reconstruction, semantic mapping, Claude policy) are model-run and not bit-reproducible; their outputs must be generated once and hash-frozen before policy runs",
+   "resolution": "procedural (documented in evaluation_protocol_300.md)"
+  },
+  {
+   "id": "B7",
+   "blocker": "Interactive simulator (user types) designed but not implemented or tested",
+   "resolution": "secondary analysis only; implement and validate before running the interactive setting"
+  }
+ ],
+ "not_executed": [
+  "300-problem selection",
+  "perturbation generation",
+  "upstream subagent stages on new data",
+  "policy runs on new data",
+  "interactive simulation"
+ ]
+}

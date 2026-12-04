@@ -1,0 +1,215 @@
+{
+ "GPT": {
+  "n": 65,
+  "mean_N": 9.153846153846153,
+  "verify_all": 64,
+  "rank_crosscheck": {
+   "compared": 55,
+   "agree": 55
+  },
+  "1": {
+   "sensitivity": 7,
+   "first": 14,
+   "last": 28,
+   "random_exact": 9.018648018648019,
+   "random_sim": null,
+   "random_sim_mean": 9.056,
+   "random_sim_sd": 2.84198240670135
+  },
+  "2": {
+   "sensitivity": 14,
+   "first": 21,
+   "last": 35,
+   "random_exact": 17.608963258963257,
+   "random_sim": null,
+   "random_sim_mean": 17.357,
+   "random_sim_sd": 3.5007929101847775
+  },
+  "3": {
+   "sensitivity": 32,
+   "first": 33,
+   "last": 43,
+   "random_exact": 25.770945720945722,
+   "random_sim": null,
+   "random_sim_mean": 25.637,
+   "random_sim_sd": 3.8459369469610394
+  },
+  "5": {
+   "sensitivity": 46,
+   "first": 45,
+   "last": 52,
+   "random_exact": 40.80991230991231,
+   "random_sim": null,
+   "random_sim_mean": 40.83,
+   "random_sim_sd": 3.5691875826299744
+  },
+  "by_family_k3": {
+   "SIGN": {
+    "sensitivity": 6,
+    "first": 7,
+    "last": 12,
+    "n": 19
+   },
+   "UNIT_SCALE": {
+    "sensitivity": 10,
+    "first": 15,
+    "last": 13,
+    "n": 23
+   },
+   "SWAP": {
+    "sensitivity": 10,
+    "first": 4,
+    "last": 12,
+    "n": 12
+   },
+   "NUMERIC": {
+    "sensitivity": 6,
+    "first": 7,
+    "last": 6,
+    "n": 11
+   }
+  }
+ },
+ "Gemini": {
+  "n": 74,
+  "mean_N": 9.41891891891892,
+  "verify_all": 71,
+  "rank_crosscheck": {
+   "compared": 59,
+   "agree": 59
+  },
+  "1": {
+   "sensitivity": 5,
+   "first": 15,
+   "last": 16,
+   "random_exact": 9.50432247491071,
+   "random_sim": null,
+   "random_sim_mean": 9.441,
+   "random_sim_sd": 2.6893343042470566
+  },
+  "2": {
+   "sensitivity": 12,
+   "first": 32,
+   "last": 26,
+   "random_exact": 18.575528066704535,
+   "random_sim": null,
+   "random_sim_mean": 18.503,
+   "random_sim_sd": 3.6282214651258538
+  },
+  "3": {
+   "sensitivity": 27,
+   "first": 40,
+   "last": 36,
+   "random_exact": 27.21361677538148,
+   "random_sim": null,
+   "random_sim_mean": 27.126,
+   "random_sim_sd": 3.966626274304147
+  },
+  "5": {
+   "sensitivity": 42,
+   "first": 54,
+   "last": 53,
+   "random_exact": 43.19044354338472,
+   "random_sim": null,
+   "random_sim_mean": 43.147,
+   "random_sim_sd": 4.084041013506108
+  },
+  "by_family_k3": {
+   "SIGN": {
+    "sensitivity": 6,
+    "first": 15,
+    "last": 16,
+    "n": 29
+   },
+   "UNIT_SCALE": {
+    "sensitivity": 8,
+    "first": 12,
+    "last": 8,
+    "n": 23
+   },
+   "SWAP": {
+    "sensitivity": 7,
+    "first": 6,
+    "last": 6,
+    "n": 9
+   },
+   "NUMERIC": {
+    "sensitivity": 6,
+    "first": 7,
+    "last": 6,
+    "n": 13
+   }
+  }
+ },
+ "Claude": {
+  "n": 71,
+  "mean_N": 9.19718309859155,
+  "verify_all": 71,
+  "rank_crosscheck": {
+   "compared": 64,
+   "agree": 64
+  },
+  "1": {
+   "sensitivity": 5,
+   "first": 15,
+   "last": 24,
+   "random_exact": 9.92998667998668,
+   "random_sim": null,
+   "random_sim_mean": 9.898,
+   "random_sim_sd": 2.8456275230605987
+  },
+  "2": {
+   "sensitivity": 13,
+   "first": 25,
+   "last": 37,
+   "random_exact": 19.383855033855035,
+   "random_sim": null,
+   "random_sim_mean": 19.446,
+   "random_sim_sd": 3.7599313823526086
+  },
+  "3": {
+   "sensitivity": 31,
+   "first": 37,
+   "last": 45,
+   "random_exact": 28.36160506160506,
+   "random_sim": null,
+   "random_sim_mean": 28.449,
+   "random_sim_sd": 3.851155540873414
+  },
+  "5": {
+   "sensitivity": 49,
+   "first": 52,
+   "last": 54,
+   "random_exact": 44.88875013875014,
+   "random_sim": null,
+   "random_sim_mean": 44.925,
+   "random_sim_sd": 3.9139973173215132
+  },
+  "by_family_k3": {
+   "SIGN": {
+    "sensitivity": 6,
+    "first": 11,
+    "last": 13,
+    "n": 25
+   },
+   "UNIT_SCALE": {
+    "sensitivity": 10,
+    "first": 11,
+    "last": 15,
+    "n": 22
+   },
+   "SWAP": {
+    "sensitivity": 9,
+    "first": 7,
+    "last": 11,
+    "n": 12
+   },
+   "NUMERIC": {
+    "sensitivity": 6,
+    "first": 8,
+    "last": 6,
+    "n": 12
+   }
+  }
+ }
+}

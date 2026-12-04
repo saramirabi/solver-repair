@@ -1,0 +1,2033 @@
+{
+ "task": "Step 5B Task 2B \u2014 real-model validation (read-only)",
+ "date": "2026-11-06",
+ "pilot_lines": [
+  5,
+  33,
+  72,
+  282,
+  313,
+  377,
+  391,
+  616,
+  654,
+  43,
+  462,
+  251,
+  674
+ ],
+ "gold": {
+  "path": "external/nl4opt-competition/generation_data/train.jsonl",
+  "sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+  "expected_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+  "sha_ok": true
+ },
+ "overrides": {
+  "path": "internal/step4/config/domain_overrides.json",
+  "sha256": "7848cf42777d03d496cda0c19dce851eddd30c7839a0f858ce7213bdd43a7f1d"
+ },
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "platform": "macOS-10.16-x86_64-i386-64bit-Mach-O"
+ },
+ "evaluator_sha256": {
+  "__init__.py": "3d6b9ac7eda22e8a7c1ba3b7082e4ad79851aed5ae13b3616d44be7c8d7dbdb4",
+  "backends.py": "256be2f690f9921452021891943832a022177aec6977c242516c802444ff0131",
+  "evaluator.py": "c64bcc596dd11196f68a9499b6eec044f0d71bb26c0595cd518e5cd98cc2588b",
+  "model.py": "dd554088decf858f16723d749763ddf1b5970430f3e434acd5ef151fbda41310"
+ },
+ "per_problem": [
+  {
+   "line": 5,
+   "hash_id": "-530221061",
+   "n_vars": 4,
+   "n_rows": 4,
+   "sense": "maximize",
+   "integrality": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "integrality_mode": "continuous",
+   "var_names": [
+    "stocks",
+    "options",
+    "security swaps",
+    "futures"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 560000.0,
+    "x": [
+     -0.0,
+     1600000.0,
+     1600000.0,
+     0.0
+    ],
+    "runtime_s": 0.00245649999123998,
+    "historical_objective": 560000.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 560000.0,
+    "x": [
+     0.0,
+     1600000.0,
+     1600000.0,
+     0.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0009982909978134558
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "560000",
+     "float": 560000.0
+    },
+    "method": "vertex enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": [],
+    "optimal_points": [
+     [
+      {
+       "exact": "0",
+       "float": 0.0
+      },
+      {
+       "exact": "1600000",
+       "float": 1600000.0
+      },
+      {
+       "exact": "1600000",
+       "float": 1600000.0
+      },
+      {
+       "exact": "0",
+       "float": 0.0
+      }
+     ]
+    ],
+    "runtime_s": 0.008270834005088545
+   },
+   "reference": {
+    "value": 560000.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "continuous",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.09976562499650754
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0005600000731647015,
+    "R_max_raw": 0.0005600000731647015,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.018664832998183556
+   }
+  },
+  {
+   "line": 33,
+   "hash_id": "-1880270232",
+   "n_vars": 2,
+   "n_rows": 5,
+   "sense": "maximize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "algebra questions",
+    "calculus questions"
+   ],
+   "bounds_lb": [
+    10.0,
+    6.0
+   ],
+   "bounds_ub": [
+    15.0,
+    15.0
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 55.0,
+    "x": [
+     10.0,
+     15.0
+    ],
+    "runtime_s": 0.0032260000007227063,
+    "historical_objective": 55.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 55.0,
+    "x": [
+     10.0,
+     15.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.001487832996645011
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "55",
+     "float": 55.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      10,
+      15
+     ]
+    ],
+    "runtime_s": 0.007052750006550923
+   },
+   "reference": {
+    "value": 55.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.063425707994611
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.019990375003544614
+   }
+  },
+  {
+   "line": 72,
+   "hash_id": "688677284",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "maximize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "chocolate",
+    "blueberry muffins"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 280.0,
+    "x": [
+     40.0,
+     240.0
+    ],
+    "runtime_s": 0.009444333001738414,
+    "historical_objective": 280.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 280.0,
+    "x": [
+     40.0,
+     240.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0021504160104086623
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "280",
+     "float": 280.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      40,
+      240
+     ]
+    ],
+    "runtime_s": 0.5950092499988386
+   },
+   "reference": {
+    "value": 280.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 1.3969393750012387
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.02296987500449177
+   }
+  },
+  {
+   "line": 282,
+   "hash_id": "149055541",
+   "n_vars": 4,
+   "n_rows": 4,
+   "sense": "maximize",
+   "integrality": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "integrality_mode": "continuous",
+   "var_names": [
+    "apple industry",
+    "orange industry",
+    "pear industry",
+    "banana industry"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 17700.0,
+    "x": [
+     210000.0,
+     -0.0,
+     0.0,
+     90000.0
+    ],
+    "runtime_s": 0.0007626670121680945,
+    "historical_objective": 17700.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 17700.0,
+    "x": [
+     210000.0,
+     0.0,
+     0.0,
+     90000.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.000870000003487803
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "17700",
+     "float": 17700.0
+    },
+    "method": "vertex enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": [],
+    "optimal_points": [
+     [
+      {
+       "exact": "210000",
+       "float": 210000.0
+      },
+      {
+       "exact": "0",
+       "float": 0.0
+      },
+      {
+       "exact": "0",
+       "float": 0.0
+      },
+      {
+       "exact": "90000",
+       "float": 90000.0
+      }
+     ]
+    ],
+    "runtime_s": 0.008169584005372599
+   },
+   "reference": {
+    "value": 17700.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "continuous",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.0944395410042489
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 1.7700000171316788e-05,
+    "R_max_raw": 1.7700000171316788e-05,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.018050333004794084
+   }
+  },
+  {
+   "line": 313,
+   "hash_id": "1666945837",
+   "n_vars": 2,
+   "n_rows": 5,
+   "sense": "maximize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "maple syrup",
+    "maple candy"
+   ],
+   "bounds_lb": [
+    3.0,
+    5.0
+   ],
+   "bounds_ub": [
+    10.0,
+    12.0
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 175.0,
+    "x": [
+     5.0,
+     5.0
+    ],
+    "runtime_s": 0.0009100419993046671,
+    "historical_objective": 175.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 175.0,
+    "x": [
+     5.0,
+     5.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0008120409911498427
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "175",
+     "float": 175.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      5,
+      5
+     ]
+    ],
+    "runtime_s": 0.00497883401112631
+   },
+   "reference": {
+    "value": 175.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.05473091699241195
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.01722358299593907
+   }
+  },
+  {
+   "line": 377,
+   "hash_id": "2021781166",
+   "n_vars": 2,
+   "n_rows": 4,
+   "sense": "minimize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "waiters",
+    "managers"
+   ],
+   "bounds_lb": [
+    0.0,
+    15.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 72000.0,
+    "x": [
+     35.0,
+     15.0
+    ],
+    "runtime_s": 0.0008507090096827596,
+    "historical_objective": 72000.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 72000.0,
+    "x": [
+     35.0,
+     15.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0009302079997723922
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "72000",
+     "float": 72000.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      35,
+      15
+     ]
+    ],
+    "runtime_s": 1.2277033749996917
+   },
+   "reference": {
+    "value": 72000.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 2.520382290997077
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.032918666998739354
+   }
+  },
+  {
+   "line": 391,
+   "hash_id": "-974682365",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "maximize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "Shio ramen",
+    "Shoyu ramen"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 53.0,
+    "x": [
+     47.0,
+     6.0
+    ],
+    "runtime_s": 0.0024357920046895742,
+    "historical_objective": 53.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 53.0,
+    "x": [
+     47.0,
+     6.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.001169791998108849
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "53",
+     "float": 53.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 2,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      46,
+      7
+     ],
+     [
+      47,
+      6
+     ]
+    ],
+    "runtime_s": 0.021340625011362135
+   },
+   "reference": {
+    "value": 53.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.07104858300590422
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.02103950000309851
+   }
+  },
+  {
+   "line": 616,
+   "hash_id": "877479920",
+   "n_vars": 2,
+   "n_rows": 5,
+   "sense": "maximize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "burgers",
+    "sandwiches"
+   ],
+   "bounds_lb": [
+    100.0,
+    80.0
+   ],
+   "bounds_ub": [
+    120.0,
+    100.0
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 950.0,
+    "x": [
+     100.0,
+     100.0
+    ],
+    "runtime_s": 0.0006628330011153594,
+    "historical_objective": 950.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 950.0,
+    "x": [
+     100.0,
+     100.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0007733330130577087
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "950",
+     "float": 950.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      100,
+      100
+     ]
+    ],
+    "runtime_s": 0.01650329200492706
+   },
+   "reference": {
+    "value": 950.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.0843392499955371
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.045704500007559545
+   }
+  },
+  {
+   "line": 654,
+   "hash_id": "919309131",
+   "n_vars": 2,
+   "n_rows": 4,
+   "sense": "minimize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "integer",
+   "var_names": [
+    "researchers",
+    "developers"
+   ],
+   "bounds_lb": [
+    0.0,
+    30.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 88000.0,
+    "x": [
+     13.0,
+     37.0
+    ],
+    "runtime_s": 0.004441957993549295,
+    "historical_objective": 88000.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 88000.0,
+    "x": [
+     13.0,
+     37.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.006507208003313281
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "88000",
+     "float": 88000.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      13,
+      37
+     ]
+    ],
+    "runtime_s": 0.15860870799224358
+   },
+   "reference": {
+    "value": 88000.0,
+    "source": "step5a-task4-consolidated-audit.json",
+    "domain_at_source": "integer",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.2569601249997504
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.021898624996538274
+   }
+  },
+  {
+   "line": 43,
+   "hash_id": "1615543212",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "minimize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "override_integer",
+   "var_names": [
+    "concerts",
+    "cinema"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 540000.0,
+    "x": [
+     0.0,
+     18.0
+    ],
+    "runtime_s": 0.0008857499924488366,
+    "historical_objective": 516000.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 540000.0,
+    "x": [
+     0.0,
+     18.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0019442079938016832
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "540000",
+     "float": 540000.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      0,
+      18
+     ]
+    ],
+    "runtime_s": 0.0036802499962504953
+   },
+   "reference": {
+    "value": "540000",
+    "source": "step5a-task7a-provenance-correction.json (approved override domain)",
+    "domain_at_source": "override",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.03960087501036469
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.02199300000211224
+   }
+  },
+  {
+   "line": 462,
+   "hash_id": "1094773395",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "minimize",
+   "integrality": [
+    1,
+    1
+   ],
+   "integrality_mode": "override_integer",
+   "var_names": [
+    "social media",
+    "television"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 260000.00000000006,
+    "x": [
+     2.0000000000000004,
+     4.000000000000001
+    ],
+    "runtime_s": 0.003169165996951051,
+    "historical_objective": 250000.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 260000.0,
+    "x": [
+     2.0,
+     4.0
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0010536250047152862
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "260000",
+     "float": 260000.0
+    },
+    "method": "bounded enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": null,
+    "optimal_points": [
+     [
+      2,
+      4
+     ]
+    ],
+    "runtime_s": 0.0036072910006623715
+   },
+   "reference": {
+    "value": "260000",
+    "source": "step5a-task7a-provenance-correction.json (approved override domain)",
+    "domain_at_source": "override",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.03561220900155604
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 0.0,
+    "R_max_raw": 0.0,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.018529374996433035
+   }
+  },
+  {
+   "line": 251,
+   "hash_id": "48357637",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "minimize",
+   "integrality": [
+    0,
+    0
+   ],
+   "integrality_mode": "override_continuous",
+   "var_names": [
+    "lake 1",
+    "lake 2"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 5.454545454545454,
+    "x": [
+     4.090909090909091,
+     1.3636363636363635
+    ],
+    "runtime_s": 0.0006248330028029159,
+    "historical_objective": 6.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 5.454545454545454,
+    "x": [
+     4.090909090909091,
+     1.3636363636363635
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0007685829914407805
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "60/11",
+     "float": 5.454545454545454
+    },
+    "method": "vertex enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": [],
+    "optimal_points": [
+     [
+      {
+       "exact": "45/11",
+       "float": 4.090909090909091
+      },
+      {
+       "exact": "15/11",
+       "float": 1.3636363636363635
+      }
+     ]
+    ],
+    "runtime_s": 0.00041362500633113086
+   },
+   "reference": {
+    "value": "60/11",
+    "source": "step5a-task7a-provenance-correction.json (approved override domain)",
+    "domain_at_source": "override",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.019489832993713208
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 8.881784197001252e-16,
+    "R_max": 5.454544371730208e-09,
+    "R_max_raw": 5.454544371730208e-09,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.015530707998550497
+   }
+  },
+  {
+   "line": 674,
+   "hash_id": "-1329470525",
+   "n_vars": 2,
+   "n_rows": 2,
+   "sense": "minimize",
+   "integrality": [
+    0,
+    0
+   ],
+   "integrality_mode": "override_continuous",
+   "var_names": [
+    "Starry Mountain",
+    "Frosty Hills"
+   ],
+   "bounds_lb": [
+    0.0,
+    0.0
+   ],
+   "bounds_ub": [
+    null,
+    null
+   ],
+   "structure_checks": {
+    "hash_matches_step4_index": true,
+    "var_order_equals_ir_vars": true,
+    "sense_matches_ir_direction": true,
+    "n_constraints_matches_step4": true,
+    "const_types_match_step4": true,
+    "structure_equals_frozen_step4": true,
+    "integrality_expected": true,
+    "override_applied_iff_approved": true,
+    "structure_equals_task3_audit": true
+   },
+   "step4_smoke": {
+    "status": "success",
+    "objective": 12.413793103448276,
+    "x": [
+     6.896551724137931,
+     5.517241379310345
+    ],
+    "runtime_s": 0.0006378749967552722,
+    "historical_objective": 13.0
+   },
+   "evaluator_numeric": {
+    "status": "OPTIMAL",
+    "objective": 12.413793103448276,
+    "x": [
+     6.896551724137931,
+     5.517241379310345
+    ],
+    "scaled_residual": 0.0,
+    "integrality_violation": 0.0,
+    "highs_status": 7,
+    "runtime_s": 0.0007487920083804056
+   },
+   "exact": {
+    "available": true,
+    "status": "OPTIMAL",
+    "value": {
+     "exact": "360/29",
+     "float": 12.413793103448276
+    },
+    "method": "vertex enumeration",
+    "n_optimal_points_or_vertices": 1,
+    "optimal_rays": [],
+    "optimal_points": [
+     [
+      {
+       "exact": "200/29",
+       "float": 6.896551724137931
+      },
+      {
+       "exact": "160/29",
+       "float": 5.517241379310345
+      }
+     ]
+    ],
+    "runtime_s": 0.00039000000106170774
+   },
+   "reference": {
+    "value": "360/29",
+    "source": "step5a-task7a-provenance-correction.json (approved override domain)",
+    "domain_at_source": "override",
+    "agrees_with_numeric": true,
+    "agrees_with_exact": true
+   },
+   "identity": {
+    "mode_used": "EXACT",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_EXACT",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "EXACT",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "R_max_raw": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "optimal_value_shift": {
+     "exact": "0",
+     "float": 0.0
+    },
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.019778584013693035
+   },
+   "identity_numeric_only": {
+    "mode_used": "NUMERIC",
+    "class": "HARMLESS",
+    "certainty": "EVALUATED_NUMERIC_STABLE",
+    "certainty_reasons": [],
+    "relation": "EQUAL",
+    "relation_mode": "NUMERIC",
+    "profile": "ALL_FEASIBLE",
+    "V_min": 0,
+    "V_max": 0,
+    "regret_kind": "FINITE",
+    "R_min": 0.0,
+    "R_max": 1.2413794436838543e-08,
+    "R_max_raw": 1.2413794436838543e-08,
+    "optimal_value_shift": 0.0,
+    "O_cons": "NO_CLARIFY",
+    "O_obs": "NO_CLARIFY",
+    "sweep": {
+     "0.1": "HARMLESS",
+     "1.0": "HARMLESS",
+     "10.0": "HARMLESS"
+    },
+    "disagreements": [],
+    "exact_unavailable": null,
+    "violations": [],
+    "runtime_s": 0.015921916012302972
+   }
+  }
+ ]
+}

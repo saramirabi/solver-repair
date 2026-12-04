@@ -1,0 +1,26 @@
+{
+ "input_id": "Mcd8fa556f204",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "at least 70% of the delivery trips need to be by bike",
+   "value": 70,
+   "would_ask": true,
+   "reason": "Ratio constraint forces mostly slower bike trips; strongly shapes the solution."
+  },
+  {
+   "msg": 5,
+   "span": "We need to deliver at least 850 orders of milk.",
+   "value": 850,
+   "would_ask": true,
+   "reason": "Demand right-hand side scales total delivery time."
+  },
+  {
+   "msg": 13,
+   "span": "A bike can deliver 12 orders of milk in a trip",
+   "value": 12,
+   "would_ask": false,
+   "reason": "Capacity coefficient; stated once, clear."
+  }
+ ]
+}

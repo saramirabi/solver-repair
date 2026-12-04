@@ -1,0 +1,36 @@
+{
+ "input_id": "Le7f0f55bcae6",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? \ud83d\ude0a  I can help you define your business problems as optimization problems."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a farm and I want to optimize my profit from growing carrots and beets."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So, you want to maximize your profit from growing carrots and beets.  To help me understand your situation better, can you tell me: what are the different ways you can allocate your resources to grow these crops?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I have 30 acres of land available. I'm thinking about how many acres to plant with carrots and how many acres to plant with beets."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, so you have 30 acres to work with.  Do you have any specific requirements or limitations?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Yes, I need to grow at least 3 acres of carrots and at least 5 acres of beets."
+  }
+ ]
+}

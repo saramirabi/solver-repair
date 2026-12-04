@@ -1,0 +1,24 @@
+{
+ "about": "Task 2C-6 re-assessment of the 77 Task 2C-5 mathematical / partially-incorrect DEVELOPMENT answers (provisional AI-analyst, Claude). Only PROPOSED CHANGES and review notes are listed; every other item keeps its Task 2C-5 classification mapped to the 2C-6 vocabulary by the documented rule in build_task2c6.py. Task 2C-5 artifacts are not modified.",
+ "proposed_changes": {
+  "gemini:train:228:c4": {"correctness": "UNDETERMINED", "eligibility": "UNRESOLVED", "stratum": "EXCLUDED",
+    "reason": "UNSUPPORTED in Task 2C-5: the percent profits have no stated base, so falsity against the dollar coefficients cannot be verified; the 'total over 80%' contradiction holds only if percentages with different bases are summed. Consistent with Task 2C-4A (UNRESOLVED)."},
+  "gemini:train:193:c6": {"correctness": "UNDETERMINED", "eligibility": "UNRESOLVED", "stratum": "EXCLUDED",
+    "reason": "UNSUPPORTED in Task 2C-5: both readings are hedged ('about ... or $1.56') and the answer does not commit to a value; whether 'about $1.56' contradicts $2 depends on how the hedge is read. Consistent with Task 2C-4A."},
+  "gemini:train:444:c3": {"eligibility": "UNRESOLVED", "stratum": "PENDING_HUMAN_REVIEW",
+    "reason": "The mapping (milk limit) is unique and the claim is false under any unit (negative); only the gallons-to-ml conversion blocks a numeric value. Depends on D6 (whether a standard conversion constant counts as evidence)."},
+  "gemini:train:240:c5": {"stratum": "PENDING_HUMAN_REVIEW",
+    "reason": "Only realistic-magnitude multi-parameter error (six coefficients off by 0.25-0.5). Joint eligibility depends on whether 'let's say' is an approximation marker (human judgment) and on D1."}
+ },
+ "review_notes": {
+  "gemini:train:347:c2": "Sense reversal stated in reply to a question about car types; mapping unique, but a human should confirm it is a committed objective statement (D3).",
+  "gemini:train:461:c5": "Volunteered value in reply to 'any other factors'; unique mapping (furniture profit).",
+  "gemini:train:504:c4": "'cost to make' mapped to the labour-dollar coefficient (the only per-unit cost in the statement).",
+  "gemini:test:146:c6": "'a googol' (1e100) is representable in IEEE-754 but outside any practical solver tolerance; STRESS only.",
+  "gemini:train:69:c3": "Objective denial ('don't want to optimize anything') may be conversational rather than a model claim.",
+  "gemini:train:277:c3": "Objective denial; same caveat.",
+  "gemini:train:344:c4": "Objective denial; same caveat.",
+  "gemini:train:578:c4": "Error holds under both readings of 'costs $550' (purchase cost or price).",
+  "gemini:train:361:c3": "Metaphorical magnitude; error inferred from implied size only."
+ }
+}

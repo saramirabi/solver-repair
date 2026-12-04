@@ -1,0 +1,84 @@
+{
+ "input_id": "L58ba534cb450",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "bike delivery trips",
+   "integer": true,
+   "span": "how many delivery trips to schedule by bike",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "car delivery trips",
+   "integer": true,
+   "span": "how many by car",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "So you want to minimize the total time spent on deliveries",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "deliver at least 850 orders of milk",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 850,
+    "span": "We need to deliver at least 850 orders of milk.",
+    "msg": 5,
+    "unit": "orders"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "ratio",
+   "description": "at least 70% of trips by bike",
+   "var": "x1",
+   "op": ">=",
+   "fraction": {
+    "value": 0.7,
+    "span": "at least 70% of the delivery trips need to be by bike",
+    "msg": 5,
+    "unit": "%"
+   }
+  }
+ ],
+ "notes": "Time per trip and orders per trip for bike and car not stated."
+}

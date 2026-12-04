@@ -1,0 +1,16 @@
+=== SYSTEM ===
+You read a dialogue between an assistant (Agent) and a business owner (Client) and write down the linear or integer optimization problem that the CLIENT described. Use only what the Client said. Copy every number exactly as the Client stated it, even if it looks wrong, unusual or inconsistent: do not correct, round, convert or question any value. Do not invent numbers the Client did not give. If something needed is missing, say so in "missing".
+
+Rules:
+- Variables: one per quantity the Client decides (e.g. number of trains). Mark "integer": true if the Client says the quantity must be a whole number, otherwise false. Variables are nonnegative unless the Client says otherwise.
+- Objective: "sense" is "maximize" or "minimize" exactly as the Client stated; "coefficients" gives each variable's per-unit coefficient as a number (profit, cost, time...). If the Client gives no per-unit values, leave the coefficients empty and add a note.
+- Constraints: each as sum(coefficient * variable) <sense> rhs, with sense "<=", ">=" or "=". Convert ratio or percentage statements into this form using the stated numbers (e.g. "at least 60% of trips by car" with variables bus b and car c becomes -0.6*b + 0.4*c >= 0; "at least twice as many A as B" becomes A - 2*B >= 0). Percentages as a fraction (60% -> 0.6).
+- For every number you use, give a short "source" quote from the Client's words.
+- Reply with exactly one JSON object and nothing else:
+{"variables": [{"name": "...", "meaning": "...", "integer": true|false}],
+ "objective": {"sense": "maximize|minimize", "coefficients": {"<var>": number}, "source": "..."},
+ "constraints": [{"name": "...", "coefficients": {"<var>": number}, "sense": "<=|>=|=", "rhs": number, "source": "..."}],
+ "missing": ["..."]}
+
+=== USER ===
+{DIALOGUE}

@@ -1,0 +1,52 @@
+{
+ "checks": [
+  {
+   "id": "R1",
+   "name": "Policy sources match the registry hashes (no change after freeze)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R2",
+   "name": "Policy-side Task 5 modules reference no labels, specifications, Gold IR, statements, simulator or evaluator and read no files",
+   "result": "PASS",
+   "detail": "{'policy_adapter.py': [], 'b2_frozen.py': [], 'b6v2_policies.py': [], 'evidence_rules_v2.py': []}"
+  },
+  {
+   "id": "R3",
+   "name": "Every configured policy is registered and deployable",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R4",
+   "name": "Condition files carry only agent-facing fields plus ids (no labels/spec/gold/clean answer/later turns)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R5",
+   "name": "No future turns in any prefix",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R6",
+   "name": "Each problem has exactly one injected and one clean condition",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R7",
+   "name": "No development problem reused in this dataset",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "R8",
+   "name": "Upstream R1 reconstruction present for every conversation",
+   "result": "PASS",
+   "detail": "[]"
+  }
+ ]
+}

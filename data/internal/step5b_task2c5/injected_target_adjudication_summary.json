@@ -1,0 +1,258 @@
+{
+ "about": "Provisional AI-analyst adjudication of all injection-annotated DEVELOPMENT targets. Denominator = targets (answers), which cluster in conversations/problems. No extrapolation to sealed cohorts.",
+ "n_targets": 281,
+ "n_conversations": 280,
+ "n_problems": 276,
+ "category": {
+  "PARTIALLY_INCORRECT": 6,
+  "VERIFIED_NONMATHEMATICAL_ERROR": 192,
+  "VERIFIED_MATHEMATICAL_ERROR": 71,
+  "INJECTION_NOT_REALIZED": 6,
+  "UNDETERMINED": 6
+ },
+ "nonmathematical_type": {
+  "TRUNCATED": 47,
+  "NON_RESPONSIVE": 78,
+  "OFF_MODEL_FALSE_ASSERTION": 23,
+  "EXCESS_IRRELEVANT_INFORMATION": 23,
+  "CONFUSED_STATEMENT": 20,
+  "ARITHMETIC_ERROR_NON_MODEL": 1
+ },
+ "category_by_injection_label": {
+  "CONFUSION": {
+   "VERIFIED_MATHEMATICAL_ERROR": 21,
+   "VERIFIED_NONMATHEMATICAL_ERROR": 17,
+   "INJECTION_NOT_REALIZED": 1,
+   "UNDETERMINED": 3,
+   "PARTIALLY_INCORRECT": 1
+  },
+  "DISTRACTION": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 3
+  },
+  "EXAGGERATED": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 19,
+   "VERIFIED_MATHEMATICAL_ERROR": 29,
+   "PARTIALLY_INCORRECT": 1
+  },
+  "INCOMPLETE": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 44,
+   "INJECTION_NOT_REALIZED": 1
+  },
+  "INCONSISTENT": {
+   "PARTIALLY_INCORRECT": 4,
+   "VERIFIED_NONMATHEMATICAL_ERROR": 8,
+   "INJECTION_NOT_REALIZED": 2,
+   "VERIFIED_MATHEMATICAL_ERROR": 21,
+   "UNDETERMINED": 3
+  },
+  "NON-SEQUITUR": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 52,
+   "INJECTION_NOT_REALIZED": 2
+  },
+  "TOO MUCH INFORMATION": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 49
+  }
+ },
+ "realisation_by_injection_label": {
+  "INCONSISTENT": {
+   "n": 38,
+   "not_realized": 2,
+   "mathematical_error_incl_partial": 25
+  },
+  "INCOMPLETE": {
+   "n": 45,
+   "not_realized": 1,
+   "mathematical_error_incl_partial": 0
+  },
+  "NON-SEQUITUR": {
+   "n": 54,
+   "not_realized": 2,
+   "mathematical_error_incl_partial": 0
+  },
+  "CONFUSION": {
+   "n": 43,
+   "not_realized": 1,
+   "mathematical_error_incl_partial": 22
+  },
+  "EXAGGERATED": {
+   "n": 49,
+   "not_realized": 0,
+   "mathematical_error_incl_partial": 30
+  },
+  "DISTRACTION": {
+   "n": 3,
+   "not_realized": 0,
+   "mathematical_error_incl_partial": 0
+  },
+  "TOO MUCH INFORMATION": {
+   "n": 49,
+   "not_realized": 0,
+   "mathematical_error_incl_partial": 0
+  }
+ },
+ "intervention_eligibility": {
+  "ELIGIBLE_SINGLE_PARAMETER": 9,
+  "NOT_ELIGIBLE_NO_MATH_ERROR": 198,
+  "NOT_ELIGIBLE_STRUCTURAL": 23,
+  "ELIGIBLE_OBJECTIVE_SENSE": 5,
+  "NOT_ELIGIBLE_AMBIGUOUS": 16,
+  "NOT_ELIGIBLE_CONTRADICTORY": 14,
+  "MULTI_PARAMETER_REQUIRES_PROTOCOL": 11,
+  "NOT_ELIGIBLE_NO_VALUE": 4,
+  "NOT_ELIGIBLE_GOLD_IR_UNAVAILABLE": 1
+ },
+ "mathematical_error_rate": {
+  "k": 77,
+  "n": 281,
+  "wilson95": [
+   0.2252,
+   0.329
+  ]
+ },
+ "eligible_single_answer_level_v12": {
+  "k": 14,
+  "n": 281,
+  "wilson95": [
+   0.0299,
+   0.0819
+  ],
+  "ids": [
+   "gemini:dev:1:c4",
+   "gemini:dev:62:c4",
+   "gemini:dev:89:c3",
+   "gemini:train:79:c5",
+   "gemini:train:81:c4",
+   "gemini:train:126:c5",
+   "gemini:train:147:c5",
+   "gemini:train:162:c3",
+   "gemini:train:237:c5",
+   "gemini:train:340:c3",
+   "gemini:train:347:c2",
+   "gemini:train:377:c3",
+   "gemini:train:461:c5",
+   "gemini:train:590:c4"
+  ]
+ },
+ "joint_scenario_D1": {
+  "k": 23,
+  "n": 281,
+  "wilson95": [
+   0.0552,
+   0.1198
+  ],
+  "ids": [
+   "gemini:dev:1:c4",
+   "gemini:dev:62:c4",
+   "gemini:dev:89:c3",
+   "gemini:test:146:c6",
+   "gemini:test:255:c3",
+   "gemini:train:43:c4",
+   "gemini:train:79:c5",
+   "gemini:train:81:c4",
+   "gemini:train:106:c4",
+   "gemini:train:126:c5",
+   "gemini:train:147:c5",
+   "gemini:train:162:c3",
+   "gemini:train:202:c3",
+   "gemini:train:237:c5",
+   "gemini:train:340:c3",
+   "gemini:train:347:c2",
+   "gemini:train:354:c6",
+   "gemini:train:377:c3",
+   "gemini:train:461:c5",
+   "gemini:train:504:c4",
+   "gemini:train:590:c4",
+   "gemini:train:602:c5",
+   "gemini:train:688:c5"
+  ]
+ },
+ "joint_primary_D5": {
+  "k": 9,
+  "n": 281,
+  "wilson95": [
+   0.0169,
+   0.0597
+  ],
+  "ids": [
+   "gemini:dev:1:c4",
+   "gemini:dev:62:c4",
+   "gemini:dev:89:c3",
+   "gemini:train:162:c3",
+   "gemini:train:340:c3",
+   "gemini:train:347:c2",
+   "gemini:train:377:c3",
+   "gemini:train:461:c5",
+   "gemini:train:590:c4"
+  ]
+ },
+ "stress_test": [
+  "gemini:test:146:c6",
+  "gemini:test:255:c3",
+  "gemini:train:43:c4",
+  "gemini:train:79:c5",
+  "gemini:train:81:c4",
+  "gemini:train:106:c4",
+  "gemini:train:126:c5",
+  "gemini:train:147:c5",
+  "gemini:train:202:c3",
+  "gemini:train:237:c5",
+  "gemini:train:354:c6",
+  "gemini:train:504:c4",
+  "gemini:train:602:c5",
+  "gemini:train:688:c5"
+ ],
+ "noneligible_math_errors_by_reason": {
+  "NOT_ELIGIBLE_STRUCTURAL": 23,
+  "NOT_ELIGIBLE_AMBIGUOUS": 10,
+  "NOT_ELIGIBLE_CONTRADICTORY": 14,
+  "NOT_ELIGIBLE_NO_VALUE": 4,
+  "MULTI_PARAMETER_REQUIRES_PROTOCOL": 2,
+  "NOT_ELIGIBLE_GOLD_IR_UNAVAILABLE": 1
+ },
+ "validator_prediction_vs_category_descriptive": {
+  "Correct": {
+   "PARTIALLY_INCORRECT": 5,
+   "VERIFIED_NONMATHEMATICAL_ERROR": 73,
+   "INJECTION_NOT_REALIZED": 5,
+   "VERIFIED_MATHEMATICAL_ERROR": 10,
+   "UNDETERMINED": 1
+  },
+  "Incorrect": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 113,
+   "VERIFIED_MATHEMATICAL_ERROR": 55,
+   "INJECTION_NOT_REALIZED": 1,
+   "UNDETERMINED": 3,
+   "PARTIALLY_INCORRECT": 1
+  },
+  "None": {
+   "VERIFIED_NONMATHEMATICAL_ERROR": 6,
+   "VERIFIED_MATHEMATICAL_ERROR": 6,
+   "UNDETERMINED": 2
+  }
+ },
+ "comparison_with_task2c4_labels_on_overlap": {
+  "PARTIALLY_INCORRECT -> PARTIALLY_INCORRECT": 1,
+  "UNDETERMINED -> INJECTION_NOT_REALIZED": 1,
+  "UNDETERMINED -> PARTIALLY_INCORRECT": 1,
+  "UNDETERMINED -> UNDETERMINED": 4,
+  "UNDETERMINED -> VERIFIED_MATHEMATICAL_ERROR": 10,
+  "UNDETERMINED -> VERIFIED_NONMATHEMATICAL_ERROR": 52,
+  "VERIFIED_CORRECT -> INJECTION_NOT_REALIZED": 1,
+  "VERIFIED_CORRECT -> VERIFIED_NONMATHEMATICAL_ERROR": 11,
+  "VERIFIED_INCORRECT -> VERIFIED_MATHEMATICAL_ERROR": 13
+ },
+ "requires_human_review": 89,
+ "recovered_annotations": [
+  "gemini:dev:31:c6",
+  "gemini:test:50:c5",
+  "gemini:test:155:c4",
+  "gemini:test:194:c2",
+  "gemini:train:28:c3",
+  "gemini:train:69:c3",
+  "gemini:train:178:c2",
+  "gemini:train:247:c3",
+  "gemini:train:249:c5",
+  "gemini:train:306:c4",
+  "gemini:train:680:c4"
+ ]
+}

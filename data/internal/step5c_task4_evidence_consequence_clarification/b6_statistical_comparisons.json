@@ -1,0 +1,86 @@
+{
+ "B6-H vs B2_RULES [imm]": {
+  "a_correct_only": 24,
+  "b_correct_only": 10,
+  "exact_p": 0.02431,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-EC vs B2_RULES [imm]": {
+  "a_correct_only": 3,
+  "b_correct_only": 3,
+  "exact_p": 1.0,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs B5-H [imm]": {
+  "a_correct_only": 10,
+  "b_correct_only": 18,
+  "exact_p": 0.18493,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs CLAUDE_SUBAGENT [imm]": {
+  "a_correct_only": 12,
+  "b_correct_only": 34,
+  "exact_p": 0.00164,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-E vs B6-C [imm]": {
+  "a_correct_only": 20,
+  "b_correct_only": 47,
+  "exact_p": 0.00131,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-EC vs B6-E [imm]": {
+  "a_correct_only": 0,
+  "b_correct_only": 1,
+  "exact_p": 1.0,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-EC vs B6-C [imm]": {
+  "a_correct_only": 19,
+  "b_correct_only": 47,
+  "exact_p": 0.00076,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs B6-EC [imm]": {
+  "a_correct_only": 21,
+  "b_correct_only": 7,
+  "exact_p": 0.01254,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs B4_S1+B2 [imm]": {
+  "a_correct_only": 27,
+  "b_correct_only": 20,
+  "exact_p": 0.38169,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs B2_RULES [ev]": {
+  "a_correct_only": 4,
+  "b_correct_only": 3,
+  "exact_p": 1.0,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-A vs B6-EC [ev]": {
+  "a_correct_only": 1,
+  "b_correct_only": 0,
+  "exact_p": 1.0,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ },
+ "B6-H vs CLAUDE_SUBAGENT [ev]": {
+  "a_correct_only": 15,
+  "b_correct_only": 50,
+  "exact_p": 2e-05,
+  "n_decided_pairs_compared": 178,
+  "label": "exploratory; correct = (clarified) == (clarification required); ASK/DEFER/ABSTAIN count as not clarified"
+ }
+}

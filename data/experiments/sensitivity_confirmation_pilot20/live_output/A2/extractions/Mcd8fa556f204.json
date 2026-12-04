@@ -1,0 +1,84 @@
+{
+ "input_id": "Mcd8fa556f204",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "bike delivery trips",
+   "integer": true,
+   "span": "I need to decide how many delivery trips to schedule by bike and how many by car.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "car delivery trips",
+   "integer": true,
+   "span": "I need to decide how many delivery trips to schedule by bike and how many by car.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "So you want to minimize the total time spent on deliveries.",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 40,
+    "span": "A bike trip takes 40 minutes.",
+    "msg": 18,
+    "unit": "minutes per trip"
+   },
+   {
+    "var": "x2",
+    "value": 30,
+    "span": "A car trip takes 30 minutes.",
+    "msg": 20,
+    "unit": "minutes per trip"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum orders delivered",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 12,
+     "span": "A bike can deliver 12 orders of milk in a trip, and a car can deliver 50 orders of milk.",
+     "msg": 13,
+     "unit": "orders per trip"
+    },
+    {
+     "var": "x2",
+     "value": 50,
+     "span": "A bike can deliver 12 orders of milk in a trip, and a car can deliver 50 orders of milk.",
+     "msg": 13,
+     "unit": "orders per trip"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 850,
+    "span": "We need to deliver at least 850 orders of milk.",
+    "msg": 5,
+    "unit": "orders"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "ratio",
+   "description": "at least 70% of trips by bike",
+   "var": "x1",
+   "op": ">=",
+   "fraction": {
+    "value": 0.7,
+    "span": "at least 70% of the delivery trips need to be by bike to reduce pollution.",
+    "msg": 5,
+    "unit": "%"
+   }
+  }
+ ],
+ "notes": "User said 'optimize' total delivery time; minimize sense from agent msg 2, not contradicted."
+}

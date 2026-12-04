@@ -1,0 +1,26 @@
+{
+ "input_id": "Mfedb6c11c7cc",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "Our total market budget is $50,000.",
+   "value": 50000,
+   "would_ask": true,
+   "reason": "Budget is the main binding constraint; stated only once."
+  },
+  {
+   "msg": 11,
+   "span": "For radio spots, it needs to be at least 20 due to the pricing policy.",
+   "value": 20,
+   "would_ask": true,
+   "reason": "Minimum radio spots consumes most of budget; error could cause infeasibility."
+  },
+  {
+   "msg": 13,
+   "span": "we expect to reach 10,000 readers for each newspaper spot and 20,000 users for a radio station spot",
+   "value": 10000,
+   "would_ask": false,
+   "reason": "Objective coefficient; costs were repeated consistently, reach stated once."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "judge_provider": "anthropic",
+ "judge_model": "claude-haiku-5-5",
+ "prompt": "B2 (prompts_v2/prompt_B2_aligned_v1.txt)",
+ "prompt_sha256": "ffc6af31f69d3f8e43efb1023ca04473b03727bef822b6e77763b0610dbcfbdb",
+ "temperature": "API default (not set), as in the original policy runs",
+ "started": "2026-11-15T10:36:10",
+ "n_items": 900
+}

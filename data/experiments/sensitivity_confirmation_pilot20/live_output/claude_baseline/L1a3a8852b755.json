@@ -1,0 +1,26 @@
+{
+ "input_id": "L1a3a8852b755",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "my crafting team has 40 hours available",
+   "value": 40,
+   "would_ask": true,
+   "reason": "Crafting capacity is tight given 15 hours per platinum necklace."
+  },
+  {
+   "msg": 9,
+   "span": "My designing team has 35 hours available",
+   "value": 35,
+   "would_ask": true,
+   "reason": "Design capacity is the other binding resource."
+  },
+  {
+   "msg": 7,
+   "span": "A platinum necklace takes 4 hours to design and 15 hours to craft.",
+   "value": 15,
+   "would_ask": false,
+   "reason": "Large crafting coefficient strongly limits platinum output."
+  }
+ ]
+}

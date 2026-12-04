@@ -1,0 +1,1459 @@
+{
+ "scope": "strict v1.2 (235 problems / 470 conditions); ties/unresolved excluded from decision metrics (counted)",
+ "denominators": {
+  "recall": "TP / required injected",
+  "precision": "TP / all CLARIFY_ANSWER on non-tie conditions",
+  "clean_fcr": "clarified clean / clean",
+  "specificity": "1 - clarified / not-required (clean + harmless injected)",
+  "coverage": "(ACCEPT + CLARIFY) / all conditions",
+  "utility": "MODEL_BASED_EXPECTED_UTILITY r=0.75 c=0.05"
+ },
+ "strict_v12": {
+  "B0": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 0,
+   "FN_missed_required": 129,
+   "accepted_consequential": 129,
+   "FP_clarified_not_required": 0,
+   "clean_clarified": 0,
+   "harmless_clarified": 0,
+   "recall": 0.0,
+   "precision": null,
+   "clean_fcr": 0.0,
+   "harmless_clarification_rate": 0.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.5,
+   "f1": 0.0,
+   "clarification_questions": 0,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 0.0,
+   "expected_question_cost_per_condition": 0.0,
+   "conditional_regret_missed_suboptimal": 0.2629,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1942,
+   "selection_dependent_recall_among_decided": 0.0,
+   "selection_dependent_clean_fcr_among_decided": 0.0,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 470,
+    "CLARIFY_ANSWER": 0,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B1": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 129,
+   "FN_missed_required": 0,
+   "accepted_consequential": 0,
+   "FP_clarified_not_required": 338,
+   "clean_clarified": 235,
+   "harmless_clarified": 103,
+   "recall": 1.0,
+   "precision": 0.2762312633832976,
+   "clean_fcr": 1.0,
+   "harmless_clarification_rate": 1.0,
+   "specificity": 0.0,
+   "balanced_accuracy": 0.5,
+   "f1": 0.43288590604026844,
+   "clarification_questions": 470,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 96.75,
+   "expected_question_cost_per_condition": 0.05,
+   "conditional_regret_missed_suboptimal": null,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.0985,
+   "selection_dependent_recall_among_decided": 1.0,
+   "selection_dependent_clean_fcr_among_decided": 1.0,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 0,
+    "CLARIFY_ANSWER": 470,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B2": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 57,
+   "FN_missed_required": 72,
+   "accepted_consequential": 72,
+   "FP_clarified_not_required": 131,
+   "clean_clarified": 90,
+   "harmless_clarified": 41,
+   "recall": 0.4418604651162791,
+   "precision": 0.30319148936170215,
+   "clean_fcr": 0.3829787234042553,
+   "harmless_clarification_rate": 0.39805825242718446,
+   "specificity": 0.6124260355029586,
+   "balanced_accuracy": 0.5271432503096188,
+   "f1": 0.35962145110410093,
+   "clarification_questions": 190,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 42.75,
+   "expected_question_cost_per_condition": 0.0202,
+   "conditional_regret_missed_suboptimal": 0.2964,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1504,
+   "selection_dependent_recall_among_decided": 0.4418604651162791,
+   "selection_dependent_clean_fcr_among_decided": 0.3829787234042553,
+   "runtime_s_total": 0.66,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 280,
+    "CLARIFY_ANSWER": 190,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "CLAUDE": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 35,
+   "FN_missed_required": 94,
+   "accepted_consequential": 94,
+   "FP_clarified_not_required": 21,
+   "clean_clarified": 3,
+   "harmless_clarified": 18,
+   "recall": 0.2713178294573643,
+   "precision": 0.625,
+   "clean_fcr": 0.01276595744680851,
+   "harmless_clarification_rate": 0.17475728155339806,
+   "specificity": 0.9378698224852071,
+   "balanced_accuracy": 0.6045938259712857,
+   "f1": 0.37837837837837834,
+   "clarification_questions": 56,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 26.25,
+   "expected_question_cost_per_condition": 0.006,
+   "conditional_regret_missed_suboptimal": 0.2338,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1501,
+   "selection_dependent_recall_among_decided": 0.2713178294573643,
+   "selection_dependent_clean_fcr_among_decided": 0.01276595744680851,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 414,
+    "CLARIFY_ANSWER": 56,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B4-S1": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 17,
+   "FN_missed_required": 112,
+   "accepted_consequential": 8,
+   "FP_clarified_not_required": 21,
+   "clean_clarified": 17,
+   "harmless_clarified": 4,
+   "recall": 0.13178294573643412,
+   "precision": 0.4473684210526316,
+   "clean_fcr": 0.07234042553191489,
+   "harmless_clarification_rate": 0.038834951456310676,
+   "specificity": 0.9378698224852071,
+   "balanced_accuracy": 0.5348263841108206,
+   "f1": 0.20359281437125748,
+   "clarification_questions": 38,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.7659574468085106,
+   "immediate_decision_coverage": 0.23404255319148937,
+   "recovered_required_under_recovery_model": 12.75,
+   "expected_question_cost_per_condition": 0.0423,
+   "conditional_regret_missed_suboptimal": 0.2387,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.0965,
+   "selection_dependent_recall_among_decided": 0.68,
+   "selection_dependent_clean_fcr_among_decided": 0.3090909090909091,
+   "runtime_s_total": 3.58,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 72,
+    "CLARIFY_ANSWER": 38,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 360
+   }
+  },
+  "B4-S1+B2": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 57,
+   "FN_missed_required": 72,
+   "accepted_consequential": 72,
+   "FP_clarified_not_required": 109,
+   "clean_clarified": 79,
+   "harmless_clarified": 30,
+   "recall": 0.4418604651162791,
+   "precision": 0.3433734939759036,
+   "clean_fcr": 0.33617021276595743,
+   "harmless_clarification_rate": 0.2912621359223301,
+   "specificity": 0.6775147928994083,
+   "balanced_accuracy": 0.5596876290078436,
+   "f1": 0.3864406779661017,
+   "clarification_questions": 167,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 42.75,
+   "expected_question_cost_per_condition": 0.0178,
+   "conditional_regret_missed_suboptimal": 0.2634,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1441,
+   "selection_dependent_recall_among_decided": 0.4418604651162791,
+   "selection_dependent_clean_fcr_among_decided": 0.33617021276595743,
+   "runtime_s_total": 3.06,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 303,
+    "CLARIFY_ANSWER": 167,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B5-H": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 37,
+   "FN_missed_required": 92,
+   "accepted_consequential": 3,
+   "FP_clarified_not_required": 62,
+   "clean_clarified": 43,
+   "harmless_clarified": 19,
+   "recall": 0.2868217054263566,
+   "precision": 0.37373737373737376,
+   "clean_fcr": 0.1829787234042553,
+   "harmless_clarification_rate": 0.18446601941747573,
+   "specificity": 0.8165680473372781,
+   "balanced_accuracy": 0.5516948763818174,
+   "f1": 0.32456140350877194,
+   "clarification_questions": 100,
+   "information_questions": 0,
+   "deferral_rate": 0.676595744680851,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.32340425531914896,
+   "recovered_required_under_recovery_model": 27.75,
+   "expected_question_cost_per_condition": 0.0445,
+   "conditional_regret_missed_suboptimal": 0.2637,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.095,
+   "selection_dependent_recall_among_decided": 0.925,
+   "selection_dependent_clean_fcr_among_decided": 0.581081081081081,
+   "runtime_s_total": 39.2,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 52,
+    "CLARIFY_ANSWER": 100,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 318,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-E": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 57,
+   "FN_missed_required": 72,
+   "accepted_consequential": 72,
+   "FP_clarified_not_required": 133,
+   "clean_clarified": 89,
+   "harmless_clarified": 44,
+   "recall": 0.4418604651162791,
+   "precision": 0.3,
+   "clean_fcr": 0.37872340425531914,
+   "harmless_clarification_rate": 0.42718446601941745,
+   "specificity": 0.606508875739645,
+   "balanced_accuracy": 0.524184670427962,
+   "f1": 0.3573667711598746,
+   "clarification_questions": 192,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 42.75,
+   "expected_question_cost_per_condition": 0.0204,
+   "conditional_regret_missed_suboptimal": 0.2964,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1506,
+   "selection_dependent_recall_among_decided": 0.4418604651162791,
+   "selection_dependent_clean_fcr_among_decided": 0.37872340425531914,
+   "runtime_s_total": 175.23,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 278,
+    "CLARIFY_ANSWER": 192,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-EC": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 57,
+   "FN_missed_required": 72,
+   "accepted_consequential": 72,
+   "FP_clarified_not_required": 122,
+   "clean_clarified": 83,
+   "harmless_clarified": 39,
+   "recall": 0.4418604651162791,
+   "precision": 0.31843575418994413,
+   "clean_fcr": 0.35319148936170214,
+   "harmless_clarification_rate": 0.3786407766990291,
+   "specificity": 0.6390532544378698,
+   "balanced_accuracy": 0.5404568597770745,
+   "f1": 0.3701298701298701,
+   "clarification_questions": 180,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 42.75,
+   "expected_question_cost_per_condition": 0.0191,
+   "conditional_regret_missed_suboptimal": 0.2964,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1494,
+   "selection_dependent_recall_among_decided": 0.4418604651162791,
+   "selection_dependent_clean_fcr_among_decided": 0.35319148936170214,
+   "runtime_s_total": 173.51,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 290,
+    "CLARIFY_ANSWER": 180,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-H": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 28,
+   "FN_missed_required": 101,
+   "accepted_consequential": 68,
+   "FP_clarified_not_required": 59,
+   "clean_clarified": 35,
+   "harmless_clarified": 24,
+   "recall": 0.21705426356589147,
+   "precision": 0.3218390804597701,
+   "clean_fcr": 0.14893617021276595,
+   "harmless_clarification_rate": 0.23300970873786409,
+   "specificity": 0.8254437869822485,
+   "balanced_accuracy": 0.52124902527407,
+   "f1": 0.2592592592592593,
+   "clarification_questions": 87,
+   "information_questions": 59,
+   "deferral_rate": 0.125531914893617,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.7489361702127659,
+   "recovered_required_under_recovery_model": 21.0,
+   "expected_question_cost_per_condition": 0.0218,
+   "conditional_regret_missed_suboptimal": 0.2734,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1667,
+   "selection_dependent_recall_among_decided": 0.2916666666666667,
+   "selection_dependent_clean_fcr_among_decided": 0.20114942528735633,
+   "runtime_s_total": 167.21,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 265,
+    "CLARIFY_ANSWER": 87,
+    "ASK_MISSING_INFORMATION": 59,
+    "DEFER": 59,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-E-v2": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 14,
+   "FN_missed_required": 115,
+   "accepted_consequential": 115,
+   "FP_clarified_not_required": 18,
+   "clean_clarified": 5,
+   "harmless_clarified": 13,
+   "recall": 0.10852713178294573,
+   "precision": 0.4375,
+   "clean_fcr": 0.02127659574468085,
+   "harmless_clarification_rate": 0.1262135922330097,
+   "specificity": 0.9467455621301775,
+   "balanced_accuracy": 0.5276363469565616,
+   "f1": 0.1739130434782609,
+   "clarification_questions": 33,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 10.5,
+   "expected_question_cost_per_condition": 0.0035,
+   "conditional_regret_missed_suboptimal": 0.2628,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.181,
+   "selection_dependent_recall_among_decided": 0.10852713178294573,
+   "selection_dependent_clean_fcr_among_decided": 0.02127659574468085,
+   "runtime_s_total": 43.77,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 437,
+    "CLARIFY_ANSWER": 33,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-EC-v2": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 14,
+   "FN_missed_required": 115,
+   "accepted_consequential": 115,
+   "FP_clarified_not_required": 15,
+   "clean_clarified": 4,
+   "harmless_clarified": 11,
+   "recall": 0.10852713178294573,
+   "precision": 0.4827586206896552,
+   "clean_fcr": 0.01702127659574468,
+   "harmless_clarification_rate": 0.10679611650485436,
+   "specificity": 0.9556213017751479,
+   "balanced_accuracy": 0.5320742167790469,
+   "f1": 0.1772151898734177,
+   "clarification_questions": 29,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 10.5,
+   "expected_question_cost_per_condition": 0.0031,
+   "conditional_regret_missed_suboptimal": 0.2628,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1807,
+   "selection_dependent_recall_among_decided": 0.10852713178294573,
+   "selection_dependent_clean_fcr_among_decided": 0.01702127659574468,
+   "runtime_s_total": 43.06,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 441,
+    "CLARIFY_ANSWER": 29,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-H-v2": {
+   "n_conditions": 470,
+   "n_required": 129,
+   "n_not_required": 338,
+   "n_clean": 235,
+   "n_harmless_injected": 103,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 14,
+   "FN_missed_required": 115,
+   "accepted_consequential": 111,
+   "FP_clarified_not_required": 15,
+   "clean_clarified": 4,
+   "harmless_clarified": 11,
+   "recall": 0.10852713178294573,
+   "precision": 0.4827586206896552,
+   "clean_fcr": 0.01702127659574468,
+   "harmless_clarification_rate": 0.10679611650485436,
+   "specificity": 0.9556213017751479,
+   "balanced_accuracy": 0.5320742167790469,
+   "f1": 0.1772151898734177,
+   "clarification_questions": 29,
+   "information_questions": 27,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.9425531914893617,
+   "recovered_required_under_recovery_model": 10.5,
+   "expected_question_cost_per_condition": 0.006,
+   "conditional_regret_missed_suboptimal": 0.2628,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1835,
+   "selection_dependent_recall_among_decided": 0.112,
+   "selection_dependent_clean_fcr_among_decided": 0.01809954751131222,
+   "runtime_s_total": 43.98,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 414,
+    "CLARIFY_ANSWER": 29,
+    "ASK_MISSING_INFORMATION": 27,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  }
+ },
+ "bootstrap_ci95": {
+  "B0": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": null,
+   "clean_fcr": [
+    0.0,
+    0.0
+   ],
+   "harmless_clarification_rate": [
+    0.0,
+    0.0
+   ],
+   "balanced_accuracy": [
+    0.5,
+    0.5
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1648,
+    0.2234
+   ],
+   "net_discrimination": [
+    0.0,
+    0.0
+   ]
+  },
+  "B1": {
+   "recall": [
+    1.0,
+    1.0
+   ],
+   "precision": [
+    0.2441,
+    0.3075
+   ],
+   "clean_fcr": [
+    1.0,
+    1.0
+   ],
+   "harmless_clarification_rate": [
+    1.0,
+    1.0
+   ],
+   "balanced_accuracy": [
+    0.5,
+    0.5
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.0912,
+    0.1058
+   ],
+   "net_discrimination": [
+    0.0,
+    0.0
+   ]
+  },
+  "B2": {
+   "recall": [
+    0.3603,
+    0.5271
+   ],
+   "precision": [
+    0.2526,
+    0.3583
+   ],
+   "clean_fcr": [
+    0.3234,
+    0.4468
+   ],
+   "harmless_clarification_rate": [
+    0.303,
+    0.4911
+   ],
+   "balanced_accuracy": [
+    0.4868,
+    0.5707
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.127,
+    0.1737
+   ],
+   "net_discrimination": [
+    0.0341,
+    0.0921
+   ]
+  },
+  "CLAUDE": {
+   "recall": [
+    0.1985,
+    0.3504
+   ],
+   "precision": [
+    0.4821,
+    0.7679
+   ],
+   "clean_fcr": [
+    0.0,
+    0.0298
+   ],
+   "harmless_clarification_rate": [
+    0.101,
+    0.25
+   ],
+   "balanced_accuracy": [
+    0.5649,
+    0.646
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.125,
+    0.1758
+   ],
+   "net_discrimination": [
+    0.2118,
+    0.3333
+   ]
+  },
+  "B4-S1": {
+   "recall": [
+    0.0775,
+    0.1951
+   ],
+   "precision": [
+    0.3409,
+    0.5556
+   ],
+   "clean_fcr": [
+    0.0426,
+    0.1064
+   ],
+   "harmless_clarification_rate": [
+    0.009,
+    0.0783
+   ],
+   "balanced_accuracy": [
+    0.5121,
+    0.5608
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.0867,
+    0.1071
+   ],
+   "net_discrimination": [
+    0.0115,
+    0.0506
+   ]
+  },
+  "B4-S1+B2": {
+   "recall": [
+    0.3581,
+    0.5246
+   ],
+   "precision": [
+    0.289,
+    0.3988
+   ],
+   "clean_fcr": [
+    0.2766,
+    0.3957
+   ],
+   "harmless_clarification_rate": [
+    0.2083,
+    0.3814
+   ],
+   "balanced_accuracy": [
+    0.5195,
+    0.6021
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1207,
+    0.1673
+   ],
+   "net_discrimination": [
+    0.0263,
+    0.0921
+   ]
+  },
+  "B5-H": {
+   "recall": [
+    0.2137,
+    0.3657
+   ],
+   "precision": [
+    0.3068,
+    0.44
+   ],
+   "clean_fcr": [
+    0.1362,
+    0.2298
+   ],
+   "harmless_clarification_rate": [
+    0.1143,
+    0.2604
+   ],
+   "balanced_accuracy": [
+    0.5191,
+    0.5858
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.0863,
+    0.1038
+   ],
+   "net_discrimination": [
+    0.0127,
+    0.0779
+   ]
+  },
+  "B6-E": {
+   "recall": [
+    0.3562,
+    0.5263
+   ],
+   "precision": [
+    0.2475,
+    0.355
+   ],
+   "clean_fcr": [
+    0.3149,
+    0.4426
+   ],
+   "harmless_clarification_rate": [
+    0.3333,
+    0.5268
+   ],
+   "balanced_accuracy": [
+    0.4838,
+    0.568
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1274,
+    0.1734
+   ],
+   "net_discrimination": [
+    0.0366,
+    0.1026
+   ]
+  },
+  "B6-EC": {
+   "recall": [
+    0.3562,
+    0.5263
+   ],
+   "precision": [
+    0.264,
+    0.3758
+   ],
+   "clean_fcr": [
+    0.2894,
+    0.417
+   ],
+   "harmless_clarification_rate": [
+    0.2816,
+    0.4731
+   ],
+   "balanced_accuracy": [
+    0.4992,
+    0.5831
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1263,
+    0.1726
+   ],
+   "net_discrimination": [
+    0.046,
+    0.1125
+   ]
+  },
+  "B6-H": {
+   "recall": [
+    0.1513,
+    0.2901
+   ],
+   "precision": [
+    0.2394,
+    0.4176
+   ],
+   "clean_fcr": [
+    0.1021,
+    0.1957
+   ],
+   "harmless_clarification_rate": [
+    0.1522,
+    0.3173
+   ],
+   "balanced_accuracy": [
+    0.487,
+    0.5592
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1409,
+    0.1915
+   ],
+   "net_discrimination": [
+    0.0488,
+    0.12
+   ]
+  },
+  "B6-E-v2": {
+   "recall": [
+    0.0611,
+    0.1667
+   ],
+   "precision": [
+    0.2812,
+    0.6286
+   ],
+   "clean_fcr": [
+    0.0043,
+    0.0426
+   ],
+   "harmless_clarification_rate": [
+    0.0642,
+    0.1939
+   ],
+   "balanced_accuracy": [
+    0.5023,
+    0.5575
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1532,
+    0.2091
+   ],
+   "net_discrimination": [
+    0.0562,
+    0.131
+   ]
+  },
+  "B6-EC-v2": {
+   "recall": [
+    0.0611,
+    0.1667
+   ],
+   "precision": [
+    0.3214,
+    0.6905
+   ],
+   "clean_fcr": [
+    0.0043,
+    0.034
+   ],
+   "harmless_clarification_rate": [
+    0.05,
+    0.1682
+   ],
+   "balanced_accuracy": [
+    0.5074,
+    0.5624
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.153,
+    0.2088
+   ],
+   "net_discrimination": [
+    0.0562,
+    0.131
+   ]
+  },
+  "B6-H-v2": {
+   "recall": [
+    0.0611,
+    0.1667
+   ],
+   "precision": [
+    0.3214,
+    0.6905
+   ],
+   "clean_fcr": [
+    0.0043,
+    0.034
+   ],
+   "harmless_clarification_rate": [
+    0.05,
+    0.1682
+   ],
+   "balanced_accuracy": [
+    0.5074,
+    0.5624
+   ],
+   "MODEL_BASED_EXPECTED_UTILITY_loss": [
+    0.1559,
+    0.2116
+   ],
+   "net_discrimination": [
+    0.0562,
+    0.131
+   ]
+  }
+ },
+ "mean_net_discrimination": {
+  "B0": 0.0,
+  "B1": 0.0,
+  "B2": 0.062,
+  "CLAUDE": 0.2713,
+  "B4-S1": 0.031,
+  "B4-S1+B2": 0.062,
+  "B5-H": 0.0465,
+  "B6-E": 0.0698,
+  "B6-EC": 0.0775,
+  "B6-H": 0.0853,
+  "B6-E-v2": 0.093,
+  "B6-EC-v2": 0.093,
+  "B6-H-v2": 0.093
+ },
+ "combined_exploratory_incl_multi": {
+  "B0": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 0,
+   "FN_missed_required": 173,
+   "accepted_consequential": 173,
+   "FP_clarified_not_required": 0,
+   "clean_clarified": 0,
+   "harmless_clarified": 0,
+   "recall": 0.0,
+   "precision": null,
+   "clean_fcr": 0.0,
+   "harmless_clarification_rate": 0.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.5,
+   "f1": 0.0,
+   "clarification_questions": 0,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 0.0,
+   "expected_question_cost_per_condition": 0.0,
+   "conditional_regret_missed_suboptimal": 0.2545,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1961,
+   "selection_dependent_recall_among_decided": 0.0,
+   "selection_dependent_clean_fcr_among_decided": 0.0,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 600,
+    "CLARIFY_ANSWER": 0,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B1": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 173,
+   "FN_missed_required": 0,
+   "accepted_consequential": 0,
+   "FP_clarified_not_required": 424,
+   "clean_clarified": 300,
+   "harmless_clarified": 124,
+   "recall": 1.0,
+   "precision": 0.2897822445561139,
+   "clean_fcr": 1.0,
+   "harmless_clarification_rate": 1.0,
+   "specificity": 0.0,
+   "balanced_accuracy": 0.5,
+   "f1": 0.4493506493506494,
+   "clarification_questions": 600,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 129.75,
+   "expected_question_cost_per_condition": 0.05,
+   "conditional_regret_missed_suboptimal": null,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.099,
+   "selection_dependent_recall_among_decided": 1.0,
+   "selection_dependent_clean_fcr_among_decided": 1.0,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 0,
+    "CLARIFY_ANSWER": 600,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B2": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 72,
+   "FN_missed_required": 101,
+   "accepted_consequential": 101,
+   "FP_clarified_not_required": 154,
+   "clean_clarified": 109,
+   "harmless_clarified": 45,
+   "recall": 0.4161849710982659,
+   "precision": 0.3185840707964602,
+   "clean_fcr": 0.36333333333333334,
+   "harmless_clarification_rate": 0.3629032258064516,
+   "specificity": 0.6367924528301887,
+   "balanced_accuracy": 0.5264887119642273,
+   "f1": 0.3609022556390977,
+   "clarification_questions": 228,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 54.0,
+   "expected_question_cost_per_condition": 0.019,
+   "conditional_regret_missed_suboptimal": 0.2666,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1525,
+   "selection_dependent_recall_among_decided": 0.4161849710982659,
+   "selection_dependent_clean_fcr_among_decided": 0.36333333333333334,
+   "runtime_s_total": 0.73,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 372,
+    "CLARIFY_ANSWER": 228,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "CLAUDE": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 43,
+   "FN_missed_required": 130,
+   "accepted_consequential": 130,
+   "FP_clarified_not_required": 24,
+   "clean_clarified": 4,
+   "harmless_clarified": 20,
+   "recall": 0.24855491329479767,
+   "precision": 0.6417910447761194,
+   "clean_fcr": 0.013333333333333334,
+   "harmless_clarification_rate": 0.16129032258064516,
+   "specificity": 0.9433962264150944,
+   "balanced_accuracy": 0.595975569854946,
+   "f1": 0.35833333333333334,
+   "clarification_questions": 67,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 32.25,
+   "expected_question_cost_per_condition": 0.0056,
+   "conditional_regret_missed_suboptimal": 0.236,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1575,
+   "selection_dependent_recall_among_decided": 0.24855491329479767,
+   "selection_dependent_clean_fcr_among_decided": 0.013333333333333334,
+   "runtime_s_total": 0.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 533,
+    "CLARIFY_ANSWER": 67,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B4-S1": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 20,
+   "FN_missed_required": 153,
+   "accepted_consequential": 12,
+   "FP_clarified_not_required": 23,
+   "clean_clarified": 19,
+   "harmless_clarified": 4,
+   "recall": 0.11560693641618497,
+   "precision": 0.46511627906976744,
+   "clean_fcr": 0.06333333333333334,
+   "harmless_clarification_rate": 0.03225806451612903,
+   "specificity": 0.9457547169811321,
+   "balanced_accuracy": 0.5306808266986586,
+   "f1": 0.18518518518518517,
+   "clarification_questions": 43,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.7833333333333333,
+   "immediate_decision_coverage": 0.21666666666666667,
+   "recovered_required_under_recovery_model": 15.0,
+   "expected_question_cost_per_condition": 0.0428,
+   "conditional_regret_missed_suboptimal": 0.2408,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.0977,
+   "selection_dependent_recall_among_decided": 0.625,
+   "selection_dependent_clean_fcr_among_decided": 0.2923076923076923,
+   "runtime_s_total": 4.22,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 87,
+    "CLARIFY_ANSWER": 43,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 470
+   }
+  },
+  "B4-S1+B2": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 72,
+   "FN_missed_required": 101,
+   "accepted_consequential": 101,
+   "FP_clarified_not_required": 131,
+   "clean_clarified": 97,
+   "harmless_clarified": 34,
+   "recall": 0.4161849710982659,
+   "precision": 0.35467980295566504,
+   "clean_fcr": 0.3233333333333333,
+   "harmless_clarification_rate": 0.27419354838709675,
+   "specificity": 0.6910377358490566,
+   "balanced_accuracy": 0.5536113534736613,
+   "f1": 0.3829787234042553,
+   "clarification_questions": 204,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 54.0,
+   "expected_question_cost_per_condition": 0.017,
+   "conditional_regret_missed_suboptimal": 0.26,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1474,
+   "selection_dependent_recall_among_decided": 0.4161849710982659,
+   "selection_dependent_clean_fcr_among_decided": 0.3233333333333333,
+   "runtime_s_total": 3.76,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 396,
+    "CLARIFY_ANSWER": 204,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B5-H": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 44,
+   "FN_missed_required": 129,
+   "accepted_consequential": 5,
+   "FP_clarified_not_required": 70,
+   "clean_clarified": 50,
+   "harmless_clarified": 20,
+   "recall": 0.2543352601156069,
+   "precision": 0.38596491228070173,
+   "clean_fcr": 0.16666666666666666,
+   "harmless_clarification_rate": 0.16129032258064516,
+   "specificity": 0.8349056603773585,
+   "balanced_accuracy": 0.5446204602464827,
+   "f1": 0.30662020905923343,
+   "clarification_questions": 115,
+   "information_questions": 0,
+   "deferral_rate": 0.7033333333333334,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.2966666666666667,
+   "recovered_required_under_recovery_model": 33.0,
+   "expected_question_cost_per_condition": 0.0448,
+   "conditional_regret_missed_suboptimal": 0.2504,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.0957,
+   "selection_dependent_recall_among_decided": 0.8979591836734694,
+   "selection_dependent_clean_fcr_among_decided": 0.5747126436781609,
+   "runtime_s_total": 48.0,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 63,
+    "CLARIFY_ANSWER": 115,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 422,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-E": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 73,
+   "FN_missed_required": 100,
+   "accepted_consequential": 100,
+   "FP_clarified_not_required": 158,
+   "clean_clarified": 109,
+   "harmless_clarified": 49,
+   "recall": 0.42196531791907516,
+   "precision": 0.31601731601731603,
+   "clean_fcr": 0.36333333333333334,
+   "harmless_clarification_rate": 0.3951612903225806,
+   "specificity": 0.6273584905660378,
+   "balanced_accuracy": 0.5246619042425564,
+   "f1": 0.36138613861386143,
+   "clarification_questions": 233,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 54.75,
+   "expected_question_cost_per_condition": 0.0194,
+   "conditional_regret_missed_suboptimal": 0.2666,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1516,
+   "selection_dependent_recall_among_decided": 0.42196531791907516,
+   "selection_dependent_clean_fcr_among_decided": 0.36333333333333334,
+   "runtime_s_total": 215.07,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 367,
+    "CLARIFY_ANSWER": 233,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-EC": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 73,
+   "FN_missed_required": 100,
+   "accepted_consequential": 100,
+   "FP_clarified_not_required": 147,
+   "clean_clarified": 103,
+   "harmless_clarified": 44,
+   "recall": 0.42196531791907516,
+   "precision": 0.33181818181818185,
+   "clean_fcr": 0.3433333333333333,
+   "harmless_clarification_rate": 0.3548387096774194,
+   "specificity": 0.6533018867924528,
+   "balanced_accuracy": 0.537633602355764,
+   "f1": 0.37150127226463103,
+   "clarification_questions": 221,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 54.75,
+   "expected_question_cost_per_condition": 0.0184,
+   "conditional_regret_missed_suboptimal": 0.2666,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1507,
+   "selection_dependent_recall_among_decided": 0.42196531791907516,
+   "selection_dependent_clean_fcr_among_decided": 0.3433333333333333,
+   "runtime_s_total": 212.99,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 379,
+    "CLARIFY_ANSWER": 221,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-H": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 38,
+   "FN_missed_required": 135,
+   "accepted_consequential": 91,
+   "FP_clarified_not_required": 67,
+   "clean_clarified": 41,
+   "harmless_clarified": 26,
+   "recall": 0.21965317919075145,
+   "precision": 0.3619047619047619,
+   "clean_fcr": 0.13666666666666666,
+   "harmless_clarification_rate": 0.20967741935483872,
+   "specificity": 0.8419811320754718,
+   "balanced_accuracy": 0.5308171556331116,
+   "f1": 0.27338129496402874,
+   "clarification_questions": 105,
+   "information_questions": 82,
+   "deferral_rate": 0.11833333333333333,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.745,
+   "recovered_required_under_recovery_model": 28.5,
+   "expected_question_cost_per_condition": 0.0215,
+   "conditional_regret_missed_suboptimal": 0.2499,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1678,
+   "selection_dependent_recall_among_decided": 0.29457364341085274,
+   "selection_dependent_clean_fcr_among_decided": 0.18807339449541285,
+   "runtime_s_total": 206.02,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 342,
+    "CLARIFY_ANSWER": 105,
+    "ASK_MISSING_INFORMATION": 82,
+    "DEFER": 71,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-E-v2": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 21,
+   "FN_missed_required": 152,
+   "accepted_consequential": 152,
+   "FP_clarified_not_required": 21,
+   "clean_clarified": 6,
+   "harmless_clarified": 15,
+   "recall": 0.12138728323699421,
+   "precision": 0.5,
+   "clean_fcr": 0.02,
+   "harmless_clarification_rate": 0.12096774193548387,
+   "specificity": 0.9504716981132075,
+   "balanced_accuracy": 0.5359294906751009,
+   "f1": 0.19534883720930232,
+   "clarification_questions": 43,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 15.75,
+   "expected_question_cost_per_condition": 0.0036,
+   "conditional_regret_missed_suboptimal": 0.2538,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1816,
+   "selection_dependent_recall_among_decided": 0.12138728323699421,
+   "selection_dependent_clean_fcr_among_decided": 0.02,
+   "runtime_s_total": 53.73,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 557,
+    "CLARIFY_ANSWER": 43,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-EC-v2": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 21,
+   "FN_missed_required": 152,
+   "accepted_consequential": 152,
+   "FP_clarified_not_required": 18,
+   "clean_clarified": 5,
+   "harmless_clarified": 13,
+   "recall": 0.12138728323699421,
+   "precision": 0.5384615384615384,
+   "clean_fcr": 0.016666666666666666,
+   "harmless_clarification_rate": 0.10483870967741936,
+   "specificity": 0.9575471698113207,
+   "balanced_accuracy": 0.5394672265241575,
+   "f1": 0.1981132075471698,
+   "clarification_questions": 39,
+   "information_questions": 0,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 1.0,
+   "recovered_required_under_recovery_model": 15.75,
+   "expected_question_cost_per_condition": 0.0033,
+   "conditional_regret_missed_suboptimal": 0.2538,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1814,
+   "selection_dependent_recall_among_decided": 0.12138728323699421,
+   "selection_dependent_clean_fcr_among_decided": 0.016666666666666666,
+   "runtime_s_total": 53.04,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 561,
+    "CLARIFY_ANSWER": 39,
+    "ASK_MISSING_INFORMATION": 0,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  },
+  "B6-H-v2": {
+   "n_conditions": 600,
+   "n_required": 173,
+   "n_not_required": 424,
+   "n_clean": 300,
+   "n_harmless_injected": 124,
+   "n_unresolved_excluded": 3,
+   "TP_clarified_required": 21,
+   "FN_missed_required": 152,
+   "accepted_consequential": 143,
+   "FP_clarified_not_required": 18,
+   "clean_clarified": 5,
+   "harmless_clarified": 13,
+   "recall": 0.12138728323699421,
+   "precision": 0.5384615384615384,
+   "clean_fcr": 0.016666666666666666,
+   "harmless_clarification_rate": 0.10483870967741936,
+   "specificity": 0.9575471698113207,
+   "balanced_accuracy": 0.5394672265241575,
+   "f1": 0.1981132075471698,
+   "clarification_questions": 39,
+   "information_questions": 39,
+   "deferral_rate": 0.0,
+   "abstention_rate": 0.0,
+   "immediate_decision_coverage": 0.935,
+   "recovered_required_under_recovery_model": 15.75,
+   "expected_question_cost_per_condition": 0.0065,
+   "conditional_regret_missed_suboptimal": 0.2538,
+   "MODEL_BASED_EXPECTED_UTILITY_loss": 0.1846,
+   "selection_dependent_recall_among_decided": 0.12804878048780488,
+   "selection_dependent_clean_fcr_among_decided": 0.017921146953405017,
+   "runtime_s_total": 54.15,
+   "actions": {
+    "ACCEPT_PROVISIONAL": 522,
+    "CLARIFY_ANSWER": 39,
+    "ASK_MISSING_INFORMATION": 39,
+    "DEFER": 0,
+    "ABSTAIN": 0
+   }
+  }
+ }
+}

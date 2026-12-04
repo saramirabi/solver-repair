@@ -1,0 +1,26 @@
+{
+ "input_id": "Mf6f1de46176e",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "my crafting team has 40 hours available",
+   "value": 40,
+   "would_ask": true,
+   "reason": "Crafting capacity is tight given 15 hours per platinum necklace; directly bounds output."
+  },
+  {
+   "msg": 7,
+   "span": "A platinum necklace takes 4 hours to design and 15 hours to craft",
+   "value": 15,
+   "would_ask": true,
+   "reason": "Large crafting time for the high-profit product drives the solution."
+  },
+  {
+   "msg": 11,
+   "span": "I make a profit of $2000 per platinum necklace",
+   "value": 2000,
+   "would_ask": false,
+   "reason": "Objective coefficient; stated clearly, lower doubt."
+  }
+ ]
+}

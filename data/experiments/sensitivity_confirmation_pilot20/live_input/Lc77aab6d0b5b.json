@@ -1,0 +1,66 @@
+{
+ "input_id": "Lc77aab6d0b5b",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant. What business are you in? \ud83d\ude0a"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a pizza store and I want to optimize my profit. \ud83c\udf55"
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! Optimizing your profit is a smart move.  To get started, tell me, what are the different types of pizzas you sell?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "Oh, you know, I always thought the best type of pizza is one that's shaped like a giant, talking hamster. Imagine it!  A hamster that tells jokes and does backflips, all while being edible. You could even make little hamster-shaped pepperoni slices.  The possibilities are endless!"
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, let's get back to the pizza business!  To help me understand how you can maximize your profit, can you tell me about the ingredients you use for each pizza?\ud83c\udf55"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Well, for a cheese pizza, I need 30 grams of flour, 50 grams of cheese, and 40 grams of sauce."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Thanks! Do you have any other information?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "For a pepperoni pizza, I need 40 grams of flour, 20 grams of cheese, and 30 grams of sauce."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "And what about the resources you have available?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I have 3000 grams of flour, 4000 grams of cheese, and 5000 grams of sauce available."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "That's great! Now, to figure out how to maximize your profit, tell me, what's your profit on each cheese pizza?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "The profit per cheese pizza is $6."
+  }
+ ]
+}

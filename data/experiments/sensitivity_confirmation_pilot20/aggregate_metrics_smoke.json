@@ -1,0 +1,417 @@
+{
+ "extraction": {
+  "model_built_wrong": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "model_built_clean": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "solver_optimal_wrong": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "erroneous_param_extracted": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "retrieval_full": {
+  "top1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top5": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "retrieval_no_feasibility": {
+  "top1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top5": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "retrieval_no_objective": {
+  "top1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top5": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "retrieval_no_decision": {
+  "top1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top5": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "clean_site_param_topk_full": {
+  "top1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "top3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "claude_eod_site_in_topk": {
+  "top1": {
+   "numerator": 2,
+   "denominator": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3424,
+    1.0
+   ]
+  },
+  "top2": {
+   "numerator": 2,
+   "denominator": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3424,
+    1.0
+   ]
+  },
+  "top3": {
+   "numerator": 2,
+   "denominator": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3424,
+    1.0
+   ]
+  }
+ },
+ "claude_eod_clean_site_in_topk": {
+  "top1": {
+   "numerator": 1,
+   "denominator": 2,
+   "rate": 0.5,
+   "wilson95": [
+    0.0945,
+    0.9055
+   ]
+  },
+  "top2": {
+   "numerator": 2,
+   "denominator": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3424,
+    1.0
+   ]
+  },
+  "top3": {
+   "numerator": 2,
+   "denominator": 2,
+   "rate": 1.0,
+   "wilson95": [
+    0.3424,
+    1.0
+   ]
+  }
+ },
+ "targeting": {
+  "RANDOM-k1": {
+   "per_seed_numerators": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "denominator": 2,
+   "mean_rate": 0.0
+  },
+  "RANDOM-k2": {
+   "per_seed_numerators": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "denominator": 2,
+   "mean_rate": 0.0
+  },
+  "RANDOM-k3": {
+   "per_seed_numerators": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "denominator": 2,
+   "mean_rate": 0.0
+  }
+ },
+ "repair_param_level": {},
+ "repair_e2e": {},
+ "questions": {},
+ "residual_after_repair": {},
+ "historical_claude_turn_level": {
+  "note": "turn-level policy at the site turn; ACCEPT on all selected cases by construction",
+  "asked": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "clean_questions_per_conversation": {
+  "SENS-k1": 0,
+  "SENS-k2": 0,
+  "SENS-k3": 0,
+  "ALL": 0,
+  "CLAUDE_EOD-would_ask": 0
+ },
+ "clean_site_param_targeted": {
+  "SENS-k1": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "SENS-k2": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  },
+  "SENS-k3": {
+   "numerator": 0,
+   "denominator": 2,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576
+   ]
+  }
+ },
+ "unrepaired_extracted_model_e2e": {
+  "NO_MODEL": 2
+ },
+ "questions_file_sha256_before_simulation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "ingest": {
+  "ext_smoke_A": {
+   "sha256": "53a608203e09aa3c8196e6a9728637db42c21d7b70fc39f865943293d81c14de",
+   "n": 2,
+   "missing": [],
+   "unexpected": []
+  },
+  "ext_smoke_B": {
+   "sha256": "fdf027dbdfd577c99da2f83f7afd4444be23d3a9433ac598214b1daef17a2b23",
+   "n": 2,
+   "missing": [],
+   "unexpected": []
+  },
+  "ext_main_A": "NOT_RUN",
+  "ext_main_B": "NOT_RUN",
+  "cb_smoke_A": {
+   "sha256": "b85524a120e70f95123bc6e87de60ac963674ecb58d4de52df1cd2ce3c1eff09",
+   "n": 2,
+   "missing": [],
+   "unexpected": []
+  },
+  "cb_smoke_B": {
+   "sha256": "7ac1ce5029fecd08f4ff55ff7171b66c60881302d4129ce855d1a0405bc04587",
+   "n": 2,
+   "missing": [],
+   "unexpected": []
+  },
+  "cb_main_A": "NOT_RUN",
+  "cb_main_B": "NOT_RUN"
+ },
+ "design": "A1",
+ "n_cases": 2
+}

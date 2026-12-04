@@ -1,0 +1,26 @@
+{
+ "input_id": "M668c2daa650e",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I need a minimum of 30 grams of iron.",
+   "value": 30,
+   "would_ask": true,
+   "reason": "Iron requirement likely binding; 30 grams unusually large."
+  },
+  {
+   "msg": 11,
+   "span": "I need a minimum of 50 grams of calcium.",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Calcium requirement; may bind and quantity seems large."
+  },
+  {
+   "msg": 19,
+   "span": "Premium supplementation costs $0.08 per gram.",
+   "value": 0.08,
+   "would_ask": false,
+   "reason": "Cost coefficient clearly stated."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "n_checks": 20,
+ "n_pass": 20,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "T1",
+   "name": "Reconciliation with Task 2C-3 expected counts; 2C-3 validation 15/15",
+   "result": "PASS",
+   "detail": "{}"
+  },
+  {
+   "id": "T2",
+   "name": "Manifest = exact 110 DEVELOPMENT selection in plan order",
+   "result": "PASS",
+   "detail": "n=110"
+  },
+  {
+   "id": "T3",
+   "name": "No duplicate candidates in manifest or adjudications",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No EVALUATION record in manifest or any output",
+   "result": "PASS",
+   "detail": "overlap=[]"
+  },
+  {
+   "id": "T5",
+   "name": "No pilot-problem overlap in the DEVELOPMENT sample",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T6",
+   "name": "No problem-level leakage (manifest checks)",
+   "result": "PASS",
+   "detail": "{\"exactly_110\": true, \"no_duplicates\": true, \"no_evaluation_records\": true, \"no_pilot_overlap\": true, \"no_problem_leakage\": true, \"text_matches_canonical_source\": true, \"gold_hashes_match\": true}"
+  },
+  {
+   "id": "T7",
+   "name": "Canonical sources verified; every answer text equals the canonical archive text; gold hashes match",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T8",
+   "name": "All 110 adjudicated exactly once with in-vocabulary labels",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T9",
+   "name": "Claim evidence: verbatim spans, cited occurrences and value comparisons re-check",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T10",
+   "name": "Every eligible item: one incorrect, unhedged, all-occurrence claim; flagged for human review",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T11",
+   "name": "All judgments labelled provisional AI-analyst; no independent review claimed",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T12",
+   "name": "Label consistency: correct->NOT_ELIGIBLE_CORRECT; screen-AMBIGUOUS promotions flagged; contradictions excluded",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T13",
+   "name": "ambiguous_cases.json covers every ambiguous / insufficient-context / NOT_ELIGIBLE_AMBIGUOUS item",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T14",
+   "name": "Review package: 7 pilot cases, all flagged/eligible DEVELOPMENT items, 5+5 controls, no human decisions",
+   "result": "PASS",
+   "detail": "{\"PILOT_CASE\": 7, \"UNCERTAIN_DEVELOPMENT\": 18, \"PROVISIONALLY_ELIGIBLE_DEVELOPMENT\": 11, \"CONTROL_APPARENTLY_CORRECT\": 5, \"CONTROL_UNMAPPABLE\": 5}"
+  },
+  {
+   "id": "T15",
+   "name": "Reviewer templates blind (no AI labels, tags or validator), decision cells empty, same items, different order",
+   "result": "PASS",
+   "detail": "leaks=[] filled=0"
+  },
+  {
+   "id": "T16",
+   "name": "Intervention specs: one per joint-eligible answer, all occurrences, non-materialised, provisional",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T17",
+   "name": "Decomposition children labelled CONTROLLED_DECOMPOSITION with parent id, never in the spec set",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T18",
+   "name": "Decision register D1\u2013D7 all PENDING_USER_APPROVAL with null decision/date; v1.2 declared unchanged",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T19",
+   "name": "Protected artifacts unchanged vs recorded baseline",
+   "result": "PASS",
+   "detail": "n=114 changed=[]"
+  },
+  {
+   "id": "T20",
+   "name": "No solver/consequence/LLM use; no consequence fields; no model files; summary counts match adjudications",
+   "result": "PASS",
+   "detail": "keys=[] stray=[]"
+  }
+ ],
+ "determinism_rerun": {
+  "exit_code": 0,
+  "byte_identical": true,
+  "changed": [],
+  "output_sha256": {
+   "protocol_decision_register.json": "6329a3f732cb090c412c18ef5a9b050de539496db04f0aa20bce98c893b0e364",
+   "protocol_decision_register.md": "a308b93c6c0a88a1f72741487a0d48afa4497ca43b859d66e582fede635161f1",
+   "development_sample_manifest.json": "0377a78d4eb0bb1db29efa4eb770193710af13f02daf7493c2ed0d93cc883999",
+   "source_integrity_report.json": "f35195d396b8b73a26c8e6fd6827f64178f84fca19b44ea84fddabed39f6ba62",
+   "development_answer_adjudications.jsonl": "87932f7a10be20a7b164bde904812a489dc2d7da47897347299fb223b4e6df80",
+   "development_adjudication_summary.json": "90f2d00e02f27e5cfb7af070798f887e763af827445854a699b7276201282968",
+   "ambiguous_cases.json": "cb2ac8e663d15d9a29e2a81637fc6c22ede34e5c3384d7f8ed5a45f8dc4d2aa2",
+   "human_review_package.json": "de5d3320f055c193e1bee12903e851c9f1f0be481dea3724cd638f13482a0119",
+   "reviewer_A_template.csv": "2ecbf7b625327c3fed6bc03d30661870fecb39bb05b499fbd19d666a31531879",
+   "reviewer_B_template.csv": "7eb3e2d0e8dd78380356b68d4358cc82dbbd4071ed9d50749cef8efc532b6b70",
+   "provisional_intervention_specs.jsonl": "df6d4be3a10f27781b45cab13b682db637b603f8c3b03eeba5b78a1368fd9c15",
+   "proposed_decomposition_plan.json": "7084c00a821e1cf7545a06922a77c7d5cbaa078509b7f967026628f7b1d95df6"
+  }
+ }
+}

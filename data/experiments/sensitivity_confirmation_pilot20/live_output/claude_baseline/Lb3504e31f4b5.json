@@ -1,0 +1,26 @@
+{
+ "input_id": "Lb3504e31f4b5",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "It costs $2,562 per day to run a newspaper spot",
+   "value": 2562,
+   "would_ask": true,
+   "reason": "Unusually precise cost; a typo here directly changes how many spots fit in the budget."
+  },
+  {
+   "msg": 5,
+   "span": "Our total market budget is $50,000.",
+   "value": 50000,
+   "would_ask": true,
+   "reason": "Budget is the binding constraint; any error scales the whole solution."
+  },
+  {
+   "msg": 7,
+   "span": "$1,500 per day to run a radio spot",
+   "value": 1500,
+   "would_ask": false,
+   "reason": "Round, plausible figure; lower doubt."
+  }
+ ]
+}

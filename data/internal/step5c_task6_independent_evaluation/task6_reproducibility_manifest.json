@@ -1,0 +1,153 @@
+{
+ "created_utc": "2026-11-09T09:48:47+00:00",
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "platform": "macOS-10.16-x86_64-i386-64bit-Mach-O"
+ },
+ "frozen_inputs": {
+  "injected_conversations.jsonl": "cec210250b5939e6140fea17bf0db2f255ec8d5417bb48d2865839b7056c4c3f",
+  "clean_control_conversations.jsonl": "5fe57163bddc87e2cc98e6dd83f98c590d0718d8bd88f12dead7fc2e7c11ec23",
+  "harness_run/predictions.jsonl": "474f8f712cd6727d3571be50bfe6c590e53f686f82f259a419b23fae252e7231",
+  "harness_run/private_condition_keys.json": "cc47a1511a0d60b3ebb981edbe69f96f43a092399257bddcd9896b8eae3facce",
+  "harness_run/run_manifest.json": "40e0f0bd49b23ce0b9b7df4a471014c8b29ceb9ab630be673b6bb6dca1e3e0d6",
+  "predictions_freeze_manifest_300.json": "46bd5ebc094cf93b2f7acc81df3fd3d2979eadda8af8b655e81700bbedb2a89b",
+  "upstream_freeze_manifest_300.json": "0955c673f05a06449aacd200c2a0783fa0957920f6dc7e5ace0bec73dafb3390",
+  "injection_dataset_freeze_manifest_300.json": "32fc38c1808c457adb5c51cb47d32290dab48567c0513aa7dfd1f76cfc7fa148",
+  "claude_policy/claude_policy_decisions.jsonl": "7448e8a5422dd8157002885aabe183c82be38389ce38bca628e1730309697a60",
+  "evaluator_only/injection_specifications_300.jsonl": "d10128760d12da4f2a4d6055b37a4b7334cf3b5bcd0fbc878a9d42952f706728"
+ },
+ "policy_versions": {
+  "policy_registry.json": "afd55254279276fb0aad97fb2001d524ec58383e1bb0d4293380ac21b8960c72",
+  "experiment_freeze_manifest.json": "3649a0ac7b02f0350d5aefbaf87e91c1b36c68a1ef3f7ae4f1f9b1e995330c1c",
+  "evaluator.py (Task 5, frozen)": "98ffaf2f759a8369be0a468331dd8159013fccc43c7bab1664dda3c123a8f8a6"
+ },
+ "label_generation": {
+  "t3a_build_label_inputs.py": "e38a2327d4c57e033049d322068ca0809e2b24b1af493ec951a8d5314acbe74e",
+  "labelling/label_generator.py": "3353e7be8f002a562e247313199d0ca62b49971bf28dba9fde6ab51cd8fbd651",
+  "labelling/independent_check.py": "f0f9aa2f76f12fbe2f639169e83aa5318e9719964821a124447b842ed2c60dd8",
+  "t4_validate_freeze_labels.py": "205125e2c86baa3495f8e60f6c6ab97e2dab91d340ecdc0f2eb5390a5aa5d810",
+  "consequence_label_freeze_manifest.json": "672660fcfddbb1124442390cad89618d6332dc7f8309720635dd6a932708f0a1",
+  "consequence_labels_300.jsonl": "c977622c12eeb07fbb0265acab0f0ce2f0e32ecdd4c8dd558ac8bef6fe22e032",
+  "solver_provenance.json": "2c9bcedf2db45a2c3b7eb4b49409892a04ff86e242160eb2d0c298671d0c8625",
+  "label_validation_results.json": "c63cb1fe4f1154b2f17d434539acbd484069919deb3637cf3e293218c65529bd"
+ },
+ "solver": {
+  "solver": "HiGHS via SciPy optimize.milp (NumericBackend, Step 5B) + exact rational verification (ExactBackend) where supported",
+  "versions": {
+   "python": "3.13.5",
+   "numpy": "2.4.0",
+   "scipy": "1.16.3"
+  },
+  "parameters": {
+   "mip_rel_gap": 0.0,
+   "presolve": true,
+   "time_limit_s": 10.0,
+   "exact_mode": "auto",
+   "certify": true,
+   "robustness_sweep_tolerance_multipliers": [
+    0.1,
+    1.0,
+    10.0
+   ]
+  },
+  "tolerances": {
+   "tau_feas_scaled_violation": 1e-06,
+   "tau_int": 1e-06,
+   "tau_opt_rel": 1e-09,
+   "tau_R_rel": 1e-06,
+   "band_factor": 10.0,
+   "eps_scale": 1.0
+  },
+  "random_seed": "not applicable (deterministic HiGHS; no randomisation used)",
+  "status_handling": "timeouts / numerical errors are never treated as infeasible: they yield NOT_EVALUABLE/UNDETERMINED -> UNRESOLVED",
+  "evaluator_sha256": {
+   "evaluator.py": "c64bcc596dd11196f68a9499b6eec044f0d71bb26c0595cd518e5cd98cc2588b",
+   "backends.py": "256be2f690f9921452021891943832a022177aec6977c242516c802444ff0131",
+   "model.py": "dd554088decf858f16723d749763ddf1b5970430f3e434acd5ef151fbda41310"
+  },
+  "total_seconds": 201.8
+ },
+ "evaluation_code": {
+  "t1_freeze_audit.py": "7c3ea131470c8d4c45e318f1bd9b2a832b261efc2e5bb4ed09acb64d7b513ad3",
+  "t2_policy_registry.py": "9bc1b81cca8b0f3a4225a9be9bea75250759d002643e0b5d8597de5b9ce0fe23",
+  "t5_evaluate.py": "cc7e4cc2b52d73f924ba20a0a9739b0cc3abb884543d077c8d86419384bb8855",
+  "t6_figures.py": "5dd054a45e21ee0f4086b0d059e914af288f044499e1cc537ad18f902fc65661",
+  "t7_validate.py": "947c671877a3c36749f2c57265a4e6c1ea4230de1031c733042d69d775870a0d",
+  "t8_manifest.py": "0a0b3a0ba10982b3d164edcf2fd8d1cb66639eab86b692c79844b3a28a323454",
+  "tests/test_task6.py": "88fdd9c6ae9ddb7b6f89fa2b5fdc94aac8e6a336f4f47208d4d798f98547e949"
+ },
+ "random_seeds": {
+  "bootstrap": 2027,
+  "primary_resamples": 10000,
+  "secondary_resamples": 2000,
+  "randomisation_test": "seed 2027, 2000 sign flips"
+ },
+ "outputs": {
+  "action_distribution_300.csv": "a81eb5620d9d9a203d178fefb4c17986feeed6b4ac22cf4fa9e4d82619d98d2b",
+  "b6_v1_v2_comparison.md": "9444620880fc5e623517b07b83685219f0a88b12a63509b9ecaff94a0235266a",
+  "consequence_label_freeze_manifest.json": "672660fcfddbb1124442390cad89618d6332dc7f8309720635dd6a932708f0a1",
+  "consequence_labels_300.jsonl": "c977622c12eeb07fbb0265acab0f0ce2f0e32ecdd4c8dd558ac8bef6fe22e032",
+  "error_category_results.csv": "eceb74d2faeebf151bd7625250c16d716cd637201f6f5cbc29c87d5ed027deb8",
+  "evaluation_join_audit.json": "c3300f684f55479827fae028ad2cc500941a1b9f6f30f79ac3d7c09932b7b9e9",
+  "evaluation_readiness_report.md": "1c57f412684ce0ecae82af2f67a2628a6cf181aeb649e8b20b50e0efc536c36d",
+  "experimental_chronology_audit.md": "0a202fa46d978a5be297be4f2d777d010713058fd0195a37f9f9bc1bead5e7a7",
+  "failure_case_analysis_300.csv": "1bff08f7758880a242120fd5deff814521dc0513c8cad327baf9c0124c246c37",
+  "failure_taxonomy_300.md": "a62a7f84a8ddb93b2fbf39c66f65c708306ca3c88470370bbccffc453871b40b",
+  "freeze_integrity_audit.json": "fdb47963fffcb53ed0a6deed76c2bd58d3ad9773c2170250cca5b9c8106077f7",
+  "human_math_audit_package.csv": "4c00290b0486981ca96607bc53fb3bfc589cef2ae040bc93ecad048139fa84f0",
+  "identifiability_analysis_300.md": "b7e2d295acdb0143d80a815e7c47247f83a9f57a0d242213c8139d170891a22c",
+  "independent_math_audit.md": "866fbb404aa30f80f471c67bfde5e146eaeeb3d32eea0fdeba4f34ee4ab138b4",
+  "label_access_control_audit.json": "2acea7a3197068314d493acef50593149b61fa36f692998a254f06425aab177f",
+  "label_validation_results.json": "c63cb1fe4f1154b2f17d434539acbd484069919deb3637cf3e293218c65529bd",
+  "mathematical_consequence_audit.json": "f1bf82862a01d1c4135643bc53770cccdbb5278a9277786353109c83b9678075",
+  "paired_decision_analysis_300.json": "3c05a68fd9966ae38aaa5a9bb9a8fee0ab7ed155fab671a83b5f846d8cd24c7d",
+  "policy_evaluation_registry.json": "2218e828faa91c9b987f47bbd981d82e69428514cd7004c90c0fb626f2774212",
+  "policy_metrics_300.csv": "fef2d75a2f4b4c818a7fb46bc7a518f9b1a95459fd77fac136f6077d94ae2a6f",
+  "policy_metrics_300.json": "5cbae388b1efc193d96949fcf4efa6687e581ead8077317e8518c30ee1006e12",
+  "protected_baseline_sha256.json": "1489ebc30f32d4f519549ce53dd731bec4ac14876b1d6eddf635138107aea135",
+  "sensitivity_analysis_300.md": "8a1272ed191b2d67037d59920110863ed727dbbe2aa99140bef6a9941ddf7c44",
+  "solver_provenance.json": "2c9bcedf2db45a2c3b7eb4b49409892a04ff86e242160eb2d0c298671d0c8625",
+  "statistical_analysis_report.md": "bf75badc22ae9a02a2ad1d8d9fa72c2077f4f8d90426a38938786495470d6d86",
+  "statistical_results_300.csv": "205ce0b87eb9cea141b9be26ce393649c3f209da38af37465d12cf7bbd0aa31d",
+  "statistical_results_300.json": "26ac066ee40ad3b098ce4051ecd1e65c1682ba28ece94a666f3b572336f9edfe",
+  "step5c-task6-final-report.md": "98bb9eed006252e74425075f06ebdab744d3ebb8df9e0463566f713c0744d441",
+  "task6_audit_report.md": "edc7179213ca3e582876c51d5da5f3c20a262d8f45a4e6555ee890ac11a0d8f5",
+  "task6_results.json": "f5209da83f855b139ffbdb41b7e0b9bec8791c7f6ee94e0960243d0e3e99e9b5",
+  "task6_validation_results.json": "eec734ccf416b0b9acdba8552edb906a50c0385fa4fb58ceb0a16c49f226d6e6",
+  "unresolved_cases.md": "400b71b9fa98932621c20e1ce6e33f9a0b1b82551d32a134c255ef84b04a2db4"
+ },
+ "figures": {
+  "figures/fig1_recall_vs_clean_fcr.pdf": "a46c1ab799f6043513ec68ff1572425bb9cc2d6cf3a33d8c43ac7ec806da95ad",
+  "figures/fig1_recall_vs_clean_fcr.png": "5a5753b767b5d68b21709c3a1a757257cda539cf9f2f9726ff5544621ee4a4c0",
+  "figures/fig2_precision_vs_recall.pdf": "9e3b065e76f1bf61ff0c764a6706980c09165db62f8354900cde47dd968d7bc7",
+  "figures/fig2_precision_vs_recall.png": "8229fe5623d78649415d35cffd7fe3ac8deacc37b40a868a64aae45dc55047a3",
+  "figures/fig3_action_distribution.pdf": "fd544fdebcac745b73faed7cf7a63eee8cdac3a621f7ffe8d603f59ee426bae4",
+  "figures/fig3_action_distribution.png": "ace08a029af1d092be92a4ae2edead7d39774a67fcaf21a47e11b7fa3d4e3216",
+  "figures/fig4_paired_decisions.pdf": "e4580c44a04b44b2eedbe31d284ae0f9efc3e755b9fe4e8fbf90bb1817408690",
+  "figures/fig4_paired_decisions.png": "229927aedf51125fd7469c0007f9eb89a8055cafb3dad55f016f1b68cde98623",
+  "figures/fig5_recall_by_category.pdf": "16e6eb5f55d624525ac13c33e9ea6291a95dd9746dce382e8ead6168b1f47a9f",
+  "figures/fig5_recall_by_category.png": "73ef1c272d97ff861631de7ed56944730a3f6b3661847175df7ac0c3e1d70edb",
+  "figures/fig6_model_based_loss_vs_cost.pdf": "c07ed2d74288e3e08a444174217602c7571d5b4d338c7e241382096cc2e314d0",
+  "figures/fig6_model_based_loss_vs_cost.png": "2a09e215c745b9aaf01ff3927f4da61811e021d1ea670bd48be593b68684f57e",
+  "figures/fig7_b6_v1_vs_v2.pdf": "011832d3f388a9fa23c117e868ef5b2f96873b7d5a2a215c73ec3f4d954491db",
+  "figures/fig7_b6_v1_vs_v2.png": "e067275eee2151c361ce6c40b9c3f3fca8707a8a638d3841bc46293cf4da223f",
+  "figures/fig8_identifiability.pdf": "29666db89914681a80642a0948ad19f5d711287377765976f84eb0c663528461",
+  "figures/fig8_identifiability.png": "311017cb9e8742bde7cad4eb0bb6100ecd410843efbdf402a20f27a4d11a0e5d",
+  "figures/fig9_primary_and_holm_ci.pdf": "fc00fc01f1a5e9086b323f8853dcb488d007a7e69491a1b275220380329f1603",
+  "figures/fig9_primary_and_holm_ci.png": "0903e71ee1f91a64c436a72e4da5aef0dddc87fd6ec567264638197d71f529d0"
+ },
+ "reproduce": [
+  "python3 -I -B t1_freeze_audit.py",
+  "python3 -I -B t2_policy_registry.py",
+  "python3 -I -B t3a_build_label_inputs.py",
+  "python3 -I -B labelling/label_generator.py",
+  "python3 -I -B labelling/independent_check.py",
+  "python3 -I -B t4_validate_freeze_labels.py --freeze",
+  "python3 -I -B t5_evaluate.py",
+  "python3 -I -B t6_figures.py",
+  "python3 -I -B t7_validate.py",
+  "python3 -B -m pytest -q -p no:cacheprovider tests"
+ ]
+}

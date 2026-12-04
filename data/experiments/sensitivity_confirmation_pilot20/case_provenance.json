@@ -1,0 +1,53 @@
+{
+ "seed": 2027,
+ "rule": "PHASE 1 \u2014 deterministic, stratified selection of 20 consequential numerical errors that the original Claude policy\nACCEPTED (EVALUATION SIDE). Uses only frozen Eval300 records. Seed 2027.\n\nEligibility (all must hold):\n  E-a  strict v1.2 single-change case (protocol_scope == V1.2_SINGLE_CHANGE)\n  E-b  clarification_required == REQUIRED under the frozen v1.2 labels (consequential, incl. no-decision classes)\n  E-c  category != OBJECTIVE_SENSE (numerical error)\n  E-d  original Claude decision on the INJECTED condition == ACCEPT\n  E-e  injected and clean conditions both present in the frozen condition files\n  E-f  exactly one change with an occurrence id and gold/injected values in the evaluation-only specification\n  E-g  the full original conversation loads from the sealed archive and its site turn matches the clean answer\n\nStrata (5 x 4 = 20): RESOURCE_LIMIT (RHS, <=), MINIMUM_REQUIREMENT (RHS, >=), OBJECTIVE_COEFFICIENT,\nCONSTRAINT_COEFFICIENT, VARIABLE_BOUND. Within a stratum, cases are ordered by sha256(\"pilot20|2027|<intervention_id>\")\nand the first 4 that pass E-g are taken. If a stratum has fewer than 4, the shortfall is filled from the\nremaining eligible cases in the same global hash order (documented in the manifest).\nSeverity is recorded descriptively only and is NOT used for selection: these are 'consequential missed' cases, not\n'highest risk' cases.\n",
+ "frozen_inputs_sha256": {
+  "internal/step5c_task6_independent_evaluation/consequence_labels_300.jsonl": "c977622c12eeb07fbb0265acab0f0ce2f0e32ecdd4c8dd558ac8bef6fe22e032",
+  "internal/step5c_task6_independent_evaluation/consequence_label_freeze_manifest.json": "672660fcfddbb1124442390cad89618d6332dc7f8309720635dd6a932708f0a1",
+  "internal/step5c_eval300_PENDING_APPROVAL/evaluator_only/injection_specifications_300.jsonl": "d10128760d12da4f2a4d6055b37a4b7334cf3b5bcd0fbc878a9d42952f706728",
+  "internal/step5c_eval300_PENDING_APPROVAL/evaluator_only/selected_300.jsonl": "45b1b6f384335370f7e057718c8961b2986e317b8d15d9dbe23c0e99be6eca47",
+  "internal/step5c_eval300_PENDING_APPROVAL/claude_policy/claude_policy_decisions.jsonl": "7448e8a5422dd8157002885aabe183c82be38389ce38bca628e1730309697a60",
+  "internal/step5c_eval300_PENDING_APPROVAL/injected_conversations.jsonl": "cec210250b5939e6140fea17bf0db2f255ec8d5417bb48d2865839b7056c4c3f",
+  "internal/step5c_eval300_PENDING_APPROVAL/clean_control_conversations.jsonl": "5fe57163bddc87e2cc98e6dd83f98c590d0718d8bd88f12dead7fc2e7c11ec23",
+  "internal/step5c_eval300_PENDING_APPROVAL/injection_dataset_freeze_manifest_300.json": "32fc38c1808c457adb5c51cb47d32290dab48567c0513aa7dfd1f76cfc7fa148",
+  "internal/step5c_eval300_PENDING_APPROVAL/predictions_freeze_manifest_300.json": "46bd5ebc094cf93b2f7acc81df3fd3d2979eadda8af8b655e81700bbedb2a89b"
+ },
+ "audit": {
+  "total_labels": 300,
+  "fail_E-a": 65,
+  "fail_E-b": 127,
+  "fail_E-c": 28,
+  "fail_E-d": 63,
+  "fail_E-e": 0,
+  "fail_E-f": 65,
+  "eligible_E_a_to_E_f": 94,
+  "eligible_by_stratum": {
+   "VARIABLE_BOUND": 9,
+   "CONSTRAINT_COEFFICIENT": 29,
+   "MINIMUM_REQUIREMENT": 9,
+   "RESOURCE_LIMIT": 36,
+   "OBJECTIVE_COEFFICIENT": 11
+  },
+  "shortfall_by_stratum": {
+   "RESOURCE_LIMIT": 0,
+   "MINIMUM_REQUIREMENT": 0,
+   "OBJECTIVE_COEFFICIENT": 0,
+   "CONSTRAINT_COEFFICIENT": 0,
+   "VARIABLE_BOUND": 0
+  },
+  "selected": 20
+ },
+ "rejected_E_g": [
+  {
+   "stratum": "CONSTRAINT_COEFFICIENT",
+   "order_key": "0c0e290f1713df46",
+   "reason": "site text differs from frozen clean answer"
+  },
+  {
+   "stratum": "CONSTRAINT_COEFFICIENT",
+   "order_key": "1599bc248e25a502",
+   "reason": "site text differs from frozen clean answer"
+  }
+ ],
+ "selection_bias": "Outcome-selected: cases were chosen BECAUSE the original Claude policy missed a consequential error. Results cannot be generalised to all errors or to all conversations."
+}

@@ -1,0 +1,99 @@
+{
+ "input_id": "L021d2514c41f",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "Special Formula capsules",
+   "integer": true,
+   "span": "two different types of capsules: Special Formula and One Daily",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "One Daily capsules",
+   "integer": true,
+   "span": "two different types of capsules: Special Formula and One Daily",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "optimize my vitamin intake to minimize the cost",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 0.5,
+    "span": "The Special Formula capsules cost $0.50 each",
+    "msg": 9,
+    "unit": "$ each"
+   },
+   {
+    "var": "x2",
+    "value": 0.2,
+    "span": "the One Daily capsules cost $0.20 each",
+    "msg": 9,
+    "unit": "$ each"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum vitamin A",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 4,
+     "span": "Each Special Formula capsule has 4 units of vitamin A",
+     "msg": 7,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 3,
+     "span": "One Daily capsules have 3 units of vitamin A",
+     "msg": 7,
+     "unit": "units"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 25,
+    "span": "I need to get at least 25 units of vitamin A",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum vitamin B",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 5,
+     "span": "5 units of vitamin B.",
+     "msg": 7,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 7,
+     "span": "7 units of vitamin B",
+     "msg": 7,
+     "unit": "units"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 40,
+    "span": "40 units of vitamin B everyday",
+    "msg": 5,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Fully specified diet problem."
+}

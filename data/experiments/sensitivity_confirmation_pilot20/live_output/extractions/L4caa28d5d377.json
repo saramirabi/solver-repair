@@ -1,0 +1,99 @@
+{
+ "input_id": "L4caa28d5d377",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "units of Kommand",
+   "integer": true,
+   "span": "It costs $14 for each unit of Kommand",
+   "msg": 11
+  },
+  {
+   "id": "x2",
+   "name": "units of Kontrol",
+   "integer": true,
+   "span": "$8 for each unit of Kontrol",
+   "msg": 11
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "My goal is to minimize the cost of the campaign.",
+  "sense_msg": 3,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 14,
+    "span": "It costs $14 for each unit of Kommand",
+    "msg": 11,
+    "unit": "$ per unit"
+   },
+   {
+    "var": "x2",
+    "value": 8,
+    "span": "$8 for each unit of Kontrol",
+    "msg": 11,
+    "unit": "$ per unit"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "daily budget",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 14,
+     "span": "It costs $14 for each unit of Kommand",
+     "msg": 11,
+     "unit": "$ per unit"
+    },
+    {
+     "var": "x2",
+     "value": 8,
+     "span": "$8 for each unit of Kontrol",
+     "msg": 11,
+     "unit": "$ per unit"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 500,
+    "span": "I have a maximum daily budget of $500 for this campaign.",
+    "msg": 13,
+    "unit": "$"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum customers attracted daily",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 20,
+     "span": "Each unit of Kommand attracts 20 fans on average",
+     "msg": 17,
+     "unit": "fans"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "each unit of Kontrol attracts 5 fans on average",
+     "msg": 17,
+     "unit": "fans"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 200,
+    "span": "I want to attract at least 200 customers into the store daily.",
+    "msg": 15,
+    "unit": "customers"
+   }
+  }
+ ],
+ "notes": "Fully specified."
+}

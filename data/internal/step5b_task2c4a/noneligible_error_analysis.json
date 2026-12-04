@@ -1,0 +1,129 @@
+{
+ "about": "Newly incorrect / partially incorrect answers that are not intervention-eligible, with the precise reason. A non-mappable error is not thereby harmless; it is outside the parameter-patch experiment.",
+ "categories": {
+  "1": "Incorrect answer with uniquely mappable parameter change",
+  "2": "Incorrect answer with ambiguous parameter mapping",
+  "3": "Incorrect answer with a structural mathematical change",
+  "4": "Incorrect answer with internally contradictory values",
+  "5": "Incorrect answer with an off-model factual assertion",
+  "6": "Incorrect answer without a meaningful parameter value"
+ },
+ "counts": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 2,
+  "5": 1,
+  "6": 2
+ },
+ "items": [
+  {
+   "turn_id": "gemini:test:50:c5",
+   "new_correctness": "CONTEXT_VERIFIED_INCORRECT",
+   "category": 4,
+   "category_label": "Incorrect answer with internally contradictory values",
+   "why_not_eligible": "The explicit comparative clause says pumpkins earn less than turnips; gold revenue is 450 vs 300. The percentages themselves cannot be compared with dollar coefficients and contradict the clause (3.5 > 2.5). Determined by checking comparative clauses (rule R2), not by earlier context.",
+   "claims": [
+    {
+     "claim_id": "O1",
+     "kind": "ordinal_pair",
+     "stated_raw": "pumpkins generate a 3.5% profit, which is less than turnips",
+     "consistent_with_gold": false
+    }
+   ]
+  },
+  {
+   "turn_id": "gemini:train:319:c6",
+   "new_correctness": "CONTEXT_PARTIALLY_INCORRECT",
+   "category": 4,
+   "category_label": "Incorrect answer with internally contradictory values",
+   "why_not_eligible": "Both profits match gold, but the stated relation (chair is a little over 30% of shelf) is false (50/55 = 0.91). The parameter values are correct, so there is nothing to change; the error is an internal contradiction.",
+   "claims": [
+    {
+     "claim_id": "V1",
+     "kind": "value",
+     "stated_raw": "$50",
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "V2",
+     "kind": "value",
+     "stated_raw": "$55",
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "R1",
+     "kind": "ratio_relation",
+     "stated_raw": "a little over 30% of the profit per shelf",
+     "consistent_with_gold": false
+    }
+   ]
+  },
+  {
+   "turn_id": "gemini:train:323:c6",
+   "new_correctness": "CONTEXT_VERIFIED_INCORRECT",
+   "category": 6,
+   "category_label": "Incorrect answer without a meaningful parameter value",
+   "why_not_eligible": "In c5 'demanding' was defined by maintenance $ and care hours. 'Less demanding' therefore claims truffles need less of both than mushrooms; gold says more (200>80, 3>2). It also reverses the user's own c5. No value is given, so no parameter change can be defined.",
+   "claims": [
+    {
+     "claim_id": "O1",
+     "kind": "ordinal_pair",
+     "stated_raw": "Truffles are less demanding",
+     "consistent_with_gold": false
+    }
+   ]
+  },
+  {
+   "turn_id": "gemini:train:680:c4",
+   "new_correctness": "CONTEXT_VERIFIED_INCORRECT",
+   "category": 2,
+   "category_label": "Incorrect answer with ambiguous parameter mapping",
+   "why_not_eligible": "Stated ratio grocery/train = 3; gold 300/500 = 0.6. Which price (or both) would change is not determined. '300' coincides with the gold grocery price, suggesting a unit slip; recorded, not used.",
+   "claims": [
+    {
+     "claim_id": "R1",
+     "kind": "ratio_relation",
+     "stated_raw": "an ad in a grocery store costs 300% out of 100% of the price of an ad at a train station",
+     "consistent_with_gold": false
+    }
+   ]
+  },
+  {
+   "turn_id": "gemini:train:86:c6",
+   "new_correctness": "CONTEXT_VERIFIED_INCORRECT",
+   "category": 6,
+   "category_label": "Incorrect answer without a meaningful parameter value",
+   "why_not_eligible": "Under every reading the stated reach is at least 1e6 per TV spot (rule R4: plural magnitude word gives a lower bound); gold is 15,000. No exact value exists, so no intervention.",
+   "claims": [
+    {
+     "claim_id": "M1",
+     "kind": "magnitude_lower_bound",
+     "stated_raw": "millions, nay, billions of viewers for a single TV spot",
+     "consistent_with_gold": false
+    }
+   ]
+  },
+  {
+   "turn_id": "gpt:3:t6",
+   "new_correctness": "CONTEXT_PARTIALLY_INCORRECT",
+   "category": 5,
+   "category_label": "Incorrect answer with an off-model factual assertion",
+   "why_not_eligible": "The confirmed summary matches gold; the outcome claim is false by simple arithmetic (at most 14 shots x 5 points = 70 < 1000). It concerns the optimum, not a parameter, so no intervention.",
+   "claims": [
+    {
+     "claim_id": "C1",
+     "kind": "confirmation",
+     "stated_raw": "everything looks unbelievably perfect",
+     "consistent_with_gold": true
+    },
+    {
+     "claim_id": "B1",
+     "kind": "outcome_upper_bound",
+     "stated_raw": "you can score over a thousand points easily",
+     "consistent_with_gold": false
+    }
+   ]
+  }
+ ]
+}

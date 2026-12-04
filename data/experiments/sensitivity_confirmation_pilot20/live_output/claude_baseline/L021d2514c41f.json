@@ -1,0 +1,26 @@
+{
+ "input_id": "L021d2514c41f",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday.",
+   "value": 40,
+   "would_ask": true,
+   "reason": "Vitamin B requirement likely binding given cheap high-B One Daily."
+  },
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday.",
+   "value": 25,
+   "would_ask": true,
+   "reason": "Vitamin A requirement; may bind and shift the capsule mix."
+  },
+  {
+   "msg": 9,
+   "span": "the One Daily capsules cost $0.20 each",
+   "value": 0.2,
+   "would_ask": false,
+   "reason": "Cost ratio determines which capsule dominates."
+  }
+ ]
+}

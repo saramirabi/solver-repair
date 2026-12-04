@@ -1,0 +1,26 @@
+{
+ "input_id": "Lf3c5a76cee07",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "Each machine can only be used for 450 minutes.",
+   "value": 450,
+   "would_ask": true,
+   "reason": "Shared capacity for both devices; confirm it applies to each machine equally."
+  },
+  {
+   "msg": 13,
+   "span": "We can sell a package of adhesives for $8.9",
+   "value": 8.9,
+   "would_ask": false,
+   "reason": "Objective coefficient; plausible."
+  },
+  {
+   "msg": 13,
+   "span": "plasticizers for $11.5",
+   "value": 11.5,
+   "would_ask": false,
+   "reason": "Objective coefficient; plausible."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "frozen_at_utc": "2026-11-08T07:31:24+00:00",
+ "labels_consulted_before_freeze": false,
+ "producer": "Claude Code subagents (2 isolated batches; pair members never in the same batch)",
+ "files": {
+  "semantic_mapper_io/mapper_input_batch1.json": "fc36fcccf4e0def5e3ffeeb3b0994a2ce9c3d648b3a64d6883de6e13d5723666",
+  "semantic_mapper_io/mapper_output_batch1.json": "9ca6f994cc143804ab2ee14c2a598110364dcd1fa8ef34001888ba0734f705fb",
+  "semantic_mapper_io/mapper_input_batch2.json": "5f4022a54f22580ae638e2fe2e85bf5fe1d94e057e331715b145f18e875e211c",
+  "semantic_mapper_io/mapper_output_batch2.json": "c5303ddc50d95baed2acb1aca0068d1f3f28d297e93f34d728d3a7c93d1072dc"
+ }
+}

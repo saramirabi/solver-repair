@@ -1,0 +1,41 @@
+{
+ "total_labels": 300,
+ "fail_E-a": 65,
+ "fail_E-b": 127,
+ "fail_E-c": 28,
+ "fail_E-d": 63,
+ "fail_E-e": 0,
+ "fail_E-f": 65,
+ "eligible_E_a_to_E_f": 94,
+ "eligible_by_stratum": {
+  "VARIABLE_BOUND": 9,
+  "CONSTRAINT_COEFFICIENT": 29,
+  "MINIMUM_REQUIREMENT": 9,
+  "RESOURCE_LIMIT": 36,
+  "OBJECTIVE_COEFFICIENT": 11
+ },
+ "shortfall_by_stratum": {
+  "RESOURCE_LIMIT": 0,
+  "MINIMUM_REQUIREMENT": 0,
+  "OBJECTIVE_COEFFICIENT": 0,
+  "CONSTRAINT_COEFFICIENT": 0,
+  "VARIABLE_BOUND": 0
+ },
+ "rejected_E_g": [
+  {
+   "problem_id": "train#432",
+   "intervention_id": "CE-a1335ae3",
+   "stratum": "CONSTRAINT_COEFFICIENT",
+   "order_key": "0c0e290f1713df46819d7682036c5451ffbbcf0978a8a2bf6fb9d163a97f9251",
+   "reason": "site text differs from frozen clean answer"
+  },
+  {
+   "problem_id": "dev#34",
+   "intervention_id": "CE-f93af7e8",
+   "stratum": "CONSTRAINT_COEFFICIENT",
+   "order_key": "1599bc248e25a502df741334e02d8f2c354c414e172e11c75b3cd1904b8875b7",
+   "reason": "site text differs from frozen clean answer"
+  }
+ ],
+ "selected": 20
+}

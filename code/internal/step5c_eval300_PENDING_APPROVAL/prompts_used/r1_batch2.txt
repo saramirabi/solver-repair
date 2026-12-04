@@ -1,0 +1,17 @@
+You extract linear-optimization model structure from partial dialogues. Read ONLY this file: internal/step5c_eval300_PENDING_APPROVAL/r1/r1_input_batch2.json (100 cases; each has case_id, dialogue_so_far = list of {agent, user} turns, agent_question = the question the agent has just asked). Do not open, list or search any other file or directory; no web; do not run solvers. You may write helper files only inside internal/step5c_eval300_PENDING_APPROVAL/r1/work_batch2/.
+
+For each case, build the optimization model that is SUPPORTED BY THE DIALOGUE SO FAR ONLY (the user's answer to agent_question is NOT given). Never invent or guess numbers: a value is null unless it is explicitly stated in the dialogue text; if something is mentioned but its value is not stated, include the element with value null. Every non-null value must carry "span": an exact verbatim quote (<= 120 chars) from the dialogue containing it. Percentages become decimal fractions (30% -> 0.3; a 5.6% return -> 0.056). Use the objective sense only if the user stated it (or confirmed it). Mark a variable integer=true if it counts discrete items (cars, people, bottles, ads...), false if divisible (money, acres, kg, hours), null if unclear.
+
+Also give "asked_slots": the model element(s) the agent_question asks the user for, in the order a natural answer would give them, each {"element": "objective_coefficient"|"constraint_coefficient"|"constraint_rhs"|"ratio_fraction"|"multiple_factor"|"objective_sense", "constraint_id": id or null, "var": variable id or null}. If the question asks for something already modelled with a null value, point to that element; if it asks for a new constraint, add that constraint with null values and point to it.
+
+Write JSON Lines to internal/step5c_eval300_PENDING_APPROVAL/r1/r1_models_batch2.jsonl, exactly one line per case, in input order, with this schema:
+{"case_id": str,
+ "variables": [{"id": "x1", "name": str, "integer": true|false|null, "span": str|null}],
+ "objective": {"sense": "maximize"|"minimize"|null, "sense_span": str|null, "coefficients": [{"var": "x1", "value": number|null, "span": str|null}]},
+ "constraints": [ one of:
+    {"id": "c1", "type": "linear", "description": str, "terms": [{"var": "x1", "value": number|null, "span": str|null}], "op": "<="|">="|"=", "rhs": {"value": number|null, "span": str|null}},
+    {"id": "c2", "type": "ratio", "description": str, "var": "x1", "op": "<="|">=", "fraction": {"value": number|null, "span": str|null}}   (meaning x1 op fraction * (sum of all variables)),
+    {"id": "c3", "type": "multiple", "description": str, "lhs_var": "x1", "op": "<="|">=", "factor": {"value": number|null, "span": str|null}, "rhs_var": "x2"}   (meaning x1 op factor * x2),
+    {"id": "c4", "type": "bound", "description": str, "var": "x1", "op": "<="|">=", "rhs": {"value": number|null, "span": str|null}} ],
+ "asked_slots": [...], "notes": str (<= 40 words)}
+A single upper/lower limit on one variable is a "bound"; a limit on the total of all variables is "linear" with coefficient 1 for each. Work through all 100 cases (you may process in chunks and append). When done reply with only: "done N" where N is the number of lines written.

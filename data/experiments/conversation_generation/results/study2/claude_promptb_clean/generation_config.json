@@ -1,0 +1,33 @@
+{
+ "experiment": "Prompt B matched clean control (Claude)",
+ "model": "claude-haiku-5-5",
+ "judge_model": "claude-haiku-5-5",
+ "policy_prompt": "B2 (prompts_v2/prompt_B2_aligned_v1.txt)",
+ "policy_prompt_sha256": "ffc6af31f69d3f8e43efb1023ca04473b03727bef822b6e77763b0610dbcfbdb",
+ "clarify_once": true,
+ "client_prompt": "p1_client_answer_open",
+ "client_prompt_sha256": "ad0f590f462a9d53f13c2a20fcff313d0eaf34b8c825ae0040e2b19413db6e0a",
+ "baseline_prompt_sha256": {
+  "p1_agent_question": "2d38a9c19030a1b0",
+  "p1_client_answer": "304a53a23ccc679a",
+  "p2_problem_summary": "2cafa0a13e6be6ca",
+  "p2_conversation_summary": "88e3774031e16639",
+  "p2_missing_information": "84268846e843ca13",
+  "p3_agent_question": "f623467cf33fb1e4",
+  "p3_client_answer": "3f10a079298fb9b9"
+ },
+ "temperature": "API default (not set), as in the policy arm",
+ "max_agent_turns": 10,
+ "validation": "v2.1",
+ "rate_limit_calls_per_s": 4.0,
+ "workers": 4,
+ "mock": false,
+ "source_hashes": {
+  "statements_original.jsonl": "07099b552b6a35c7",
+  "statements_erroneous.jsonl": "d030ab4b102aea5d",
+  "conversation_key.json": "bffce8a606083d00",
+  "error_types_results.csv": "119089d1e3205e19",
+  "error_turn_labels.jsonl": "7dde981defd65956",
+  "PromptB_claude_output_b2_open_once (combined)": "2342b7b71aa59f18"
+ }
+}

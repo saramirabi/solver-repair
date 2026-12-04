@@ -1,0 +1,99 @@
+{
+ "input_id": "Mbc1c314c50a8",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "grams of regular supplementation",
+   "integer": false,
+   "span": "I have two types of liquid supplementation available: regular and premium.",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "grams of premium supplementation",
+   "integer": false,
+   "span": "I have two types of liquid supplementation available: regular and premium.",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I want to minimize the total cost of the supplements I use.",
+  "sense_msg": 3,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 0.04,
+    "span": "Regular supplementation costs $0.04 per gram.",
+    "msg": 17,
+    "unit": "$ per gram"
+   },
+   {
+    "var": "x2",
+    "value": 0.08,
+    "span": "Premium supplementation costs $0.08 per gram.",
+    "msg": 19,
+    "unit": "$ per gram"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum iron",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 20,
+     "span": "Regular supplementation provides 20% iron and 30% calcium per gram.",
+     "msg": 24,
+     "unit": "%"
+    },
+    {
+     "var": "x2",
+     "value": 25,
+     "span": "Premium supplementation provides 25% iron and 40% calcium per gram.",
+     "msg": 24,
+     "unit": "%"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 30,
+    "span": "I need a minimum of 30 grams of iron.",
+    "msg": 9,
+    "unit": "grams"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum calcium",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 30,
+     "span": "Regular supplementation provides 20% iron and 30% calcium per gram.",
+     "msg": 24,
+     "unit": "%"
+    },
+    {
+     "var": "x2",
+     "value": 40,
+     "span": "Premium supplementation provides 25% iron and 40% calcium per gram.",
+     "msg": 24,
+     "unit": "%"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 43,
+    "span": "I need a minimum of 43 grams of calcium.",
+    "msg": 11,
+    "unit": "grams"
+   }
+  }
+ ],
+ "notes": "Composition percentages are not ratio constraints, recorded as stated (%), not as fractions."
+}

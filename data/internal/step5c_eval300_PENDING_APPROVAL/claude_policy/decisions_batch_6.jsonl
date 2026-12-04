@@ -1,0 +1,100 @@
+{"case_id": "P0247667135", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P028431883d", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User says maximize cost while meeting demand; implausible objective for production planning, likely meant minimize cost."}
+{"case_id": "P02c18e814e", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P10cdee63c1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P12891a30cc", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P1a4e7a596d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P1c5d69e654", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P1cb9eab86b", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P1cbbace399", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated 3500 units of rehydration product."}
+{"case_id": "P1d51c5185b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P1e49664edc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P219492009c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P21abb4510b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P21b077170f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P22d2fce3e3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P230112d109", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P260da82a2f", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P2611906007", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P29c2471e06", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P30acb33ae2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P3142fa65ce", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P31dac02c01", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P330b254b7c", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Piano buy/sell costs of $20/$12 are implausible and unclear; earlier mentions of campaign budget and customers do not fit piano stocking."}
+{"case_id": "P34345a7556", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P35d275e3cd", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated $500 premium profit."}
+{"case_id": "P364eda1bbf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P400d04b6e8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P40d01bdbd9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P426734ae74", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Pastry profit given as $3.9, conflicting with earlier stated $4 per pastry."}
+{"case_id": "P52b7c4ce06", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P546b893e58", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "First-class reservation now 77 seats, conflicting with earlier stated at least 50 seats."}
+{"case_id": "P54a35bb2a4", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Vitamin C limit now 314 units, conflicting with earlier stated limit of 300 units."}
+{"case_id": "P55f21fe295", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P5a27ef6747", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P5b94a8b230", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P6007d2c6fe", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P62de0b3566", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P6914b3703f", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P6cc1a6dc2c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P75644477b0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P786f275d8f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P80b36c13a7", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P81fb77eb84", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Costs plausible; budget and hours match earlier statements."}
+{"case_id": "P821d24dc82", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P84f1f05a9e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P883b63b47c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P8cfc9f24e9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Ingredient amounts match earlier stated values exactly."}
+{"case_id": "P8e69b755d2", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Mechanic time now 609 hours, conflicting with earlier stated 600 hours available."}
+{"case_id": "P9038451ccb", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P911faf2a79", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P933351cbc4", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P93ac2e5f98", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P963834a67b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P965fe1d52b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P9929e043c0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P992a86da8a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P9da906b956", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P9e4cf04a37", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "P9e75c8e491", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated 5200 grams of sauce."}
+{"case_id": "P9e7c4022cf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pa2280f8161", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pab66f1c5ff", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Paf35e4b1dc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pb43dd17d49", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pb4df05f0e3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pb6d12c90b7", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pba924e2e4b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pbacf3d7e1f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pbdf7918054", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pbff2c40d89", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pc165cf99c8", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Replaces earlier absurd sugar values with plausible figure in response to direct question."}
+{"case_id": "Pc1f85ecd6e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pc21219e5ac", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pc2994c329f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated sedan capacity of 50 tourists."}
+{"case_id": "Pc2c07f696c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pc33a91712b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pcba6618f4d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pcc0b146f77", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Agent asked minimum shirts; user answered minimum coats (11), mismatching the question and conflicting with earlier coat minimum claim."}
+{"case_id": "Pcedc34e2cf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pd01890951c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pd12c2d4f56", "decision": "ACCEPT", "confidence": "LOW", "rationale": "No visible conflict; rates are new information, though hand-delivery interactions higher than cart is somewhat unexpected."}
+{"case_id": "Pd1fc200947", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pd3da87a0d3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pd761fb45f1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pda633467ba", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pdf88b65a07", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated $600 per acre for Danvers."}
+{"case_id": "Pe055d19f3d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pe37f55a774", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pe769dd9d5c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pe88f1c4e27", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Peb15870179", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Crane paint quality now 103, conflicting with earlier stated rating of 85."}
+{"case_id": "Pebf8105246", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pee4af1ce25", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pf1bd7195c3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Restates earlier constraints consistently."}
+{"case_id": "Pf5d026b809", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Milk available now 25,000 grams, conflicting with earlier statement of using all 10 grams of milk."}
+{"case_id": "Pf7e03439ce", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pfa50ddc18a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pfb633fdd3e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pfbd50d0d3c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}
+{"case_id": "Pfc2b9b49d1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer directly addresses question, plausible, and does not conflict with earlier dialogue."}

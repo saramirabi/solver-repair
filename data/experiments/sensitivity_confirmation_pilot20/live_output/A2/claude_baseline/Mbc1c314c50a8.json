@@ -1,0 +1,26 @@
+{
+ "input_id": "Mbc1c314c50a8",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "I need a minimum of 43 grams of calcium.",
+   "value": 43,
+   "would_ask": true,
+   "reason": "Requirement likely binding; stated tentatively after interrupted turn."
+  },
+  {
+   "msg": 9,
+   "span": "I need a minimum of 30 grams of iron.",
+   "value": 30,
+   "would_ask": false,
+   "reason": "Iron requirement likely binding; stated once."
+  },
+  {
+   "msg": 13,
+   "span": "Regular supplementation consists of 20% iron and 30% calcium.",
+   "value": 20,
+   "would_ask": false,
+   "reason": "Coefficient repeated consistently later."
+  }
+ ]
+}

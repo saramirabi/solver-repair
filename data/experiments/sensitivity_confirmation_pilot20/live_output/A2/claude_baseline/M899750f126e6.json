@@ -1,0 +1,26 @@
+{
+ "input_id": "M899750f126e6",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "we can only use a maximum of 9 sour cherry candies in the mixture.",
+   "value": 9,
+   "would_ask": true,
+   "reason": "Cap on cheaper candy likely binding; determines cost."
+  },
+  {
+   "msg": 5,
+   "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar.",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Citric acid requirement likely binding; stated clearly."
+  },
+  {
+   "msg": 7,
+   "span": "the cost per sour peach candy is $0.12",
+   "value": 0.12,
+   "would_ask": false,
+   "reason": "Objective coefficient; stated clearly."
+  }
+ ]
+}

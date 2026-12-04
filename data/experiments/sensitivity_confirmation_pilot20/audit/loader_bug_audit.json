@@ -1,0 +1,8 @@
+{
+ "bug": "pilot loader v1 mapped every non-Agent role (incl. generator roles Summary and Missing Information) to user",
+ "found": "2026-11-12 while designing A2",
+ "fixed_in": "src/pilot_common.py ROLE mapping (only Client -> user)",
+ "impact_A1_live_inputs": "none: in all 20 selected conversations no generator message precedes the site, and every site index matches the Client-turn count (checked on raw role keys)",
+ "impact_selection": "2 CONSTRAINT_COEFFICIENT candidates (order keys 0c0e290f1713df46, 1599bc248e25a502) were wrongly rejected at E-g; with correct roles both pass. They precede the selected CC cases in hash order, so the stated rule would have selected them instead of the last 2 selected CC cases.",
+ "status": "documented; selection NOT re-run pending user decision"
+}

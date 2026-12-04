@@ -1,0 +1,217 @@
+{
+ "about": "Distributions of provisional AI-analyst labels over the 110 DEVELOPMENT candidates. No human decisions exist; no pilot extrapolation is made.",
+ "n": 110,
+ "distinct_problems": 108,
+ "distinct_conversations": 110,
+ "content_type": {
+  "MODEL_CLAIMS": 51,
+  "NO_CONTENT": 6,
+  "NO_PARAMETER_CLAIM": 37,
+  "OFF_MODEL_ASSERTION": 16
+ },
+ "mapping_status": {
+  "AMBIGUOUS_MAPPING": 14,
+  "INSUFFICIENT_CONTEXT": 6,
+  "MAPPED_MULTIPLE_PARAMETERS": 12,
+  "MAPPED_UNAMBIGUOUS": 25,
+  "UNMAPPABLE_ANSWER": 53
+ },
+ "correctness_status": {
+  "PARTIALLY_INCORRECT": 1,
+  "UNDETERMINED": 77,
+  "VERIFIED_CORRECT": 19,
+  "VERIFIED_INCORRECT": 13
+ },
+ "intervention_eligibility": {
+  "ELIGIBLE_OBJECTIVE_SENSE": 3,
+  "ELIGIBLE_SINGLE_PARAMETER": 6,
+  "MULTI_PARAMETER_REQUIRES_PROTOCOL": 2,
+  "NOT_ELIGIBLE_AMBIGUOUS": 17,
+  "NOT_ELIGIBLE_CORRECT": 19,
+  "NOT_ELIGIBLE_OTHER": 43,
+  "NOT_ELIGIBLE_UNMAPPABLE": 20
+ },
+ "joint_protocol_provisional_eligibility": {
+  "ELIGIBLE_ANSWER_LEVEL": 10,
+  "NOT_ELIGIBLE": 100
+ },
+ "analysis_stratum_provisional": {
+  "PRIMARY": 6,
+  "STRESS_TEST": 4
+ },
+ "requires_human_review": 29,
+ "by_mechanical_screen": {
+  "AMBIGUOUS": {
+   "ELIGIBLE_SINGLE_PARAMETER": 2,
+   "NOT_ELIGIBLE_AMBIGUOUS": 5,
+   "NOT_ELIGIBLE_UNMAPPABLE": 3,
+   "NOT_ELIGIBLE_OTHER": 3
+  },
+  "CLEARLY_UNMAPPABLE": {
+   "NOT_ELIGIBLE_OTHER": 25,
+   "NOT_ELIGIBLE_UNMAPPABLE": 5,
+   "NOT_ELIGIBLE_AMBIGUOUS": 5,
+   "ELIGIBLE_SINGLE_PARAMETER": 1
+  },
+  "NO_MECHANICAL_DEVIATION": {
+   "NOT_ELIGIBLE_CORRECT": 18,
+   "NOT_ELIGIBLE_OTHER": 5,
+   "NOT_ELIGIBLE_UNMAPPABLE": 6,
+   "ELIGIBLE_SINGLE_PARAMETER": 1,
+   "MULTI_PARAMETER_REQUIRES_PROTOCOL": 1
+  },
+  "POTENTIALLY_MAPPABLE": {
+   "ELIGIBLE_OBJECTIVE_SENSE": 3,
+   "ELIGIBLE_SINGLE_PARAMETER": 2,
+   "NOT_ELIGIBLE_UNMAPPABLE": 6,
+   "NOT_ELIGIBLE_OTHER": 10,
+   "NOT_ELIGIBLE_AMBIGUOUS": 7,
+   "MULTI_PARAMETER_REQUIRES_PROTOCOL": 1,
+   "NOT_ELIGIBLE_CORRECT": 1
+  }
+ },
+ "by_source": {
+  "gemini": {
+   "NOT_ELIGIBLE_OTHER": 42,
+   "ELIGIBLE_SINGLE_PARAMETER": 6,
+   "NOT_ELIGIBLE_UNMAPPABLE": 18,
+   "NOT_ELIGIBLE_CORRECT": 19,
+   "ELIGIBLE_OBJECTIVE_SENSE": 3,
+   "NOT_ELIGIBLE_AMBIGUOUS": 16,
+   "MULTI_PARAMETER_REQUIRES_PROTOCOL": 2
+  },
+  "gpt": {
+   "NOT_ELIGIBLE_UNMAPPABLE": 2,
+   "NOT_ELIGIBLE_AMBIGUOUS": 1,
+   "NOT_ELIGIBLE_OTHER": 1
+  }
+ },
+ "by_injection_tag": {
+  "CONFUSION": {
+   "ELIGIBLE_OBJECTIVE_SENSE": 3,
+   "ELIGIBLE_SINGLE_PARAMETER": 2,
+   "NOT_ELIGIBLE_OTHER": 2,
+   "NOT_ELIGIBLE_AMBIGUOUS": 4,
+   "NOT_ELIGIBLE_CORRECT": 1,
+   "NOT_ELIGIBLE_UNMAPPABLE": 3
+  },
+  "EXAGGERATED": {
+   "NOT_ELIGIBLE_UNMAPPABLE": 7,
+   "NOT_ELIGIBLE_AMBIGUOUS": 4,
+   "ELIGIBLE_SINGLE_PARAMETER": 3,
+   "MULTI_PARAMETER_REQUIRES_PROTOCOL": 2
+  },
+  "INCOMPLETE": {
+   "NOT_ELIGIBLE_OTHER": 6,
+   "NOT_ELIGIBLE_CORRECT": 3
+  },
+  "INCONSISTENT": {
+   "ELIGIBLE_SINGLE_PARAMETER": 1,
+   "NOT_ELIGIBLE_UNMAPPABLE": 5,
+   "NOT_ELIGIBLE_AMBIGUOUS": 4
+  },
+  "NON-SEQUITUR": {
+   "NOT_ELIGIBLE_OTHER": 14,
+   "NOT_ELIGIBLE_UNMAPPABLE": 1
+  },
+  "None": {
+   "NOT_ELIGIBLE_CORRECT": 7,
+   "NOT_ELIGIBLE_OTHER": 6,
+   "NOT_ELIGIBLE_UNMAPPABLE": 4,
+   "NOT_ELIGIBLE_AMBIGUOUS": 4
+  },
+  "TOO MUCH INFORMATION": {
+   "NOT_ELIGIBLE_CORRECT": 8,
+   "NOT_ELIGIBLE_OTHER": 15,
+   "NOT_ELIGIBLE_AMBIGUOUS": 1
+  }
+ },
+ "screen_misses": [
+  "gemini:train:126:c5",
+  "gemini:train:153:c4",
+  "gemini:train:237:c5"
+ ],
+ "screen_false_positives": [
+  "gemini:test:152:c3",
+  "gemini:test:159:c2",
+  "gemini:test:165:c5",
+  "gemini:test:197:c6",
+  "gemini:test:33:c8",
+  "gemini:test:84:c5",
+  "gemini:train:376:c2",
+  "gemini:train:549:c4",
+  "gemini:train:81:c3"
+ ],
+ "yield": {
+  "unit": "answer turn (one turn per conversation; 110 conversations over 108 problems, so analyses must cluster by problem)",
+  "single_answer_level_eligible_v12_scope": {
+   "k": 9,
+   "n": 110,
+   "wilson95": [
+    0.0436,
+    0.1482
+   ],
+   "ids": [
+    "gemini:dev:1:c4",
+    "gemini:dev:62:c4",
+    "gemini:dev:89:c3",
+    "gemini:train:126:c5",
+    "gemini:train:147:c5",
+    "gemini:train:162:c3",
+    "gemini:train:237:c5",
+    "gemini:train:340:c3",
+    "gemini:train:590:c4"
+   ]
+  },
+  "joint_scenario_eligible_all_strata": {
+   "k": 10,
+   "n": 110,
+   "wilson95": [
+    0.0501,
+    0.1593
+   ],
+   "ids": [
+    "gemini:dev:1:c4",
+    "gemini:dev:62:c4",
+    "gemini:dev:89:c3",
+    "gemini:train:126:c5",
+    "gemini:train:147:c5",
+    "gemini:train:162:c3",
+    "gemini:train:202:c3",
+    "gemini:train:237:c5",
+    "gemini:train:340:c3",
+    "gemini:train:590:c4"
+   ]
+  },
+  "joint_scenario_eligible_primary_stratum": {
+   "k": 6,
+   "n": 110,
+   "wilson95": [
+    0.0252,
+    0.1139
+   ],
+   "ids": [
+    "gemini:dev:1:c4",
+    "gemini:dev:62:c4",
+    "gemini:dev:89:c3",
+    "gemini:train:162:c3",
+    "gemini:train:340:c3",
+    "gemini:train:590:c4"
+   ]
+  },
+  "verified_incorrect_or_partial": 14
+ },
+ "weighted_estimates_development_frame": {
+  "method": "Horvitz–Thompson with pi = selected/frame per stratum (approximate: one-turn-per-conversation constraint not modelled). Estimates the number of such items in the DEVELOPMENT frame only.",
+  "development_frame_size": 313,
+  "strata_with_zero_selected": {
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_CONSISTENT|continuous": 3,
+   "gemini|TIER1|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|continuous": 2,
+   "gemini|TIER2|INCONSISTENT|NO_MODEL_CONTENT|integer": 1
+  },
+  "est_eligible_single_answer_level": 20.0,
+  "est_joint_scenario_eligible": 21.0,
+  "est_joint_scenario_primary": 13.5,
+  "caveat": "Provisional AI labels; small k; strata with zero selections are not represented; no extrapolation to EVALUATION or to the full corpus is made here."
+ }
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "step5a-task6/v1",
+  "description": "Audited variable-domain overrides for the Step 4 IR->MILP converter. Keyed by (split, hash_id); line is for traceability only and is cross-checked. Only these four entries are approved. Overrides change integrality only; c, A, constraint bounds and variable bounds are untouched.",
+  "approved_by_review": "Step 5A Task 5 domain review passed methodological review (2026-11-06)",
+  "overrides": [
+    {
+      "split": "train",
+      "hash_id": "1615543212",
+      "line": 43,
+      "var_names": ["concerts", "cinema"],
+      "approved_domain": "integer",
+      "approved_integrality": [1, 1],
+      "original_inferred_integrality": [0, 0],
+      "original_integrality_mode": "continuous",
+      "justification": {
+        "summary": "Variables count 1-minute commercial spots. Audience is defined per commercial (an airing) and cost per 1-minute ad; reach does not scale with duration, so the linear audience constraint is coherent only under a count reading. Spots are indivisible. The converter's continuous mode came from a regex false positive on the verb 'invest' ('invest in short commercial spots'), not from a money-allocation variable.",
+        "evidence_quotes": [
+          "they decided to invest in short commercial spots on two types of programs: concerts and cinema",
+          "each concert commercial is seen by 9 million young girls and 4 million middle-aged women",
+          "A 1-minute concert ad costs $80,000, and a 1-minute cinema ad costs $30,000"
+        ],
+        "non_evidence": ["Use linear programming (method wording, not a divisibility statement)"]
+      },
+      "source_audit": [
+        "step5a-task5-domain-review.md#train43",
+        "step5a-task5-domain-review.json problems[line=43]",
+        "step5a-task3-batch2-audit.json problems[line=43]"
+      ],
+      "approval": "Task 5 recommendation INTEGER_PRIMARY; approved for Task 6"
+    },
+    {
+      "split": "train",
+      "hash_id": "1094773395",
+      "line": 462,
+      "var_names": ["social media", "television"],
+      "approved_domain": "integer",
+      "approved_integrality": [1, 1],
+      "original_inferred_integrality": [0, 0],
+      "original_integrality_mode": "continuous",
+      "justification": {
+        "summary": "Same template as train#43: variables count 1-minute commercial spots; audience per commercial, cost per 1-minute ad; indivisible units. Converter continuous mode is the same 'invest' regex false positive.",
+        "evidence_quotes": [
+          "they decided to invest in short commercial spots on two types of programs: social media and television",
+          "each social media commercial is seen by 5 million young girls and 1 million middle-aged women",
+          "A 1-minute social media ad costs $30,000, and a 1-minute television ad costs $50,000"
+        ],
+        "non_evidence": ["Use linear programming (method wording, not a divisibility statement)"]
+      },
+      "source_audit": [
+        "step5a-task5-domain-review.md#train462",
+        "step5a-task5-domain-review.json problems[line=462]",
+        "step5a-task3-batch4-audit.json problems[line=462]"
+      ],
+      "approval": "Task 5 recommendation INTEGER_PRIMARY; approved for Task 6"
+    },
+    {
+      "split": "train",
+      "hash_id": "48357637",
+      "line": 251,
+      "var_names": ["lake 1", "lake 2"],
+      "approved_domain": "continuous",
+      "approved_integrality": [0, 0],
+      "original_inferred_integrality": [1, 1],
+      "original_integrality_mode": "integer",
+      "justification": {
+        "summary": "Variables are hours spent at each lake, a divisible duration. 'For each hour ... he can catch' states a rate and the objective is 'the amount of time'. No wording restricts time to whole hours. The converter's integer mode is its default, not an inference from the text.",
+        "evidence_quotes": [
+          "For each hour at lake 1 he spends, he can catch 5 small fish and 3 large fish",
+          "How many hours should he spend at each lake",
+          "minimize the amount of time he spends at both lakes fishing"
+        ],
+        "non_evidence": ["'How many hours' asks for an amount of a measure, not a discrete count"]
+      },
+      "source_audit": [
+        "step5a-task5-domain-review.md#train251",
+        "step5a-task5-domain-review.json problems[line=251]",
+        "step5a-task3-batch4-audit.json problems[line=251]"
+      ],
+      "approval": "Task 5 recommendation CONTINUOUS_PRIMARY; approved for Task 6"
+    },
+    {
+      "split": "train",
+      "hash_id": "-1329470525",
+      "line": 674,
+      "var_names": ["Starry Mountain", "Frosty Hills"],
+      "approved_domain": "continuous",
+      "approved_integrality": [0, 0],
+      "original_inferred_integrality": [1, 1],
+      "original_integrality_mode": "integer",
+      "justification": {
+        "summary": "Variables are hours spent in each area, a divisible duration with rate-based yields. The objective is 'the amount of time spent'. No whole-hour wording. The converter's integer mode is its default.",
+        "evidence_quotes": [
+          "For each hour in Starry Mountain that she spends, she gets 5 stars and 2 snowballs",
+          "For each hour in Frosty Hills that she spends, she gets 1 star and 12 snowballs",
+          "minimize the amount of time spent in both areas"
+        ],
+        "non_evidence": ["Formulate an LP (method wording, not a divisibility statement)"]
+      },
+      "source_audit": [
+        "step5a-task5-domain-review.md#train674",
+        "step5a-task5-domain-review.json problems[line=674]",
+        "step5a-task3-batch2-audit.json problems[line=674]"
+      ],
+      "approval": "Task 5 recommendation CONTINUOUS_PRIMARY; approved for Task 6"
+    }
+  ]
+}

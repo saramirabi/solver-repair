@@ -1,0 +1,1145 @@
+{
+ "config": {
+  "seed": "step5b-task2c3-v1",
+  "development_fraction": 0.25,
+  "within_stratum_fraction": 0.15,
+  "min_per_stratum": 2,
+  "max_per_stratum": 25,
+  "no_model_content_cap": 2,
+  "one_turn_per_conversation": true,
+  "exclude_pilot_problems": true,
+  "frame_requires": [
+   "alignment tier 1 or 2",
+   "gold model OPTIMAL in Step 4 records"
+  ]
+ },
+ "frame_size": 1258,
+ "partitions": {
+  "DEVELOPMENT": {
+   "frame": 313,
+   "problems": 251,
+   "conversations": 254,
+   "selected": 110
+  },
+  "EVALUATION": {
+   "frame": 945,
+   "problems": 722,
+   "conversations": 735,
+   "selected": 188
+  }
+ },
+ "strata": {
+  "DEVELOPMENT": {
+   "gemini|TIER1|CONFUSION|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|CONFUSION|NO_MODEL_CONTENT|integer": {
+    "frame": 16,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|NUMERIC_DEVIATION|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|SENSE_CONFLICT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NO_MODEL_CONTENT|continuous": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NO_MODEL_CONTENT|integer": {
+    "frame": 10,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_DEVIATION|integer": {
+    "frame": 8,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|WORDING_ONLY_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|EXAGGERATED|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 9,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|INCOMPLETE|NO_MODEL_CONTENT|integer": {
+    "frame": 22,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCONSISTENT|NO_MODEL_CONTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_DEVIATION|integer": {
+    "frame": 9,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|NON-SEQUITUR|NO_MODEL_CONTENT|integer": {
+    "frame": 22,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|NUMERIC_DEVIATION|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|SENSE_CONFLICT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|NON-SEQUITUR|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 13,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_DEVIATION|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|WORDING_ONLY_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NO_MODEL_CONTENT|integer": {
+    "frame": 9,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_CONSISTENT|continuous": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 0
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_CONSISTENT|integer": {
+    "frame": 12,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_DEVIATION|continuous": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|continuous": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 0
+   },
+   "gemini|TIER2|CONFUSION|NO_MODEL_CONTENT|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|CONFUSION|SENSE_CONFLICT|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|EXAGGERATED|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|EXAGGERATED|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|EXAGGERATED|NUMERIC_DEVIATION|integer": {
+    "frame": 12,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCOMPLETE|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|INCOMPLETE|NO_MODEL_CONTENT|integer": {
+    "frame": 14,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCOMPLETE|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|INCONSISTENT|NO_MODEL_CONTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 0
+   },
+   "gemini|TIER2|INCONSISTENT|NUMERIC_DEVIATION|integer": {
+    "frame": 11,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCONSISTENT|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|NO_MODEL_CONTENT|integer": {
+    "frame": 15,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|NON-SEQUITUR|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|SENSE_CONFLICT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NUMERIC_DEVIATION|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|SENSE_CONFLICT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NO_MODEL_CONTENT|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NUMERIC_CONSISTENT|integer": {
+    "frame": 9,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gpt|TIER1|EXAGGERATED|NO_MODEL_CONTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|INCONSISTENT|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|INCONSISTENT|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   }
+  },
+  "EVALUATION": {
+   "gemini|TIER1|CONFUSION|NO_MODEL_CONTENT|continuous": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|NO_MODEL_CONTENT|integer": {
+    "frame": 48,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|CONFUSION|NUMERIC_DEVIATION|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|SENSE_CONFLICT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|CONFUSION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NO_MODEL_CONTENT|continuous": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NO_MODEL_CONTENT|integer": {
+    "frame": 15,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_DEVIATION|continuous": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|EXAGGERATED|NUMERIC_DEVIATION|integer": {
+    "frame": 52,
+    "quota": 8,
+    "selected": 8
+   },
+   "gemini|TIER1|EXAGGERATED|SENSE_CONFLICT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|EXAGGERATED|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 67,
+    "quota": 11,
+    "selected": 11
+   },
+   "gemini|TIER1|INCOMPLETE|NO_MODEL_CONTENT|continuous": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|NO_MODEL_CONTENT|integer": {
+    "frame": 55,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|NUMERIC_CONSISTENT|continuous": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|NUMERIC_CONSISTENT|integer": {
+    "frame": 10,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCOMPLETE|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCONSISTENT|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_DEVIATION|continuous": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|INCONSISTENT|NUMERIC_DEVIATION|integer": {
+    "frame": 51,
+    "quota": 8,
+    "selected": 8
+   },
+   "gemini|TIER1|INCONSISTENT|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|NO_MODEL_CONTENT|continuous": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|NO_MODEL_CONTENT|integer": {
+    "frame": 52,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|NON-SEQUITUR|NUMERIC_DEVIATION|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|SENSE_CONFLICT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|NON-SEQUITUR|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 9,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|continuous": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 56,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|integer": {
+    "frame": 11,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|NUMERIC_DEVIATION|integer": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|SENSE_CONFLICT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|TOO MUCH INFORMATION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 14,
+    "quota": 3,
+    "selected": 3
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NO_MODEL_CONTENT|integer": {
+    "frame": 23,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_CONSISTENT|continuous": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_CONSISTENT|integer": {
+    "frame": 52,
+    "quota": 8,
+    "selected": 8
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_DEVIATION|continuous": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 8,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER1|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 6,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|NO_MODEL_CONTENT|integer": {
+    "frame": 25,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|CONFUSION|NUMERIC_DEVIATION|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|SENSE_CONFLICT|integer": {
+    "frame": 3,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|CONFUSION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|EXAGGERATED|NO_MODEL_CONTENT|integer": {
+    "frame": 10,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|EXAGGERATED|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|EXAGGERATED|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|EXAGGERATED|NUMERIC_DEVIATION|integer": {
+    "frame": 29,
+    "quota": 5,
+    "selected": 5
+   },
+   "gemini|TIER2|EXAGGERATED|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 31,
+    "quota": 5,
+    "selected": 5
+   },
+   "gemini|TIER2|INCOMPLETE|NO_MODEL_CONTENT|integer": {
+    "frame": 23,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCOMPLETE|NUMERIC_CONSISTENT|integer": {
+    "frame": 7,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCOMPLETE|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCONSISTENT|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|INCONSISTENT|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|INCONSISTENT|NUMERIC_DEVIATION|integer": {
+    "frame": 25,
+    "quota": 4,
+    "selected": 4
+   },
+   "gemini|TIER2|INCONSISTENT|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|NON-SEQUITUR|NO_MODEL_CONTENT|integer": {
+    "frame": 28,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|NON-SEQUITUR|NUMERIC_CONSISTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|NON-SEQUITUR|NUMERIC_DEVIATION|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|NON-SEQUITUR|SENSE_CONFLICT|integer": {
+    "frame": 4,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|NON-SEQUITUR|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 5,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 24,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NUMERIC_CONSISTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|NUMERIC_DEVIATION|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|TOO MUCH INFORMATION|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 11,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NO_MODEL_CONTENT|integer": {
+    "frame": 17,
+    "quota": 2,
+    "selected": 2
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NUMERIC_CONSISTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 0
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NUMERIC_CONSISTENT|integer": {
+    "frame": 22,
+    "quota": 4,
+    "selected": 4
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gemini|TIER2|VALIDATOR_ONLY|WORDING_ONLY_CONSISTENT|integer": {
+    "frame": 8,
+    "quota": 2,
+    "selected": 2
+   },
+   "gpt|TIER1|CONFUSION|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|CONFUSION|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gpt|TIER1|CONFUSION|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|GOLD_DEVIATION_ONLY|NUMERIC_DEVIATION|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 0
+   },
+   "gpt|TIER1|INCOMPLETE|NO_MODEL_CONTENT|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|INCOMPLETE|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gpt|TIER1|INCONSISTENT|NUMERIC_DEVIATION|continuous": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|NON-SEQUITUR|NO_MODEL_CONTENT|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   },
+   "gpt|TIER1|TOO MUCH INFORMATION|NO_MODEL_CONTENT|integer": {
+    "frame": 1,
+    "quota": 1,
+    "selected": 1
+   },
+   "gpt|TIER1|TOO MUCH INFORMATION|NUMERIC_DEVIATION|integer": {
+    "frame": 2,
+    "quota": 2,
+    "selected": 2
+   }
+  }
+ },
+ "selected": {
+  "DEVELOPMENT": [
+   "gemini:dev:10:c3",
+   "gemini:dev:15:c6",
+   "gemini:dev:1:c4",
+   "gemini:dev:22:c2",
+   "gemini:dev:31:c1",
+   "gemini:dev:34:c5",
+   "gemini:dev:51:c2",
+   "gemini:dev:62:c4",
+   "gemini:dev:89:c3",
+   "gemini:dev:96:c4",
+   "gemini:test:100:c10",
+   "gemini:test:102:c3",
+   "gemini:test:115:c5",
+   "gemini:test:12:c5",
+   "gemini:test:133:c4",
+   "gemini:test:136:c2",
+   "gemini:test:139:c9",
+   "gemini:test:143:c3",
+   "gemini:test:147:c4",
+   "gemini:test:152:c3",
+   "gemini:test:156:c4",
+   "gemini:test:159:c2",
+   "gemini:test:165:c5",
+   "gemini:test:176:c5",
+   "gemini:test:17:c6",
+   "gemini:test:182:c8",
+   "gemini:test:183:c6",
+   "gemini:test:186:c1",
+   "gemini:test:187:c5",
+   "gemini:test:194:c2",
+   "gemini:test:197:c6",
+   "gemini:test:213:c2",
+   "gemini:test:220:c2",
+   "gemini:test:223:c3",
+   "gemini:test:232:c3",
+   "gemini:test:238:c1",
+   "gemini:test:26:c5",
+   "gemini:test:288:c2",
+   "gemini:test:33:c8",
+   "gemini:test:41:c6",
+   "gemini:test:50:c5",
+   "gemini:test:54:c3",
+   "gemini:test:6:c5",
+   "gemini:test:75:c4",
+   "gemini:test:82:c2",
+   "gemini:test:84:c5",
+   "gemini:train:108:c5",
+   "gemini:train:10:c6",
+   "gemini:train:114:c3",
+   "gemini:train:11:c5",
+   "gemini:train:126:c5",
+   "gemini:train:139:c5",
+   "gemini:train:141:c4",
+   "gemini:train:147:c5",
+   "gemini:train:153:c4",
+   "gemini:train:159:c3",
+   "gemini:train:162:c3",
+   "gemini:train:164:c5",
+   "gemini:train:184:c2",
+   "gemini:train:186:c4",
+   "gemini:train:193:c6",
+   "gemini:train:195:c11",
+   "gemini:train:202:c3",
+   "gemini:train:208:c6",
+   "gemini:train:228:c4",
+   "gemini:train:229:c4",
+   "gemini:train:237:c5",
+   "gemini:train:242:c2",
+   "gemini:train:247:c3",
+   "gemini:train:250:c2",
+   "gemini:train:279:c3",
+   "gemini:train:28:c3",
+   "gemini:train:319:c6",
+   "gemini:train:323:c6",
+   "gemini:train:336:c6",
+   "gemini:train:340:c3",
+   "gemini:train:376:c2",
+   "gemini:train:41:c5",
+   "gemini:train:434:c6",
+   "gemini:train:467:c2",
+   "gemini:train:473:c3",
+   "gemini:train:479:c8",
+   "gemini:train:488:c3",
+   "gemini:train:506:c4",
+   "gemini:train:516:c3",
+   "gemini:train:53:c3",
+   "gemini:train:549:c4",
+   "gemini:train:554:c2",
+   "gemini:train:57:c6",
+   "gemini:train:588:c11",
+   "gemini:train:590:c4",
+   "gemini:train:597:c4",
+   "gemini:train:598:c6",
+   "gemini:train:608:c4",
+   "gemini:train:624:c4",
+   "gemini:train:628:c4",
+   "gemini:train:632:c3",
+   "gemini:train:643:c6",
+   "gemini:train:650:c2",
+   "gemini:train:651:c4",
+   "gemini:train:664:c6",
+   "gemini:train:680:c4",
+   "gemini:train:69:c11",
+   "gemini:train:81:c3",
+   "gemini:train:84:c6",
+   "gemini:train:86:c6",
+   "gpt:10:t3",
+   "gpt:11:t4",
+   "gpt:19:t1",
+   "gpt:3:t6"
+  ],
+  "EVALUATION": [
+   "gemini:dev:20:c2",
+   "gemini:dev:25:c3",
+   "gemini:dev:28:c5",
+   "gemini:dev:33:c4",
+   "gemini:dev:44:c4",
+   "gemini:dev:45:c12",
+   "gemini:dev:57:c2",
+   "gemini:dev:75:c5",
+   "gemini:dev:88:c2",
+   "gemini:dev:92:c2",
+   "gemini:dev:95:c6",
+   "gemini:dev:98:c1",
+   "gemini:test:107:c3",
+   "gemini:test:108:c5",
+   "gemini:test:112:c2",
+   "gemini:test:113:c4",
+   "gemini:test:117:c3",
+   "gemini:test:120:c6",
+   "gemini:test:123:c3",
+   "gemini:test:125:c3",
+   "gemini:test:126:c4",
+   "gemini:test:127:c13",
+   "gemini:test:131:c2",
+   "gemini:test:145:c5",
+   "gemini:test:149:c8",
+   "gemini:test:154:c2",
+   "gemini:test:172:c2",
+   "gemini:test:173:c3",
+   "gemini:test:175:c10",
+   "gemini:test:177:c13",
+   "gemini:test:181:c3",
+   "gemini:test:191:c2",
+   "gemini:test:196:c5",
+   "gemini:test:205:c9",
+   "gemini:test:206:c3",
+   "gemini:test:20:c5",
+   "gemini:test:214:c2",
+   "gemini:test:216:c4",
+   "gemini:test:222:c5",
+   "gemini:test:231:c1",
+   "gemini:test:236:c6",
+   "gemini:test:237:c2",
+   "gemini:test:23:c5",
+   "gemini:test:243:c5",
+   "gemini:test:250:c4",
+   "gemini:test:260:c4",
+   "gemini:test:270:c6",
+   "gemini:test:272:c4",
+   "gemini:test:276:c3",
+   "gemini:test:279:c2",
+   "gemini:test:282:c5",
+   "gemini:test:285:c6",
+   "gemini:test:30:c2",
+   "gemini:test:36:c5",
+   "gemini:test:37:c9",
+   "gemini:test:44:c14",
+   "gemini:test:52:c5",
+   "gemini:test:57:c3",
+   "gemini:test:59:c6",
+   "gemini:test:72:c5",
+   "gemini:test:73:c4",
+   "gemini:test:76:c2",
+   "gemini:test:89:c6",
+   "gemini:test:9:c4",
+   "gemini:train:100:c2",
+   "gemini:train:110:c5",
+   "gemini:train:125:c5",
+   "gemini:train:129:c10",
+   "gemini:train:149:c2",
+   "gemini:train:14:c5",
+   "gemini:train:150:c3",
+   "gemini:train:151:c15",
+   "gemini:train:152:c3",
+   "gemini:train:154:c10",
+   "gemini:train:15:c3",
+   "gemini:train:16:c4",
+   "gemini:train:173:c5",
+   "gemini:train:175:c3",
+   "gemini:train:176:c2",
+   "gemini:train:177:c3",
+   "gemini:train:181:c7",
+   "gemini:train:187:c5",
+   "gemini:train:205:c4",
+   "gemini:train:21:c2",
+   "gemini:train:226:c5",
+   "gemini:train:22:c6",
+   "gemini:train:243:c4",
+   "gemini:train:24:c3",
+   "gemini:train:266:c5",
+   "gemini:train:268:c2",
+   "gemini:train:273:c8",
+   "gemini:train:285:c8",
+   "gemini:train:293:c5",
+   "gemini:train:298:c7",
+   "gemini:train:299:c3",
+   "gemini:train:30:c3",
+   "gemini:train:322:c2",
+   "gemini:train:328:c8",
+   "gemini:train:329:c2",
+   "gemini:train:333:c4",
+   "gemini:train:334:c2",
+   "gemini:train:337:c5",
+   "gemini:train:349:c2",
+   "gemini:train:352:c10",
+   "gemini:train:364:c6",
+   "gemini:train:365:c2",
+   "gemini:train:368:c6",
+   "gemini:train:374:c3",
+   "gemini:train:379:c9",
+   "gemini:train:384:c4",
+   "gemini:train:386:c4",
+   "gemini:train:400:c2",
+   "gemini:train:410:c2",
+   "gemini:train:441:c3",
+   "gemini:train:443:c4",
+   "gemini:train:452:c6",
+   "gemini:train:453:c4",
+   "gemini:train:463:c5",
+   "gemini:train:469:c5",
+   "gemini:train:477:c12",
+   "gemini:train:496:c2",
+   "gemini:train:497:c2",
+   "gemini:train:503:c4",
+   "gemini:train:507:c5",
+   "gemini:train:509:c2",
+   "gemini:train:511:c3",
+   "gemini:train:518:c4",
+   "gemini:train:519:c10",
+   "gemini:train:523:c3",
+   "gemini:train:528:c5",
+   "gemini:train:532:c4",
+   "gemini:train:540:c5",
+   "gemini:train:545:c2",
+   "gemini:train:547:c6",
+   "gemini:train:553:c2",
+   "gemini:train:555:c3",
+   "gemini:train:559:c3",
+   "gemini:train:55:c6",
+   "gemini:train:562:c5",
+   "gemini:train:566:c5",
+   "gemini:train:579:c2",
+   "gemini:train:580:c5",
+   "gemini:train:582:c5",
+   "gemini:train:585:c5",
+   "gemini:train:587:c4",
+   "gemini:train:593:c2",
+   "gemini:train:596:c5",
+   "gemini:train:603:c8",
+   "gemini:train:612:c2",
+   "gemini:train:618:c2",
+   "gemini:train:619:c3",
+   "gemini:train:629:c3",
+   "gemini:train:631:c13",
+   "gemini:train:635:c5",
+   "gemini:train:637:c3",
+   "gemini:train:63:c3",
+   "gemini:train:652:c4",
+   "gemini:train:653:c2",
+   "gemini:train:655:c6",
+   "gemini:train:656:c5",
+   "gemini:train:660:c8",
+   "gemini:train:66:c2",
+   "gemini:train:672:c3",
+   "gemini:train:678:c4",
+   "gemini:train:683:c2",
+   "gemini:train:685:c8",
+   "gemini:train:695:c6",
+   "gemini:train:697:c5",
+   "gemini:train:698:c12",
+   "gemini:train:701:c2",
+   "gemini:train:707:c2",
+   "gemini:train:709:c2",
+   "gemini:train:713:c4",
+   "gemini:train:82:c4",
+   "gemini:train:89:c2",
+   "gpt:12:t5",
+   "gpt:13:t5",
+   "gpt:14:t2",
+   "gpt:15:t1",
+   "gpt:16:t3",
+   "gpt:17:t3",
+   "gpt:18:t4",
+   "gpt:20:t3",
+   "gpt:2:t5",
+   "gpt:6:t2",
+   "gpt:7:t4",
+   "gpt:8:t1",
+   "gpt:9:t1"
+  ]
+ },
+ "strata_definition": "source | alignment tier | injection type or signal | mechanical class | model type",
+ "partition_rule": "problem-level: sha256(seed|partition|split|hash_id) < development_fraction -> DEVELOPMENT; pilot problems -> PILOT_DEVELOPMENT; all turns and both sources of a problem share one partition",
+ "selection_rule": "within each stratum: order by sha256(seed|sample|turn_id); take quota = clamp(ceil(fraction*n), min, max) (NO_MODEL_CONTENT strata capped), at most one turn per conversation per partition",
+ "outcome_blindness": "No consequence, regret, feasibility or solver output of any corrupted model is computed or used; only historical gold-model solvability (a property of the gold model) restricts the frame."
+}

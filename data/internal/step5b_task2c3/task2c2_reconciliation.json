@@ -1,0 +1,34 @@
+{
+ "observed": {
+  "pilot_problems": 13,
+  "pilot_conversations": 14,
+  "pilot_client_answer_turns": 141,
+  "injected_error_turns": 14,
+  "validator_only_incorrect_turns": 2,
+  "adjudicated_controls": 19,
+  "total_task2c2_adjudicated_turns": 35,
+  "injected_judged_incorrect": 5,
+  "injected_judged_correct": 1,
+  "injected_undetermined": 8,
+  "clearly_eligible_isolated_interventions": 1,
+  "multi_parameter_requiring_protocol_decision": 1,
+  "human_review_queue": 7
+ },
+ "expected_from_brief": {
+  "pilot_problems": 13,
+  "pilot_conversations": 14,
+  "pilot_client_answer_turns": 141,
+  "injected_error_turns": 14,
+  "validator_only_incorrect_turns": 2,
+  "adjudicated_controls": 19,
+  "total_task2c2_adjudicated_turns": 35,
+  "injected_judged_incorrect": 5,
+  "injected_judged_correct": 1,
+  "injected_undetermined": 8,
+  "clearly_eligible_isolated_interventions": 1,
+  "multi_parameter_requiring_protocol_decision": 1,
+  "human_review_queue": 7
+ },
+ "discrepancies": {},
+ "status_note": "All Task 2C-2 correctness judgments are PROVISIONAL AI-analyst adjudications; none is human-verified."
+}

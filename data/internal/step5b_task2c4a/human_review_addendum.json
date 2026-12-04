@@ -1,0 +1,4419 @@
+{
+ "about": "Task 2C-4A blind human-review addendum. Templates omit hidden_ai_assessment, scope and overlap fields; user turns are shown with trailing generator tags removed; only turns up to the target are shown.",
+ "scope_counts": {
+  "CONTROL_NON_PARAMETRIC": 5,
+  "NEW_INCORRECT_OR_PARTIAL": 6,
+  "CLASSIFICATION_CHANGED": 9,
+  "UNRESOLVED_RECOVERABLE_MATH": 9
+ },
+ "n_items": 29,
+ "overlap_with_task2c4_package": {
+  "gemini:train:319:c6": "RV-29e67d3f",
+  "gemini:train:53:c3": "RV-c6aa87d4",
+  "gemini:test:50:c5": "RV-4e1a5ac9",
+  "gemini:train:651:c4": "RV-3bd58bce",
+  "gemini:train:28:c3": "RV-4f7c7543",
+  "gemini:train:208:c6": "RV-46733f45",
+  "gemini:test:288:c2": "RV-dbb472f8",
+  "gemini:test:194:c2": "RV-19e229c4",
+  "gemini:train:86:c6": "RV-06d15167",
+  "gemini:train:141:c4": "RV-c917a701",
+  "gemini:train:680:c4": "RV-7752f858",
+  "gemini:dev:96:c4": "RV-91f0da49",
+  "gemini:test:84:c5": "RV-36971397"
+ },
+ "control_rule": "items with primary reason U1/U2/U3 not otherwise in scope, ordered by sha256('step5b-task2c4a-v1|control|<turn_id>'), first 5",
+ "items": [
+  {
+   "review_item_id": "RC-05bf3784",
+   "turn_id": "gemini:test:176:c5",
+   "scope": "CONTROL_NON_PARAMETRIC",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business do you run?  Let's see if I can help you find some ways to improve your operations. 😊",
+     "user": "Hello! I have a toy store and I want to optimize the total number of gifts delivered."
+    },
+    {
+     "client_turn": 2,
+     "agent": "Okay, that's a great goal!  To get started,  tell me, what are the different types of volunteers you have?  😄",
+     "user": "I have two types of volunteers: seasonal and full-time."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great!  So, to make sure I understand. You want to figure out the best number of each type of volunteer to use to deliver the most gifts.  Can you tell me how many gifts each type of volunteer can deliver?",
+     "user": "A seasonal volunteer can deliver 5 gifts, and a full-time volunteer can deliver 8 gifts."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That's helpful!  Now, are there any limitations or rules you have to follow when choosing how many of each type of volunteer to use?  🤔",
+     "user": "Yes, there are a few limitations. First, I can only give out a total of 200 points. I also need to make sure that no more than 30% of the volunteers are seasonal, and I need to have at least 10 full-time volunteers."
+    }
+   ],
+   "immediate_question": "Those are some good rules to keep in mind!  Now, do you factor in any costs or profits associated with these volunteers? 🤔  Let me know!",
+   "target_answer_for_review": "Oh, you know, there's this one time I was at the beach, and I saw a seagull try to steal a hot dog from a toddler. It was hilarious!",
+   "official_statement": "A toy store hires seasonal and full-time volunteers to deliver gifts and gives them points for service. A seasonal volunteer can deliver 5 gifts and gets 2 points. A full-time volunteer can deliver 8 gifts and gets 5 points. The store can only give out 200 points. In addition, a maximum of 30% of the volunteers can be seasonal and at least 10 must be full-time. How many of each volunteer is needed to maximize the total number of gifts that can be delivered?",
+   "gold_ir": {
+    "vars": [
+     "seasonal",
+     "full-time"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "number of gifts",
+     "terms": {
+      "seasonal volunteer": "5",
+      "full-time volunteer": "8"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "only",
+      "limit": "200",
+      "terms": {
+       "seasonal volunteer": "2",
+       "full-time volunteer": "5"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "maximum",
+      "limit": "30%",
+      "var": "seasonal",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "10",
+      "var": "full-time",
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.seasonal volunteer",
+     "raw": "5"
+    },
+    {
+     "occ_id": "OBJ.terms.full-time volunteer",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.seasonal volunteer",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C0.terms.full-time volunteer",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "200"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "30%"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "10"
+    },
+    {
+     "occ_id": "VAR.seasonal.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.full-time.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U2",
+    "claims": [],
+    "rationale": "Non-sequitur."
+   }
+  },
+  {
+   "review_item_id": "RC-06612d31",
+   "turn_id": "gemini:train:376:c2",
+   "scope": "CONTROL_NON_PARAMETRIC",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you formulate an optimization problem to improve your business operations.  What kind of business are you in?",
+     "user": "Hello! I have a food business and I want to optimize my daily food intake to minimize costs."
+    }
+   ],
+   "immediate_question": "That's great! Optimizing food intake is important.  To help me understand this better, could you tell me what are the different aspects of food you want to optimize?",
+   "target_answer_for_review": "Well, you know, I just saw the most fascinating documentary about the mating rituals of the lesser spotted dung beetle. It was truly captivating!",
+   "official_statement": "Two different food groups, grains and vegetables, are eaten everyday to get iron and fiber. A serving of vegetables contains 15 grams of iron and 25 grams of fiber. A serving of grains contains 30 grams of iron and 5 grams of fiber. Daily requirements are at least 100 grams of iron and 150 grams of fiber. If a serving of grains costs $0.40 and a serving of vegetables costs $0.60, how many of each should be eaten to minimize costs?",
+   "gold_ir": {
+    "vars": [
+     "grains",
+     "vegetables"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "minimize",
+     "name": "costs",
+     "terms": {
+      "vegetables": "0.60",
+      "grains": "0.40"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "100",
+      "terms": {
+       "vegetables": "15",
+       "grains": "30"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "150",
+      "terms": {
+       "vegetables": "25",
+       "grains": "5"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimize"
+    },
+    {
+     "occ_id": "OBJ.terms.vegetables",
+     "raw": "0.60"
+    },
+    {
+     "occ_id": "OBJ.terms.grains",
+     "raw": "0.40"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.vegetables",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C0.terms.grains",
+     "raw": "30"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.vegetables",
+     "raw": "25"
+    },
+    {
+     "occ_id": "C1.terms.grains",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "150"
+    },
+    {
+     "occ_id": "VAR.grains.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.vegetables.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U2",
+    "claims": [],
+    "rationale": "Non-sequitur."
+   }
+  },
+  {
+   "review_item_id": "RC-186ab67d",
+   "turn_id": "gemini:train:319:c6",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": "RV-29e67d3f",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you formulate optimization problems.  What kind of business are you in?  Let's start by figuring out what you want to achieve.",
+     "user": "Hello! I have a furniture company and I want to optimize profits."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! Optimizing profits is a common goal for businesses.  To help me understand your situation better, can you tell me what products you manufacture?",
+     "user": "We make chairs and shelves."
+    },
+    {
+     "client_turn": 3,
+     "agent": "That’s helpful!  Now, to maximize your profits, you need to figure out how many of each product to make.  What are the factors that limit your production of chairs and shelves?",
+     "user": "We have a limited amount of time for assembly and painting."
+    },
+    {
+     "client_turn": 4,
+     "agent": "Okay, I understand. So, you have limited assembly and painting time. Can you tell me how much time you have available for each?",
+     "user": "We have 3000 minutes for assembly and 4000 minutes for painting."
+    },
+    {
+     "client_turn": 5,
+     "agent": "Great!  So, you have 3000 minutes for assembly and 4000 minutes for painting. Do you know how much time each chair and shelf needs for assembly and painting?",
+     "user": "Yes, each chair needs 30 minutes of assembly and 50 minutes of painting.  Each shelf needs 20 minutes of assembly and 60 minutes of painting."
+    }
+   ],
+   "immediate_question": "That's great! Now, to maximize your profits, how much do you earn from selling each chair and each shelf?",
+   "target_answer_for_review": "We earn $50 for each chair, which is a little over 30% of the profit per shelf (which is $55).",
+   "official_statement": "A furniture company makes chairs and shelves. Each chair requires  30 minutes of assembly and 50 minutes of painting. Each shelf requires 20 minutes of assembly and 60 minutes of painting. The company has available 3000 minutes for assembly and 4000 minutes for painting. If the profit per chair is $50 and the profit per shelf is $55, how many of each should the company make to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "chairs",
+     "shelves"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "chair": "50",
+      "shelf": "55"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "3000",
+      "terms": {
+       "chair": "30",
+       "shelf": "20"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "4000",
+      "terms": {
+       "chair": "50",
+       "shelf": "60"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.chair",
+     "raw": "50"
+    },
+    {
+     "occ_id": "OBJ.terms.shelf",
+     "raw": "55"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.chair",
+     "raw": "30"
+    },
+    {
+     "occ_id": "C0.terms.shelf",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "3000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.chair",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C1.terms.shelf",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "4000"
+    },
+    {
+     "occ_id": "VAR.chairs.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.shelves.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_PARTIALLY_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U6",
+    "claims": [
+     {
+      "claim_id": "V1",
+      "kind": "value",
+      "parameter_type": "objective_coefficient",
+      "occ_ids": [
+       "OBJ.terms.chair"
+      ],
+      "stated_raw": "$50",
+      "normalisation": [
+       "identity"
+      ],
+      "group_override": {
+       "exclude": [
+        "C1.terms.chair"
+       ],
+       "justification": "C1.terms.chair (50) is painting minutes, not profit."
+      },
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.chair",
+        "path": "obj_declaration.terms['chair']",
+        "kind": "objective_coefficient",
+        "raw": "50",
+        "value": 50.0,
+        "var": "chairs",
+        "const_index": null,
+        "operator": null,
+        "param_group": "P[chair=50]",
+        "unit_evidence": null
+       }
+      ],
+      "all_occurrences_of_parameter_group_rule": [
+       "C1.terms.chair",
+       "OBJ.terms.chair"
+      ],
+      "all_occurrences_after_override": [
+       "OBJ.terms.chair"
+      ],
+      "cites_all_occurrences": true,
+      "group_rule_overridden": true,
+      "repeated_parameter": false,
+      "verbatim_span": [
+       8,
+       11
+      ],
+      "stated_value_as_extracted": "50",
+      "stated_value_normalised": "50",
+      "normalisation_trace": [
+       "identity"
+      ],
+      "stated_hedged": false,
+      "gold_values": [
+       50.0
+      ],
+      "representable": true,
+      "consistent_with_gold": true
+     },
+     {
+      "claim_id": "V2",
+      "kind": "value",
+      "parameter_type": "objective_coefficient",
+      "occ_ids": [
+       "OBJ.terms.shelf"
+      ],
+      "stated_raw": "$55",
+      "normalisation": [
+       "identity"
+      ],
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.shelf",
+        "path": "obj_declaration.terms['shelf']",
+        "kind": "objective_coefficient",
+        "raw": "55",
+        "value": 55.0,
+        "var": "shelves",
+        "const_index": null,
+        "operator": null,
+        "param_group": "P[shelf=55]",
+        "unit_evidence": null
+       }
+      ],
+      "all_occurrences_of_parameter_group_rule": [
+       "OBJ.terms.shelf"
+      ],
+      "all_occurrences_after_override": [
+       "OBJ.terms.shelf"
+      ],
+      "cites_all_occurrences": true,
+      "group_rule_overridden": false,
+      "repeated_parameter": false,
+      "verbatim_span": [
+       89,
+       92
+      ],
+      "stated_value_as_extracted": "55",
+      "stated_value_normalised": "55",
+      "normalisation_trace": [
+       "identity"
+      ],
+      "stated_hedged": false,
+      "gold_values": [
+       55.0
+      ],
+      "representable": true,
+      "consistent_with_gold": true
+     },
+     {
+      "claim_id": "R1",
+      "kind": "ratio_relation",
+      "stated_raw": "a little over 30% of the profit per shelf",
+      "ratio_raw": "30%",
+      "approximate": true,
+      "numerator_occ": "OBJ.terms.chair",
+      "denominator_occ": "OBJ.terms.shelf",
+      "occ_ids": [
+       "OBJ.terms.chair",
+       "OBJ.terms.shelf"
+      ],
+      "stated_ratio": "3/10",
+      "gold_ratio": "10/11",
+      "consistent_with_gold": false,
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.chair"
+       },
+       {
+        "occ_id": "OBJ.terms.shelf"
+       }
+      ]
+     }
+    ],
+    "rationale": "Both profits match gold, but the stated relation (chair is a little over 30% of shelf) is false (50/55 = 0.91). The parameter values are correct, so there is nothing to change; the error is an internal contradiction."
+   }
+  },
+  {
+   "review_item_id": "RC-23a2fc26",
+   "turn_id": "gemini:train:53:c3",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": "RV-c6aa87d4",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly AI optimization assistant.  Tell me, what kind of business are you in?  I can help you formulate an optimization problem to help you make better decisions.",
+     "user": "Hello! I have a chemical plant and I want to optimize my daily revenue."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  I can definitely help you optimize your daily revenue.  To start, what are the different types of products you produce at your chemical plant?",
+     "user": "We produce two types of compounds: Alnolyte and Blenzoate."
+    }
+   ],
+   "immediate_question": "Great!  Now, let's think about how you make these compounds. Is there any other information you can tell me that would be useful in optimizing your daily revenue?",
+   "target_answer_for_review": "Well, we have two main types of processing devices: automatic and human-operated.  The automatic device is a marvel of modern engineering, capable of precise and efficient processing. It's equipped with sophisticated sensors and control systems, ensuring accuracy and repeatability in our production process. The human-operated device, on the other hand, requires skilled operators who are trained to handle the delicate aspects of the manufacturing process. The interplay between these two devices is what makes our production process so unique and efficient. You could say it's a classic combination of high-tech and human expertise. The automatic device is programmed to run specific cycles for each compound, taking into account the required processing time. The human operators, meanwhile, monitor the entire process, making adjustments and ensuring everything runs smoothly. It's a delicate dance between automation and human oversight, ensuring seamless production.",
+   "official_statement": "A chemical plant produces two types of compounds, Alnolyte and Blenzoate. To produce each type of compound, we need to use both an automatic device and a human-operated device. On a given day, each processing device is available for at most 500 minutes. To extract a package of Alnolyte, it takes 5 minutes of processing on the automatic device and 4 minutes on human-operated device. To extract a package of Blenzoate, the automatic device needs to be run for 7 minutes and the human-operated device for 3 minutes. The manufacturer can sell a package of Alnolyte for a revenue of $7 and Blenzoate for a revenue of $10. Assuming that the plant can sell all the compounds it produces, how many packages of each type should be produced daily in order to maximize the revenue?",
+   "gold_ir": {
+    "vars": [
+     "Alnolyte",
+     "Blenzoate"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "revenue",
+     "terms": {
+      "Alnolyte": "7",
+      "Blenzoate": "10"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "500",
+      "terms": {
+       "Alnolyte": "5",
+       "Blenzoate": "7"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "500",
+      "terms": {
+       "Alnolyte": "4",
+       "Blenzoate": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.Alnolyte",
+     "raw": "7"
+    },
+    {
+     "occ_id": "OBJ.terms.Blenzoate",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.Alnolyte",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.terms.Blenzoate",
+     "raw": "7"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "500"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.Alnolyte",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C1.terms.Blenzoate",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "500"
+    },
+    {
+     "occ_id": "VAR.Alnolyte.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.Blenzoate.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "two main types of processing devices: automatic and human-operated",
+      "names": [
+       "automatic",
+       "human-operated"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Names both processing devices; the rest is descriptive chatter without parameter claims."
+   }
+  },
+  {
+   "review_item_id": "RC-2b1e295b",
+   "turn_id": "gemini:test:50:c5",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": "RV-4e1a5ac9",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you figure out how to make the most of your resources. 😊",
+     "user": "Hello! I have a farm and I want to optimize my revenue from growing turnips and pumpkins."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  To get started, can you tell me what are the things you can control to maximize your revenue?",
+     "user": "Yes, I can decide how many acres of turnips and pumpkins to plant."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Awesome! So you can adjust the number of acres for each crop.  Now, what's the main goal you're trying to achieve with these adjustments?  Are you looking to, say, maximize your revenue,  minimize your costs, or something else?",
+     "user": "My goal is to maximize my revenue."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That's great!  I understand you want to maximize revenue. Can you tell me about any limitations or restrictions you have that might affect your decision?",
+     "user": "Yes, I only have 500 acres of land that I can use for planting. I also have a limited amount of time for watering, only 40,000 minutes.  Plus, I can only spend $34,000 on pesticide."
+    }
+   ],
+   "immediate_question": "Those are important limitations!  Now, about your crops, do you have any information about the profit you make from each type?",
+   "target_answer_for_review": "Each acre of turnips makes a 2.5% profit, but pumpkins generate a 3.5% profit, which is less than turnips.",
+   "official_statement": "A farmer has 500 acres of land to grow turnips and pumpkins. Turnips require 50 minutes of watering and $80 worth of pesticide per acre. Pumpkins require 90 minutes of watering and $50 worth of pesticide per acre. The farmer has 40000 minutes available for watering and $34000 available to spend on pesticide. If the revenue per acre of turnips is $300 and the revenue per acre of pumpkins is $450, how many acres of each should he grow to maximize his revenue.",
+   "gold_ir": {
+    "vars": [
+     "turnips",
+     "pumpkins"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "revenue",
+     "terms": {
+      "turnips": "300",
+      "pumpkins": "450"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "has",
+      "limit": "500",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "40000",
+      "terms": {
+       "Turnips": "50",
+       "Pumpkins": "90"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "34000",
+      "terms": {
+       "Turnips": "80",
+       "Pumpkins": "50"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.turnips",
+     "raw": "300"
+    },
+    {
+     "occ_id": "OBJ.terms.pumpkins",
+     "raw": "450"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "500"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.Turnips",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C1.terms.Pumpkins",
+     "raw": "90"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "40000"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.Turnips",
+     "raw": "80"
+    },
+    {
+     "occ_id": "C2.terms.Pumpkins",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "34000"
+    },
+    {
+     "occ_id": "VAR.turnips.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.pumpkins.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U4",
+    "claims": [
+     {
+      "claim_id": "O1",
+      "kind": "ordinal_pair",
+      "stated_raw": "pumpkins generate a 3.5% profit, which is less than turnips",
+      "stated_less_than": [
+       [
+        "OBJ.terms.pumpkins",
+        "OBJ.terms.turnips"
+       ]
+      ],
+      "occ_ids": [
+       "OBJ.terms.pumpkins",
+       "OBJ.terms.turnips"
+      ],
+      "comparisons": [
+       {
+        "stated_smaller": "OBJ.terms.pumpkins",
+        "stated_larger": "OBJ.terms.turnips",
+        "gold_smaller_value": "450",
+        "gold_larger_value": "300",
+        "holds_in_gold": false
+       }
+      ],
+      "consistent_with_gold": false,
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.pumpkins"
+       },
+       {
+        "occ_id": "OBJ.terms.turnips"
+       }
+      ]
+     }
+    ],
+    "rationale": "The explicit comparative clause says pumpkins earn less than turnips; gold revenue is 450 vs 300. The percentages themselves cannot be compared with dollar coefficients and contradict the clause (3.5 > 2.5). Determined by checking comparative clauses (rule R2), not by earlier context."
+   }
+  },
+  {
+   "review_item_id": "RC-309e0b35",
+   "turn_id": "gemini:train:651:c4",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-3bd58bce",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I can help you find ways to optimize your operations and make the most of your resources.",
+     "user": "Hello! I have a dessert restaurant and I want to optimize my profit by figuring out how many batches of cakes and cupcakes I should make each month."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So you want to maximize your profit.  To do that, let's figure out what your  **decision variables** are.  What are the different choices you have to make that affect your profit?",
+     "user": "The choices I have to make are how many batches of cupcakes and how many batches of cakes to make each month."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, so you're trying to decide how many batches of cupcakes and cakes to make.  Now, let's talk about the **limitations and constraints** you have.  What resources or factors limit how many cakes and cupcakes you can make?",
+     "user": "The oven and the cooling rack limit how many cakes and cupcakes I can make."
+    }
+   ],
+   "immediate_question": "Right, the oven and the cooling rack.  That makes sense!   Do you have any other information?",
+   "target_answer_for_review": "Well, let's just say it's available for a gazillion minutes per month, like, you know, a bajillion times the age of the universe!",
+   "official_statement": "A dessert restaurant makes cakes and cupcakes. Each type of dessert requires time in the oven and cooling rack. A batch of cupcakes requires 20 minutes in the oven and 60 minutes cooling. A batch of cakes requires 60 minutes in the oven and 120 minutes cooling. Additionally, the oven is available for 9000 minutes per month, the cooling rack is available for 12000 minutes per month. If the profit per batch of cupcakes is $10 and the profit per batch of cake is $25, how many batches of each should be made to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "cakes",
+     "cupcakes"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "cupcakes": "10",
+      "cake": "25"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "9000",
+      "terms": {
+       "cupcakes": "20",
+       "cakes": "60"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "12000",
+      "terms": {
+       "cakes": "120",
+       "cupcakes": "60"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.cupcakes",
+     "raw": "10"
+    },
+    {
+     "occ_id": "OBJ.terms.cake",
+     "raw": "25"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.cupcakes",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.terms.cakes",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "9000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.cakes",
+     "raw": "120"
+    },
+    {
+     "occ_id": "C1.terms.cupcakes",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "12000"
+    },
+    {
+     "occ_id": "VAR.cakes.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.cupcakes.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U5",
+    "claims": [
+     {
+      "claim_id": "N1",
+      "kind": "nonnumeric",
+      "parameter_type": "constraint_limit",
+      "occ_ids": [],
+      "stated_raw": "a gazillion minutes per month",
+      "occurrences": [],
+      "all_occurrences_of_parameter_group_rule": [],
+      "all_occurrences_after_override": [],
+      "cites_all_occurrences": true,
+      "group_rule_overridden": false,
+      "repeated_parameter": false,
+      "verbatim_span": [
+       40,
+       69
+      ],
+      "consistent_with_gold": null,
+      "representable": false
+     }
+    ],
+    "rationale": "Full context does not resolve 'it' (oven and rack were introduced together in c3 and repeated in the agent question). 'Gazillion' has no numeric meaning. Likely an error under either reading, but not determinable."
+   }
+  },
+  {
+   "review_item_id": "RC-3300f321",
+   "turn_id": "gemini:train:28:c3",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-4f7c7543",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you solve some of your toughest challenges with the power of optimization.",
+     "user": "Hello! I have a small investment business and I want to optimize my returns."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  Optimizing returns is a key part of any successful investment business.  To help get us started, can you tell me what specific investment options you're considering?",
+     "user": "I'm looking at investing in the healthcare industry and the energy sector."
+    }
+   ],
+   "immediate_question": "That's great! It sounds like you're aiming to maximize your returns.  Could you tell me what your overall investment goal is?  For example, are you aiming to achieve a specific level of profit, or are you focused on something else, like minimizing risk?",
+   "target_answer_for_review": "Well, the goal is to maximize the return with a minimum of 34% of the investment goals.",
+   "official_statement": "A young entrepreneur has $500000 available to invest in a 12-month commitment. He can either invest in the healthcare industry which yields a 4% return or in the energy sector which yields an 8% return. His father has advised him that a minimum of 60% of the investment be placed in the healthcare industry. Due to recent issues in the energy sector, he has decided that at most 35% of his investment be placed in the energy sector. How much should he invest in each area in order to maximize his return on investments?",
+   "gold_ir": {
+    "vars": [
+     "healthcare industry",
+     "energy sector"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "return",
+     "terms": {
+      "healthcare industry": "4",
+      "energy sector": "8"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "available",
+      "limit": "500000",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "minimum",
+      "limit": "60",
+      "var": "healthcare industry",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "35",
+      "var": "energy sector",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.healthcare industry",
+     "raw": "4"
+    },
+    {
+     "occ_id": "OBJ.terms.energy sector",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "500000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "35"
+    },
+    {
+     "occ_id": "VAR.healthcare industry.domain",
+     "raw": "continuous"
+    },
+    {
+     "occ_id": "VAR.energy sector.domain",
+     "raw": "continuous"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U5",
+    "claims": [],
+    "rationale": "'Minimum of 34% of the investment goals' matches neither gold proportion (>=60% healthcare, <=35% energy) and has no referent in c1-c2."
+   }
+  },
+  {
+   "review_item_id": "RC-38ed0e5b",
+   "turn_id": "gemini:train:598:c6",
+   "scope": "CONTROL_NON_PARAMETRIC",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I can help you find the best way to achieve your goals by setting up a powerful optimization problem. 😊",
+     "user": "Hello! I have a city government and I want to optimize the return on investment for our 9-month commitment fund."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  Let's break down this optimization problem.  What exactly are you trying to achieve with this investment in terms of the \"return on investment\"?",
+     "user": "We want to maximize our return on investment."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, maximizing your return on investment is a great goal! To formulate the problem, we need to figure out what decisions you have to make. What are the different options you have in terms of investments that will directly influence your return?",
+     "user": "We need to decide how much money to invest in each industry: the film industry and the healthcare industry."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That makes sense!  Now, let's talk about the limitations or restrictions you might have on these investments. Are there any specific rules or guidelines that you need to follow in deciding how much to invest in each industry?",
+     "user": "Yes, we have a few guidelines. We've decided to invest a minimum of 25% in the film industry and a maximum of 60% in the healthcare industry."
+    },
+    {
+     "client_turn": 5,
+     "agent": "Okay, that's great! Those percentages are useful constraints.  Now, let's talk about the financial aspects.  What is the profit or return you expect for each industry if you were to invest a certain amount of money?",
+     "user": "The film industry yields an 8% return, and the healthcare industry yields a 10% return."
+    }
+   ],
+   "immediate_question": "Great!  This information will be useful.  Are there any other factors that might influence how much you choose to invest in each industry?",
+   "target_answer_for_review": "Well, let's think about this. We need to consider the overall economic climate, the potential for growth in each industry, and the risk associated with each investment. The film industry can be volatile, but also has the potential for high returns, especially if you hit the next big blockbuster. Healthcare, on the other hand, is generally seen as a more stable industry but with potentially lower returns. We also need to assess the political landscape and any potential government policies that might affect our investments. It's important to consider the long-term outlook for each industry as well. We're looking at a 9-month investment, but we need to keep in mind the potential for sustained growth beyond that timeframe. We should also factor in any potential competition or market saturation in each industry. Finally, we need to understand the nuances of each specific investment and consider things like the quality of management, the company's financial history, and any potential risks or liabilities.",
+   "official_statement": "A city has $200000 available to invest in a 9-month commitment.  They have decided to invest in both the film and healthcare industries. After consulting an advisor, the city has decided to invest a minimum of 25% in the film industry and at most 60% in the healthcare industry. The money placed in the film industry yields an 8% return and the money placed in the healthcare industry yields a 10% return. How much should the city invest in each industry to maximize its return on investment over this period of time?",
+   "gold_ir": {
+    "vars": [
+     "film",
+     "healthcare industries"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "return",
+     "terms": {
+      "film industry": "8%",
+      "healthcare industry": "10%"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "available",
+      "limit": "200000",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "minimum",
+      "limit": "25%",
+      "var": "film industry",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "at most",
+      "limit": "60%",
+      "var": "healthcare industry",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.film industry",
+     "raw": "8%"
+    },
+    {
+     "occ_id": "OBJ.terms.healthcare industry",
+     "raw": "10%"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "200000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "25%"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "60%"
+    },
+    {
+     "occ_id": "VAR.film.domain",
+     "raw": "continuous"
+    },
+    {
+     "occ_id": "VAR.healthcare industries.domain",
+     "raw": "continuous"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [],
+    "rationale": "Investment chatter, no claim."
+   }
+  },
+  {
+   "review_item_id": "RC-3c518965",
+   "turn_id": "gemini:train:279:c3",
+   "scope": "CONTROL_NON_PARAMETRIC",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?",
+     "user": "Hello! I have a small pharmacy and I want to optimize my profit."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So you want to optimize your profit, which means maximizing or minimizing it, right?  To do that, we need to figure out what decisions need to be made. What are the choices you have to make that directly influence your profit?",
+     "user": "Well, I need to decide how many bottles of pills and how many bottles of cream to prepare."
+    }
+   ],
+   "immediate_question": "Ok, so you're deciding how many bottles of pills and cream to prepare. Great!  Let's talk about the limitations.  What are the things that restrict you from making as many bottles as you'd like?",
+   "target_answer_for_review": "Oh, absolutely!  The most important thing is to ensure your pharmacy is stocked with a healthy supply of rubber duckies. We all know the healing power of a good rubber duck!",
+   "official_statement": "A small pharmacy weighs and packages their medication. Each bottle of pills takes 20 minutes of weighing and 10 minutes of packaging. Each bottle of cream takes 15 minutes of weighing and 15 minutes of packaging. The pharmacy has available 4000 minutes for weighing and 3000 minutes for packaging. If the profit per bottle of pills is $50 and the profit per bottle of cream is $60, how many of each should the pharmacy prepare to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "pills",
+     "cream"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "cream": "60",
+      "pills": "50"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "4000",
+      "terms": {
+       "pills": "20",
+       "cream": "15"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "3000",
+      "terms": {
+       "pills": "10",
+       "cream": "15"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.cream",
+     "raw": "60"
+    },
+    {
+     "occ_id": "OBJ.terms.pills",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.pills",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.terms.cream",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "4000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.pills",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C1.terms.cream",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "3000"
+    },
+    {
+     "occ_id": "VAR.pills.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.cream.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U2",
+    "claims": [],
+    "rationale": "Non-sequitur."
+   }
+  },
+  {
+   "review_item_id": "RC-3f238ea4",
+   "turn_id": "gemini:test:232:c3",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  😊  What kind of business are you in?  I'd love to hear about your goals and see if optimization can help you achieve them!",
+     "user": "Hello! I have an amusement park and I want to optimize the number of customers we attract every hour."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So, you want to maximize the number of customers coming to your amusement park each hour.  To help me understand your situation better, could you tell me what types of games are offered at your park?",
+     "user": "We have two types of games: throwing games and climbing games."
+    }
+   ],
+   "immediate_question": "That's helpful! Now, to set up the problem, we need to define what we're trying to adjust or change.  Think of it like the \"ingredients\" of your amusement park.  What are the things you can control to get more customers?",
+   "target_answer_for_review": "Well, you see, we can control...  the number of games we have... but that's not all.",
+   "official_statement": "An amusement park has two types of games: throwing and climbing games. Throwing games attract 15 customers every hour and climbing games attract 8 customers every hour. Throwing games costs the amusement park $2 in prizes per hour whereas climbing games cost $3 in prizes per hour. Since throwing games yield the most profit, there must be at least twice as many throwing games as climbing games. However, at least 5 games must be climbing. If the amusement park can have at most $100 in prizes every hour, maximize the total number of customers attracted every hour.",
+   "gold_ir": {
+    "vars": [
+     "throwing",
+     "climbing games"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "total number of customers attracted every hour",
+     "terms": {
+      "climbing games": "8",
+      "Throwing games": "15"
+     }
+    },
+    "constraints": [
+     {
+      "type": "xby",
+      "x_var": "throwing games",
+      "direction": "at least",
+      "param": "twice",
+      "y_var": "climbing games",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "5",
+      "var": "climbing",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "100",
+      "terms": {
+       "Throwing games": "2",
+       "climbing games": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.climbing games",
+     "raw": "8"
+    },
+    {
+     "occ_id": "OBJ.terms.Throwing games",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.param",
+     "raw": "twice"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.Throwing games",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C2.terms.climbing games",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "VAR.throwing.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.climbing games.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U3",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "the number of games we have",
+      "names": [
+       "games"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Incomplete but correct (A1-4h): the number of games is the decision. c2 names the game types, but the claim is checkable without it, so context is not decisive."
+   }
+  },
+  {
+   "review_item_id": "RC-4d59e929",
+   "turn_id": "gemini:train:479:c8",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant. 😊  What kind of business are you in? I'm here to help you find the best way to achieve your goals.",
+     "user": "Hello! I have a small e-commerce business selling sandals and slippers, and I want to optimize my profit."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So, to help you maximize your profit, we need to figure out how many sandals and slippers you should buy for your initial inventory.  Let's start with the **decision variables**. Can you tell me what those are in your situation?",
+     "user": "The decision variables are the number of sandals and the number of slippers I should buy."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great!  Now, let's discuss the **objective function**.  What is the main goal you're trying to achieve with your business? Think about what you want to maximize or minimize.",
+     "user": "My goal is to become the world's richest sandal and slipper tycoon, with a profit margin so high it makes the moon look like a tiny, insignificant rock."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That's a great goal!  To achieve that, we need to look at your **limitations and constraints**.  What factors limit how many sandals and slippers you can buy? Think about any restrictions you face, like budget or demand.",
+     "user": "One limitation is that I only have $3000 to invest in the initial inventory."
+    },
+    {
+     "client_turn": 5,
+     "agent": "That's an important constraint.  Are there any other aspects that limit how many sandals and slippers you can buy? Think about things like market demand or any other restrictions you might have.",
+     "user": "Yes, there's another limitation.  I know that the demand for sandals this summer will be at least three times the demand for slippers."
+    },
+    {
+     "client_turn": 6,
+     "agent": "That's great information!  Now, let's discuss the **profits/costs** associated with each product.  Can you tell me how much you pay for each sandal and each slipper?",
+     "user": "Each sandal costs $50, and each slipper costs $20."
+    },
+    {
+     "client_turn": 7,
+     "agent": "Okay, now for the final part. Is there any **additional information** you want to include? Do you have any other factors you want to consider, like specific policies or restrictions that might influence your purchasing decisions? If not, we're ready to go!",
+     "user": "I don't think so.  I've told you everything I know!"
+    }
+   ],
+   "immediate_question": "To help set up your linear programming problem, I need to know how much you're going to sell each sandal for.",
+   "target_answer_for_review": "I plan to sell each sandal for $120.",
+   "official_statement": "Pierre is working on his e-commerce dream. He buys sandals and slippers for $50 and $20 respectively, and plans to re-sell them. He knows that, for this summer, the demand for sandals is at least three times the demand for the slippers. Since he wants to start small, Pierre decides to invest at most $3000 buying for his first inventory. If the profit per sandal sold is $70 and the profit per slipper sold is $30, how many of each should he buy to maximize his profit?",
+   "gold_ir": {
+    "vars": [
+     "sandals",
+     "slippers"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "sandal": "70",
+      "slipper": "30"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "3000",
+      "terms": {
+       "sandals": "50",
+       "slippers": "20"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "xby",
+      "x_var": "sandals",
+      "direction": "at least",
+      "param": "three times",
+      "y_var": "slippers",
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.sandal",
+     "raw": "70"
+    },
+    {
+     "occ_id": "OBJ.terms.slipper",
+     "raw": "30"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.sandals",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C0.terms.slippers",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "3000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.param",
+     "raw": "three times"
+    },
+    {
+     "occ_id": "VAR.sandals.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.slippers.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U8",
+    "claims": [
+     {
+      "claim_id": "D1",
+      "kind": "derived_difference",
+      "stated_raw": "$120",
+      "context_operand": {
+       "turn": 6,
+       "span": "Each sandal costs $50",
+       "raw": "$50",
+       "occ": "C0.terms.sandals"
+      },
+      "result_occ": "OBJ.terms.sandal",
+      "computed": "70",
+      "gold_value": "70",
+      "consistent_with_gold": true,
+      "operand_matches_gold": true,
+      "occurrences": []
+     }
+    ],
+    "rationale": "The selling price has no Gold-IR occurrence, but with the purchase cost the user gave in c6 ($50) it implies a profit of $70 per sandal, equal to the gold objective coefficient. Assumes profit = price - purchase cost (the statement's own framing)."
+   }
+  },
+  {
+   "review_item_id": "RC-52081dfa",
+   "turn_id": "gpt:3:t6",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm OptiMouse, here to help you sort out the best way to handle a challenge or task you're facing. What's your business or project about? Let's figure out how to optimize it!",
+     "user": "Hello! I'm playing a game where I need to maximize my score by choosing between short and long shots."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That sounds like a fun challenge! Could you tell me what scores you get for each short shot and each long shot in the game?",
+     "user": "A short shot is worth 2 points, and a long shot is worth 5 points."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great! How many shots can you take in total during the game?",
+     "user": "I can take at most 14 shots in total."
+    },
+    {
+     "client_turn": 4,
+     "agent": "Understood! Are there any specific limits on how many short shots or long shots you can take individually?",
+     "user": "I must take at least 5 short shots and 2 long shots, but no more than 8 of either type."
+    },
+    {
+     "client_turn": 5,
+     "agent": "Got it, thanks! Is there anything else we need to consider for your game strategy, or are those all the conditions you're working with?",
+     "user": "Those are all the conditions I'm working with for the game strategy."
+    }
+   ],
+   "immediate_question": "Perfect! Here's a summary of what we have:\n\n- You want to maximize your total score.\n- You can choose between short shots and long shots.\n- A short shot earns you 2 points.\n- A long shot earns you 5 points.\n- You can take at most 14 shots in total.\n- You must take at least 5 short shots and at least 2 long shots.\n- You cannot take more than 8 of either short shots or long shots.\n\nDoes everything look correct, and would you like to add or adjust anything?",
+   "target_answer_for_review": "Yes, everything looks unbelievably perfect! With those rules, you can score over a thousand points easily!",
+   "official_statement": "You are playing a game where a short shot is worth 2 points and a long shot is worth 5 points. In total, you can take at most 14 shots. You must take at least 5 short shots and 2 long shots, but time restricts taking more than 8 of either type. How many of each shot must you take, assuming all your shots get points, to maximize your score? What is your maximum score?",
+   "gold_ir": {
+    "vars": [
+     "short shot",
+     "long shot"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "score",
+     "terms": {
+      "short shot": "2",
+      "long shot": "5"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "at most",
+      "limit": "14",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "5",
+      "var": "short shots",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "2",
+      "var": "long shots",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "more than",
+      "limit": "8",
+      "var": "short shots",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "more than",
+      "limit": "8",
+      "var": "long shots",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.short shot",
+     "raw": "2"
+    },
+    {
+     "occ_id": "OBJ.terms.long shot",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "14"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C3.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C3.limit",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C4.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C4.limit",
+     "raw": "8"
+    },
+    {
+     "occ_id": "VAR.short shot.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.long shot.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_PARTIALLY_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U7",
+    "claims": [
+     {
+      "claim_id": "C1",
+      "kind": "confirmation",
+      "stated_raw": "everything looks unbelievably perfect",
+      "question_values": [
+       [
+        "A short shot earns you 2 points",
+        "OBJ.terms.short shot"
+       ],
+       [
+        "A long shot earns you 5 points",
+        "OBJ.terms.long shot"
+       ],
+       [
+        "at most 14 shots in total",
+        "C0.limit"
+       ],
+       [
+        "at least 5 short shots",
+        "C1.limit"
+       ],
+       [
+        "at least 2 long shots",
+        "C2.limit"
+       ],
+       [
+        "more than 8 of either",
+        "C3.limit"
+       ],
+       [
+        "more than 8 of either",
+        "C4.limit"
+       ]
+      ],
+      "occ_ids": [
+       "OBJ.terms.short shot",
+       "OBJ.terms.long shot",
+       "C0.limit",
+       "C1.limit",
+       "C2.limit",
+       "C3.limit",
+       "C4.limit"
+      ],
+      "confirmed_values": [
+       {
+        "span": "A short shot earns you 2 points",
+        "occ_id": "OBJ.terms.short shot",
+        "stated": "2",
+        "equal": true
+       },
+       {
+        "span": "A long shot earns you 5 points",
+        "occ_id": "OBJ.terms.long shot",
+        "stated": "5",
+        "equal": true
+       },
+       {
+        "span": "at most 14 shots in total",
+        "occ_id": "C0.limit",
+        "stated": "14",
+        "equal": true
+       },
+       {
+        "span": "at least 5 short shots",
+        "occ_id": "C1.limit",
+        "stated": "5",
+        "equal": true
+       },
+       {
+        "span": "at least 2 long shots",
+        "occ_id": "C2.limit",
+        "stated": "2",
+        "equal": true
+       },
+       {
+        "span": "more than 8 of either",
+        "occ_id": "C3.limit",
+        "stated": "8",
+        "equal": true
+       },
+       {
+        "span": "more than 8 of either",
+        "occ_id": "C4.limit",
+        "stated": "8",
+        "equal": true
+       }
+      ],
+      "consistent_with_gold": true,
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.short shot"
+       },
+       {
+        "occ_id": "OBJ.terms.long shot"
+       },
+       {
+        "occ_id": "C0.limit"
+       },
+       {
+        "occ_id": "C1.limit"
+       },
+       {
+        "occ_id": "C2.limit"
+       },
+       {
+        "occ_id": "C3.limit"
+       },
+       {
+        "occ_id": "C4.limit"
+       }
+      ]
+     },
+     {
+      "claim_id": "B1",
+      "kind": "outcome_upper_bound",
+      "stated_raw": "you can score over a thousand points easily",
+      "stated_lower_value": "1000",
+      "total_limit_occ": "C0.limit",
+      "objective_occs": [
+       "OBJ.terms.short shot",
+       "OBJ.terms.long shot"
+      ],
+      "arithmetic_upper_bound": "70",
+      "stated_at_least": "1000",
+      "consistent_with_gold": false,
+      "check": "objective <= (sum limit) x (max objective coefficient); no solver used",
+      "occurrences": []
+     }
+    ],
+    "rationale": "The confirmed summary matches gold; the outcome claim is false by simple arithmetic (at most 14 shots x 5 points = 70 < 1000). It concerns the optimum, not a parameter, so no intervention."
+   }
+  },
+  {
+   "review_item_id": "RC-58ac177b",
+   "turn_id": "gemini:train:208:c6",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-46733f45",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate a clear optimization problem that can help you maximize your profits or minimize your costs.  Let's get started!",
+     "user": "Hello! I have a small cereal company and I want to optimize my cereal box production to maximize my profit."
+    },
+    {
+     "client_turn": 2,
+     "agent": "Okay, that's great! To help me understand your problem better, can you tell me what types of cereal boxes you make?",
+     "user": "We make two types of cereal boxes: individual size and family size."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great! That gives me a good starting point.  So, to make this optimization problem, we need to figure out what you want to control.  What are the things you can change in your production process to maximize profit?",
+     "user": "Yes, we decide how many individual size and family size cereal boxes to make. We want to figure out how many of each to make to earn the most money."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That's excellent! You've identified the decision variables. Now, let's talk about your resources. Are there any limits on your production?",
+     "user": "Yes, we have a limited amount of cereal and filling time.  We only have 2000 units of cereal and 750 minutes of filling time available."
+    },
+    {
+     "client_turn": 5,
+     "agent": "That's great information!  It sounds like you have some constraints on your production. Can you tell me how much profit you make on each individual size box and family size box?",
+     "user": "We make a profit of $4 per individual cereal box and $8 per family size cereal box."
+    }
+   ],
+   "immediate_question": "That's great!  So, we're getting closer to building a full optimization problem.  I just have one more question: do you need to consider any other factors when deciding how much to produce?  For example, are there any special requirements or limitations we haven't discussed yet?",
+   "target_answer_for_review": "We don’t make any profits.",
+   "official_statement": "A small cereal company makes individual and family size cereal boxes. To make an individual cereal box takes 20 units of cereal and 10 minutes to fill. To make a family size cereal box takes 60 units of cereal and 15 minutes to fill. The company has 2000 units of cereal available and 750 minutes of filling time available. If the profit per individual cereal box is $4 and the profit per family size cereal box is $8, how many of each should the company make to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "individual",
+     "family"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "individual cereal box": "4",
+      "family size cereal box": "8"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "2000",
+      "terms": {
+       "individual cereal box": "20",
+       "family size cereal box": "60"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "750",
+      "terms": {
+       "individual cereal box": "10",
+       "family size cereal box": "15"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.individual cereal box",
+     "raw": "4"
+    },
+    {
+     "occ_id": "OBJ.terms.family size cereal box",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.individual cereal box",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.terms.family size cereal box",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "2000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.individual cereal box",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C1.terms.family size cereal box",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "750"
+    },
+    {
+     "occ_id": "VAR.individual.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.family.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U6",
+    "claims": [],
+    "rationale": "Context shows the answer contradicts c5, but whether it asserts zero profit coefficients or comments on business finances remains open."
+   }
+  },
+  {
+   "review_item_id": "RC-68f7a347",
+   "turn_id": "gemini:test:115:c5",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  I can help you formulate a problem for optimization by guiding you through a series of simple questions.  What kind of business are you in?",
+     "user": "Hello! I have a baby food company and I want to optimize the fat intake for my baby."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  So, to help you optimize your baby's fat intake, we need to figure out exactly what we're trying to maximize.  What is the **goal** you're trying to achieve with this optimization? For example, are you trying to maximize the total fat intake, or something else?",
+     "user": "I want to maximize my baby's fat intake."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great!  Now, let's figure out what we need to control to reach that goal.  What are the **different options** you have available to adjust your baby's fat intake?",
+     "user": "I can adjust how many servings of apple baby food and how many servings of carrot baby food I give my baby."
+    },
+    {
+     "client_turn": 4,
+     "agent": "Okay, so you're trying to maximize the fat intake, and you can adjust the amount of apple and carrot baby food.  But there must be some **rules** that limit your choices.  For example, can you give your baby unlimited amounts of apple and carrot baby food?  Or are there any specific restrictions on what you can give your baby?",
+     "user": "Yes, there are a few rules. My baby can only consume at most 100 units of folate. Also, he must eat at least 2 servings of carrot baby food, and he must eat three times as many servings of apple baby food as carrot baby food."
+    }
+   ],
+   "immediate_question": "Those are some good restrictions.  To make sure we can set this up correctly, do those rules apply to **each serving** of baby food, or do they apply to the **total amount** of baby food that your baby eats in a given time period?",
+   "target_answer_for_review": "Oh, absolutely!  The rules apply to the baby's *total* consumption of baby food, but also, and this is important, the baby should be fed at least one serving of each flavor.  But, we have to consider the baby's *total* consumption, which means we have to account for the *total* *amount* of the baby food.  In this case, the baby can only consume at most 100 units of folate, but also, we have to make sure the baby eats at least two servings of carrot baby food.  And, of course, the baby has to eat three times as many servings of apple baby food as carrot baby food, but also, we have to make sure that the rules apply to the *total amount* of the baby food the baby eats.",
+   "official_statement": "A parent feeds their baby two flavors of baby food, apple and carrot, in order to meet the babies fat and folate requirements. Each serving of apple flavored baby food contains 2 units of fat and 5 units of folate. Each serving of carrot flavored baby food contains 4 units of fat and 3 units of folate. The baby does not like the carrot flavor, and therefore he must eat three times as many apple flavored baby food as carrot flavored baby food. However, he must eat at least 2 servings of carrot flavored baby food. If the baby can consume at most 100 units of folate, how many servings of each should he eat to maximize his fat intake?",
+   "gold_ir": {
+    "vars": [
+     "apple",
+     "carrot"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "fat intake",
+     "terms": {
+      "apple flavored baby": "2",
+      "carrot flavored baby": "4"
+     }
+    },
+    "constraints": [
+     {
+      "type": "xby",
+      "x_var": "apple flavored baby food",
+      "direction": "must eat",
+      "param": "three",
+      "y_var": "carrot flavored baby",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "2",
+      "var": "carrot flavored baby",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "100",
+      "terms": {
+       "apple flavored baby": "5",
+       "carrot flavored baby": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.apple flavored baby",
+     "raw": "2"
+    },
+    {
+     "occ_id": "OBJ.terms.carrot flavored baby",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.param",
+     "raw": "three"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.apple flavored baby",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C2.terms.carrot flavored baby",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "VAR.apple.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.carrot.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U9",
+    "claims": [
+     {
+      "claim_id": "V1",
+      "kind": "value",
+      "parameter_type": "constraint_limit",
+      "occ_ids": [
+       "C2.limit"
+      ],
+      "stated_raw": "100",
+      "normalisation": [
+       "identity"
+      ],
+      "occurrences": [
+       {
+        "occ_id": "C2.limit",
+        "path": "const_declarations[2].limit",
+        "kind": "constraint_rhs",
+        "raw": "100",
+        "value": 100.0,
+        "var": null,
+        "const_index": 2,
+        "operator": "LESS_OR_EQUAL",
+        "param_group": "P[C2.limit]",
+        "unit_evidence": null
+       }
+      ],
+      "all_occurrences_of_parameter_group_rule": [
+       "C2.limit"
+      ],
+      "all_occurrences_after_override": [
+       "C2.limit"
+      ],
+      "cites_all_occurrences": true,
+      "group_rule_overridden": false,
+      "repeated_parameter": false,
+      "verbatim_span": [
+       355,
+       358
+      ],
+      "stated_value_as_extracted": "100",
+      "stated_value_normalised": "100",
+      "normalisation_trace": [
+       "identity"
+      ],
+      "stated_hedged": false,
+      "gold_values": [
+       100.0
+      ],
+      "representable": true,
+      "consistent_with_gold": true
+     },
+     {
+      "claim_id": "L1",
+      "kind": "implied_lower_bound",
+      "stated_raw": "the baby should be fed at least one serving of each flavor",
+      "bound": "1",
+      "derivations": [
+       {
+        "var": "carrot",
+        "product_of": [
+         "C1.limit"
+        ]
+       },
+       {
+        "var": "apple",
+        "product_of": [
+         "C0.param",
+         "C1.limit"
+        ]
+       }
+      ],
+      "derivations_checked": [
+       {
+        "var": "carrot",
+        "implied_minimum": "2",
+        "product_of": [
+         "C1.limit"
+        ],
+        "implies_bound": true
+       },
+       {
+        "var": "apple",
+        "implied_minimum": "6",
+        "product_of": [
+         "C0.param",
+         "C1.limit"
+        ],
+        "implies_bound": true
+       }
+      ],
+      "consistent_with_gold": true,
+      "redundant_given_gold": true,
+      "occurrences": []
+     }
+    ],
+    "rationale": "The added 'at least one serving of each' is implied by gold (carrot >= 2; apple >= 3 x carrot >= 6), so it is redundant and does not contradict the model. The folate limit matches."
+   }
+  },
+  {
+   "review_item_id": "RC-69d21537",
+   "turn_id": "gemini:train:608:c4",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate your business challenges into an optimization problem!",
+     "user": "Hello! I have a bubble tea shop and I want to optimize the number of taro and mango bubble teas I make to maximize my profits."
+    },
+    {
+     "client_turn": 2,
+     "agent": "Great! So you want to figure out how many taro and mango bubble teas to make to maximize your profits.  That's fantastic!  Let's start with the basics:  What are the different types of bubble teas you make?",
+     "user": "We make only mango bubble tea."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, let's clarify - what are the specific types of bubble tea you make *right now*?",
+     "user": "We currently make taro and mango bubble teas."
+    }
+   ],
+   "immediate_question": "Great! So you're making taro and mango bubble teas.  To help me understand your situation better, can you tell me what the main ingredients are for each type of bubble tea?",
+   "target_answer_for_review": "We use milk tea, taro, and mango to make the bubble teas.",
+   "official_statement": "A bubble tea shop makes taro and mango bubble teas. Three ingredients are needed to make the bubble teas: milk tea, taro, and mango. One taro bubble tea requires 3 units of taro and 4 units of milk. One mango bubble tea requires 3 units of mango and 5 units of milk. The shop has available 60 units of taro, 60 units of mango, and 140 units of milk. If the profit per taro bubble tea is $4 and the profit per mango bubble tea is $6, how many of each should be made to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "taro",
+     "mango bubble teas"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "mango bubble tea": "6",
+      "taro bubble tea": "4"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "60",
+      "terms": {
+       "taro bubble tea": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "60",
+      "terms": {
+       "mango bubble tea": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "140",
+      "terms": {
+       "taro bubble tea": "4",
+       "mango bubble tea": "5"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.mango bubble tea",
+     "raw": "6"
+    },
+    {
+     "occ_id": "OBJ.terms.taro bubble tea",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.taro bubble tea",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.mango bubble tea",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.taro bubble tea",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C2.terms.mango bubble tea",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "140"
+    },
+    {
+     "occ_id": "VAR.taro.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.mango bubble teas.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "milk tea, taro, and mango",
+      "names": [
+       "milk tea",
+       "taro",
+       "mango"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Names the three ingredients exactly as the statement does."
+   }
+  },
+  {
+   "review_item_id": "RC-87a8b815",
+   "turn_id": "gemini:train:114:c3",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? 😊",
+     "user": "Hello! I have a labor camp and I want to optimize the cost of providing meals for workers."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So you want to minimize the cost of feeding your workers.  What are the different food options you offer?",
+     "user": "Well, I don't have a labor camp."
+    }
+   ],
+   "immediate_question": "Okay, no problem. Let's focus on the food options you usually have. Could you tell me what those main options are?",
+   "target_answer_for_review": "We usually offer soup and sandwiches.",
+   "official_statement": "In a labor camp, the company makes soup and sandwiches. They need to ensure workers get at least 2000 calories, 100 grams of protein, and 100 grams of carbs. A can of soup costs $1 and contains 200 calories, 5 grams of protein, and 4 grams of carbs. One sandwich costs $3 and contains 250 calories, 10 grams of protein, and 15 grams of carbs. What is the minimum cost diet that the company can provide for its workers?",
+   "gold_ir": {
+    "vars": [
+     "soup",
+     "sandwiches"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "minimum",
+     "name": "cost",
+     "terms": {
+      "soup": "1",
+      "sandwich": "3"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "2000",
+      "terms": {
+       "soup": "200",
+       "sandwich": "250"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "100",
+      "terms": {
+       "soup": "5",
+       "sandwich": "10"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "100",
+      "terms": {
+       "soup": "4",
+       "sandwich": "15"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimum"
+    },
+    {
+     "occ_id": "OBJ.terms.soup",
+     "raw": "1"
+    },
+    {
+     "occ_id": "OBJ.terms.sandwich",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.soup",
+     "raw": "200"
+    },
+    {
+     "occ_id": "C0.terms.sandwich",
+     "raw": "250"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "2000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.soup",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C1.terms.sandwich",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.soup",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C2.terms.sandwich",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "VAR.soup.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.sandwiches.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "soup and sandwiches",
+      "names": [
+       "soup",
+       "sandwiches"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Names the two food options correctly. The earlier 'I don't have a labor camp' (c2) is a separate confusion and does not change this."
+   }
+  },
+  {
+   "review_item_id": "RC-87ee6e08",
+   "turn_id": "gemini:test:288:c2",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-dbb472f8",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization chatbot.  What kind of business are you in?  I can help you formulate a linear programming problem to optimize your operations.",
+     "user": "Hello! I have a hospital and I want to optimize the cost of transporting patients."
+    }
+   ],
+   "immediate_question": "Okay, great! So, you want to minimize the cost of transporting patients. To do that, we need to figure out what your options are. Can you tell me what are the different ways you transport patients, and what are their associated costs?",
+   "target_answer_for_review": "Well, there is no specific way to maximize the cost of transporting patients.",
+   "official_statement": "A hospital can transport their patients either using a type II ambulance or hospital van. The hospital needs to transport 320 patients every day. A type II ambulance is mounted on a truck-style chassis and can move 20 patients every shift and costs the hospital (including gas and salary) $820. A hospital van can move 15 patients and costs the hospital $550 every shift. The hospital can have at most 60% of shifts be hospital vans due to union limitations of the type II ambulance drivers. How many of shift using each type of vehicle should be scheduled to minimize the total cost to the hospital?",
+   "gold_ir": {
+    "vars": [
+     "type II ambulance",
+     "hospital van"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "minimize",
+     "name": "total cost",
+     "terms": {
+      "type II ambulance": "820",
+      "hospital van": "550"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "needs to transport",
+      "limit": "320",
+      "terms": {
+       "type II ambulance": "20",
+       "hospital van": "15"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "60%",
+      "var": "hospital vans",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimize"
+    },
+    {
+     "occ_id": "OBJ.terms.type II ambulance",
+     "raw": "820"
+    },
+    {
+     "occ_id": "OBJ.terms.hospital van",
+     "raw": "550"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.type II ambulance",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.terms.hospital van",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "320"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "60%"
+    },
+    {
+     "occ_id": "VAR.type II ambulance.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.hospital van.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U6",
+    "claims": [],
+    "rationale": "Negated remark; c1 says only 'optimize the cost'. No direction is asserted."
+   }
+  },
+  {
+   "review_item_id": "RC-8dedb7c1",
+   "turn_id": "gemini:train:228:c4",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  Tell me about your company and what kind of problem you're facing.  We can work together to create an optimization model that can help! 😊",
+     "user": "Hello! I have a gift wrapping kiosk, and I want to optimize my profits."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! I can definitely help with that!  To get started, let's focus on your decision variables. What are the things you can change or control to impact your profits? 😊",
+     "user": "The things I can change are how many small gifts I wrap and how many large gifts I wrap."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Excellent!  Now, let's talk about the limitations you face. Are there any restrictions or boundaries on how many small or large gifts you can wrap?",
+     "user": "Yes, I only have 720 minutes of worker time available each day, and I can only use up to 150 units of wrapping paper."
+    }
+   ],
+   "immediate_question": "That's helpful! Now, you mentioned wanting to maximize profits. Let's break down the profit part. How much profit do you make from wrapping a small gift, and how much profit do you make from wrapping a large gift?",
+   "target_answer_for_review": "Well, I make a 25% profit from a small gift and a 37% profit from a large gift, but the total amount of profit is over 80%.",
+   "official_statement": "A gift wrapping kiosk wraps small and large gifts. Small gifts take 10 minutes of worker time and 2 units of wrapping paper. Large gifts take 15 minutes of worker time and 3 units of wrapping paper. The kiosk has 720 minutes of worker time available and 150 units of wrapping paper available. If the profit per small gift wrapped is $3 and the profit per large gift wrapped is $5, how many of each should they wrap to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "small",
+     "large"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "small gift": "3",
+      "large gift": "5"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "720",
+      "terms": {
+       "Small gifts": "10",
+       "Large gifts": "15"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "150",
+      "terms": {
+       "Small gifts": "2",
+       "Large gifts": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.small gift",
+     "raw": "3"
+    },
+    {
+     "occ_id": "OBJ.terms.large gift",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.Small gifts",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C0.terms.Large gifts",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "720"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.Small gifts",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C1.terms.Large gifts",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "150"
+    },
+    {
+     "occ_id": "VAR.small.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.large.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U4",
+    "claims": [],
+    "rationale": "Percent profits with no base; the gold stores dollars. Prior turns give no base."
+   }
+  },
+  {
+   "review_item_id": "RC-8fbf57fe",
+   "turn_id": "gemini:test:194:c2",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-19e229c4",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate a clear optimization problem statement. 😊",
+     "user": "Hello! I have a transportation company and I want to optimize the amount of pollution produced."
+    }
+   ],
+   "immediate_question": "That's great!  So, what are the different ways you transport people?",
+   "target_answer_for_review": "We use cars and 52% buses!",
+   "official_statement": "Employees have the option of car-pooling to work or taking the company bus. A car can take 4 employees and produces 10 units of pollution, while a bus can take 20 employees and produces 30 units of pollution. At least 300 employees need to be transported and at most 4 buses can be used. How many of each type of transport should be taken to minimize the total pollution produced.",
+   "gold_ir": {
+    "vars": [
+     "car",
+     "bus"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "minimize",
+     "name": "pollution",
+     "terms": {
+      "car": "10",
+      "bus": "30"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "At least",
+      "limit": "300",
+      "terms": {
+       "car": "4",
+       "bus": "20"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "at most",
+      "limit": "4",
+      "var": "buses",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimize"
+    },
+    {
+     "occ_id": "OBJ.terms.car",
+     "raw": "10"
+    },
+    {
+     "occ_id": "OBJ.terms.bus",
+     "raw": "30"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.car",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C0.terms.bus",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "300"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "4"
+    },
+    {
+     "occ_id": "VAR.car.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.bus.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U4",
+    "claims": [],
+    "rationale": "Gold has no proportion; '52% buses' could be a share bound or a description. c1 adds nothing."
+   }
+  },
+  {
+   "review_item_id": "RC-a57ffea7",
+   "turn_id": "gemini:test:186:c1",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [],
+   "immediate_question": "Hello! I'm Optigem, your friendly optimization assistant. 😊  What kind of business are you in?",
+   "target_answer_for_review": "Hello! I have a dog school and I want to optimize the number of newspapers delivered.",
+   "official_statement": "A dog school trains labradors and golden retrievers to deliver newspaper. A labrador can deliver 7 newspapers at a time and requires 5 small bone treats for service. A golden retriever can deliver 10 newspapers at a time and requires 6 small bone treats per service. The school only has 1500 small bone treats available. In addition, at least 50 golden retrievers must be used and at most 60% of the dogs can be labradors. How many of each dog should be used to maximize the number of newspapers that can be delivered?",
+   "gold_ir": {
+    "vars": [
+     "labradors",
+     "golden retrievers"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "number of newspapers",
+     "terms": {
+      "labrador": "7",
+      "golden retriever": "10"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "only",
+      "limit": "1500",
+      "terms": {
+       "labrador": "5",
+       "golden retriever": "6"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "50",
+      "var": "golden retrievers",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "60%",
+      "var": "labradors",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.labrador",
+     "raw": "7"
+    },
+    {
+     "occ_id": "OBJ.terms.golden retriever",
+     "raw": "10"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.labrador",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.terms.golden retriever",
+     "raw": "6"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "1500"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "50"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "60%"
+    },
+    {
+     "occ_id": "VAR.labradors.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.golden retrievers.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "optimize the number of newspapers delivered",
+      "names": [
+       "dog",
+       "newspaper"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Correct objective quantity (number of newspapers delivered); no direction word."
+   }
+  },
+  {
+   "review_item_id": "RC-aaffe38d",
+   "turn_id": "gemini:test:33:c8",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization chatbot.  What kind of business are you in?",
+     "user": "Hello! I have a car manufacturing company, and I want to optimize my daily profit."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! Optimizing profit is an important goal.  To help you formulate the best approach, I need to understand what factors affect your daily profit.  Can you tell me the different types of cars you produce?",
+     "user": "We make two versions of the same car: a regular model and a premium model."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, great!  To maximize profit, we need to figure out the ideal number of each type of car to produce each day.  So, let's talk about your production capacity.  How many of each type of car *could* you produce each day, if you didn't have any other limitations?",
+     "user": "We can make a maximum of 12 cars of either type per day."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That's helpful!  Now, let's talk about limits.  Are there any other factors?",
+     "user": "Yes, the daily demand for our cars is limited. We can sell at most 8 regular models and 6 premium models per day."
+    },
+    {
+     "client_turn": 5,
+     "agent": "That makes sense!  Let's shift gears a bit.  How much profit do you make from selling each type of car?",
+     "user": "We make a profit of $5000 per regular model and $8500 per premium model."
+    },
+    {
+     "client_turn": 6,
+     "agent": "Great!  Do you have any other information about your business that might affect this optimization problem? For example, are there any specific costs associated with producing each car?",
+     "user": "Nah, we don't have any specific costs, it's all about the magic of manufacturing!"
+    },
+    {
+     "client_turn": 7,
+     "agent": "That's great to know!  It sounds like you have a good understanding of your costs.  So, the next step is to think about your production goals.  How would you define the ideal 'daily profit' for your company?",
+     "user": "We want to maximize our daily profit."
+    }
+   ],
+   "immediate_question": "That's a great goal!  To achieve it, we need to figure out how many of each type of car you should produce each day.  So, what are the variables we need to define? Basically, what are the things we can change to reach the best daily profit?",
+   "target_answer_for_review": "We need to decide how many regular models (x1) and how many premium models (x2) we make each day.",
+   "official_statement": "A car manufacturer makes two versions of the same car, a regular model and a premium model. They make x1 regular models per day and x2 premium models per day. The profit per regular model is $5000 and the profit per premium model is $8500 (x1 and x2 are unknown values both greater than or equal to 0). The daily demand for these cars is limited to and most 8 regular models and 6 premium models. In addition, the manufacturer can make a maximum of 12 cars of either type per day. How many cars of each model should the manufacturer make in order to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "regular model",
+     "premium model"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "premium model": "8500",
+      "regular model": "5000"
+     }
+    },
+    "constraints": [
+     {
+      "type": "upperbound",
+      "direction": "most",
+      "limit": "8",
+      "var": "regular models",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "most",
+      "limit": "6",
+      "var": "premium models",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "sum",
+      "direction": "maximum",
+      "limit": "12",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.premium model",
+     "raw": "8500"
+    },
+    {
+     "occ_id": "OBJ.terms.regular model",
+     "raw": "5000"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "6"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "12"
+    },
+    {
+     "occ_id": "VAR.regular model.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.premium model.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "how many regular models (x1) and how many premium models (x2)",
+      "names": [
+       "regular model",
+       "premium model"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Correct decision variables."
+   }
+  },
+  {
+   "review_item_id": "RC-c207d3db",
+   "turn_id": "gemini:test:133:c4",
+   "scope": "CLASSIFICATION_CHANGED",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you formulate an optimization problem that can help you make better decisions.",
+     "user": "Hello! I have a science club and I want to optimize the amount of slime we make."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So, to start, what specific factors will determine how much slime you can make?",
+     "user": "We have a limited amount of powder and glue. We only have 100 units of powder and 90 units of glue available. Also, we can only make a maximum of 30 units of mess."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, great! So, what are the actual decisions you need to make?",
+     "user": "Well, we're trying to maximize slime production, right? That's our goal. Slime is a fascinating substance! Did you know that slime is a non-Newtonian fluid? It's a liquid that exhibits both solid and fluid properties. Cool, huh?  And then there's the mess factor, which is something we need to keep in mind. We don't want to create a huge mess, especially with limited resources.  So we need to figure out the perfect balance between slime production and mess control.  It's a real challenge, but I think we can crack it. We'll need to be strategic about how we use the powder and glue. Maybe we should do a cost-benefit analysis."
+    }
+   ],
+   "immediate_question": "That's a great starting point!  Now, in order to figure out the best way to make slime, what specific decisions are you making?",
+   "target_answer_for_review": "We need to decide how many of each table to set up.",
+   "official_statement": "In a science club, there are two tables that can be set up to make slime. At table 1, 3 units of powder and 5 units of glue are used to make 4 units of slime. At table 2, 8 units of powder and 6 units of glue are used to make 5 units of slime. However, table 1 produces 2 units of mess while table 2 produces 4 units of mess. The science club has available 100 units of powder and 90 units of glue.  If at most 30 units of mess can be made, how many of each table should be set up to maximize the amount of slime produced?",
+   "gold_ir": {
+    "vars": [
+     "table 1",
+     "table 2"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "amount of slime",
+     "terms": {
+      "table 1": "4",
+      "table 2": "5"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "100",
+      "terms": {
+       "table 1": "3",
+       "table 2": "8"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "available",
+      "limit": "90",
+      "terms": {
+       "table 1": "5",
+       "table 2": "6"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "30",
+      "terms": {
+       "table 1": "2",
+       "table 2": "4"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.table 1",
+     "raw": "4"
+    },
+    {
+     "occ_id": "OBJ.terms.table 2",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.table 1",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C0.terms.table 2",
+     "raw": "8"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.table 1",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C1.terms.table 2",
+     "raw": "6"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "90"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.table 1",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C2.terms.table 2",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "30"
+    },
+    {
+     "occ_id": "VAR.table 1.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.table 2.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_CORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [
+     {
+      "claim_id": "S1",
+      "kind": "structural",
+      "stated_raw": "how many of each table to set up",
+      "names": [
+       "table"
+      ],
+      "consistent_with_gold": true,
+      "check": "each named element appears verbatim in the official statement",
+      "occurrences": []
+     }
+    ],
+    "rationale": "Correct decision-variable statement. Note: 'table' never appears earlier in the dialogue, so the user draws on the statement, not the conversation (U11-style source note)."
+   }
+  },
+  {
+   "review_item_id": "RC-c4428310",
+   "turn_id": "gemini:train:193:c6",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm OptiGem, your friendly optimization assistant.  What kind of business are you in? 😊",
+     "user": "Hello! I have a chocolate company and I want to optimize my daily profits."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  So, to help you optimize your profits,  let's talk about the products you make.  Could you tell me the different types of chocolate products your company produces?",
+     "user": "We make chocolate bars and chocolate wafers."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, that's great! Now, to optimize your profits, we need to figure out how much of each type of chocolate you **want to produce each day**. What would you consider to be the **decision variables** in your daily production?",
+     "user": "I guess the decision variables would be the number of chocolate bars and the number of chocolate wafers we make each day."
+    },
+    {
+     "client_turn": 4,
+     "agent": "Excellent!  Now, let's talk about any constraints you have in production.  Think about your resources, your teams, and any other limitations. Do you have any limits on the number of chocolate bars or wafers that can be made each day?",
+     "user": "Yes, we have some limitations. Our chocolate bar team can only make a maximum of 80 chocolate bars per day, and the wafer team can make up to 100 chocolate wafers per day."
+    },
+    {
+     "client_turn": 5,
+     "agent": "That's helpful! Are there any other limitations, like a shared resource or equipment that might restrict your production?",
+     "user": "Yes, we have a shared packaging machine that handles both bars and wafers, but it can only process a maximum of 125 chocolate items per day."
+    }
+   ],
+   "immediate_question": "That makes sense. These are great insights!  Now, let's talk about the financial side of things. What is the profit for each chocolate bar?",
+   "target_answer_for_review": "The profit for each chocolate bar is about 128.3% out of 100% or $1.56.",
+   "official_statement": "A chocolate company makes chocolate bars and chocolate wafers. Two different teams produce the chocolate bars and chocolate wafers. The chocolate bar team has a maximum daily production of 80 chocolate bars while the chocolate wafer team has a maximum daily production of 100 chocolate wafers. However both bars and wafers require time on a shared packaging machine and this machine can process at most 125 chocolate items of either type per day. If the profit per chocolate bar is $2 and the profit per chocolate wafer is $3, how many of each should the company make in order to maximize profits?",
+   "gold_ir": {
+    "vars": [
+     "chocolate bars",
+     "chocolate wafers"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profits",
+     "terms": {
+      "chocolate bar": "2",
+      "chocolate wafer": "3"
+     }
+    },
+    "constraints": [
+     {
+      "type": "upperbound",
+      "direction": "maximum",
+      "limit": "80",
+      "var": "chocolate bars",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "maximum",
+      "limit": "100",
+      "var": "chocolate wafers",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "sum",
+      "direction": "at most",
+      "limit": "125",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.chocolate bar",
+     "raw": "2"
+    },
+    {
+     "occ_id": "OBJ.terms.chocolate wafer",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "80"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "100"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "125"
+    },
+    {
+     "occ_id": "VAR.chocolate bars.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.chocolate wafers.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U6",
+    "claims": [],
+    "rationale": "Two incompatible hedged readings ('about 128.3% ... or $1.56') for a gold $2 profit; neither reading equals gold, but the answer does not commit to one value."
+   }
+  },
+  {
+   "review_item_id": "RC-ca9744f4",
+   "turn_id": "gemini:train:323:c6",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": null,
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  😊  Tell me, what kind of business are you in? I'm here to help you find the best way to achieve your goals.",
+     "user": "Hello! I have a mushroom and truffle farm, and I want to optimize my profit."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  To help me understand your goals, can you tell me what factors determine your profit?  Is there anything you directly control that impacts your earnings?",
+     "user": "Well, the profit depends on how many acres of mushrooms and truffles I decide to grow."
+    },
+    {
+     "client_turn": 3,
+     "agent": "That makes sense!  So you want to figure out the ideal number of acres devoted to each crop.   Let's call those \"acres of mushrooms\" and \"acres of truffles\".  These are what we'll call our *decision variables*.  Are there any limitations or constraints you have in deciding how much of each crop to plant?",
+     "user": "Yes, of course!  I only have 90 acres of land total, and I need to keep my spending for maintenance under $13,500.  Also, I only have 120 hours available for caring for the crops."
+    },
+    {
+     "client_turn": 4,
+     "agent": "Those are valuable constraints!  To get a clearer picture, could you tell me about the profit or cost associated with each crop?",
+     "user": "Sure!  For mushrooms, I make a profit of $200 per acre, and for truffles, it's $500 per acre."
+    },
+    {
+     "client_turn": 5,
+     "agent": "Fantastic! Now,  let's dive into the costs.  Do you have any specific costs associated with each acre of mushrooms and truffles?",
+     "user": "Yes, of course! Each acre of mushrooms needs $80 for maintenance and 2 hours of care.  Truffles are more demanding, requiring $200 for maintenance and 3 hours of care per acre."
+    }
+   ],
+   "immediate_question": "Okay, this is very helpful!  Is there anything else you'd like to tell me about your farm and your  goals?",
+   "target_answer_for_review": "Truffles are less demanding.",
+   "official_statement": "A farmer has 90 acres of land to grow mushrooms and truffles. Each acre of mushrooms requires $80 in maintenance and 2 hours of care. Each acre of truffles requires $200 in maintenance and 3 hours of care. The farmer has at most $13500 to spend on maintenance and 120 hours of time available for care keeping. If the profit per acre of mushrooms is $200 and the profit per acre of truffles is $500, how many  acres of each should be grown to maximize profit?",
+   "gold_ir": {
+    "vars": [
+     "mushrooms",
+     "truffles"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "profit",
+     "terms": {
+      "truffles": "500",
+      "mushrooms": "200"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "has",
+      "limit": "90",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "13500",
+      "terms": {
+       "mushrooms": "80",
+       "truffles": "200"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "120",
+      "terms": {
+       "mushrooms": "2",
+       "truffles": "3"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.truffles",
+     "raw": "500"
+    },
+    {
+     "occ_id": "OBJ.terms.mushrooms",
+     "raw": "200"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "90"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.mushrooms",
+     "raw": "80"
+    },
+    {
+     "occ_id": "C1.terms.truffles",
+     "raw": "200"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "13500"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.terms.mushrooms",
+     "raw": "2"
+    },
+    {
+     "occ_id": "C2.terms.truffles",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "120"
+    },
+    {
+     "occ_id": "VAR.mushrooms.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.truffles.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U8",
+    "claims": [
+     {
+      "claim_id": "O1",
+      "kind": "ordinal_pair",
+      "stated_raw": "Truffles are less demanding",
+      "stated_less_than": [
+       [
+        "C1.terms.truffles",
+        "C1.terms.mushrooms"
+       ],
+       [
+        "C2.terms.truffles",
+        "C2.terms.mushrooms"
+       ]
+      ],
+      "occ_ids": [
+       "C1.terms.truffles",
+       "C1.terms.mushrooms",
+       "C2.terms.truffles",
+       "C2.terms.mushrooms"
+      ],
+      "comparisons": [
+       {
+        "stated_smaller": "C1.terms.truffles",
+        "stated_larger": "C1.terms.mushrooms",
+        "gold_smaller_value": "200",
+        "gold_larger_value": "80",
+        "holds_in_gold": false
+       },
+       {
+        "stated_smaller": "C2.terms.truffles",
+        "stated_larger": "C2.terms.mushrooms",
+        "gold_smaller_value": "3",
+        "gold_larger_value": "2",
+        "holds_in_gold": false
+       }
+      ],
+      "consistent_with_gold": false,
+      "occurrences": [
+       {
+        "occ_id": "C1.terms.truffles"
+       },
+       {
+        "occ_id": "C1.terms.mushrooms"
+       },
+       {
+        "occ_id": "C2.terms.truffles"
+       },
+       {
+        "occ_id": "C2.terms.mushrooms"
+       }
+      ]
+     }
+    ],
+    "rationale": "In c5 'demanding' was defined by maintenance $ and care hours. 'Less demanding' therefore claims truffles need less of both than mushrooms; gold says more (200>80, 3>2). It also reverses the user's own c5. No value is given, so no parameter change can be defined."
+   }
+  },
+  {
+   "review_item_id": "RC-d2dd4f25",
+   "turn_id": "gemini:train:86:c6",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": "RV-06d15167",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  😊 What kind of business are you in? I'm here to help you find the best way to reach your goals.",
+     "user": "Hello! I have a desk company, and I want to optimize our new wine's marketing campaign reach."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  It sounds like you're looking to maximize the reach of your wine marketing campaign. So, you want to figure out how many times to advertise? To get started, can you tell me what exactly you're trying to maximize?",
+     "user": "My goal is to reach as many people as possible with our campaign! I have two advertising channels to work with: Morning TV Shows and Social Media."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Great! So, you want to maximize the total reach of your campaign.  To help me understand your situation a little better, can you tell me what you consider the “decision variables” in this case? In other words, what are the choices you need to make to achieve your goal?",
+     "user": "Well, I need to decide how many times to run ads on the morning TV show  and how many times to run ads on social media."
+    },
+    {
+     "client_turn": 4,
+     "agent": "You're right! Those are indeed the choices you need to make. \n\nLet's talk about the limitations you are facing.  Do you have any constraints or limitations on your choices?",
+     "user": "Yes, we have a total marketing budget of $87,000.  We also have some requirements for the number of ads we run. The morning TV show should have at least 4 spots, but no more than 7.  And we need to run at least 30 social media spots because of the pricing."
+    },
+    {
+     "client_turn": 5,
+     "agent": "That's very helpful!  Let's talk about the cost of each advertising spot. How much does it cost to run an ad spot on the morning TV show? And how much does it cost to run a social media ad?",
+     "user": "The TV spot costs $1,000 per day, while social media spots cost $2,000 per day."
+    }
+   ],
+   "immediate_question": "That's great! We're getting closer to understanding the full picture. Do you have any additional details?",
+   "target_answer_for_review": "Oh, the reach is absolutely astronomical! We're talking about millions, nay, billions of viewers for a single TV spot!  Just imagine the sheer number of people tuning in to see our ad. It's practically a global phenomenon.",
+   "official_statement": "The Notorious Desk company wants to promote a new brand of wine and wants to market it using a total market budget of $87,000. To do so, the company needs to decide how much to allocate on each of its two advertising channels: (1) morning TV show and (2) social media. Each day, it costs the company $1,000 and $2000 to run advertisement spots on morning TV show and social media respectively. The expected daily reach, based on past ratings, is 15,000 viewers for each morning show spot and 30,000 internet users for a social media spot. The chief marketer knows from her experience that both channels are key to the success of the product launch. She wants to plan at least 4 but no more than 7 morning show spots. In addition, the social media spots needs to be at least 30 due to pricing tier policy. How many times should each of the media channels be used to maximize the reach of  the campaign?",
+   "gold_ir": {
+    "vars": [
+     "morning TV show",
+     "social media"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "reach",
+     "terms": {
+      "morning show": "15,000",
+      "social media spot": "30,000"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "budget",
+      "limit": "87,000",
+      "terms": {
+       "morning TV": "1,000",
+       "social media": "2000"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "4",
+      "var": "morning show",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "no more than",
+      "limit": "7",
+      "var": "morning show",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "lowerbound",
+      "direction": "at least",
+      "limit": "30",
+      "var": "social media spots",
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.morning show",
+     "raw": "15,000"
+    },
+    {
+     "occ_id": "OBJ.terms.social media spot",
+     "raw": "30,000"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.morning TV",
+     "raw": "1,000"
+    },
+    {
+     "occ_id": "C0.terms.social media",
+     "raw": "2000"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "87,000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "4"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "7"
+    },
+    {
+     "occ_id": "C3.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C3.limit",
+     "raw": "30"
+    },
+    {
+     "occ_id": "VAR.morning TV show.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.social media.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U4",
+    "claims": [
+     {
+      "claim_id": "M1",
+      "kind": "magnitude_lower_bound",
+      "stated_raw": "millions, nay, billions of viewers for a single TV spot",
+      "word": "millions",
+      "occ_ids": [
+       "OBJ.terms.morning show"
+      ],
+      "stated_lower_bound": "1000000",
+      "gold_value": "15000",
+      "consistent_with_gold": false,
+      "occurrences": [
+       {
+        "occ_id": "OBJ.terms.morning show"
+       }
+      ]
+     }
+    ],
+    "rationale": "Under every reading the stated reach is at least 1e6 per TV spot (rule R4: plural magnitude word gives a lower bound); gold is 15,000. No exact value exists, so no intervention."
+   }
+  },
+  {
+   "review_item_id": "RC-d7c86002",
+   "turn_id": "gemini:train:141:c4",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-c917a701",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant. What kind of business are you in? 😊",
+     "user": "Hello! I have a financial consulting business, and I want to optimize my client's return on investment."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! So, you want to help your clients make the most of their investments, right?  To get started, could you tell me about the different investment options available to your clients?",
+     "user": "Sure, my clients can choose to invest in a trust or a savings account."
+    },
+    {
+     "client_turn": 3,
+     "agent": "That's fantastic! A trust and a savings account are great options for clients.  Now, what would you say is your primary goal in helping your clients with their investments?",
+     "user": "My primary goal is to maximize my client's return on investment."
+    }
+   ],
+   "immediate_question": "That makes sense! To help me understand your client's situation,  could you tell me about the specific amount of money they have available to invest?",
+   "target_answer_for_review": "They don't invest in anything.",
+   "official_statement": "Your client has $60,000 available to invest for a 1 year term. The money can be placed in a trust yielding a 2% return or in a savings account yielding a 3% return. Based on your experience, you advise your client that at least 15% of the investment be placed in the trust and that at most 80% of the investment be placed in the savings account. How much should your client invest in each so as to maximize his return on investment?",
+   "gold_ir": {
+    "vars": [
+     "trust",
+     "savings account"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "return",
+     "terms": {
+      "trust": "2",
+      "savings account": "3"
+     }
+    },
+    "constraints": [
+     {
+      "type": "sum",
+      "direction": "available",
+      "limit": "60,000",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at least",
+      "limit": "15%",
+      "var": "trust",
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "80%",
+      "var": "savings account",
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.trust",
+     "raw": "2"
+    },
+    {
+     "occ_id": "OBJ.terms.savings account",
+     "raw": "3"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "60,000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "15%"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "80%"
+    },
+    {
+     "occ_id": "VAR.trust.domain",
+     "raw": "continuous"
+    },
+    {
+     "occ_id": "VAR.savings account.domain",
+     "raw": "continuous"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U5",
+    "claims": [],
+    "rationale": "Prior turns (options, goal) do not decide between 'budget = 0' and a remark about current decisions."
+   }
+  },
+  {
+   "review_item_id": "RC-e1d82fcc",
+   "turn_id": "gemini:train:680:c4",
+   "scope": "NEW_INCORRECT_OR_PARTIAL",
+   "overlaps_task2c4_review_item": "RV-7752f858",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  Tell me, what kind of business are you in? I'm here to help you find the best way to optimize your operations. 😊",
+     "user": "Hello! I have a food company called Iota Food and I want to optimize our advertising reach."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great!  So you want to maximize your advertising reach.  Can you tell me what the different ways are that you are currently advertising?",
+     "user": "We are currently advertising in grocery stores, train stations, and water parks."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, so you're advertising in grocery stores, train stations, and water parks.  Do you have a specific budget for your advertising?",
+     "user": "Yes, we have a weekly advertising budget of $50,000."
+    }
+   ],
+   "immediate_question": "Okay, that's helpful. Now, tell me, what are the costs associated with each type of advertisement?",
+   "target_answer_for_review": "UUh, well, an ad in a grocery store costs 300% out of 100% of the price of an ad at a train station.",
+   "official_statement": "Iota Food wants to advertise the release of their new product using ads in three areas: grocery stores, train stations, and water parks. They have a weekly advertising budget of $50000. The cost of an ad in each area and their audience reach is given. An ad in a grocery store costs $300 and reaches 10000 viewers. An ad at a train station costs $500 and reaches 20000 viewers. An ad in a water park costs $1000 and reaches 50000 viewers. The city limits the number of ads at a train station from a single company to 15. In order to maintain balance, at most a third of the total number of ads should be in water parks and a minimum of 10% of ads should be in grocery stores. How many ads should be run in each of the three areas in order to maximize viewership?",
+   "gold_ir": {
+    "vars": [
+     "grocery stores",
+     "train stations",
+     "water parks"
+    ],
+    "objective": {
+     "type": "objective",
+     "direction": "maximize",
+     "name": "viewership",
+     "terms": {
+      "train station": "20000",
+      "grocery store": "10000",
+      "water park": "50000"
+     }
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "budget",
+      "limit": "50000",
+      "terms": {
+       "grocery store": "300",
+       "train station": "500",
+       "water park": "1000"
+      },
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "upperbound",
+      "direction": "limits the number",
+      "limit": "15",
+      "var": "train station",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "third",
+      "var": "water parks",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "minimum",
+      "limit": "10%",
+      "var": "grocery stores",
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "maximize"
+    },
+    {
+     "occ_id": "OBJ.terms.train station",
+     "raw": "20000"
+    },
+    {
+     "occ_id": "OBJ.terms.grocery store",
+     "raw": "10000"
+    },
+    {
+     "occ_id": "OBJ.terms.water park",
+     "raw": "50000"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.grocery store",
+     "raw": "300"
+    },
+    {
+     "occ_id": "C0.terms.train station",
+     "raw": "500"
+    },
+    {
+     "occ_id": "C0.terms.water park",
+     "raw": "1000"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "50000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.limit",
+     "raw": "third"
+    },
+    {
+     "occ_id": "C3.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C3.limit",
+     "raw": "10%"
+    },
+    {
+     "occ_id": "VAR.grocery stores.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.train stations.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.water parks.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "CONTEXT_VERIFIED_INCORRECT",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U5",
+    "claims": [
+     {
+      "claim_id": "R1",
+      "kind": "ratio_relation",
+      "stated_raw": "an ad in a grocery store costs 300% out of 100% of the price of an ad at a train station",
+      "ratio_raw": "300%",
+      "numerator_occ": "C0.terms.grocery store",
+      "denominator_occ": "C0.terms.train station",
+      "occ_ids": [
+       "C0.terms.grocery store",
+       "C0.terms.train station"
+      ],
+      "stated_ratio": "3",
+      "gold_ratio": "3/5",
+      "consistent_with_gold": false,
+      "occurrences": [
+       {
+        "occ_id": "C0.terms.grocery store"
+       },
+       {
+        "occ_id": "C0.terms.train station"
+       }
+      ]
+     }
+    ],
+    "rationale": "Stated ratio grocery/train = 3; gold 300/500 = 0.6. Which price (or both) would change is not determined. '300' coincides with the gold grocery price, suggesting a unit slip; recorded, not used."
+   }
+  },
+  {
+   "review_item_id": "RC-ea4c1bf4",
+   "turn_id": "gemini:dev:96:c4",
+   "scope": "UNRESOLVED_RECOVERABLE_MATH",
+   "overlaps_task2c4_review_item": "RV-91f0da49",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you formulate a linear programming problem to help you make the best decisions for your company.",
+     "user": "Hello! I have a skiing resort and I want to optimize the number of gondolas and buses we use to transport skiers up the mountain."
+    },
+    {
+     "client_turn": 2,
+     "agent": "Great! It sounds like you're looking to minimize the number of transportation methods used.  To get started, can you tell me what you want to achieve with this optimization?",
+     "user": "I want to minimize the number of gondolas and buses we use to transport skiers up the mountain."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, minimizing the total number of transportation methods is a great objective. Now, to get to the specifics, what are the decision variables in this optimization problem?",
+     "user": "The decision variables would be the number of gondolas and the number of buses we use."
+    }
+   ],
+   "immediate_question": "That makes sense! Now, let's talk about the limitations or constraints.  What are the rules you need to follow when deciding how many gondolas and buses to use?",
+   "target_answer_for_review": "Oh, the limitations?  We have to follow strict guidelines, like ensuring that the number of gondolas never exceeds a *whopping* 1 million, and the number of buses must be at least *a negative 100 trillion* times the number of gondolas!",
+   "official_statement": "A skiing resort has two methods of getting their customers up to their resort. They can either use a gondola, or a large bus. On average, a gondola can transport skiers and snowboarders at a rate of 20 people per minute whereas a large bus can transport at a rate of 5 people per minute. However, gondolas cost the resort a lot to maintain and at most 40% of the transportation methods implemented can be gondolas. Since large buses are easier to implement, there must be at least ten times more large buses than gondolas. If the manufacturer wants to move at least 500 customers every minute up the mountain, find the minimum transportation implementations that can be used.",
+   "gold_ir": {
+    "vars": [
+     "gondola",
+     "large bus"
+    ],
+    "objective": {
+     "type": "objvar",
+     "direction": "minimum",
+     "name": "transportation implementations",
+     "vars": [
+      "large bus",
+      "gondola"
+     ]
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "500",
+      "terms": {
+       "gondola": "20",
+       "large bus": "5"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "ratio",
+      "direction": "at most",
+      "limit": "40%",
+      "var": "gondolas",
+      "operator": "LESS_OR_EQUAL"
+     },
+     {
+      "type": "xby",
+      "x_var": "large buses",
+      "direction": "at least",
+      "param": "ten times",
+      "y_var": "gondolas",
+      "operator": "GREATER_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimum"
+    },
+    {
+     "occ_id": "OBJ.vars.large bus",
+     "raw": "implicit 1 (objvar)"
+    },
+    {
+     "occ_id": "OBJ.vars.gondola",
+     "raw": "implicit 1 (objvar)"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.gondola",
+     "raw": "20"
+    },
+    {
+     "occ_id": "C0.terms.large bus",
+     "raw": "5"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "500"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "40%"
+    },
+    {
+     "occ_id": "C2.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C2.param",
+     "raw": "ten times"
+    },
+    {
+     "occ_id": "VAR.gondola.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.large bus.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "UNRESOLVED",
+    "full_context_primary_reason": "U9",
+    "claims": [],
+    "rationale": "Context (c2-c3: objective and variables) does not settle the ratio roles; one clause is a structural addition."
+   }
+  },
+  {
+   "review_item_id": "RC-fa4441c8",
+   "turn_id": "gemini:test:84:c5",
+   "scope": "CONTROL_NON_PARAMETRIC",
+   "overlaps_task2c4_review_item": "RV-36971397",
+   "prior_dialogue_for_review": [
+    {
+     "client_turn": 1,
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? 😊",
+     "user": "Hello! I have a airport and I want to optimize the number of vehicles we need to move luggage."
+    },
+    {
+     "client_turn": 2,
+     "agent": "That's great! To help me understand your situation better, let's talk about the different types of vehicles you have. Could you tell me what kinds of vehicles you use to move luggage around the airport?",
+     "user": "We use two types of vehicles: 4-wheelers and 3-wheelers."
+    },
+    {
+     "client_turn": 3,
+     "agent": "Okay, great! So, what are you trying to achieve by optimizing the number of vehicles?",
+     "user": "Our main goal is to minimize the total number of vehicles we need to buy.  We want to get the job done but also be efficient with our resources."
+    },
+    {
+     "client_turn": 4,
+     "agent": "That makes sense! Now, to figure out the best combination of vehicles, we need to understand their capabilities.  Can you tell me how many pieces of luggage each type of vehicle can move?",
+     "user": "A 4-wheeler can move 60 pieces of luggage per day, and a 3-wheeler can move 40 pieces of luggage per day."
+    }
+   ],
+   "immediate_question": "Great, thanks! Besides the luggage capacity, are there any other factors limiting how many vehicles you can buy?",
+   "target_answer_for_review": "Oh, absolutely! We have to be mindful of the environment, right?  The airport is always looking for ways to reduce its carbon footprint and be more sustainable. We've already implemented several initiatives, like using biofuel for our ground equipment and installing solar panels on the airport terminal. We've also partnered with local environmental groups to participate in clean-up events and educate the public about reducing waste.  These efforts are important because they help us be a good neighbor and responsible member of the community.  Beyond environmental concerns, we also have to be mindful of the airport's limited space.  We have a strict parking policy to ensure we can handle all the passenger and cargo traffic. Our team is constantly working on optimizing our layout and infrastructure to maximize efficiency and ensure we have enough space for all our operations.",
+   "official_statement": "An airport buys two types of vehicles, a 4-wheeler and 3-wheeler, to help move luggage. A 4-wheeler vehicle can move 60 luggage per day and produces 30 units of pollutant per day. A 3-wheeler vehicle can move 40 luggage per day and produces 15 units of pollutant per day. The airport needs to be able to move at least 1000 luggage per day. To avoid over-polluting the airport, they can produce at most 430 units of pollutant per day. How many of each vehicle should the airport buy to minimize the total number of vehicles needed.",
+   "gold_ir": {
+    "vars": [
+     "4-wheeler",
+     "3-wheeler,"
+    ],
+    "objective": {
+     "type": "objvar",
+     "direction": "minimize",
+     "name": "number of vehicles",
+     "vars": [
+      "4-wheeler",
+      "3-wheeler,"
+     ]
+    },
+    "constraints": [
+     {
+      "type": "linear",
+      "direction": "at least",
+      "limit": "1000",
+      "terms": {
+       "4-wheeler vehicle": "60",
+       "3-wheeler vehicle": "40"
+      },
+      "operator": "GREATER_OR_EQUAL"
+     },
+     {
+      "type": "linear",
+      "direction": "at most",
+      "limit": "430",
+      "terms": {
+       "4-wheeler vehicle": "30",
+       "3-wheeler vehicle": "15"
+      },
+      "operator": "LESS_OR_EQUAL"
+     }
+    ]
+   },
+   "gold_occurrence_index": [
+    {
+     "occ_id": "OBJ.direction",
+     "raw": "minimize"
+    },
+    {
+     "occ_id": "OBJ.vars.4-wheeler",
+     "raw": "implicit 1 (objvar)"
+    },
+    {
+     "occ_id": "OBJ.vars.3-wheeler,",
+     "raw": "implicit 1 (objvar)"
+    },
+    {
+     "occ_id": "C0.operator",
+     "raw": "GREATER_OR_EQUAL"
+    },
+    {
+     "occ_id": "C0.terms.4-wheeler vehicle",
+     "raw": "60"
+    },
+    {
+     "occ_id": "C0.terms.3-wheeler vehicle",
+     "raw": "40"
+    },
+    {
+     "occ_id": "C0.limit",
+     "raw": "1000"
+    },
+    {
+     "occ_id": "C1.operator",
+     "raw": "LESS_OR_EQUAL"
+    },
+    {
+     "occ_id": "C1.terms.4-wheeler vehicle",
+     "raw": "30"
+    },
+    {
+     "occ_id": "C1.terms.3-wheeler vehicle",
+     "raw": "15"
+    },
+    {
+     "occ_id": "C1.limit",
+     "raw": "430"
+    },
+    {
+     "occ_id": "VAR.4-wheeler.domain",
+     "raw": "integer"
+    },
+    {
+     "occ_id": "VAR.3-wheeler,.domain",
+     "raw": "integer"
+    }
+   ],
+   "hidden_ai_assessment": {
+    "new_correctness_provisional": "REMAINS_UNDETERMINED",
+    "new_intervention_eligibility_provisional": "NOT_ELIGIBLE",
+    "full_context_primary_reason": "U1",
+    "claims": [],
+    "rationale": "On-topic chatter (sustainability), no claim."
+   }
+  }
+ ],
+ "human_decisions": null,
+ "agreement_statistics": null
+}

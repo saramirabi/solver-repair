@@ -1,0 +1,36 @@
+{
+ "input_id": "L0d484dd6b667",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you formulate an optimization problem by asking the right questions.  What kind of business are you in?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a diet plan and I want to optimize my daily cost."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  So, you want to minimize your daily cost.  What are the different options you can choose from to reach your dietary goals?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "Well, let me tell you, I'm a big fan of maximizing efficiency. I think it's a key to a successful life. I once had a neighbor who was always trying to find the best way to do everything. He'd spend hours figuring out how to get the most out of his time, his money, and his energy. He was really obsessed with optimization. But you know what? He was always happy.  He seemed to have it all figured out!  And I think that's what it's all about!"
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Perfect! let's talk about the **limitations** of your diet.  Are there any restrictions or requirements you must meet?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Yes, I want to find the cheapest combination of chocolate protein shakes and vanilla meal replacement smoothies and I need to get enough protein and carbs, but not too much fat.  I need at least 150 units of protein and 133 units of carbs each day, but I can't eat more than 50 units of fat."
+  }
+ ]
+}

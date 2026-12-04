@@ -1,0 +1,112 @@
+{
+ "input_id": "M899750f126e6",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "sour cherry candies",
+   "integer": true,
+   "span": "how many sour cherry candies",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "sour peach candies",
+   "integer": true,
+   "span": "how many sour peach candies to use in the special mix",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I just want to minimize the cost of the mix while meeting the requirements.",
+  "sense_msg": 13,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 0.1,
+    "span": "The cost per sour cherry candy is $0.10",
+    "msg": 7,
+    "unit": "$ per candy"
+   },
+   {
+    "var": "x2",
+    "value": 0.12,
+    "span": "the cost per sour peach candy is $0.12",
+    "msg": 7,
+    "unit": "$ per candy"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum citric acid",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2,
+     "span": "each sour cherry candy has 2 units of citric acid and 3 units of sugar",
+     "msg": 9,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 1,
+     "span": "Each sour peach candy has 1 unit of citric acid and 4 units of sugar.",
+     "msg": 9,
+     "unit": "unit"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 50,
+    "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum sugar",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 3,
+     "span": "each sour cherry candy has 2 units of citric acid and 3 units of sugar",
+     "msg": 9,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 4,
+     "span": "Each sour peach candy has 1 unit of citric acid and 4 units of sugar.",
+     "msg": 9,
+     "unit": "units"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 60,
+    "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "max sour cherry candies",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 9,
+    "span": "we can only use a maximum of 9 sour cherry candies in the mixture",
+    "msg": 5,
+    "unit": "candies"
+   }
+  }
+ ],
+ "notes": "No maximum on sour peach candies per user."
+}

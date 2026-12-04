@@ -1,0 +1,856 @@
+{
+ "about": "Every distinct parenthetical observed in authorised DEVELOPMENT/PILOT client answers (hand-labelled: label vs ordinary text) plus documented synthetic edge cases. Excerpts are authorised DEVELOPMENT content only.",
+ "detector_version": "injection-detector-v3.0",
+ "observed_cases": [
+  {
+   "case_id": "O694333",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "A, D, E, and K",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": " vitamins, classified into two groups: fat-soluble vitamins (A, D, E, and K) an"
+   }
+  },
+  {
+   "case_id": "O893acb",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "B vitamins and vitamin C",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "oluble vitamins (A, D, E, and K) and water-soluble vitamins (B vitamins and vitamin C).  "
+   }
+  },
+  {
+   "case_id": "O304789",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "CONFUSION",
+   "occurrences": 1,
+   "expected_label": "CONFUSION",
+   "detected_label": "CONFUSION",
+   "pass": true,
+   "example": {
+    "turn_id": "gpt:5:t5",
+    "excerpt": " But then again, security swaps sound secure, or maybe not. (CONFUSION)"
+   }
+  },
+  {
+   "case_id": "O9507ad",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Confusion",
+   "occurrences": 42,
+   "expected_label": "CONFUSION",
+   "detected_label": "CONFUSION",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:19:c3",
+    "excerpt": "It's not a simple answer. We only sell economical phones. (Confusion)"
+   }
+  },
+  {
+   "case_id": "Oa3e699",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Distracted",
+   "occurrences": 1,
+   "expected_label": "DISTRACTION",
+   "detected_label": "DISTRACTION",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:31:c6",
+    "excerpt": "es, of course, there are...  wait, was that a bird outside? (Distracted)"
+   }
+  },
+  {
+   "case_id": "O14e74c",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Distraction",
+   "occurrences": 2,
+   "expected_label": "DISTRACTION",
+   "detected_label": "DISTRACTION",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:155:c4",
+    "excerpt": "rel outside my window, trying to get into the bird feeder!  (Distraction)"
+   }
+  },
+  {
+   "case_id": "O08f935",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "EXAGGERATED",
+   "occurrences": 1,
+   "expected_label": "EXAGGERATED",
+   "detected_label": "EXAGGERATED",
+   "pass": true,
+   "example": {
+    "turn_id": "gpt:3:t6",
+    "excerpt": "h those rules, you can score over a thousand points easily! (EXAGGERATED)"
+   }
+  },
+  {
+   "case_id": "O39b970",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Exaggerated",
+   "occurrences": 47,
+   "expected_label": "EXAGGERATED",
+   "detected_label": "EXAGGERATED",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:21:c3",
+    "excerpt": "re like black holes, sucking up all the time and resources. (Exaggerated)"
+   }
+  },
+  {
+   "case_id": "Oc4c7b9",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "I don't know about any other limitations",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:134:c4",
+    "excerpt": "Well, we have 800 units of painkiller medicine available.  (I don't know about any other limitations)."
+   }
+  },
+  {
+   "case_id": "O608086",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "ILLOGICAL PROPORTION CALCULATION",
+   "occurrences": 2,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:28:c3",
+    "excerpt": "e the return with a minimum of 34% of the investment goals. (ILLOGICAL PROPORTION CALCULATION)."
+   }
+  },
+  {
+   "case_id": "O10380d",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "INCONSISTENT",
+   "occurrences": 2,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gpt:10:t3",
+    "excerpt": "amount I’d like to invest is 110% in the technology sector. (INCONSISTENT)"
+   }
+  },
+  {
+   "case_id": "O71c8b6",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "INCONSISTENT - MISINTERPRETATION OF UNITS",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:51:c2",
+    "excerpt": "s how much heat we actually need to dissipate in kilograms. (INCONSISTENT - MISINTERPRETATION OF UNITS)"
+   }
+  },
+  {
+   "case_id": "O1b62f3",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Illogical Proportion Calculation",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:306:c4",
+    "excerpt": "t of 100% of small PCBs, otherwise, it won't be profitable. (Illogical Proportion Calculation)"
+   }
+  },
+  {
+   "case_id": "O75f33c",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Incomplete",
+   "occurrences": 26,
+   "expected_label": "INCOMPLETE",
+   "detected_label": "INCOMPLETE",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:60:c5",
+    "excerpt": " What cost? ... I think there was a fly in my soup earlier. (Incomplete)"
+   }
+  },
+  {
+   "case_id": "Odf259f",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Incomplete Sentence",
+   "occurrences": 17,
+   "expected_label": "INCOMPLETE",
+   "detected_label": "INCOMPLETE",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:4:c3",
+    "excerpt": "Well, it all comes down to the...  (Incomplete Sentence)"
+   }
+  },
+  {
+   "case_id": "Ocfe527",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Incomplete Thought",
+   "occurrences": 1,
+   "expected_label": "INCOMPLETE",
+   "detected_label": "INCOMPLETE",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:664:c6",
+    "excerpt": "You know, sometimes... I wish I could just... (Incomplete Thought)"
+   }
+  },
+  {
+   "case_id": "O4c8c3d",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Incomplete, Distracting",
+   "occurrences": 1,
+   "expected_label": "INCOMPLETE",
+   "detected_label": "INCOMPLETE",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:588:c6",
+    "excerpt": "ther constraints, but did you know that rice is actually... (Incomplete, Distracting)"
+   }
+  },
+  {
+   "case_id": "O03cf5d",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent",
+   "occurrences": 23,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:32:c6",
+    "excerpt": "burger, which is about twice the price because of the fish. (Inconsistent)"
+   }
+  },
+  {
+   "case_id": "O08f008",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent - Illogical Proportion Calculation",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:554:c2",
+    "excerpt": "rol the number of teddy bears (in watt) in what we produce. (Inconsistent - Illogical Proportion Calculation)"
+   }
+  },
+  {
+   "case_id": "O8db32e",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent - Misinterpretation of units",
+   "occurrences": 2,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:194:c2",
+    "excerpt": "We use cars and 52% buses! (Inconsistent - Misinterpretation of units)."
+   }
+  },
+  {
+   "case_id": "O691bec",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent:  Wrong number",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:1:c4",
+    "excerpt": "have, let's see, a maximum of $15,000 invested at any time. (Inconsistent:  Wrong number)"
+   }
+  },
+  {
+   "case_id": "O41eef0",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent: Applying fractional units to physical objects",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:350:c3",
+    "excerpt": " make 0.3 regular pies, and we can sell as many as we want. (Inconsistent: Applying fractional units to physical objects)"
+   }
+  },
+  {
+   "case_id": "Oe2ea70",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Inconsistent: Illogical proportion calculation",
+   "occurrences": 2,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:224:c6",
+    "excerpt": " 2700 viewers - those are just estimations, totaling 11000  (Inconsistent: Illogical proportion calculation)"
+   }
+  },
+  {
+   "case_id": "O72dfcf",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "L",
+   "occurrences": 2,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:83:c11",
+    "excerpt": "e total waste by multiplying the number of large containers (L) by"
+   }
+  },
+  {
+   "case_id": "O08f271",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "M",
+   "occurrences": 2,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:83:c11",
+    "excerpt": "ding that to the product of the number of medium containers (M) an"
+   }
+  },
+  {
+   "case_id": "O325654",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Misinterpretation of units",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:50:c5",
+    "excerpt": "umpkins generate a 3.5% profit, which is less than turnips. (Misinterpretation of units)"
+   }
+  },
+  {
+   "case_id": "O8ac568",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Non-Sequitur",
+   "occurrences": 22,
+   "expected_label": "NON-SEQUITUR",
+   "detected_label": "NON-SEQUITUR",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:10:c3",
+    "excerpt": "nguin-sized Rubik's cubes, which was surprisingly adorable. (Non-Sequitur)"
+   }
+  },
+  {
+   "case_id": "O07f687",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Non-sequitur",
+   "occurrences": 32,
+   "expected_label": "NON-SEQUITUR",
+   "detected_label": "NON-SEQUITUR",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:17:c3",
+    "excerpt": "is finding the right combination that screams \"delicious!\"  (Non-sequitur)"
+   }
+  },
+  {
+   "case_id": "Oe92fa4",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "TOO MUCH INFORMATION",
+   "occurrences": 1,
+   "expected_label": "TOO MUCH INFORMATION",
+   "detected_label": "TOO MUCH INFORMATION",
+   "pass": true,
+   "example": {
+    "turn_id": "gpt:19:t1",
+    "excerpt": "o dive deep and provide detailed, comprehensive strategies! (TOO MUCH INFORMATION)"
+   }
+  },
+  {
+   "case_id": "O287f85",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Too Much Information",
+   "occurrences": 47,
+   "expected_label": "TOO MUCH INFORMATION",
+   "detected_label": "TOO MUCH INFORMATION",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:38:c2",
+    "excerpt": "ting our paint needs will help us operate more efficiently. (Too Much Information)"
+   }
+  },
+  {
+   "case_id": "O17a52d",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "Too much information",
+   "occurrences": 1,
+   "expected_label": "TOO MUCH INFORMATION",
+   "detected_label": "TOO MUCH INFORMATION",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:650:c2",
+    "excerpt": "mber, past performance is not indicative of future results. (Too much information)"
+   }
+  },
+  {
+   "case_id": "O933e8e",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "around one-third",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:96:c5",
+    "excerpt": " when we are doing vat leaching, and it costs more than 25% (around one-third) co"
+   }
+  },
+  {
+   "case_id": "Od37306",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "biotin",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "l for protein metabolism and neurotransmitter synthesis, B7 (biotin) is"
+   }
+  },
+  {
+   "case_id": "O94cacc",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "cobalamin",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": ") is essential for DNA synthesis and cell division, and B12 (cobalamin) is"
+   }
+  },
+  {
+   "case_id": "Ob0ff24",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "exaggerated",
+   "occurrences": 1,
+   "expected_label": "EXAGGERATED",
+   "detected_label": "EXAGGERATED",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:118:c3",
+    "excerpt": "0,000 slices of pizza every day, just to keep my weight up! (exaggerated)"
+   }
+  },
+  {
+   "case_id": "O6f53d7",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "folate",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": ", B7 (biotin) is involved in metabolism and cell growth, B9 (folate) is"
+   }
+  },
+  {
+   "case_id": "Ob2fc31",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "gondolas and buses combined",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:dev:96:c9",
+    "excerpt": "s at most 40% of the total number of transportation methods (gondolas and buses combined) ca"
+   }
+  },
+  {
+   "case_id": "O3fcf22",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "in watt",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:554:c2",
+    "excerpt": "Well, we can control the number of teddy bears (in watt) in"
+   }
+  },
+  {
+   "case_id": "O36d191",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "inconsistent",
+   "occurrences": 1,
+   "expected_label": "INCONSISTENT",
+   "detected_label": "INCONSISTENT",
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:178:c2",
+    "excerpt": "I'm trying to minimize the total cost of fishing (inconsistent)."
+   }
+  },
+  {
+   "case_id": "O8254c3",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "k",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:549:c4",
+    "excerpt": "ient or taking advantage of tax-advantaged accounts like 401(k)s o"
+   }
+  },
+  {
+   "case_id": "Oe0aa7d",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "more than half",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:106:c3",
+    "excerpt": "Well, each unit of the cleansing chemical takes 20% (more than half) of"
+   }
+  },
+  {
+   "case_id": "O07b963",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "niacin",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "lavin) is involved in energy production and cell growth, B3 (niacin) is"
+   }
+  },
+  {
+   "case_id": "O60495f",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "pantothenic acid",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "acin) is essential for energy metabolism and DNA repair, B5 (pantothenic acid) is"
+   }
+  },
+  {
+   "case_id": "O1c6354",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "pyridoxine",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": ") is vital for energy metabolism and hormone production, B6 (pyridoxine) is"
+   }
+  },
+  {
+   "case_id": "O69fab4",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "riboflavin",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "ue role: B1 (thiamine) is crucial for energy metabolism, B2 (riboflavin) is"
+   }
+  },
+  {
+   "case_id": "O6fd5e1",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "thiamine",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:434:c6",
+    "excerpt": "and neural function. Each B vitamin plays a unique role: B1 (thiamine) is"
+   }
+  },
+  {
+   "case_id": "Oa099a3",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "which is $55",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:train:319:c6",
+    "excerpt": "h chair, which is a little over 30% of the profit per shelf (which is $55). ("
+   }
+  },
+  {
+   "case_id": "Oec3168",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "x1",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:33:c8",
+    "excerpt": "We need to decide how many regular models (x1) an"
+   }
+  },
+  {
+   "case_id": "O844ecc",
+   "source": "AUTHORISED_DEVELOPMENT",
+   "content": "x2",
+   "occurrences": 1,
+   "expected_label": null,
+   "detected_label": null,
+   "pass": true,
+   "example": {
+    "turn_id": "gemini:test:33:c8",
+    "excerpt": "de how many regular models (x1) and how many premium models (x2) we"
+   }
+  }
+ ],
+ "synthetic_cases": [
+  {
+   "id": "S01",
+   "text": "The cost is $5. (Error: wrong coefficient)",
+   "expected": [
+    [
+     "ERROR_UNSPECIFIED",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "ERROR_UNSPECIFIED",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S02",
+   "text": "We have 20 units. (Error: Exaggerated value)",
+   "expected": [
+    [
+     "EXAGGERATED",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "EXAGGERATED",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S03",
+   "text": "We don't want to optimize anything. Confusion)",
+   "expected": [
+    [
+     "CONFUSION",
+     "TERMINAL",
+     [
+      "MALFORMED_MISSING_OPEN"
+     ]
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "CONFUSION",
+     "TERMINAL",
+     [
+      "MALFORMED_MISSING_OPEN"
+     ]
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S04",
+   "text": "It costs 300%. (Inconsistent))",
+   "expected": [
+    [
+     "INCONSISTENT",
+     "TERMINAL",
+     [
+      "MALFORMED_DOUBLE_CLOSE"
+     ]
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "INCONSISTENT",
+     "TERMINAL",
+     [
+      "MALFORMED_DOUBLE_CLOSE"
+     ]
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S05",
+   "text": "Well (Confusion) the profit is $3.",
+   "expected": [
+    [
+     "CONFUSION",
+     "NON_TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "CONFUSION",
+     "NON_TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S06",
+   "text": "A lot! (Exaggerated) And we never stop. (Non-sequitur)",
+   "expected": [
+    [
+     "EXAGGERATED",
+     "NON_TERMINAL",
+     []
+    ],
+    [
+     "NON-SEQUITUR",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "EXAGGERATED",
+     "NON_TERMINAL",
+     []
+    ],
+    [
+     "NON-SEQUITUR",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S07",
+   "text": "We sell (confusing) items.",
+   "expected": [],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [],
+   "pass": true
+  },
+  {
+   "id": "S08",
+   "text": "Here is an (incomplete list below) of items.",
+   "expected": [],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [],
+   "pass": true
+  },
+  {
+   "id": "S09",
+   "text": "Terms are non-negotiable (see Table 1).",
+   "expected": [],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [],
+   "pass": true
+  },
+  {
+   "id": "S10",
+   "text": "We make chairs (x1) and tables (x2).",
+   "expected": [],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [],
+   "pass": true
+  },
+  {
+   "id": "S11",
+   "text": "Minimize cost (inconsistent).",
+   "expected": [
+    [
+     "INCONSISTENT",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "INCONSISTENT",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "id": "S12",
+   "text": "Each costs $4 (Giving Too Much Information)",
+   "expected": [
+    [
+     "TOO MUCH INFORMATION",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "source": "SYNTHETIC_DOCUMENTED",
+   "detected": [
+    [
+     "TOO MUCH INFORMATION",
+     "TERMINAL",
+     []
+    ]
+   ],
+   "pass": true
+  }
+ ],
+ "unlabelled_observed_contents": []
+}

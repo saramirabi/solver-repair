@@ -1,0 +1,106 @@
+{
+ "input_id": "Mf76f2b9effb7",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant. I can help you formulate optimization problems, even if you're not a math expert.  \n\nTo get started, can you tell me a little bit about your business or the situation you're trying to optimize?  What kind of decisions are you trying to make?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a lighting company and I want to optimize my profit."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  \n\nSo, to maximize your profit, what are the main decisions you need to make?  In other words, what are the things you can control to make more money?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "The decisions I need to make are how many glass chandeliers and how many brass chandeliers to craft and install."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Alright, that makes sense.  So, what are the limits or restrictions you have that might affect your decision?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "The main limits I have are the available hours for crafting and installation. We only have 750 hours available for crafting and 500 hours available for installation."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That's helpful!  Now,  how much profit do you make?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "We only have 750 hours available for crafting and 500 hours available for installation, In total it is less than 1000 minutes."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, I understand. Are there any other factors or details that we should consider, besides the profit and available hours, that could influence your decision on how many chandeliers to make?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I don't know of any other factors or details that could influence our decision."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 11,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, how much time does it take to craft a glass chandelier?"
+  },
+  {
+   "id": 12,
+   "speaker": "user",
+   "text": "It takes 2 hours to craft a glass chandelier."
+  },
+  {
+   "id": 13,
+   "speaker": "agent",
+   "text": "And how much time does it take to craft a brass chandelier?"
+  },
+  {
+   "id": 14,
+   "speaker": "user",
+   "text": "It takes 1.5 hours to craft a brass chandelier."
+  },
+  {
+   "id": 15,
+   "speaker": "agent",
+   "text": "How long does it take to install a glass chandelier?"
+  },
+  {
+   "id": 16,
+   "speaker": "user",
+   "text": "It takes 1 hour to install a glass chandelier."
+  },
+  {
+   "id": 17,
+   "speaker": "agent",
+   "text": "Finally, how much time does it take to install a brass chandelier?"
+  },
+  {
+   "id": 18,
+   "speaker": "user",
+   "text": "It takes 0.75 hours to install a brass chandelier."
+  },
+  {
+   "id": 19,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

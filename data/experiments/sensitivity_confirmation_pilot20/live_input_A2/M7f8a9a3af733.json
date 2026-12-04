@@ -1,0 +1,96 @@
+{
+ "input_id": "M7f8a9a3af733",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you understand how optimization can help you make better decisions."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a processing plant and I want to optimize my profits."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! Optimizing profits is a key goal for any business.  To get started, can you tell me what decisions you need to make in order to maximize your profits?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I need to decide how many crabs and lobsters to clean and shell."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "That makes sense!  So, what are you trying to achieve with your decisions? Are you trying to maximize your profits, minimize your costs, or something else entirely?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I want to maximize profit."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That's great!  To understand how to maximize your profit, we need to figure out all the factors that limit your production.  Can you tell me about any constraints you have? Do you have limited resources, like time, equipment, or raw materials, that impact how many crabs and lobsters you can process?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Well, I'm not entirely sure about the constraints...  but I do know that there's a limit on the time I can spend..."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "That's a good starting point. Tell me, what are the specific limits on your time?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I have 400 minutes available for cleaning and 900 minutes available for shelling."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Great!  Now, let's talk about the actual work involved. Can you tell me how much time it takes to clean and shell each crab and lobster?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Each crab takes 4 minutes of cleaning and 15 minutes of shelling. Each lobster takes 5 minutes of cleaning and 21 minutes of shelling."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Wonderful! Last but not least, to understand your profit, can you tell me how much profit you make from each crab and lobster you sell?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "The profit per crab is $14 and the profit per lobster is $18."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "OK, that's very helpful!  Do you have any other information that might be relevant to your decision, or is that everything?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "I don't have any other information."
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 17,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

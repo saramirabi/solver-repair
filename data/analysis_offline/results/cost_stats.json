@@ -1,0 +1,38 @@
+{
+ "GPT": {
+  "pre": 398,
+  "pre_clarify": 4,
+  "post": 836,
+  "post_clarify": 170,
+  "asked_dist": {
+   "2": 48,
+   "0": 89,
+   "1": 67,
+   "3": 10
+  }
+ },
+ "Gemini": {
+  "pre": 486,
+  "pre_clarify": 17,
+  "post": 802,
+  "post_clarify": 234,
+  "asked_dist": {
+   "0": 56,
+   "2": 67,
+   "1": 58,
+   "3": 33
+  }
+ },
+ "Claude": {
+  "pre": 452,
+  "pre_clarify": 11,
+  "post": 986,
+  "post_clarify": 159,
+  "asked_dist": {
+   "2": 18,
+   "0": 62,
+   "1": 115,
+   "3": 18
+  }
+ }
+}

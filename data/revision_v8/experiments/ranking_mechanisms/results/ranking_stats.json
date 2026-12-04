@@ -1,0 +1,713 @@
+{
+ "GPT": {
+  "n": 64,
+  "not_located": 1,
+  "mean_N": 9.21875,
+  "hit": {
+   "1": {
+    "sensitivity": 7,
+    "first": 12,
+    "last": 26,
+    "random_expected": 8.395920745920748
+   },
+   "2": {
+    "sensitivity": 14,
+    "first": 21,
+    "last": 33,
+    "random_expected": 16.51170496170496
+   },
+   "3": {
+    "sensitivity": 32,
+    "first": 32,
+    "last": 43,
+    "random_expected": 24.34735264735265
+   },
+   "5": {
+    "sensitivity": 45,
+    "first": 44,
+    "last": 51,
+    "random_expected": 39.17823842823843
+   }
+  },
+  "median_rank": {
+   "sensitivity": 3.5,
+   "first": 3.5,
+   "last": 2.0
+  },
+  "err_score_zero": 24,
+  "mean_share_params_with_positive_score": 0.4541217463092463,
+  "median_params_with_higher_score": 2.0,
+  "sens_unavailable": 9,
+  "error_turn_position": {
+   "median": 0.5555555555555556,
+   "last_third": 15,
+   "first_third": 8,
+   "n": 64
+  },
+  "last_mention_position": {
+   "median": 0.6666666666666666,
+   "last_third": 31,
+   "n": 64
+  },
+  "hit3_last_minus_sens": {
+   "ci": [
+    0.171875,
+    0.0,
+    0.34375
+   ],
+   "last_only": 22,
+   "sens_only": 11,
+   "p": 0.08014331245794892
+  },
+  "strata": {
+   "family": {
+    "SIGN": {
+     "n": 18,
+     "policy": 0.8888888888888888,
+     "policy_sensitivity_k3": 0.8888888888888888,
+     "policy_last_k3": 0.8888888888888888,
+     "policy_random_k3": 0.8888888888888888,
+     "oracle_selection": 0.8888888888888888,
+     "hit3_sens": 6,
+     "hit3_last": 12
+    },
+    "UNIT_SCALE": {
+     "n": 23,
+     "policy": 0.6086956521739131,
+     "policy_sensitivity_k3": 0.7391304347826086,
+     "policy_last_k3": 0.7391304347826086,
+     "policy_random_k3": 0.7184782608695651,
+     "oracle_selection": 0.9130434782608695,
+     "hit3_sens": 10,
+     "hit3_last": 13
+    },
+    "SWAP": {
+     "n": 12,
+     "policy": 0.16666666666666666,
+     "policy_sensitivity_k3": 0.16666666666666666,
+     "policy_last_k3": 0.8333333333333334,
+     "policy_random_k3": 0.22208333333333333,
+     "oracle_selection": 0.9166666666666666,
+     "hit3_sens": 10,
+     "hit3_last": 12
+    },
+    "NUMERIC": {
+     "n": 11,
+     "policy": 0.09090909090909091,
+     "policy_sensitivity_k3": 0.6363636363636364,
+     "policy_last_k3": 0.5454545454545454,
+     "policy_random_k3": 0.39045454545454544,
+     "oracle_selection": 1.0,
+     "hit3_sens": 6,
+     "hit3_last": 6
+    }
+   },
+   "parameter_type": {
+    "objective": {
+     "n": 29,
+     "policy": 0.5172413793103449,
+     "policy_sensitivity_k3": 0.5517241379310345,
+     "policy_last_k3": 0.7931034482758621,
+     "policy_random_k3": 0.5568965517241379,
+     "oracle_selection": 0.8620689655172413,
+     "hit3_sens": 20,
+     "hit3_last": 24
+    },
+    "constraint coefficient": {
+     "n": 15,
+     "policy": 0.6,
+     "policy_sensitivity_k3": 0.7333333333333333,
+     "policy_last_k3": 0.9333333333333333,
+     "policy_random_k3": 0.6926666666666665,
+     "oracle_selection": 0.9333333333333333,
+     "hit3_sens": 4,
+     "hit3_last": 12
+    },
+    "limit or bound": {
+     "n": 20,
+     "policy": 0.45,
+     "policy_sensitivity_k3": 0.75,
+     "policy_last_k3": 0.6,
+     "policy_random_k3": 0.64725,
+     "oracle_selection": 1.0,
+     "hit3_sens": 8,
+     "hit3_last": 7
+    }
+   },
+   "judge": {
+    "judge asked": {
+     "n": 37,
+     "policy": 0.8918918918918919,
+     "policy_sensitivity_k3": 0.8918918918918919,
+     "policy_last_k3": 0.8918918918918919,
+     "policy_random_k3": 0.8918918918918919,
+     "oracle_selection": 0.8918918918918919,
+     "hit3_sens": 14,
+     "hit3_last": 25
+    },
+    "judge did not ask": {
+     "n": 27,
+     "policy": 0.0,
+     "policy_sensitivity_k3": 0.3333333333333333,
+     "policy_last_k3": 0.5925925925925926,
+     "policy_random_k3": 0.24018518518518522,
+     "oracle_selection": 0.9629629629629629,
+     "hit3_sens": 18,
+     "hit3_last": 18
+    }
+   },
+   "error_score": {
+    "error parameter has zero sensitivity": {
+     "n": 24,
+     "policy": 0.75,
+     "policy_sensitivity_k3": 0.75,
+     "policy_last_k3": 0.8333333333333334,
+     "policy_random_k3": 0.8077083333333334,
+     "oracle_selection": 0.9166666666666666,
+     "hit3_sens": 4,
+     "hit3_last": 16
+    },
+    "positive sensitivity": {
+     "n": 40,
+     "policy": 0.375,
+     "policy_sensitivity_k3": 0.6,
+     "policy_last_k3": 0.725,
+     "policy_random_k3": 0.5025000000000001,
+     "oracle_selection": 0.925,
+     "hit3_sens": 28,
+     "hit3_last": 27
+    }
+   },
+   "extraction": {
+    "extracted model solvable (LP)": {
+     "n": 55,
+     "policy": 0.45454545454545453,
+     "policy_sensitivity_k3": 0.6181818181818182,
+     "policy_last_k3": 0.7454545454545455,
+     "policy_random_k3": 0.5650909090909091,
+     "oracle_selection": 0.9090909090909091,
+     "hit3_sens": 30,
+     "hit3_last": 39
+    },
+    "infeasible or unbounded": {
+     "n": 9,
+     "policy": 0.8888888888888888,
+     "policy_sensitivity_k3": 0.8888888888888888,
+     "policy_last_k3": 0.8888888888888888,
+     "policy_random_k3": 0.933888888888889,
+     "oracle_selection": 1.0,
+     "hit3_sens": 2,
+     "hit3_last": 4
+    }
+   },
+   "dialogue_length": {
+    "at most 10 agent turns": {
+     "n": 64,
+     "policy": 0.515625,
+     "policy_sensitivity_k3": 0.65625,
+     "policy_last_k3": 0.765625,
+     "policy_random_k3": 0.616953125,
+     "oracle_selection": 0.921875,
+     "hit3_sens": 32,
+     "hit3_last": 43
+    }
+   },
+   "error_position": {
+    "error stated in first two thirds": {
+     "n": 49,
+     "policy": 0.5714285714285714,
+     "policy_sensitivity_k3": 0.7346938775510204,
+     "policy_last_k3": 0.7755102040816326,
+     "policy_random_k3": 0.6916326530612247,
+     "oracle_selection": 0.9795918367346939,
+     "hit3_sens": 21,
+     "hit3_last": 28
+    },
+    "in last third": {
+     "n": 15,
+     "policy": 0.3333333333333333,
+     "policy_sensitivity_k3": 0.4,
+     "policy_last_k3": 0.7333333333333333,
+     "policy_random_k3": 0.37300000000000005,
+     "oracle_selection": 0.7333333333333333,
+     "hit3_sens": 11,
+     "hit3_last": 15
+    }
+   }
+  }
+ },
+ "Gemini": {
+  "n": 71,
+  "not_located": 3,
+  "mean_N": 9.56338028169014,
+  "hit": {
+   "1": {
+    "sensitivity": 5,
+    "first": 13,
+    "last": 16,
+    "random_expected": 8.756595202183437
+   },
+   "2": {
+    "sensitivity": 12,
+    "first": 31,
+    "last": 25,
+    "random_expected": 17.263984055160527
+   },
+   "3": {
+    "sensitivity": 27,
+    "first": 40,
+    "last": 34,
+    "random_expected": 25.522166558931268
+   },
+   "5": {
+    "sensitivity": 41,
+    "first": 53,
+    "last": 52,
+    "random_expected": 41.29091251885369
+   }
+  },
+  "median_rank": {
+   "sensitivity": 4.0,
+   "first": 3.0,
+   "last": 4.0
+  },
+  "err_score_zero": 34,
+  "mean_share_params_with_positive_score": 0.42965403141459474,
+  "median_params_with_higher_score": 2.0,
+  "sens_unavailable": 12,
+  "error_turn_position": {
+   "median": 0.5555555555555556,
+   "last_third": 9,
+   "first_third": 5,
+   "n": 71
+  },
+  "last_mention_position": {
+   "median": 0.6666666666666666,
+   "last_third": 34,
+   "n": 71
+  },
+  "hit3_last_minus_sens": {
+   "ci": [
+    0.09859154929577464,
+    -0.07042253521126761,
+    0.2676056338028169
+   ],
+   "last_only": 22,
+   "sens_only": 15,
+   "p": 0.3240086000878364
+  },
+  "strata": {
+   "family": {
+    "SIGN": {
+     "n": 28,
+     "policy": 0.8928571428571429,
+     "policy_sensitivity_k3": 0.8928571428571429,
+     "policy_last_k3": 0.8928571428571429,
+     "policy_random_k3": 0.8928571428571429,
+     "oracle_selection": 0.8928571428571429,
+     "hit3_sens": 6,
+     "hit3_last": 16
+    },
+    "UNIT_SCALE": {
+     "n": 21,
+     "policy": 0.5714285714285714,
+     "policy_sensitivity_k3": 0.6666666666666666,
+     "policy_last_k3": 0.6666666666666666,
+     "policy_random_k3": 0.6685714285714286,
+     "oracle_selection": 0.8571428571428571,
+     "hit3_sens": 8,
+     "hit3_last": 6
+    },
+    "SWAP": {
+     "n": 9,
+     "policy": 0.4444444444444444,
+     "policy_sensitivity_k3": 0.4444444444444444,
+     "policy_last_k3": 0.6666666666666666,
+     "policy_random_k3": 0.518888888888889,
+     "oracle_selection": 1.0,
+     "hit3_sens": 7,
+     "hit3_last": 6
+    },
+    "NUMERIC": {
+     "n": 13,
+     "policy": 0.23076923076923078,
+     "policy_sensitivity_k3": 0.6923076923076923,
+     "policy_last_k3": 0.6153846153846154,
+     "policy_random_k3": 0.49038461538461536,
+     "oracle_selection": 1.0,
+     "hit3_sens": 6,
+     "hit3_last": 6
+    }
+   },
+   "parameter_type": {
+    "objective": {
+     "n": 28,
+     "policy": 0.6428571428571429,
+     "policy_sensitivity_k3": 0.6785714285714286,
+     "policy_last_k3": 0.7142857142857143,
+     "policy_random_k3": 0.6851785714285714,
+     "oracle_selection": 0.8928571428571429,
+     "hit3_sens": 17,
+     "hit3_last": 11
+    },
+    "constraint coefficient": {
+     "n": 19,
+     "policy": 0.5789473684210527,
+     "policy_sensitivity_k3": 0.631578947368421,
+     "policy_last_k3": 0.8421052631578947,
+     "policy_random_k3": 0.6878947368421052,
+     "oracle_selection": 0.8947368421052632,
+     "hit3_sens": 2,
+     "hit3_last": 13
+    },
+    "limit or bound": {
+     "n": 24,
+     "policy": 0.625,
+     "policy_sensitivity_k3": 0.875,
+     "policy_last_k3": 0.7083333333333334,
+     "policy_random_k3": 0.7429166666666666,
+     "oracle_selection": 0.9583333333333334,
+     "hit3_sens": 8,
+     "hit3_last": 10
+    }
+   },
+   "judge": {
+    "judge asked": {
+     "n": 50,
+     "policy": 0.88,
+     "policy_sensitivity_k3": 0.88,
+     "policy_last_k3": 0.88,
+     "policy_random_k3": 0.88,
+     "oracle_selection": 0.88,
+     "hit3_sens": 15,
+     "hit3_last": 23
+    },
+    "judge did not ask": {
+     "n": 21,
+     "policy": 0.0,
+     "policy_sensitivity_k3": 0.38095238095238093,
+     "policy_last_k3": 0.42857142857142855,
+     "policy_random_k3": 0.2897619047619048,
+     "oracle_selection": 1.0,
+     "hit3_sens": 12,
+     "hit3_last": 11
+    }
+   },
+   "error_score": {
+    "error parameter has zero sensitivity": {
+     "n": 34,
+     "policy": 0.6764705882352942,
+     "policy_sensitivity_k3": 0.6764705882352942,
+     "policy_last_k3": 0.7941176470588235,
+     "policy_random_k3": 0.7438235294117647,
+     "oracle_selection": 0.8823529411764706,
+     "hit3_sens": 4,
+     "hit3_last": 19
+    },
+    "positive sensitivity": {
+     "n": 37,
+     "policy": 0.5675675675675675,
+     "policy_sensitivity_k3": 0.7837837837837838,
+     "policy_last_k3": 0.7027027027027027,
+     "policy_random_k3": 0.6701351351351351,
+     "oracle_selection": 0.9459459459459459,
+     "hit3_sens": 23,
+     "hit3_last": 15
+    }
+   },
+   "extraction": {
+    "extracted model solvable (LP)": {
+     "n": 59,
+     "policy": 0.576271186440678,
+     "policy_sensitivity_k3": 0.711864406779661,
+     "policy_last_k3": 0.7288135593220338,
+     "policy_random_k3": 0.6794067796610169,
+     "oracle_selection": 0.9322033898305084,
+     "hit3_sens": 25,
+     "hit3_last": 27
+    },
+    "infeasible or unbounded": {
+     "n": 12,
+     "policy": 0.8333333333333334,
+     "policy_sensitivity_k3": 0.8333333333333334,
+     "policy_last_k3": 0.8333333333333334,
+     "policy_random_k3": 0.8333333333333334,
+     "oracle_selection": 0.8333333333333334,
+     "hit3_sens": 2,
+     "hit3_last": 7
+    }
+   },
+   "dialogue_length": {
+    "at most 10 agent turns": {
+     "n": 71,
+     "policy": 0.6197183098591549,
+     "policy_sensitivity_k3": 0.7323943661971831,
+     "policy_last_k3": 0.7464788732394366,
+     "policy_random_k3": 0.7054225352112677,
+     "oracle_selection": 0.9154929577464789,
+     "hit3_sens": 27,
+     "hit3_last": 34
+    }
+   },
+   "error_position": {
+    "error stated in first two thirds": {
+     "n": 62,
+     "policy": 0.6774193548387096,
+     "policy_sensitivity_k3": 0.7741935483870968,
+     "policy_last_k3": 0.7580645161290323,
+     "policy_random_k3": 0.748467741935484,
+     "oracle_selection": 0.9193548387096774,
+     "hit3_sens": 20,
+     "hit3_last": 27
+    },
+    "in last third": {
+     "n": 9,
+     "policy": 0.2222222222222222,
+     "policy_sensitivity_k3": 0.4444444444444444,
+     "policy_last_k3": 0.6666666666666666,
+     "policy_random_k3": 0.40888888888888886,
+     "oracle_selection": 0.8888888888888888,
+     "hit3_sens": 7,
+     "hit3_last": 7
+    }
+   }
+  }
+ },
+ "Claude": {
+  "n": 71,
+  "not_located": 0,
+  "mean_N": 9.19718309859155,
+  "hit": {
+   "1": {
+    "sensitivity": 5,
+    "first": 13,
+    "last": 23,
+    "random_expected": 9.2731684981685
+   },
+   "2": {
+    "sensitivity": 13,
+    "first": 24,
+    "last": 36,
+    "random_expected": 18.235947385947387
+   },
+   "3": {
+    "sensitivity": 31,
+    "first": 36,
+    "last": 43,
+    "random_expected": 26.888336663336666
+   },
+   "5": {
+    "sensitivity": 48,
+    "first": 52,
+    "last": 54,
+    "random_expected": 43.261946386946384
+   }
+  },
+  "median_rank": {
+   "sensitivity": 4.0,
+   "first": 3.0,
+   "last": 2.0
+  },
+  "err_score_zero": 29,
+  "mean_share_params_with_positive_score": 0.4500145785357053,
+  "median_params_with_higher_score": 2.0,
+  "sens_unavailable": 7,
+  "error_turn_position": {
+   "median": 0.4444444444444444,
+   "last_third": 12,
+   "first_third": 18,
+   "n": 71
+  },
+  "last_mention_position": {
+   "median": 0.8,
+   "last_third": 55,
+   "n": 71
+  },
+  "hit3_last_minus_sens": {
+   "ci": [
+    0.16901408450704225,
+    0.028169014084507043,
+    0.30985915492957744
+   ],
+   "last_only": 21,
+   "sens_only": 9,
+   "p": 0.04277394525706768
+  },
+  "strata": {
+   "family": {
+    "SIGN": {
+     "n": 25,
+     "policy": 0.92,
+     "policy_sensitivity_k3": 0.92,
+     "policy_last_k3": 0.92,
+     "policy_random_k3": 0.92,
+     "oracle_selection": 0.92,
+     "hit3_sens": 6,
+     "hit3_last": 13
+    },
+    "UNIT_SCALE": {
+     "n": 22,
+     "policy": 0.8636363636363636,
+     "policy_sensitivity_k3": 0.8636363636363636,
+     "policy_last_k3": 0.9090909090909091,
+     "policy_random_k3": 0.8815909090909091,
+     "oracle_selection": 0.9090909090909091,
+     "hit3_sens": 10,
+     "hit3_last": 13
+    },
+    "SWAP": {
+     "n": 12,
+     "policy": 0.25,
+     "policy_sensitivity_k3": 0.25,
+     "policy_last_k3": 0.6666666666666666,
+     "policy_random_k3": 0.3025,
+     "oracle_selection": 0.9166666666666666,
+     "hit3_sens": 9,
+     "hit3_last": 11
+    },
+    "NUMERIC": {
+     "n": 12,
+     "policy": 0.16666666666666666,
+     "policy_sensitivity_k3": 0.6666666666666666,
+     "policy_last_k3": 0.5833333333333334,
+     "policy_random_k3": 0.45999999999999996,
+     "oracle_selection": 1.0,
+     "hit3_sens": 6,
+     "hit3_last": 6
+    }
+   },
+   "parameter_type": {
+    "objective": {
+     "n": 29,
+     "policy": 0.6206896551724138,
+     "policy_sensitivity_k3": 0.6551724137931034,
+     "policy_last_k3": 0.8275862068965517,
+     "policy_random_k3": 0.6686206896551724,
+     "oracle_selection": 0.9310344827586207,
+     "hit3_sens": 19,
+     "hit3_last": 21
+    },
+    "constraint coefficient": {
+     "n": 18,
+     "policy": 0.6111111111111112,
+     "policy_sensitivity_k3": 0.6666666666666666,
+     "policy_last_k3": 0.7222222222222222,
+     "policy_random_k3": 0.6680555555555555,
+     "oracle_selection": 0.8333333333333334,
+     "hit3_sens": 4,
+     "hit3_last": 8
+    },
+    "limit or bound": {
+     "n": 24,
+     "policy": 0.75,
+     "policy_sensitivity_k3": 0.9166666666666666,
+     "policy_last_k3": 0.875,
+     "policy_random_k3": 0.8387500000000001,
+     "oracle_selection": 1.0,
+     "hit3_sens": 8,
+     "hit3_last": 14
+    }
+   },
+   "judge": {
+    "judge asked": {
+     "n": 52,
+     "policy": 0.9038461538461539,
+     "policy_sensitivity_k3": 0.9038461538461539,
+     "policy_last_k3": 0.9038461538461539,
+     "policy_random_k3": 0.9038461538461539,
+     "oracle_selection": 0.9038461538461539,
+     "hit3_sens": 19,
+     "hit3_last": 30
+    },
+    "judge did not ask": {
+     "n": 19,
+     "policy": 0.0,
+     "policy_sensitivity_k3": 0.3157894736842105,
+     "policy_last_k3": 0.5789473684210527,
+     "policy_random_k3": 0.23921052631578946,
+     "oracle_selection": 1.0,
+     "hit3_sens": 12,
+     "hit3_last": 13
+    }
+   },
+   "error_score": {
+    "error parameter has zero sensitivity": {
+     "n": 29,
+     "policy": 0.8275862068965517,
+     "policy_sensitivity_k3": 0.8275862068965517,
+     "policy_last_k3": 0.8620689655172413,
+     "policy_random_k3": 0.8517241379310344,
+     "oracle_selection": 0.896551724137931,
+     "hit3_sens": 4,
+     "hit3_last": 19
+    },
+    "positive sensitivity": {
+     "n": 42,
+     "policy": 0.5476190476190477,
+     "policy_sensitivity_k3": 0.6904761904761905,
+     "policy_last_k3": 0.7857142857142857,
+     "policy_random_k3": 0.6391666666666667,
+     "oracle_selection": 0.9523809523809523,
+     "hit3_sens": 27,
+     "hit3_last": 24
+    }
+   },
+   "extraction": {
+    "extracted model solvable (LP)": {
+     "n": 64,
+     "policy": 0.625,
+     "policy_sensitivity_k3": 0.71875,
+     "policy_last_k3": 0.796875,
+     "policy_random_k3": 0.696015625,
+     "oracle_selection": 0.921875,
+     "hit3_sens": 29,
+     "hit3_last": 40
+    },
+    "infeasible or unbounded": {
+     "n": 7,
+     "policy": 1.0,
+     "policy_sensitivity_k3": 1.0,
+     "policy_last_k3": 1.0,
+     "policy_random_k3": 1.0,
+     "oracle_selection": 1.0,
+     "hit3_sens": 2,
+     "hit3_last": 3
+    }
+   },
+   "dialogue_length": {
+    "at most 10 agent turns": {
+     "n": 71,
+     "policy": 0.6619718309859155,
+     "policy_sensitivity_k3": 0.7464788732394366,
+     "policy_last_k3": 0.8169014084507042,
+     "policy_random_k3": 0.7259859154929579,
+     "oracle_selection": 0.9295774647887324,
+     "hit3_sens": 31,
+     "hit3_last": 43
+    }
+   },
+   "error_position": {
+    "error stated in first two thirds": {
+     "n": 59,
+     "policy": 0.6779661016949152,
+     "policy_sensitivity_k3": 0.7627118644067796,
+     "policy_last_k3": 0.8135593220338984,
+     "policy_random_k3": 0.7444915254237289,
+     "oracle_selection": 0.9152542372881356,
+     "hit3_sens": 25,
+     "hit3_last": 36
+    },
+    "in last third": {
+     "n": 12,
+     "policy": 0.5833333333333334,
+     "policy_sensitivity_k3": 0.6666666666666666,
+     "policy_last_k3": 0.8333333333333334,
+     "policy_random_k3": 0.635,
+     "oracle_selection": 1.0,
+     "hit3_sens": 6,
+     "hit3_last": 7
+    }
+   }
+  }
+ }
+}

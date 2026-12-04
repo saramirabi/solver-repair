@@ -1,0 +1,127 @@
+{
+ "input_id": "Mbf749867a1dc",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "chocolate protein shakes",
+   "integer": true,
+   "span": "Chocolate protein shakes cost $8 each",
+   "msg": 7
+  },
+  {
+   "id": "x2",
+   "name": "vanilla meal replacement smoothies",
+   "integer": true,
+   "span": "meal replacement smoothies cost $10 each.",
+   "msg": 7
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I want to find the cheapest combination of chocolate protein shakes and vanilla meal replacement smoothies",
+  "sense_msg": 5,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 8,
+    "span": "Chocolate protein shakes cost $8 each",
+    "msg": 7,
+    "unit": "$ each"
+   },
+   {
+    "var": "x2",
+    "value": 10,
+    "span": "meal replacement smoothies cost $10 each.",
+    "msg": 7,
+    "unit": "$ each"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum protein",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 35,
+     "span": "Chocolate protein shakes contain 35 units of protein, 20 units of carbs, and 3 units of fat.",
+     "msg": 14,
+     "unit": "units per shake"
+    },
+    {
+     "var": "x2",
+     "value": 15,
+     "span": "Meal replacement smoothies contain 15 units of protein, 25 units of carbs, and 10 units of fat.",
+     "msg": 14,
+     "unit": "units per smoothie"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 150,
+    "span": "I need at least 150 units of protein and 130 units of carbs each day",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum carbs",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 20,
+     "span": "Chocolate protein shakes contain 35 units of protein, 20 units of carbs, and 3 units of fat.",
+     "msg": 14,
+     "unit": "units per shake"
+    },
+    {
+     "var": "x2",
+     "value": 25,
+     "span": "Meal replacement smoothies contain 15 units of protein, 25 units of carbs, and 10 units of fat.",
+     "msg": 14,
+     "unit": "units per smoothie"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 130,
+    "span": "I need at least 150 units of protein and 130 units of carbs each day",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "linear",
+   "description": "maximum fat",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 3,
+     "span": "Chocolate protein shakes contain 35 units of protein, 20 units of carbs, and 3 units of fat.",
+     "msg": 14,
+     "unit": "units per shake"
+    },
+    {
+     "var": "x2",
+     "value": 10,
+     "span": "Meal replacement smoothies contain 15 units of protein, 25 units of carbs, and 10 units of fat.",
+     "msg": 14,
+     "unit": "units per smoothie"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 50,
+    "span": "I can't eat more than 50 units of fat.",
+    "msg": 5,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Daily diet cost minimization; nutrient values repeated identically in msgs 9 and 14."
+}

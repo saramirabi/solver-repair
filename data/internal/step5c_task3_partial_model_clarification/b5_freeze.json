@@ -1,0 +1,14 @@
+{
+ "frozen_at_utc": "2026-11-08T02:10:56+00:00",
+ "labels_consulted_before_freeze": false,
+ "files": {
+  "b5_policy.py": "3289e915d0b2abc723c6566cda853fdba2db271f8ed4ff50e40abcd72b5c0db7",
+  "pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+  "b5_policy_specification.md": "440580fe4158d1c2a2247ea58aba762210ab018de1141cfa95b580a2e5d18b42"
+ },
+ "dependencies": {
+  "step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+  "step5c_task2_consequence_aware_clarification/dialogue_only_reconstructed_models.jsonl": "e981778f4d18abbf85ac5571c87d3ffc1ee05b5b0d44b5f19046dc4aedc4d2c2",
+  "step5c_task2_consequence_aware_clarification/task_informed_reconstructed_models.jsonl": "171cb057321dac8d09f1c340f8627d51700e7d6d8a8794c34948a8f1d1d3f28d"
+ }
+}

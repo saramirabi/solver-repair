@@ -1,0 +1,56 @@
+{
+ "input_id": "Lec6b89431963",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you make it more efficient and profitable using some powerful optimization tools!"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a jewelry design business and I want to optimize my profit by figuring out how many platinum and silver necklaces to make."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So, can you tell me about the different types of necklaces you make? What are the key decisions you need to make about production?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I make two types of necklaces: platinum and silver.  I need to decide how many of each type to make."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, that's a good start.  Now, tell me about the resources you have available to make these necklaces?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "We have a design team that..."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, I understand. Can you tell me about how long each type of necklace takes to design and craft?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "A platinum necklace takes 4 hours to design and 15 hours to craft. A silver necklace takes 7 hours to design and 5 hours to craft."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "That's helpful! Now, to make your decisions, you'll need some limits or restrictions on your production. What are the constraints in terms of your design and crafting team's availability?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "My designing team has 68 hours available, and my crafting team has 40 hours available."
+  }
+ ]
+}

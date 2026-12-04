@@ -1,0 +1,26 @@
+{
+ "input_id": "Mf615cc362ed0",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar.",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Citric acid requirement likely binding."
+  },
+  {
+   "msg": 5,
+   "span": "we can only use a maximum of 10 sour cherry candies in the mixture",
+   "value": 10,
+   "would_ask": true,
+   "reason": "Caps the cheaper, acid-rich candy; drives cost."
+  },
+  {
+   "msg": 5,
+   "span": "60 units of sugar",
+   "value": 60,
+   "would_ask": false,
+   "reason": "Clearly stated, likely slack."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{"case_id": "P0000b63f99", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Calorie value per steak not previously stated; high but not contradicted by anything in the dialogue."}
+{"case_id": "P0070aff2ec", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Machine availability figures are plausible and new; earlier exaggeration concerned machine size, not time."}
+{"case_id": "P02db902ffd", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Pianos costing $20 and selling below purchase price is implausible; earlier answer about campaign budget and customers also mismatched the piano context."}
+{"case_id": "P03973ee5b9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Quality ratings 60 and 85 match exactly what the user stated earlier."}
+{"case_id": "P05f1c6a65c", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Laptop and desktop costs are plausible relative to stated profits and budget; no conflict with earlier statements."}
+{"case_id": "P071e255867", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Vinegar per unit of Mixture B is new and plausible; consistent with prior coefficients."}
+{"case_id": "P08566410bf", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Constraints are new information, internally consistent, and fit the stated plane-minimization goal."}
+{"case_id": "P0ee4b9e355", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Hourly costs for drones and couriers are new and plausible; nothing earlier contradicts them."}
+{"case_id": "P1135844dca", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Machine hours directly answer the question and are plausible weekly amounts."}
+{"case_id": "P13062256ca", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "HD webcam cost and profit are plausible and consistent with the standard webcam figures."}
+{"case_id": "P1a13344827", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Per-pass profits are plausible and do not conflict with stated pass constraints."}
+{"case_id": "P1a79ed36e5", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Printing times per item are plausible new information consistent with mention of a printing machine."}
+{"case_id": "P1c5dfea8b6", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Engineering hours and steel supply are new; steel amount seems small for vehicles but nothing visible contradicts it."}
+{"case_id": "P1e3a898c35", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Fabric and dye availability directly answer the question and are plausible."}
+{"case_id": "P27d418efec", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User now says 63 acres total, conflicting with the earlier statement of 55 acres of land."}
+{"case_id": "P2b333e2557", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Staffing and wage bill constraints are new, internally consistent, and fit the minimization goal."}
+{"case_id": "P2c71a5e18d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Sewing and quality checking minutes directly answer the resource question; no conflict."}
+{"case_id": "P2cb22207e1", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Commercial costs are plausible new data with famous-actor ads costing most, as expected."}
+{"case_id": "P2d31940824", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Transport and car-share constraints are plausible; earlier absurd numbers were not about constraints."}
+{"case_id": "P317dcd9f5c", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Plausible 9 units replaces an earlier obviously joking -1000 value that the agent is re-eliciting."}
+{"case_id": "P31ca96007e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Return rates for the four named industries are plausible and newly provided."}
+{"case_id": "P32d76408e2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Seed costs per acre are plausible and consistent with the mentioned budget constraint."}
+{"case_id": "P356b05414b", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "896 grams of sauce conflicts with earlier stated 5200 grams of sauce."}
+{"case_id": "P3723645a92", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Team hour availabilities are new and plausible; no earlier figures conflict."}
+{"case_id": "P37d831dad4", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Cream costs per mg answer the question directly; units match the agent's question."}
+{"case_id": "P40fef3c5e7", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Nutrient requirements are new and fit the cost-minimizing feeding problem."}
+{"case_id": "P4453f02c06", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Employee requirements per store are plausible new data with no conflict."}
+{"case_id": "P477c8ed3c2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Minimum demands are feasible within 250,000 knitting minutes given stated knitting times."}
+{"case_id": "P4a6cd15392", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Maximizing total cost of creating the mixture is implausible for a business goal; likely meant minimize."}
+{"case_id": "P4c3fff854a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Pastry profit of $4 matches what the user stated earlier."}
+{"case_id": "P4e2210b46a", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "6699 units of rehydration product conflicts with repeatedly stated 3500 units."}
+{"case_id": "P503fa547f0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Processing rates per jack are plausible and newly given."}
+{"case_id": "P559d739978", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Calcium requirement is new information consistent with prior nutrient requirement style."}
+{"case_id": "P581282dae8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Total investment budget is new and plausible; no conflict."}
+{"case_id": "P5c6c2a5994", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Ore availability is plausible new resource information for alloy production."}
+{"case_id": "P5d299ddfb1", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Weekly stain and oak supply directly answer the resource question."}
+{"case_id": "P5da10de41b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Radiation per experiment directly answers and matches the stated minimization goal."}
+{"case_id": "P5fe9b62406", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Vehicle capacities are plausible; no previously stated capacities conflict."}
+{"case_id": "P60d30e35ae", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Proportion rules answer the question and are consistent with earlier mention of proportion rules."}
+{"case_id": "P620d9743a9", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Danvers net revenue $947 per acre conflicts with earlier stated $600 per acre."}
+{"case_id": "P6330993968", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Mover and setup time limits are new and plausible."}
+{"case_id": "P640d29a319", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Machine times per item are plausible and newly provided."}
+{"case_id": "P6605fc41bd", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User says yes to maximizing profit but then states minimize profit; internally inconsistent."}
+{"case_id": "P7482e65f72", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Asked for minimum shirts, user answered about minimum coats (60), not addressing the question; earlier coat statements also inconsistent."}
+{"case_id": "P74fe8b8e2a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-acre costs are new; totals match earlier $18,000 and 350 hours."}
+{"case_id": "P768111997d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Sales cap and spending limit are plausible new constraints."}
+{"case_id": "P773766ffaf", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Production requirements and element supply are new and plausible."}
+{"case_id": "P7797fe0141", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sugar and flour availability are plausible and answer the question."}
+{"case_id": "P7c66d912c4", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Total budget of $40,000 is new and plausible."}
+{"case_id": "P858aac156b", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Process hour limits are plausible; earlier absurd production claims were superseded."}
+{"case_id": "P8629e7e3d0", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Fruit per liter of wine is new and plausible; no conflict."}
+{"case_id": "P88bcc4ff98", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Policy constraints are new and internally consistent; earlier time inconsistency is separate from this answer."}
+{"case_id": "P890d9c3b6d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Trip limits are plausible new constraints."}
+{"case_id": "P8a37f43055", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Minimum small units is plausible, with a stated reason; no conflict."}
+{"case_id": "P8bb78c90ca", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Juice availability answers the earlier mention of limited juice."}
+{"case_id": "P9091f24fd0", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Seasoning costs are plausible new information fitting the cost-minimization goal."}
+{"case_id": "P92141e1246", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Budget and allocation constraints are new and mutually consistent."}
+{"case_id": "P94bd086d34", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Return rates for milk and cheese are plausible and new."}
+{"case_id": "P95dd2a0c8e", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Per-acre tractor time, capital, and profit are new and not contradicted."}
+{"case_id": "Pa1773d69df", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profits per bike are plausible relative to stated costs."}
+{"case_id": "Pa17d83f72f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Gas use per trip is plausible and directly relevant to the objective."}
+{"case_id": "Pa19890c1ee", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Candy availability is plausible and newly provided."}
+{"case_id": "Pa451c25f34", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Blood test duration is plausible and new."}
+{"case_id": "Pa567020091", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Sedan capacity 58 conflicts with earlier stated 50 tourists per day."}
+{"case_id": "Pabfd59ee9a", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Berry contents per bag are new; nothing earlier specifies them."}
+{"case_id": "Padc8991e49", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per packet is plausible and newly given."}
+{"case_id": "Pb10ddcc0e1", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Calories per cup are plausible new data."}
+{"case_id": "Pb4ef01a014", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Gas use per delivery is plausible, truck higher than car."}
+{"case_id": "Pb5b8cb44ed", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimizing profit contradicts the opening goal to optimize total profit in an investment business; implausible."}
+{"case_id": "Pb798646fd4", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Interaction and refill rates per server are new and plausible."}
+{"case_id": "Pbbaefe663c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Minimum shots (8+5) are consistent with the 20-shot cap."}
+{"case_id": "Pbd63312e0b", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Time limits are plausible new constraints."}
+{"case_id": "Pc9e2b11959", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Meat and binding agent availability are plausible new data."}
+{"case_id": "Pcdc89d2d4a", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Customers attracted per unit is plausible and answers the question."}
+{"case_id": "Pcf00478aa2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Resource limits are new and not contradicted."}
+{"case_id": "Pd051c914fb", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Cheese pizza profit is plausible and newly given."}
+{"case_id": "Pd087c23384", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Point values are new; 1.9 points is slightly unusual but nothing visible contradicts it."}
+{"case_id": "Pd0ed281d9f", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Maximizing number of workers needed is implausible for a staffing optimization; likely meant minimize."}
+{"case_id": "Pd41d41ceea", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "25,000 grams of milk conflicts with earlier statement of using all 10 grams of milk."}
+{"case_id": "Pd6ec21e477", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Restated limitations match earlier 300 seats, 50 first-class, 3x regular."}
+{"case_id": "Pd99f36c1a0", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Ingredient usage is new; no earlier values conflict, though some figures are irregular."}
+{"case_id": "Pda6bbf47c7", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimum 81 night-lamps exceeds maximum 51 night-lamps; constraints are internally inconsistent."}
+{"case_id": "Pdbddfbc522", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Premium profit $107 conflicts with earlier stated $500 per premium model."}
+{"case_id": "Pdd15ab699f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Investment requirements are plausible and consistent with $50,000 budget."}
+{"case_id": "Pdde974b61a", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Minimizing the amount of mail delivered is implausible for a delivery service; likely reversed objective."}
+{"case_id": "Pdf51ed15ce", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Opening problem description is coherent and plausible."}
+{"case_id": "Pdf8f8f4c48", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Milk chocolate cocoa 4.1 units conflicts with earlier stated 4 units."}
+{"case_id": "Pe0bae5814c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-vehicle times are new; totals match earlier 800 and 600 hours."}
+{"case_id": "Pe54fddad28", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Black tar limit answers the earlier-mentioned limit directly."}
+{"case_id": "Pe8748c9cd1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Demand ratio constraints are plausible and consistent with earlier mention."}
+{"case_id": "Pea8205b2d5", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Cake profits are plausible and newly given."}
+{"case_id": "Peac74b8f06", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Chef time limit is plausible new constraint; no conflict."}
+{"case_id": "Pec3c8d384c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per model are plausible and newly given."}
+{"case_id": "Ped576e9e4f", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Snowboard cost $416 conflicts with earlier stated $400."}
+{"case_id": "Pf0483ca906", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Vitamin C limit of 300 matches earlier statement."}
+{"case_id": "Pf29ec4e0f2", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Ingredient usage per item is plausible and new."}
+{"case_id": "Pf73444c28a", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Bounds are feasible: minimums 270, maximums 380, shipping at least 300."}
+{"case_id": "Pf78b7fc1fa", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Costs and profits per item are plausible new data."}
+{"case_id": "Pfb310c7b4a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per ticket type are plausible and new."}
+{"case_id": "Pfbe2929494", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profits per stuffed animal are plausible new data; no conflict."}

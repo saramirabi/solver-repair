@@ -1,0 +1,112 @@
+{
+ "input_id": "L0ce72d467972",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "snack mix A",
+   "integer": null,
+   "span": "I need to decide how many of each mix to use.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "snack mix B",
+   "integer": null,
+   "span": "I need to decide how many of each mix to use.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I am looking to maximize costs.",
+  "sense_msg": 7,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "cashews requirement",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 72,
+    "span": "at least 72 cashews",
+    "msg": 9,
+    "unit": "cashews"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "peanuts requirement",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 80,
+    "span": "at least 80 peanuts",
+    "msg": 9,
+    "unit": "peanuts"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "max snack mix A",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 12,
+    "span": "I can use at most 12 of snack mix A",
+    "msg": 9,
+    "unit": null
+   }
+  }
+ ],
+ "notes": "User said minimize (msg 5) then 'maximize costs' (msg 7); latest statement recorded. Costs and nut contents not stated."
+}

@@ -1,0 +1,78 @@
+{
+ "strict_v12": {
+  "auc": {
+   "E1_target_turn": {
+    "S_mean_loss": {
+     "n_required": 10,
+     "n_not_required": 32,
+     "auc": 0.759
+    },
+    "R_upper": {
+     "n_required": 10,
+     "n_not_required": 32,
+     "auc": 0.625
+    },
+    "P_inverse_rho": {
+     "n_required": 10,
+     "n_not_required": 32,
+     "auc": 0.494
+    }
+   },
+   "E2_release": {
+    "S_mean_loss": {
+     "n_required": 28,
+     "n_not_required": 74,
+     "auc": 0.776
+    },
+    "R_upper": {
+     "n_required": 28,
+     "n_not_required": 74,
+     "auc": 0.663
+    },
+    "P_inverse_rho": {
+     "n_required": 28,
+     "n_not_required": 74,
+     "auc": 0.67
+    }
+   }
+  },
+  "clean_vs_injected_action_agreement": {
+   "B5-E": {
+    "n_pairs": 90,
+    "same_immediate_action": 78,
+    "rate": 0.867
+   },
+   "B5-P": {
+    "n_pairs": 90,
+    "same_immediate_action": 87,
+    "rate": 0.967
+   },
+   "B5-R": {
+    "n_pairs": 90,
+    "same_immediate_action": 88,
+    "rate": 0.978
+   },
+   "B5-V": {
+    "n_pairs": 90,
+    "same_immediate_action": 85,
+    "rate": 0.944
+   },
+   "B5-H": {
+    "n_pairs": 90,
+    "same_immediate_action": 79,
+    "rate": 0.878
+   },
+   "B2_RULES": {
+    "n_pairs": 90,
+    "same_immediate_action": 82,
+    "rate": 0.911
+   },
+   "CLAUDE_SUBAGENT": {
+    "n_pairs": 90,
+    "same_immediate_action": 61,
+    "rate": 0.678
+   }
+  },
+  "interpretation_key": "AUC 0.5 = no separation. High clean/injected agreement means the policy reacts to the parameter's potential consequence, not to whether the answer is wrong."
+ }
+}

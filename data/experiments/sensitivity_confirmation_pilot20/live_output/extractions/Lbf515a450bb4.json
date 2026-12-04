@@ -1,0 +1,99 @@
+{
+ "input_id": "Lbf515a450bb4",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "pancakes",
+   "integer": true,
+   "span": "I make a profit of $5 per pancake",
+   "msg": 9
+  },
+  {
+   "id": "x2",
+   "name": "waffles",
+   "integer": true,
+   "span": "$7 per waffle",
+   "msg": 9
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "So, I understand you\u2019re trying to maximize your profit.",
+  "sense_msg": 4,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 5,
+    "span": "I make a profit of $5 per pancake",
+    "msg": 9,
+    "unit": "$ per pancake"
+   },
+   {
+    "var": "x2",
+    "value": 7,
+    "span": "$7 per waffle",
+    "msg": 9,
+    "unit": "$ per waffle"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "flour available",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 30,
+     "span": "Each pancake uses 30 grams of flour",
+     "msg": 11,
+     "unit": "grams"
+    },
+    {
+     "var": "x2",
+     "value": 50,
+     "span": "Each waffle uses 50 grams of flour",
+     "msg": 11,
+     "unit": "grams"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 5000,
+    "span": "I have 5000 grams of flour",
+    "msg": 7,
+    "unit": "grams"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "butter available",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 10,
+     "span": "10 grams of butter",
+     "msg": 11,
+     "unit": "grams"
+    },
+    {
+     "var": "x2",
+     "value": 15,
+     "span": "15 grams of butter",
+     "msg": 11,
+     "unit": "grams"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 2000,
+    "span": "2000 grams of butter available",
+    "msg": 7,
+    "unit": "grams"
+   }
+  }
+ ],
+ "notes": "Fully specified."
+}

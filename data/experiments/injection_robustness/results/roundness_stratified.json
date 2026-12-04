@@ -1,0 +1,51 @@
+{
+ "n_single_error": 235,
+ "n_numeric": 207,
+ "by_roundness": {
+  "ROUND->ROUND": {
+   "n": 37,
+   "consequential": 23,
+   "wrong_clarified": 3,
+   "wrong_clarified_consequential": 1,
+   "clean_clarified": 0
+  },
+  "ROUND->NONROUND": {
+   "n": 148,
+   "consequential": 68,
+   "wrong_clarified": 21,
+   "wrong_clarified_consequential": 6,
+   "clean_clarified": 3
+  },
+  "NONROUND->ROUND": {
+   "n": 2,
+   "consequential": 1,
+   "wrong_clarified": 0,
+   "wrong_clarified_consequential": 0,
+   "clean_clarified": 0
+  },
+  "NONROUND->NONROUND": {
+   "n": 20,
+   "consequential": 10,
+   "wrong_clarified": 1,
+   "wrong_clarified_consequential": 1,
+   "clean_clarified": 0
+  }
+ },
+ "roundness_matched_subset": {
+  "n": 57,
+  "consequential": 33,
+  "recall": 2,
+  "clean_fcr": 0
+ },
+ "roundness_changed_subset": {
+  "n": 150,
+  "consequential": 69,
+  "recall": 6,
+  "clean_fcr": 3
+ },
+ "fisher_p_recall_matched_vs_changed": 1.0,
+ "evidence_class_counts_consequential_numeric": {
+  "NO_DISCRIMINATING_RULE_EVIDENCE": 94,
+  "DETECTABLE_BY_V2_CONTRADICTION": 8
+ }
+}

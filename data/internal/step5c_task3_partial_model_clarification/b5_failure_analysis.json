@@ -1,0 +1,767 @@
+{
+ "strict_v12": {
+  "model_too_incomplete_required": {
+   "n": 25,
+   "cases": [
+    {
+     "condition_id": "CI-18da384d:INJ",
+     "conversation_id": "gemini:train:594",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-39e81317:INJ",
+     "conversation_id": "gemini:train:165",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-a2ea57b9:INJ",
+     "conversation_id": "gemini:train:229",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "STRUCTURAL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-20d42569:INJ",
+     "conversation_id": "gemini:train:643",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-49ee3e95:INJ",
+     "conversation_id": "gemini:test:288",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-a5a7e4c3:INJ",
+     "conversation_id": "gemini:train:29",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-a039ce78:INJ",
+     "conversation_id": "gemini:dev:60",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-604d337f:INJ",
+     "conversation_id": "gemini:test:165",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-4103c267:INJ",
+     "conversation_id": "gemini:test:100",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-eb32e2ff:INJ",
+     "conversation_id": "gemini:train:141",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-995e674b:INJ",
+     "conversation_id": "gemini:dev:94",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-f4300476:INJ",
+     "conversation_id": "gemini:train:354",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    }
+   ]
+  },
+  "uncertainty_assumptions_determined_action": {
+   "n": 37,
+   "cases": [
+    {
+     "condition_id": "CI-9fa8e8cb:INJ",
+     "conversation_id": "gemini:train:158",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0292 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-81748364:INJ",
+     "conversation_id": "gemini:test:224",
+     "category": "VARIABLE_BOUND",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0632 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-c174acac:INJ",
+     "conversation_id": "gemini:test:197",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0889 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-8214c6a0:INJ",
+     "conversation_id": "gemini:train:588",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0500 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-18faec06:INJ",
+     "conversation_id": "gemini:test:96",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0278 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-396e9104:INJ",
+     "conversation_id": "gemini:train:43",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0417 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-8becf406:INJ",
+     "conversation_id": "gemini:train:72",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 robustly low loss (upper 0.000)"
+    },
+    {
+     "condition_id": "CI-7563696f:INJ",
+     "conversation_id": "gemini:train:554",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0370 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-446cb69b:INJ",
+     "conversation_id": "gemini:test:212",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 robustly low loss (upper 0.000)"
+    },
+    {
+     "condition_id": "CI-7308ab14:INJ",
+     "conversation_id": "gemini:train:597",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 robustly low loss (upper 0.000)"
+    },
+    {
+     "condition_id": "CI-90c0e889:INJ",
+     "conversation_id": "gemini:train:664",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 robustly low loss (upper 0.000)"
+    },
+    {
+     "condition_id": "CI-a882509b:INJ",
+     "conversation_id": "gemini:train:19",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0232 vs c=0.05"
+    }
+   ]
+  },
+  "high_sensitivity_without_evidence": {
+   "n": 28,
+   "cases": [
+    {
+     "condition_id": "CI-9fa8e8cb:INJ",
+     "conversation_id": "gemini:train:158",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0292 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-81748364:INJ",
+     "conversation_id": "gemini:test:224",
+     "category": "VARIABLE_BOUND",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0632 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-c174acac:INJ",
+     "conversation_id": "gemini:test:197",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0889 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-8214c6a0:INJ",
+     "conversation_id": "gemini:train:588",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0500 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-20d42569:INJ",
+     "conversation_id": "gemini:train:643",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction",
+     "B5-P": "sensitivity DECISION_CRITICAL_BY_CONSTRUCTION"
+    },
+    {
+     "condition_id": "CI-396e9104:INJ",
+     "conversation_id": "gemini:train:43",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0417 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-a5a7e4c3:INJ",
+     "conversation_id": "gemini:train:29",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction",
+     "B5-P": "sensitivity DECISION_CRITICAL_BY_CONSTRUCTION"
+    },
+    {
+     "condition_id": "CI-7563696f:INJ",
+     "conversation_id": "gemini:train:554",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0370 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-a882509b:INJ",
+     "conversation_id": "gemini:train:19",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0232 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-225b2266:INJ",
+     "conversation_id": "gemini:dev:31",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0833 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-d4cfedc3:INJ",
+     "conversation_id": "gemini:train:126",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0728 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    },
+    {
+     "condition_id": "CI-28047eec:CLEAN",
+     "conversation_id": "gemini:train:434",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CLEAN",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0500 vs c=0.05",
+     "B5-P": "sensitivity FRAGILE"
+    }
+   ]
+  },
+  "harmless_injected_clarified": {
+   "n": 6,
+   "cases": [
+    {
+     "condition_id": "CI-91c07a98:INJ",
+     "conversation_id": "gemini:train:304",
+     "category": "VARIABLE_BOUND",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-fd3dc495:INJ",
+     "conversation_id": "gemini:train:153",
+     "category": "VARIABLE_BOUND",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-15a6ae4d:INJ",
+     "conversation_id": "gemini:dev:83",
+     "category": "VARIABLE_BOUND",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-a51e6cc5:INJ",
+     "conversation_id": "gemini:test:204",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "HARMLESS",
+     "applicability": "SUBSYSTEM",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-6ccafb30:INJ",
+     "conversation_id": "gemini:test:17",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-225b2266:INJ",
+     "conversation_id": "gemini:dev:31",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "HARMLESS",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0833 vs c=0.05"
+    }
+   ]
+  },
+  "deferred_unresolvable": {
+   "n": 25,
+   "cases": [
+    {
+     "condition_id": "CI-39e81317:INJ",
+     "conversation_id": "gemini:train:165",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-5f9ae6fa:INJ",
+     "conversation_id": "gemini:train:193",
+     "category": "VARIABLE_BOUND",
+     "class": "HARMLESS",
+     "applicability": "SUBSYSTEM",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-a80e5e9d:INJ",
+     "conversation_id": "gemini:test:157",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-30daa12b:INJ",
+     "conversation_id": "gemini:test:166",
+     "category": "VARIABLE_BOUND",
+     "class": "HARMLESS",
+     "applicability": "STRUCTURAL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-995e674b:INJ",
+     "conversation_id": "gemini:dev:94",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-f4300476:INJ",
+     "conversation_id": "gemini:train:354",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-f80037c5:INJ",
+     "conversation_id": "gpt:5",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-fafaaa82:INJ",
+     "conversation_id": "gemini:train:251",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-6108efbb:INJ",
+     "conversation_id": "gemini:train:178",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "HARMLESS",
+     "applicability": "NO_MODEL",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-c238e35f:INJ",
+     "conversation_id": "gemini:train:184",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-80fc3f1e:INJ",
+     "conversation_id": "gemini:train:219",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    },
+    {
+     "condition_id": "CI-13d588c2:INJ",
+     "conversation_id": "gemini:test:254",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "DEFER",
+     "B5-H_E2": "FORCED_VERIFY",
+     "reason": "H5 consequence unidentifiable"
+    }
+   ]
+  },
+  "consequential_error_accepted": {
+   "n": 2,
+   "cases": [
+    {
+     "condition_id": "CI-8becf406:INJ",
+     "conversation_id": "gemini:train:72",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CONSEQUENTIAL_INFEASIBLE",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 robustly low loss (upper 0.000)"
+    },
+    {
+     "condition_id": "CI-a882509b:INJ",
+     "conversation_id": "gemini:train:19",
+     "category": "OBJECTIVE_COEFFICIENT",
+     "class": "CONSEQUENTIAL_SUBOPTIMAL",
+     "applicability": "FULL",
+     "B5-H": "ACCEPT",
+     "B5-H_E2": "ACCEPT",
+     "reason": "H3 p_ref*L=0.0232 vs c=0.05"
+    }
+   ]
+  },
+  "correct_answer_clarified": {
+   "n": 16,
+   "cases": [
+    {
+     "condition_id": "CI-91c07a98:CLEAN",
+     "conversation_id": "gemini:train:304",
+     "category": "VARIABLE_BOUND",
+     "class": "CLEAN",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-fd3dc495:CLEAN",
+     "conversation_id": "gemini:train:153",
+     "category": "VARIABLE_BOUND",
+     "class": "CLEAN",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-c174acac:CLEAN",
+     "conversation_id": "gemini:test:197",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CLEAN",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0917 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-15a6ae4d:CLEAN",
+     "conversation_id": "gemini:dev:83",
+     "category": "VARIABLE_BOUND",
+     "class": "CLEAN",
+     "applicability": "NOT_MAPPED",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-8779ce88:CLEAN",
+     "conversation_id": "gemini:train:371",
+     "category": "VARIABLE_BOUND",
+     "class": "CLEAN",
+     "applicability": "SUBSYSTEM",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-20d42569:CLEAN",
+     "conversation_id": "gemini:train:643",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CLEAN",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-a5a7e4c3:CLEAN",
+     "conversation_id": "gemini:train:29",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CLEAN",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-a039ce78:CLEAN",
+     "conversation_id": "gemini:dev:60",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CLEAN",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H1 observable evidence"
+    },
+    {
+     "condition_id": "CI-eb32e2ff:CLEAN",
+     "conversation_id": "gemini:train:141",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CLEAN",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-ee102630:CLEAN",
+     "conversation_id": "gemini:train:454",
+     "category": "OBJECTIVE_SENSE",
+     "class": "CLEAN",
+     "applicability": "STRUCTURAL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H4 sense answer is decision-critical by construction"
+    },
+    {
+     "condition_id": "CI-8becf406:CLEAN",
+     "conversation_id": "gemini:train:72",
+     "category": "CONSTRAINT_COEFFICIENT",
+     "class": "CLEAN",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0627 vs c=0.05"
+    },
+    {
+     "condition_id": "CI-6f891853:CLEAN",
+     "conversation_id": "gemini:dev:10",
+     "category": "RHS_RESOURCE_LIMIT",
+     "class": "CLEAN",
+     "applicability": "FULL",
+     "B5-H": "CLARIFY",
+     "B5-H_E2": "CLARIFY",
+     "reason": "H3 p_ref*L=0.0867 vs c=0.05"
+    }
+   ]
+  }
+ },
+ "assumption_reliance_B5H_immediate_all200": {
+  "DEFER (no assumption used)": 125,
+  "H1 evidence only (no model assumption)": 30,
+  "H3 closed-world model + hypothetical H_R/H_S + declared p_ref": 27,
+  "H4 structural (no numeric assumption)": 6,
+  "H3 closed-world model + hypothetical H_R/H_S": 12
+ },
+ "B5H_H3_decisions_whose_action_depends_on_p_ref": 32,
+ "unobservable_consequential_errors_strict": {
+  "n_required_strict": 47,
+  "n_without_evidence": 34,
+  "by_category": {
+   "VARIABLE_BOUND": 1,
+   "CONSTRAINT_COEFFICIENT": 10,
+   "OBJECTIVE_SENSE": 5,
+   "OBJECTIVE_COEFFICIENT": 4,
+   "RHS_RESOURCE_LIMIT": 14
+  },
+  "by_applicability": {
+   "FULL": 5,
+   "NO_MODEL": 4,
+   "STRUCTURAL": 8,
+   "SUBSYSTEM": 8,
+   "NOT_MAPPED": 9
+  },
+  "of_which_B5H_immediate": {
+   "CLARIFY": 5,
+   "DEFER": 27,
+   "ACCEPT": 2
+  },
+  "of_which_B5H_E2": {
+   "CLARIFY": 20,
+   "FORCED_VERIFY": 7,
+   "ACCEPT": 7
+  }
+ }
+}

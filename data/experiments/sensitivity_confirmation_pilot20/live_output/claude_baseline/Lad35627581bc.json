@@ -1,0 +1,26 @@
+{
+ "input_id": "Lad35627581bc",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "Each pancake uses 12 grams of flour and 10 grams of butter.",
+   "value": 10,
+   "would_ask": true,
+   "reason": "Butter nearly equal to flour per pancake seems high; likely binding."
+  },
+  {
+   "msg": 11,
+   "span": "Each waffle uses 50 grams of flour and 15 grams of butter.",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Large flour coefficient; plausible."
+  },
+  {
+   "msg": 7,
+   "span": "I have 5000 grams of flour and 2000 grams of butter available.",
+   "value": 2000,
+   "would_ask": false,
+   "reason": "Butter capacity likely binding."
+  }
+ ]
+}

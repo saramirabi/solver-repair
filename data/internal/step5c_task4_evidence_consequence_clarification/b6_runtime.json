@@ -1,0 +1,10 @@
+{
+ "note": "wall-clock seconds; not part of the reproducibility hash",
+ "n_conditions": 200,
+ "decide_total": 95.596,
+ "mapping": 0.052,
+ "evidence": 0.211,
+ "consequence": 25.807,
+ "f2_total": 282.691,
+ "mean_decide_s": 0.478
+}

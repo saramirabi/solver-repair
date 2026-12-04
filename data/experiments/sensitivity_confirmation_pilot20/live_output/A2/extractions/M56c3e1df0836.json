@@ -1,0 +1,97 @@
+{
+ "input_id": "M56c3e1df0836",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "kg of ham",
+   "integer": false,
+   "span": "I need to decide how much ham and how much bacon to make.",
+   "msg": 7
+  },
+  {
+   "id": "x2",
+   "name": "kg of bacon",
+   "integer": false,
+   "span": "I need to decide how much ham and how much bacon to make.",
+   "msg": 7
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to maximize my profits.",
+  "sense_msg": 5,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 20,
+    "span": "The profit from ham is $20 per kg",
+    "msg": 11,
+    "unit": "$ per kg"
+   },
+   {
+    "var": "x2",
+    "value": 12,
+    "span": "the profit from bacon is $12 per kg.",
+    "msg": 11,
+    "unit": "$ per kg"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "machine time per week",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 2000,
+    "span": "The machine that makes ham and bacon only has 2000 minutes of time available per week.",
+    "msg": 9,
+    "unit": "minutes"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "bound",
+   "description": "max ham per week",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 200,
+    "span": "we can't make more than 200 kg of ham or 220 kg of bacon in a week.",
+    "msg": 9,
+    "unit": "kg"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "max bacon per week",
+   "var": "x2",
+   "op": "<=",
+   "rhs": {
+    "value": 220,
+    "span": "we can't make more than 200 kg of ham or 220 kg of bacon in a week.",
+    "msg": 9,
+    "unit": "kg"
+   }
+  }
+ ],
+ "notes": "Machine minutes per kg of ham and bacon never stated; coefficients null."
+}

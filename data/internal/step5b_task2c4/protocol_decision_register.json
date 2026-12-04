@@ -1,0 +1,134 @@
+{
+ "about": "Protocol decision register for the Task 2C-3 addendum (A1). Recommendations are the analyst's; nothing here is approved. Protocol v1.2 is unchanged and A1 is NOT effective. Recommendations are applied in Task 2C-4 only as a provisional eligibility scenario (joint_protocol_eligibility, analysis_stratum).",
+ "protocol_version_in_force": "v1.2 (unchanged)",
+ "addendum_status": "PROPOSED (not effective)",
+ "decisions": [
+  {
+   "decision_id": "D1",
+   "topic": "Multi-parameter answers",
+   "proposed_rule": "A1-2a: an answer that changes several Gold-IR parameters is one answer-level joint intervention (all stated changes applied together); requires amending v1.2 A2 (single-parameter scope).",
+   "recommendation": "Approve joint answer-level treatment as the PRIMARY unit of analysis.",
+   "rationale": "The dialogue turn is the unit a clarification policy acts on; splitting it invents interventions no user produced.",
+   "alternatives": [
+    "Exclude multi-parameter answers entirely",
+    "Use only isolated single-parameter decompositions"
+   ],
+   "risks": [
+    "Joint changes confound which parameter drives a consequence",
+    "Requires a v1.2 amendment and re-validation of A2 assumptions"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D2",
+   "topic": "Per-parameter decomposition",
+   "proposed_rule": "A1-2b: isolated single-parameter children of a multi-parameter answer, labelled CONTROLLED_DECOMPOSITION with parent_answer_id; never pooled with natural interventions; counted per parent answer.",
+   "recommendation": "Approve as a SECONDARY ablation only, labelled CONTROLLED_DECOMPOSITION.",
+   "rationale": "Attributes consequences to components without pretending the children are independent natural errors.",
+   "alternatives": [
+    "No decomposition",
+    "Decomposition as primary unit"
+   ],
+   "risks": [
+    "Children are correlated (same parent, same problem)",
+    "Accidental pooling would inflate n"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D3",
+   "topic": "Exaggerated or confused objective-sense statements",
+   "proposed_rule": "A1-3: an explicit direction statement for the same objective quantity is taken literally; exaggeration/confusion markers are recorded as flags, not exclusions; objective replacement is excluded.",
+   "recommendation": "Literal sense reversal with an exaggeration flag carried for stratified analysis.",
+   "rationale": "Whether a deployed agent should take the statement literally is the policy question under study; excluding it would remove the cases the policy must handle.",
+   "alternatives": [
+    "Exclude flagged sense reversals from the primary analysis"
+   ],
+   "risks": [
+    "Some reversals are conversational slips a human would never act on"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D4",
+   "topic": "Structural and ambiguous answers",
+   "proposed_rule": "A1-4: ambiguous referents, question/answer mismatch, no Gold-IR counterpart, new constraints, objective replacement, hedged values, internal contradictions -> never eligible without a human decision; no structural-change class.",
+   "recommendation": "Conservative exclusions; no structural intervention class in this study.",
+   "rationale": "Keeps every intervention a parameter patch of the Gold IR, which v1.2 can evaluate.",
+   "alternatives": [
+    "Approve a structural-addition class (new constraints)",
+    "Approve an objective-replacement class"
+   ],
+   "risks": [
+    "Loses realistic error types (new constraints, objective changes)"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D5",
+   "topic": "Extreme and physically impossible values",
+   "proposed_rule": "A1-5: flags NEGATIVE_FOR_NONNEGATIVE, EXTREME_MAGNITUDE (>1000x max |gold|), never clipped; flagged interventions form a separate STRESS_TEST stratum.",
+   "recommendation": "Separate stress-test stratum; not pooled with the primary analysis.",
+   "rationale": "Absurd values dominate regret/feasibility outcomes and would swamp effects from plausible errors.",
+   "alternatives": [
+    "Pool with primary",
+    "Exclude entirely"
+   ],
+   "risks": [
+    "The factor 1000 is a convention",
+    "The primary stratum may become small"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D6",
+   "topic": "Units, normalisation and repeated occurrences",
+   "proposed_rule": "A1-6: normalisations only with textual evidence (percent->fraction, absolute->millions with 'N million' in the statement, list-dash and verbal sign readings); every occurrence of a parameter is changed together.",
+   "recommendation": "Evidence-based normalisation and all-occurrence replacement.",
+   "rationale": "Prevents silent rescaling and partial patches that create spurious inconsistency.",
+   "alternatives": [
+    "Change only the occurrence nearest the question"
+   ],
+   "risks": [
+    "The group rule (same name and raw value) can over-merge; overrides need human confirmation"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  },
+  {
+   "decision_id": "D7",
+   "topic": "Partitioning, outcome blindness and review process",
+   "proposed_rule": "A1-8: problem-level partition; DEVELOPMENT for rule development; EVALUATION adjudicated under frozen rules; no outcome may influence inclusion; two blind human reviewers plus adjudication.",
+   "recommendation": "Problem-level partitioning and an outcome-blind, frozen adjudication plan before EVALUATION.",
+   "rationale": "Avoids leakage and outcome-driven rule tuning.",
+   "alternatives": [
+    "Single reviewer",
+    "Turn-level partition"
+   ],
+   "risks": [
+    "Small DEVELOPMENT yield limits rule calibration"
+   ],
+   "approval_status": "PENDING_USER_APPROVAL",
+   "final_user_decision": null,
+   "approval_date": null,
+   "applied_as": "PROVISIONAL_ELIGIBILITY_SCENARIO_ONLY"
+  }
+ ]
+}

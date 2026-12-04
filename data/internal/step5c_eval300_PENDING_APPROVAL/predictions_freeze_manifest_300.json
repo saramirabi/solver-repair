@@ -1,0 +1,17 @@
+{
+ "frozen_at_utc": "2026-11-09T09:27:15+00:00",
+ "stage": "policy predictions frozen BEFORE consequence labelling of the 300 perturbations",
+ "files": {
+  "harness_run/predictions.jsonl": "474f8f712cd6727d3571be50bfe6c590e53f686f82f259a419b23fae252e7231",
+  "harness_run/failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "harness_run/private_condition_keys.json": "cc47a1511a0d60b3ebb981edbe69f96f43a092399257bddcd9896b8eae3facce",
+  "harness_run/run_manifest.json": "40e0f0bd49b23ce0b9b7df4a471014c8b29ceb9ab630be673b6bb6dca1e3e0d6",
+  "harness_readiness_eval300.json": "1b61a0dbde347d72323dec326aa38dffacfafe62afbdaab9394071d26fd67151",
+  "predictions_validation_300.json": "26793e1e735ddb11c5ba9a1b58ca462cd3ef3403c9a29d44794704aa510653e8",
+  "A-RUN300_approval.json": "3e718074b3450b5af439c26edafbba68c5b75e6415a2b44f5616ebb0d159f80e"
+ },
+ "code": {
+  "r_run_policies.py": "45f23924d823a71ab0da3a9e79e3d784d152bd91902aa05f46c5fe9a5d022371",
+  "r_freeze_predictions.py": "7c529136476fa6943286a41aaceb05982de641b11be429cff97e661f625f1aeb"
+ }
+}

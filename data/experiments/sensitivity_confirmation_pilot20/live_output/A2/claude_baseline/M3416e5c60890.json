@@ -1,0 +1,26 @@
+{
+ "input_id": "M3416e5c60890",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "Yes, I only have $512,005  to invest.",
+   "value": 512005,
+   "would_ask": true,
+   "reason": "Unusual precise budget; scales whole solution, possible typo."
+  },
+  {
+   "msg": 9,
+   "span": "I want to limit my investment in green energy to a maximum of 35% of my total investment.",
+   "value": 35,
+   "would_ask": true,
+   "reason": "Highest-return asset capped by this; likely binding."
+  },
+  {
+   "msg": 11,
+   "span": "green energy, 11.4%",
+   "value": 11.4,
+   "would_ask": false,
+   "reason": "Top return rate drives allocation; stated clearly."
+  }
+ ]
+}

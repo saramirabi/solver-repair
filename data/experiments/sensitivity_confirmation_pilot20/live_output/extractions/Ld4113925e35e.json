@@ -1,0 +1,99 @@
+{
+ "input_id": "Ld4113925e35e",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "glass chandeliers",
+   "integer": true,
+   "span": "how many glass chandeliers and how many brass chandeliers to craft and install",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "brass chandeliers",
+   "integer": true,
+   "span": "how many glass chandeliers and how many brass chandeliers to craft and install",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "to maximize your profit",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "crafting hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 335,
+    "span": "We only have 335 hours available for crafting",
+    "msg": 5,
+    "unit": "hours"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "installation hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 500,
+    "span": "500 hours available for installation",
+    "msg": 5,
+    "unit": "hours"
+   }
+  }
+ ],
+ "notes": "Profits and per-chandelier hours not stated."
+}

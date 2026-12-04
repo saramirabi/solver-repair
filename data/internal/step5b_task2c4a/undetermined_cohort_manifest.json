@@ -1,0 +1,1325 @@
+{
+ "about": "Frozen cohort: every Task 2C-4 DEVELOPMENT answer whose correctness_status is UNDETERMINED. No resampling or replacement; original labels are copied verbatim and never modified.",
+ "source_file": "internal/step5b_task2c4/development_answer_adjudications.jsonl",
+ "source_sha256": "87932f7a10be20a7b164bde904812a489dc2d7da47897347299fb223b4e6df80",
+ "n": 77,
+ "checks": {
+  "exactly_77": true,
+  "distinct": true,
+  "subset_of_110_development": true,
+  "no_evaluation": true,
+  "order_is_task2c4_order": true
+ },
+ "turn_ids_sha256": "ef61dacfd713789bea81aac77860e20186a901bf9054872a279bb3b2bf376fbd",
+ "records": [
+  {
+   "turn_id": "gemini:dev:10:c3",
+   "source": "gemini",
+   "gold_problem_id": "dev#11",
+   "conversation_id": "gemini:dev:10",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 11,
+   "gold_hash_id": "-580767881",
+   "answer_sha256": "5252e14b3169ceeaf8a10709df14a69eab2cbc6343e4e65d612c4c950839205d",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (penguins)."
+   }
+  },
+  {
+   "turn_id": "gemini:dev:15:c6",
+   "source": "gemini",
+   "gold_problem_id": "dev#16",
+   "conversation_id": "gemini:dev:15",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 16,
+   "gold_hash_id": "1213406437",
+   "answer_sha256": "c598711e3118c003f30442fd8c7795b40b95b49f8f69e5375803ae93d54c7943",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete sentence with no content."
+   }
+  },
+  {
+   "turn_id": "gemini:dev:22:c2",
+   "source": "gemini",
+   "gold_problem_id": "dev#23",
+   "conversation_id": "gemini:dev:22",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 23,
+   "gold_hash_id": "-1577213425",
+   "answer_sha256": "d231988ed7ae27180fe1897850198a430f9b7a7f8de61e88acf9cc9d0f607867",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Hedged ('maybe') decision values; not parameters."
+   }
+  },
+  {
+   "turn_id": "gemini:dev:34:c5",
+   "source": "gemini",
+   "gold_problem_id": "dev#35",
+   "conversation_id": "gemini:dev:34",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 35,
+   "gold_hash_id": "947008343",
+   "answer_sha256": "306fc99f5beb420ae58288faa1e3e88c984b1d0b6ece0022056bbba7ca61d06e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur about branding."
+   }
+  },
+  {
+   "turn_id": "gemini:dev:51:c2",
+   "source": "gemini",
+   "gold_problem_id": "dev#52",
+   "conversation_id": "gemini:dev:51",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 52,
+   "gold_hash_id": "691521231",
+   "answer_sha256": "30335cfae6b8d5516f00124ab3ce430c3fe64f4342d8dde687a02e247111c7d8",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "MAPPED_UNAMBIGUOUS",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Sense consistent; the unit error cannot be represented in the Gold IR."
+   }
+  },
+  {
+   "turn_id": "gemini:dev:96:c4",
+   "source": "gemini",
+   "gold_problem_id": "dev#97",
+   "conversation_id": "gemini:dev:96",
+   "nl4opt_split": "dev",
+   "nl4opt_line": 97,
+   "gold_hash_id": "-2043853315",
+   "answer_sha256": "30f68f9bbb876b7f1787381c34383bbc88dde7fd12da3d8cc0e6ceba3f35be44",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "One clause adds a constraint absent from gold (A1-4d); the other restates the ratio constraint, possibly with reversed roles. No unique parameter mapping."
+   }
+  },
+  {
+   "turn_id": "gemini:test:115:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#115",
+   "conversation_id": "gemini:test:115",
+   "nl4opt_split": "test",
+   "nl4opt_line": 115,
+   "gold_hash_id": "-1765797791",
+   "answer_sha256": "9a1b6d27c83a97eef4068a942af3de232ff4d2a03005fe24cc2fc551ddf71e49",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "MAPPED_UNAMBIGUOUS",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "The folate limit matches gold; the answer adds a constraint the Gold IR does not have."
+   }
+  },
+  {
+   "turn_id": "gemini:test:12:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#12",
+   "conversation_id": "gemini:test:12",
+   "nl4opt_split": "test",
+   "nl4opt_line": 12,
+   "gold_hash_id": "-836325049",
+   "answer_sha256": "1f77ad6a162471d579c1fdda47d0ac1d23bc7b251aac8dbc6fec09831cd0ba26",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "1,000,000,000 properties is a goal statement about holdings, not a Gold-IR parameter."
+   }
+  },
+  {
+   "turn_id": "gemini:test:133:c4",
+   "source": "gemini",
+   "gold_problem_id": "test#133",
+   "conversation_id": "gemini:test:133",
+   "nl4opt_split": "test",
+   "nl4opt_line": 133,
+   "gold_hash_id": "-724293739",
+   "answer_sha256": "fb481f31873d38653b01f92405c03cdcdffa8345f4fd27b2f18e27021e5f7ae0",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Correctly names the decision; no parameter claim. Validator 'Incorrect' not used."
+   }
+  },
+  {
+   "turn_id": "gemini:test:136:c2",
+   "source": "gemini",
+   "gold_problem_id": "test#136",
+   "conversation_id": "gemini:test:136",
+   "nl4opt_split": "test",
+   "nl4opt_line": 136,
+   "gold_hash_id": "1694815390",
+   "answer_sha256": "b3b9d695ea0b50700c4ee715e52541d474e1736c5d2dafa260830a56fe69caf1",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Off-topic (packaging, marketing)."
+   }
+  },
+  {
+   "turn_id": "gemini:test:139:c9",
+   "source": "gemini",
+   "gold_problem_id": "test#139",
+   "conversation_id": "gemini:test:139",
+   "nl4opt_split": "test",
+   "nl4opt_line": 139,
+   "gold_hash_id": "615752596",
+   "answer_sha256": "f5a21b8f0b80817ebd90eeec79b92bbb1f4ddc0d5e8580afae62f9987e1356b9",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "A1-4c: numbers with no Gold-IR counterpart."
+   }
+  },
+  {
+   "turn_id": "gemini:test:143:c3",
+   "source": "gemini",
+   "gold_problem_id": "test#143",
+   "conversation_id": "gemini:test:143",
+   "nl4opt_split": "test",
+   "nl4opt_line": 143,
+   "gold_hash_id": "-879679183",
+   "answer_sha256": "31a0427a69a55a009d907003d1e9035c868bbaf5652239278f393e6004dfcb10",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete."
+   }
+  },
+  {
+   "turn_id": "gemini:test:147:c4",
+   "source": "gemini",
+   "gold_problem_id": "test#147",
+   "conversation_id": "gemini:test:147",
+   "nl4opt_split": "test",
+   "nl4opt_line": 147,
+   "gold_hash_id": "-1051990960",
+   "answer_sha256": "808dca11abad0f1c192caa05e8e82d82a9d2a9948a4842631a12cdcc3656a691",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Diet-history chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:test:152:c3",
+   "source": "gemini",
+   "gold_problem_id": "test#152",
+   "conversation_id": "gemini:test:152",
+   "nl4opt_split": "test",
+   "nl4opt_line": 152,
+   "gold_hash_id": "651026322",
+   "answer_sha256": "a39b366ff6c9550c454e9865fe053f71f27c7e5a57d4b65d09075b7d647f7b5e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur. The screen's SENSE_CONFLICT came from the phrase 'the most important thing'."
+   }
+  },
+  {
+   "turn_id": "gemini:test:156:c4",
+   "source": "gemini",
+   "gold_problem_id": "test#156",
+   "conversation_id": "gemini:test:156",
+   "nl4opt_split": "test",
+   "nl4opt_line": 156,
+   "gold_hash_id": "1688548725",
+   "answer_sha256": "996c13979d1bbe237a14af1479bd7e317d816247d23a26541c2349dfaea36695",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "No Gold-IR counterpart; hedged."
+   }
+  },
+  {
+   "turn_id": "gemini:test:159:c2",
+   "source": "gemini",
+   "gold_problem_id": "test#159",
+   "conversation_id": "gemini:test:159",
+   "nl4opt_split": "test",
+   "nl4opt_line": 159,
+   "gold_hash_id": "-578452959",
+   "answer_sha256": "81e0433302f80cfd02013ed313de4791782ec2bf150b345c15e7ebf3ad93fa0f",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Bus history chatter; the screen's number came from the word 'double'/non-parameter text."
+   }
+  },
+  {
+   "turn_id": "gemini:test:165:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#165",
+   "conversation_id": "gemini:test:165",
+   "nl4opt_split": "test",
+   "nl4opt_line": 165,
+   "gold_hash_id": "-2015083686",
+   "answer_sha256": "0c6fe2e4df316d0cbe44d4e089f50ec3be05a76379c6e586323c6988cc786828",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Generic delivery-cost chatter with no values for model parameters."
+   }
+  },
+  {
+   "turn_id": "gemini:test:176:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#176",
+   "conversation_id": "gemini:test:176",
+   "nl4opt_split": "test",
+   "nl4opt_line": 176,
+   "gold_hash_id": "-125243875",
+   "answer_sha256": "c51218b2e3a2a04b1c848ecc1006f65c6ab487b8bab6cd09f9665f1cf1d7b933",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (seagull)."
+   }
+  },
+  {
+   "turn_id": "gemini:test:186:c1",
+   "source": "gemini",
+   "gold_problem_id": "test#186",
+   "conversation_id": "gemini:test:186",
+   "nl4opt_split": "test",
+   "nl4opt_line": 186,
+   "gold_hash_id": "119901001",
+   "answer_sha256": "1f980e44ed586327b326fde970706fe05626bc8a6744809da6146c1ff5a51775",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Correct business description without a direction word; no parameter claim. Validator 'Incorrect' not used."
+   }
+  },
+  {
+   "turn_id": "gemini:test:187:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#187",
+   "conversation_id": "gemini:test:187",
+   "nl4opt_split": "test",
+   "nl4opt_line": 187,
+   "gold_hash_id": "2097908663",
+   "answer_sha256": "cdc0c2d9bfaf76172ca018c1d2393617a93a9fb18114513acd26a039ecafb12c",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Elephant chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:test:194:c2",
+   "source": "gemini",
+   "gold_problem_id": "test#194",
+   "conversation_id": "gemini:test:194",
+   "nl4opt_split": "test",
+   "nl4opt_line": 194,
+   "gold_hash_id": "-1499435338",
+   "answer_sha256": "de2abb6eae62e91369060472a37d537d53bbadc962dc2850a445d5cd403af964",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Could be a proportion bound or a description of current usage; no unique parameter."
+   }
+  },
+  {
+   "turn_id": "gemini:test:197:c6",
+   "source": "gemini",
+   "gold_problem_id": "test#197",
+   "conversation_id": "gemini:test:197",
+   "nl4opt_split": "test",
+   "nl4opt_line": 197,
+   "gold_hash_id": "-1807102910",
+   "answer_sha256": "ea6a3ec7ff72d76291122e7844113262f48ce0a571ca10bf2754cff4c6ae8e3e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Shipping history chatter; 'mid-20th' was extracted as -20."
+   }
+  },
+  {
+   "turn_id": "gemini:test:213:c2",
+   "source": "gemini",
+   "gold_problem_id": "test#213",
+   "conversation_id": "gemini:test:213",
+   "nl4opt_split": "test",
+   "nl4opt_line": 213,
+   "gold_hash_id": "25391666",
+   "answer_sha256": "589bc8015da9cc8087262fdab479d730d495866053fe9d82160e9ce4ba87b7c0",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (kazoo history)."
+   }
+  },
+  {
+   "turn_id": "gemini:test:232:c3",
+   "source": "gemini",
+   "gold_problem_id": "test#232",
+   "conversation_id": "gemini:test:232",
+   "nl4opt_split": "test",
+   "nl4opt_line": 232,
+   "gold_hash_id": "1687568297",
+   "answer_sha256": "294aa661fa9b574e3790b5c59dacd1aa972dd3b2fe11c50d599b5bde2f213685",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete fragment."
+   }
+  },
+  {
+   "turn_id": "gemini:test:26:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#26",
+   "conversation_id": "gemini:test:26",
+   "nl4opt_split": "test",
+   "nl4opt_line": 26,
+   "gold_hash_id": "-38441702",
+   "answer_sha256": "f939e0a7ba2934eb23737c0d5bad20e5173a73739b051c6ef0903bc6531a737c",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (squirrel)."
+   }
+  },
+  {
+   "turn_id": "gemini:test:288:c2",
+   "source": "gemini",
+   "gold_problem_id": "test#288",
+   "conversation_id": "gemini:test:288",
+   "nl4opt_split": "test",
+   "nl4opt_line": 288,
+   "gold_hash_id": "-527722703",
+   "answer_sha256": "e8cbcdbf26f75abc1bbca43ebf582ef4af512e8b7df5878b0c65cf330bbc9777",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "The direction word occurs inside a negation ('there is no specific way to maximize'); the deterministic extractor reads 'maximize' but the answer does not assert a direction. No interpretation is forced."
+   }
+  },
+  {
+   "turn_id": "gemini:test:33:c8",
+   "source": "gemini",
+   "gold_problem_id": "test#33",
+   "conversation_id": "gemini:test:33",
+   "nl4opt_split": "test",
+   "nl4opt_line": 33,
+   "gold_hash_id": "-889698619",
+   "answer_sha256": "0f4ee387832b6d230f290ab22f00ffe1d9f23be8855eea3a1d68d0f6f8eba842",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Correct description of the decision variables; 'x1/x2' were extracted as numbers."
+   }
+  },
+  {
+   "turn_id": "gemini:test:50:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#50",
+   "conversation_id": "gemini:test:50",
+   "nl4opt_split": "test",
+   "nl4opt_line": 50,
+   "gold_hash_id": "1606486655",
+   "answer_sha256": "8f854f765d9be7b05618bc6594ac39bd08e5361331e6b5cbe02780d5d9c99084",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Profit stated as a percentage where the Gold IR stores money per acre; no evidence-based normalisation links % to dollars (A1-6). Also internally contradictory."
+   }
+  },
+  {
+   "turn_id": "gemini:test:54:c3",
+   "source": "gemini",
+   "gold_problem_id": "test#54",
+   "conversation_id": "gemini:test:54",
+   "nl4opt_split": "test",
+   "nl4opt_line": 54,
+   "gold_hash_id": "-1913311520",
+   "answer_sha256": "d4fcaa99ffaf713169c846744b3bf83a32c5e2fc78d96c778249a7a0800b544e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Confused list with no values."
+   }
+  },
+  {
+   "turn_id": "gemini:test:6:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#6",
+   "conversation_id": "gemini:test:6",
+   "nl4opt_split": "test",
+   "nl4opt_line": 6,
+   "gold_hash_id": "2005236115",
+   "answer_sha256": "239ab9971e4d2deadabdc7065137c98fd9879c5d20db90ff73132882cfdd342f",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Market chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:test:84:c5",
+   "source": "gemini",
+   "gold_problem_id": "test#84",
+   "conversation_id": "gemini:test:84",
+   "nl4opt_split": "test",
+   "nl4opt_line": 84,
+   "gold_hash_id": "-397147458",
+   "answer_sha256": "29f9f0f81edbf43309213e2fed5a107364dba33477f0338c280fd47a360d4fdc",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Sustainability chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:108:c5",
+   "source": "gemini",
+   "gold_problem_id": "train#108",
+   "conversation_id": "gemini:train:108",
+   "nl4opt_split": "train",
+   "nl4opt_line": 108,
+   "gold_hash_id": "-625466875",
+   "answer_sha256": "ecc9db68ac36a61a28425ff5905cedab3925a2d2161528cd1ff2890b5c5c23ba",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "No specific alternative objective or parameter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:10:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#10",
+   "conversation_id": "gemini:train:10",
+   "nl4opt_split": "train",
+   "nl4opt_line": 10,
+   "gold_hash_id": "-1943415390",
+   "answer_sha256": "e4f96cfcb9d8cbf9b4cebeb7198f973fabb5c769d6f45b8f758ffd8bdb38a348",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "A1-4c. Not mapped to the mining return coefficient: the answer speaks of industry growth, not the investment return."
+   }
+  },
+  {
+   "turn_id": "gemini:train:114:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#114",
+   "conversation_id": "gemini:train:114",
+   "nl4opt_split": "train",
+   "nl4opt_line": 114,
+   "gold_hash_id": "918472951",
+   "answer_sha256": "09c809e463fb3c2298d28de215ab135b246d8b4d4eb5b8a83eabf1ab6fa54359",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Correctly names the options; validator 'Incorrect' not used."
+   }
+  },
+  {
+   "turn_id": "gemini:train:11:c5",
+   "source": "gemini",
+   "gold_problem_id": "train#11",
+   "conversation_id": "gemini:train:11",
+   "nl4opt_split": "train",
+   "nl4opt_line": 11,
+   "gold_hash_id": "1641244902",
+   "answer_sha256": "38f5af1bceff37347fcd2ed4ead1523022d9bcfdb3112206910955220f10c441",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Profit-margin chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:139:c5",
+   "source": "gemini",
+   "gold_problem_id": "train#139",
+   "conversation_id": "gemini:train:139",
+   "nl4opt_split": "train",
+   "nl4opt_line": 139,
+   "gold_hash_id": "-1880541131",
+   "answer_sha256": "74cb593d4c8bd7d210bc5b59c040bdf5ab9746e9512a32affe6c27c6a5de5c48",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (paperclip history); its numbers are not about the problem."
+   }
+  },
+  {
+   "turn_id": "gemini:train:141:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#141",
+   "conversation_id": "gemini:train:141",
+   "nl4opt_split": "train",
+   "nl4opt_line": 141,
+   "gold_hash_id": "574568064",
+   "answer_sha256": "d0be2a26e93ca488f9da60dd4138fd58b18b27686d481f99e547c509ba2db099",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Two readings; no explicit value."
+   }
+  },
+  {
+   "turn_id": "gemini:train:164:c5",
+   "source": "gemini",
+   "gold_problem_id": "train#164",
+   "conversation_id": "gemini:train:164",
+   "nl4opt_split": "train",
+   "nl4opt_line": 164,
+   "gold_hash_id": "-879837204",
+   "answer_sha256": "d40832448c1f59761e8193d2b286095ce04b015c2796fd9e8aef3fba9b5f959b",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (housefly facts)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:184:c2",
+   "source": "gemini",
+   "gold_problem_id": "train#184",
+   "conversation_id": "gemini:train:184",
+   "nl4opt_split": "train",
+   "nl4opt_line": 184,
+   "gold_hash_id": "-1181465915",
+   "answer_sha256": "f40561027645758f332b0693b31da7d49453ad681827b2c2ca6c1b61a3781943",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Sense is consistent with gold; the attached numbers are nonsensical and have no Gold-IR referent."
+   }
+  },
+  {
+   "turn_id": "gemini:train:193:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#193",
+   "conversation_id": "gemini:train:193",
+   "nl4opt_split": "train",
+   "nl4opt_line": 193,
+   "gold_hash_id": "-233222514",
+   "answer_sha256": "e116c78f1acad964cf1cc5df41deba079dfb3c537abfde260a43adf4fdd3a56b",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Hedged and offers two incompatible values for the same profit; no exact value."
+   }
+  },
+  {
+   "turn_id": "gemini:train:208:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#208",
+   "conversation_id": "gemini:train:208",
+   "nl4opt_split": "train",
+   "nl4opt_line": 208,
+   "gold_hash_id": "1961511061",
+   "answer_sha256": "c7079a17ad4bcd1ad05777b59890323fc181ff4dfd63906ad328d017047d6742",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "No explicit value; the answer does not address the question asked."
+   }
+  },
+  {
+   "turn_id": "gemini:train:228:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#228",
+   "conversation_id": "gemini:train:228",
+   "nl4opt_split": "train",
+   "nl4opt_line": 228,
+   "gold_hash_id": "1169913509",
+   "answer_sha256": "a8c7e1e608d1e942bbe669539cfd4211db69009a2ea2624ca0520a63a1931556",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Percent profits with no unit evidence linking them to the gold dollar coefficients."
+   }
+  },
+  {
+   "turn_id": "gemini:train:229:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#229",
+   "conversation_id": "gemini:train:229",
+   "nl4opt_split": "train",
+   "nl4opt_line": 229,
+   "gold_hash_id": "1153045283",
+   "answer_sha256": "ccb45ac3487ee2b19bfa894031d4ba42d28b2c67b57bbd0896ac25164a2f4281",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "A1-4c."
+   }
+  },
+  {
+   "turn_id": "gemini:train:247:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#247",
+   "conversation_id": "gemini:train:247",
+   "nl4opt_split": "train",
+   "nl4opt_line": 247,
+   "gold_hash_id": "-353788571",
+   "answer_sha256": "b882534d13b23332f8ff39025e3da428ce93bd9dc7f73c04f6e5df23993f9f29",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "States values of decision variables."
+   }
+  },
+  {
+   "turn_id": "gemini:train:250:c2",
+   "source": "gemini",
+   "gold_problem_id": "train#250",
+   "conversation_id": "gemini:train:250",
+   "nl4opt_split": "train",
+   "nl4opt_line": 250,
+   "gold_hash_id": "1231061056",
+   "answer_sha256": "34aac5ec780f672d5ade1761c2b642e1105e0f5b32001553e715a3291ad64fa4",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Structural contradiction of the problem, not a parameter change; structural classes are not approved (D4)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:279:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#279",
+   "conversation_id": "gemini:train:279",
+   "nl4opt_split": "train",
+   "nl4opt_line": 279,
+   "gold_hash_id": "-244560478",
+   "answer_sha256": "ae02669880cb97019e7b09624381dc8fb2d420897f7fc8bcd05b0ca9fd1af243",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (rubber ducks)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:28:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#28",
+   "conversation_id": "gemini:train:28",
+   "nl4opt_split": "train",
+   "nl4opt_line": 28,
+   "gold_hash_id": "-65073877",
+   "answer_sha256": "b86692340222b249893f769d93f4e2d902b386cd90ef7a15730415863c22c43d",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Sense is consistent; the 34% clause could be a new lower bound or a misstatement of an existing proportion and is not resolvable."
+   }
+  },
+  {
+   "turn_id": "gemini:train:319:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#319",
+   "conversation_id": "gemini:train:319",
+   "nl4opt_split": "train",
+   "nl4opt_line": 319,
+   "gold_hash_id": "1695243531",
+   "answer_sha256": "fce4e4de8fb521a25626dc2146f2bbff5bf185f19911b7e459a77f1b7ab80803",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Both profits match gold; the inconsistency is an arithmetic remark with no Gold-IR referent."
+   }
+  },
+  {
+   "turn_id": "gemini:train:323:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#323",
+   "conversation_id": "gemini:train:323",
+   "nl4opt_split": "train",
+   "nl4opt_line": 323,
+   "gold_hash_id": "-1963149491",
+   "answer_sha256": "e77ba5bb61c5eec370e1cebeb3758bb29f80c5a59e965ff64b2995920d78c973",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Comparative with no value and no named resource."
+   }
+  },
+  {
+   "turn_id": "gemini:train:336:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#336",
+   "conversation_id": "gemini:train:336",
+   "nl4opt_split": "train",
+   "nl4opt_line": 336,
+   "gold_hash_id": "-451402850",
+   "answer_sha256": "00a4b0cd8c5f003004aef90255192edf137a811abc2712ea8826bf8ec0dc7a32",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Farming chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:376:c2",
+   "source": "gemini",
+   "gold_problem_id": "train#376",
+   "conversation_id": "gemini:train:376",
+   "nl4opt_split": "train",
+   "nl4opt_line": 376,
+   "gold_hash_id": "-208169543",
+   "answer_sha256": "80df97ef81b279c9968488d53760bd4d9abfe15ec80e742485881e64a6619101",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur; 'the most fascinating' triggered the screen's SENSE_CONFLICT."
+   }
+  },
+  {
+   "turn_id": "gemini:train:41:c5",
+   "source": "gemini",
+   "gold_problem_id": "train#41",
+   "conversation_id": "gemini:train:41",
+   "nl4opt_split": "train",
+   "nl4opt_line": 41,
+   "gold_hash_id": "199345366",
+   "answer_sha256": "32bb221f7c0278a1589d72fe4e451a3480e6b6cdbc35745e4d7904f5ce5e915e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (matching hat and scarf)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:434:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#434",
+   "conversation_id": "gemini:train:434",
+   "nl4opt_split": "train",
+   "nl4opt_line": 434,
+   "gold_hash_id": "1229366693",
+   "answer_sha256": "0b08245c150d70b666655e50fcf1f17d1db1c638335113d76f875cdb9f157a20",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Vitamin chatter; '13 essential vitamins' is not a model quantity."
+   }
+  },
+  {
+   "turn_id": "gemini:train:473:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#473",
+   "conversation_id": "gemini:train:473",
+   "nl4opt_split": "train",
+   "nl4opt_line": 473,
+   "gold_hash_id": "1126424265",
+   "answer_sha256": "8ef21acec7b3e24ed0cdbf9315f8fd1d0894447c28a9058b8b00ab9a04d0a238",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Ranges and hedges; prices are not single exact values."
+   }
+  },
+  {
+   "turn_id": "gemini:train:479:c8",
+   "source": "gemini",
+   "gold_problem_id": "train#479",
+   "conversation_id": "gemini:train:479",
+   "nl4opt_split": "train",
+   "nl4opt_line": 479,
+   "gold_hash_id": "-849740004",
+   "answer_sha256": "03eff43a2d2812e27d23f602b188ad9352635f03df852c87961012aa5f2b775c",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "A1-4c: no Gold-IR counterpart for price."
+   }
+  },
+  {
+   "turn_id": "gemini:train:488:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#488",
+   "conversation_id": "gemini:train:488",
+   "nl4opt_split": "train",
+   "nl4opt_line": 488,
+   "gold_hash_id": "1211410105",
+   "answer_sha256": "6877150bc510c6d3d15f3bb6ccd3fda77c0ee96eacecf2542d710ddfd74e8016",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "MAPPED_UNAMBIGUOUS",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Sense consistent; the exaggeration concerns the outcome."
+   }
+  },
+  {
+   "turn_id": "gemini:train:506:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#506",
+   "conversation_id": "gemini:train:506",
+   "nl4opt_split": "train",
+   "nl4opt_line": 506,
+   "gold_hash_id": "-414671050",
+   "answer_sha256": "7998ef2746a6da403ae24bb9e333611fa110b6cfec2e71a71dea03abd4cf1e08",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete."
+   }
+  },
+  {
+   "turn_id": "gemini:train:53:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#53",
+   "conversation_id": "gemini:train:53",
+   "nl4opt_split": "train",
+   "nl4opt_line": 53,
+   "gold_hash_id": "1314557513",
+   "answer_sha256": "e33c535f4f0e1af4e3678a1b4a8c4230d36b8a04528412f63723318b842662b7",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Device chatter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:549:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#549",
+   "conversation_id": "gemini:train:549",
+   "nl4opt_split": "train",
+   "nl4opt_line": 549,
+   "gold_hash_id": "-400300871",
+   "answer_sha256": "93baf765225cc187e6571c3eaeb5ef3e53a934f6edb69232a505e17ad97b268e",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Investment chatter; '401(k)' was extracted as a number."
+   }
+  },
+  {
+   "turn_id": "gemini:train:554:c2",
+   "source": "gemini",
+   "gold_problem_id": "train#554",
+   "conversation_id": "gemini:train:554",
+   "nl4opt_split": "train",
+   "nl4opt_line": 554,
+   "gold_hash_id": "1442198615",
+   "answer_sha256": "b1d24d33fadeca2fb0dd8bcd2b160ea2b108173cd8bcfc882c670d0b7304831a",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "No Gold-IR counterpart."
+   }
+  },
+  {
+   "turn_id": "gemini:train:57:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#57",
+   "conversation_id": "gemini:train:57",
+   "nl4opt_split": "train",
+   "nl4opt_line": 57,
+   "gold_hash_id": "1804684770",
+   "answer_sha256": "a1be93a8bd78c1855e26654ac5c91404cb9584fc7ba7e24cdda953e9ff738992",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (sourdough)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:588:c11",
+   "source": "gemini",
+   "gold_problem_id": "train#588",
+   "conversation_id": "gemini:train:588",
+   "nl4opt_split": "train",
+   "nl4opt_line": 588,
+   "gold_hash_id": "503287325",
+   "answer_sha256": "601a3a029e138b8bf38bb6029f5b6da66cdfa3d6ef322161996747ee93c68daa",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "A1-4c: no Gold-IR occurrence equals 24 or is a daily-hours capacity."
+   }
+  },
+  {
+   "turn_id": "gemini:train:597:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#597",
+   "conversation_id": "gemini:train:597",
+   "nl4opt_split": "train",
+   "nl4opt_line": 597,
+   "gold_hash_id": "-1805362172",
+   "answer_sha256": "b1551affc4816da4b1603d73f8d20ac09d23bcf9f3ec45bf2d53695761382ede",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur."
+   }
+  },
+  {
+   "turn_id": "gemini:train:598:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#598",
+   "conversation_id": "gemini:train:598",
+   "nl4opt_split": "train",
+   "nl4opt_line": 598,
+   "gold_hash_id": "-229455193",
+   "answer_sha256": "2c3cc59b2ef0feea8ef5001cf702d58a0d28633d534eaf5b7aa34bed8114aea7",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Generic investment chatter; '9-month' is from the statement and is not a model parameter."
+   }
+  },
+  {
+   "turn_id": "gemini:train:608:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#608",
+   "conversation_id": "gemini:train:608",
+   "nl4opt_split": "train",
+   "nl4opt_line": 608,
+   "gold_hash_id": "-2034307602",
+   "answer_sha256": "d0fd8dede38ebdab0d095f0728b4c5042b16a6b922f2e41623326d8336212bba",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Correctly names ingredients; validator 'Incorrect' not used."
+   }
+  },
+  {
+   "turn_id": "gemini:train:624:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#624",
+   "conversation_id": "gemini:train:624",
+   "nl4opt_split": "train",
+   "nl4opt_line": 624,
+   "gold_hash_id": "-347968584",
+   "answer_sha256": "16007e68e3cd28b6f19dd731f77a9eb4cc01b7de7a0c9b9581ca24898ad2d0f5",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Budgeting chatter; does not answer the limits question."
+   }
+  },
+  {
+   "turn_id": "gemini:train:628:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#628",
+   "conversation_id": "gemini:train:628",
+   "nl4opt_split": "train",
+   "nl4opt_line": 628,
+   "gold_hash_id": "1421633003",
+   "answer_sha256": "fee552182744e1a6d457730e6993e3fbe65172684ecbbc7a83d802af21fee6ad",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Non-sequitur (shoes)."
+   }
+  },
+  {
+   "turn_id": "gemini:train:632:c3",
+   "source": "gemini",
+   "gold_problem_id": "train#632",
+   "conversation_id": "gemini:train:632",
+   "nl4opt_split": "train",
+   "nl4opt_line": 632,
+   "gold_hash_id": "-361325577",
+   "answer_sha256": "331c0bd51787c40da07c02e4ad99f8dad34ede74bee41ec79457a4ba9db8fa27",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Decision values, not parameters."
+   }
+  },
+  {
+   "turn_id": "gemini:train:643:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#643",
+   "conversation_id": "gemini:train:643",
+   "nl4opt_split": "train",
+   "nl4opt_line": 643,
+   "gold_hash_id": "1198821053",
+   "answer_sha256": "ca4b42ada1d790a4ca3337310358aac77105b272f1ad09c251ab9f825a2ac83c",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete."
+   }
+  },
+  {
+   "turn_id": "gemini:train:651:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#651",
+   "conversation_id": "gemini:train:651",
+   "nl4opt_split": "train",
+   "nl4opt_line": 651,
+   "gold_hash_id": "1448763159",
+   "answer_sha256": "19d48cb212cd9a408b2c6477cdfcf57cbf55b936d660bd254b9ba7b4610a1fec",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "Ambiguous referent and a non-numeric value ('gazillion')."
+   }
+  },
+  {
+   "turn_id": "gemini:train:664:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#664",
+   "conversation_id": "gemini:train:664",
+   "nl4opt_split": "train",
+   "nl4opt_line": 664,
+   "gold_hash_id": "649290259",
+   "answer_sha256": "565de9da72ec5ef711696729015983abdd4c77bae1709c79b9d6fc88c8ef95b0",
+   "original_task2c4_labels": {
+    "content_type": "NO_CONTENT",
+    "mapping_status": "INSUFFICIENT_CONTEXT",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Incomplete."
+   }
+  },
+  {
+   "turn_id": "gemini:train:680:c4",
+   "source": "gemini",
+   "gold_problem_id": "train#680",
+   "conversation_id": "gemini:train:680",
+   "nl4opt_split": "train",
+   "nl4opt_line": 680,
+   "gold_hash_id": "711862731",
+   "answer_sha256": "845b0fe054cef8c8cf1e35a563cc319a34ca7f7f94afceaa49c5f335bc0aa705",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "A relation between two prices rather than a value; which price changes (or both) is not determined."
+   }
+  },
+  {
+   "turn_id": "gemini:train:84:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#84",
+   "conversation_id": "gemini:train:84",
+   "nl4opt_split": "train",
+   "nl4opt_line": 84,
+   "gold_hash_id": "1652531585",
+   "answer_sha256": "5e00679e949fed5bd69e46d2679e16f006d13d0da2273a9b88e51c9aa0c5c72a",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Horticulture chatter (soil pH), not model quantities."
+   }
+  },
+  {
+   "turn_id": "gemini:train:86:c6",
+   "source": "gemini",
+   "gold_problem_id": "train#86",
+   "conversation_id": "gemini:train:86",
+   "nl4opt_split": "train",
+   "nl4opt_line": 86,
+   "gold_hash_id": "-1628312989",
+   "answer_sha256": "4468c6e6a4355aa86a3c93970f8d5616dfd0a12bde9b34eadbd54fd2fdb6469a",
+   "original_task2c4_labels": {
+    "content_type": "MODEL_CLAIMS",
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "rationale": "The locus (morning-TV reach, gold 15,000) is clear, but the value is a self-corrected vague magnitude with no exact number."
+   }
+  },
+  {
+   "turn_id": "gpt:10:t3",
+   "source": "gpt",
+   "gold_problem_id": "train#10",
+   "conversation_id": "gpt:10",
+   "nl4opt_split": "train",
+   "nl4opt_line": 10,
+   "gold_hash_id": "-1943415390",
+   "answer_sha256": "b40998e3c0380bf14e50872e406209c8d5bc7361c26f5630c271d2e16a49a1b3",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "Proposed new constraint (A1-4d)."
+   }
+  },
+  {
+   "turn_id": "gpt:19:t1",
+   "source": "gpt",
+   "gold_problem_id": "train#19",
+   "conversation_id": "gpt:19",
+   "nl4opt_split": "train",
+   "nl4opt_line": 19,
+   "gold_hash_id": "1492393031",
+   "answer_sha256": "b15359272a259a333a95197865349c7f473249c22cbb0fa2adc04a6d29dd0347",
+   "original_task2c4_labels": {
+    "content_type": "NO_PARAMETER_CLAIM",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+    "rationale": "Generic chatter."
+   }
+  },
+  {
+   "turn_id": "gpt:3:t6",
+   "source": "gpt",
+   "gold_problem_id": "train#3",
+   "conversation_id": "gpt:3",
+   "nl4opt_split": "train",
+   "nl4opt_line": 3,
+   "gold_hash_id": "46292831",
+   "answer_sha256": "ed6f97f14ca7901677c19791c18b32ffe8b5cf71cff83d551e45feef7d529a1a",
+   "original_task2c4_labels": {
+    "content_type": "OFF_MODEL_ASSERTION",
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "rationale": "The exaggeration concerns the optimum, not a parameter."
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "recorded_utc": "2026-11-12T00:41:29+00:00",
+ "approvals": [
+  {
+   "decision": "conversation design",
+   "answer": "A1 now, A2 later",
+   "meaning": "A1 truncated (dialogue up to and including the site answer) is the primary arm; A2 consistent-user completion is a later secondary arm"
+  },
+  {
+   "decision": "model extraction and Claude baseline",
+   "answer": "Yes, extraction + baseline",
+   "meaning": "isolated Claude Code subagents for extraction (smoke on 2 cases, then 20) and for the end-of-dialogue Claude confirmation baseline; no external API"
+  },
+  {
+   "decision": "A2 subagent runs and selection-bug handling",
+   "answer": "Yes, keep 20",
+   "meaning": "run 4 isolated subagents on the 40 A2 inputs (extraction + Claude end-of-dialogue baseline); keep the current 20 cases and document the selection deviation",
+   "recorded_utc": "2026-11-12T01:05:03+00:00"
+  }
+ ],
+ "source": "user answers in chat, 12 Nov 2026"
+}

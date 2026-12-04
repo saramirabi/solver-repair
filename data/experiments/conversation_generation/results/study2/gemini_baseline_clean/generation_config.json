@@ -1,0 +1,35 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "provider": "gemini",
+ "validation_version": "v2",
+ "validation_spec": {
+  "spec_sha256": "4d7bf8a31c0c5b864a7e6bbf54a753b0",
+  "code_sha256": "a332e1edf2da39654a8536b2f1dc0e7c"
+ },
+ "baseline_dir": "private/Gemini_output",
+ "temperature": "API default (not set)",
+ "max_agent_turns": 10,
+ "workers": 4,
+ "rate_limit_calls_per_s": 6.0,
+ "max_calls": 9000,
+ "retries": "5 attempts, bounded exponential backoff",
+ "mock": false,
+ "prompts": {
+  "p1_agent_question": "2d38a9c19030a1b0",
+  "p1_client_answer": "304a53a23ccc679a",
+  "p2_problem_summary": "2cafa0a13e6be6ca",
+  "p2_conversation_summary": "88e3774031e16639",
+  "p2_missing_information": "84268846e843ca13",
+  "p3_agent_question": "f623467cf33fb1e4",
+  "p3_client_answer": "3f10a079298fb9b9"
+ },
+ "source_hashes": {
+  "statements_original.jsonl": "07099b552b6a35c7",
+  "statements_erroneous.jsonl": "d030ab4b102aea5d",
+  "conversation_key.json": "bffce8a606083d00",
+  "error_types_results.csv": "119089d1e3205e19",
+  "error_turn_labels.jsonl": "0fe84b90cf36358c",
+  "Gemini_output (combined)": "e08397e34b836e4e"
+ },
+ "pilot": "G0a0ff247fe7a"
+}

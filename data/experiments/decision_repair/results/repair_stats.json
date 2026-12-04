@@ -1,0 +1,4189 @@
+{
+ "GPT": {
+  "summary": {
+   "n_policy_dialogues": 214,
+   "n_primary": 123,
+   "failures": {
+    "MAPPING_DIMENSION_MISMATCH": 1
+   },
+   "n_evaluable": 122,
+   "map_status": {
+    "OK": 122
+   },
+   "integrality_differs": 94,
+   "cells_located_all": 121,
+   "cells_located_none": 1,
+   "stated_model_class_matches_label": 122,
+   "solver_flag_lp": {
+    "OPTIMAL": 102,
+    "INFEASIBLE": 8,
+    "UNBOUNDED": 12
+   },
+   "pb_asked": 93,
+   "harmless_verified_evaluable": 34,
+   "harmless_stay_harmless": {
+    "none": 0.8235294117647058,
+    "policy": 0.8235294117647058,
+    "policy_sensitivity_k3": 0.8235294117647058,
+    "oracle_selection": 0.8235294117647058
+   },
+   "no_decision_after_correction": {
+    "policy": 4,
+    "policy_sensitivity_k3": 5,
+    "policy_last_k3": 4,
+    "confirm_sensitivity_k3": 2
+   }
+  },
+  "table": {
+   "none": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 86.09202099510091,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "policy": {
+    "recovered": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.275750252460491,
+    "n_regret_defined": 105,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 24,
+     "HARMLESS": 80,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.5298013245033113
+   },
+   "policy_solver_optimistic": {
+    "recovered": [
+     0.6666666666666666,
+     0.5853658536585366,
+     0.7479674796747967
+    ],
+    "feasible": [
+     0.8699186991869918,
+     0.8048780487804879,
+     0.926829268292683
+    ],
+    "mean_rel_regret_defined": 0.27059604213412675,
+    "n_regret_defined": 107,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 24,
+     "HARMLESS": 82,
+     "NO_DECISION_INFEASIBLE": 1,
+     "NO_DECISION_UNBOUNDED": 4,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.543046357615894
+   },
+   "oracle_selection": {
+    "recovered": [
+     0.8780487804878049,
+     0.8130081300813008,
+     0.9349593495934959
+    ],
+    "feasible": [
+     0.9186991869918699,
+     0.8699186991869918,
+     0.967479674796748
+    ],
+    "mean_rel_regret_defined": 0.017376037587989255,
+    "n_regret_defined": 113,
+    "mean_questions": 1.0,
+    "classes": {
+     "HARMLESS": 108,
+     "NO_DECISION_INFEASIBLE": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 4,
+     "CONSEQUENTIAL_INFEASIBLE": 4,
+     "NO_DECISION_UNBOUNDED": 4,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.8780487804878049
+   },
+   "confirm_sensitivity_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 86.09202099510091,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_sensitivity_k1": {
+    "recovered": [
+     0.032520325203252036,
+     0.008130081300813009,
+     0.06504065040650407
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 85.96619862667986,
+    "n_regret_defined": 86,
+    "mean_questions": 1.0,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 9,
+     "CONSEQUENTIAL_SUBOPTIMAL": 81,
+     "CONSEQUENTIAL_INFEASIBLE": 14,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "HARMLESS": 4
+    },
+    "recovery_gain_per_question": 0.032520325203252036
+   },
+   "confirm_sensitivity_k2": {
+    "recovered": [
+     0.07317073170731707,
+     0.032520325203252036,
+     0.12195121951219512
+    ],
+    "feasible": [
+     0.7235772357723578,
+     0.6422764227642277,
+     0.7967479674796748
+    ],
+    "mean_rel_regret_defined": 82.88681365424495,
+    "n_regret_defined": 89,
+    "mean_questions": 2.0,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 9,
+     "CONSEQUENTIAL_SUBOPTIMAL": 78,
+     "CONSEQUENTIAL_INFEASIBLE": 13,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1,
+     "HARMLESS": 9
+    },
+    "recovery_gain_per_question": 0.036585365853658534
+   },
+   "confirm_sensitivity_k3": {
+    "recovered": [
+     0.16260162601626016,
+     0.0975609756097561,
+     0.22764227642276422
+    ],
+    "feasible": [
+     0.7398373983739838,
+     0.6585365853658537,
+     0.8130081300813008
+    ],
+    "mean_rel_regret_defined": 77.47276873940667,
+    "n_regret_defined": 91,
+    "mean_questions": 2.967479674796748,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 9,
+     "TIE_DEPENDENT": 6,
+     "CONSEQUENTIAL_INFEASIBLE": 11,
+     "CONSEQUENTIAL_SUBOPTIMAL": 65,
+     "NO_DECISION_UNBOUNDED": 11,
+     "HARMLESS": 20,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.05479452054794521
+   },
+   "confirm_sensitivity_k4": {
+    "recovered": [
+     0.23577235772357724,
+     0.16260162601626016,
+     0.3089430894308943
+    ],
+    "feasible": [
+     0.7560975609756098,
+     0.6747967479674797,
+     0.8292682926829268
+    ],
+    "mean_rel_regret_defined": 75.78254365357019,
+    "n_regret_defined": 93,
+    "mean_questions": 3.934959349593496,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 8,
+     "TIE_DEPENDENT": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 59,
+     "HARMLESS": 29,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.05991735537190083
+   },
+   "confirm_sensitivity_k5": {
+    "recovered": [
+     0.3008130081300813,
+     0.21951219512195122,
+     0.3821138211382114
+    ],
+    "feasible": [
+     0.7642276422764228,
+     0.6829268292682927,
+     0.8373983739837398
+    ],
+    "mean_rel_regret_defined": 74.89688091184277,
+    "n_regret_defined": 94,
+    "mean_questions": 4.902439024390244,
+    "classes": {
+     "HARMLESS": 37,
+     "TIE_DEPENDENT": 4,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 53,
+     "NO_DECISION_INFEASIBLE": 7,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.06135986733001659
+   },
+   "confirm_first_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 86.09202099510091,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_first_k1": {
+    "recovered": [
+     0.056910569105691054,
+     0.016260162601626018,
+     0.0975609756097561
+    ],
+    "feasible": [
+     0.7073170731707317,
+     0.6260162601626016,
+     0.7804878048780488
+    ],
+    "mean_rel_regret_defined": 84.01896183635372,
+    "n_regret_defined": 88,
+    "mean_questions": 1.0,
+    "classes": {
+     "TIE_DEPENDENT": 4,
+     "CONSEQUENTIAL_SUBOPTIMAL": 77,
+     "CONSEQUENTIAL_INFEASIBLE": 13,
+     "NO_DECISION_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "HARMLESS": 7
+    },
+    "recovery_gain_per_question": 0.056910569105691054
+   },
+   "confirm_first_k2": {
+    "recovered": [
+     0.14634146341463414,
+     0.08943089430894309,
+     0.21138211382113822
+    ],
+    "feasible": [
+     0.7560975609756098,
+     0.6829268292682927,
+     0.8292682926829268
+    ],
+    "mean_rel_regret_defined": 76.08433909802892,
+    "n_regret_defined": 93,
+    "mean_questions": 2.0,
+    "classes": {
+     "HARMLESS": 18,
+     "CONSEQUENTIAL_SUBOPTIMAL": 73,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "NO_DECISION_INFEASIBLE": 7,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.07317073170731707
+   },
+   "confirm_first_k3": {
+    "recovered": [
+     0.23577235772357724,
+     0.16260162601626016,
+     0.3089430894308943
+    ],
+    "feasible": [
+     0.7967479674796748,
+     0.7235772357723578,
+     0.8617886178861789
+    ],
+    "mean_rel_regret_defined": 71.89000282988464,
+    "n_regret_defined": 98,
+    "mean_questions": 2.967479674796748,
+    "classes": {
+     "HARMLESS": 29,
+     "CONSEQUENTIAL_SUBOPTIMAL": 67,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.07945205479452055
+   },
+   "confirm_first_k4": {
+    "recovered": [
+     0.25203252032520324,
+     0.17886178861788618,
+     0.3333333333333333
+    ],
+    "feasible": [
+     0.7967479674796748,
+     0.7235772357723578,
+     0.8617886178861789
+    ],
+    "mean_rel_regret_defined": 71.87251011851437,
+    "n_regret_defined": 98,
+    "mean_questions": 3.934959349593496,
+    "classes": {
+     "HARMLESS": 31,
+     "CONSEQUENTIAL_SUBOPTIMAL": 63,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 4,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.0640495867768595
+   },
+   "confirm_first_k5": {
+    "recovered": [
+     0.3252032520325203,
+     0.24390243902439024,
+     0.4065040650406504
+    ],
+    "feasible": [
+     0.8211382113821138,
+     0.7479674796747967,
+     0.8861788617886179
+    ],
+    "mean_rel_regret_defined": 69.73118471184239,
+    "n_regret_defined": 101,
+    "mean_questions": 4.902439024390244,
+    "classes": {
+     "HARMLESS": 40,
+     "TIE_DEPENDENT": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "CONSEQUENTIAL_SUBOPTIMAL": 58,
+     "NO_DECISION_INFEASIBLE": 3,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.06633499170812604
+   },
+   "confirm_last_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 86.09202099510091,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_last_k1": {
+    "recovered": [
+     0.12195121951219512,
+     0.06504065040650407,
+     0.17886178861788618
+    ],
+    "feasible": [
+     0.7398373983739838,
+     0.6585365853658537,
+     0.8130081300813008
+    ],
+    "mean_rel_regret_defined": 80.26114671232071,
+    "n_regret_defined": 92,
+    "mean_questions": 1.0,
+    "classes": {
+     "TIE_DEPENDENT": 7,
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 70,
+     "NO_DECISION_INFEASIBLE": 6,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "HARMLESS": 15
+    },
+    "recovery_gain_per_question": 0.12195121951219512
+   },
+   "confirm_last_k2": {
+    "recovered": [
+     0.1951219512195122,
+     0.13008130081300814,
+     0.2682926829268293
+    ],
+    "feasible": [
+     0.7479674796747967,
+     0.6666666666666666,
+     0.8211382113821138
+    ],
+    "mean_rel_regret_defined": 80.24847893211594,
+    "n_regret_defined": 92,
+    "mean_questions": 2.0,
+    "classes": {
+     "HARMLESS": 24,
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 64,
+     "NO_DECISION_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 4,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.0975609756097561
+   },
+   "confirm_last_k3": {
+    "recovered": [
+     0.3008130081300813,
+     0.21951219512195122,
+     0.3821138211382114
+    ],
+    "feasible": [
+     0.7886178861788617,
+     0.7154471544715447,
+     0.8617886178861789
+    ],
+    "mean_rel_regret_defined": 76.09906764721107,
+    "n_regret_defined": 97,
+    "mean_questions": 2.967479674796748,
+    "classes": {
+     "HARMLESS": 37,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "CONSEQUENTIAL_SUBOPTIMAL": 58,
+     "NO_DECISION_INFEASIBLE": 5,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.10136986301369864
+   },
+   "confirm_last_k4": {
+    "recovered": [
+     0.3252032520325203,
+     0.24390243902439024,
+     0.4065040650406504
+    ],
+    "feasible": [
+     0.8048780487804879,
+     0.7317073170731707,
+     0.8699186991869918
+    ],
+    "mean_rel_regret_defined": 74.47301325029773,
+    "n_regret_defined": 99,
+    "mean_questions": 3.934959349593496,
+    "classes": {
+     "HARMLESS": 40,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "CONSEQUENTIAL_SUBOPTIMAL": 57,
+     "NO_DECISION_INFEASIBLE": 4,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.08264462809917356
+   },
+   "confirm_last_k5": {
+    "recovered": [
+     0.37398373983739835,
+     0.2926829268292683,
+     0.4634146341463415
+    ],
+    "feasible": [
+     0.8292682926829268,
+     0.7560975609756098,
+     0.8943089430894309
+    ],
+    "mean_rel_regret_defined": 72.27360672268934,
+    "n_regret_defined": 102,
+    "mean_questions": 4.902439024390244,
+    "classes": {
+     "HARMLESS": 46,
+     "CONSEQUENTIAL_INFEASIBLE": 4,
+     "CONSEQUENTIAL_SUBOPTIMAL": 55,
+     "NO_DECISION_INFEASIBLE": 4,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.07628524046434494
+   },
+   "confirm_random_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6991869918699187,
+     0.6178861788617886,
+     0.7723577235772358
+    ],
+    "mean_rel_regret_defined": 86.09202099510091,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_random_k1": {
+    "recovered": [
+     0.04365853658536586,
+     0.033821138211382114,
+     0.05378048780487804
+    ],
+    "feasible": [
+     0.7170731707317073,
+     0.6402439024390244,
+     0.7895528455284553
+    ],
+    "mean_rel_regret_defined": 67.44352880242165,
+    "n_regret_defined": 109,
+    "mean_questions": 1.0,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04365853658536586
+   },
+   "confirm_random_k2": {
+    "recovered": [
+     0.09215447154471543,
+     0.07235772357723577,
+     0.11219512195121951
+    ],
+    "feasible": [
+     0.736869918699187,
+     0.6650396341463415,
+     0.8036595528455285
+    ],
+    "mean_rel_regret_defined": 67.05688789050608,
+    "n_regret_defined": 109,
+    "mean_questions": 2.0,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.046077235772357714
+   },
+   "confirm_random_k3": {
+    "recovered": [
+     0.13959349593495937,
+     0.11048678861788618,
+     0.16914634146341465
+    ],
+    "feasible": [
+     0.755650406504065,
+     0.6880884146341463,
+     0.8186209349593495
+    ],
+    "mean_rel_regret_defined": 66.69154108898225,
+    "n_regret_defined": 109,
+    "mean_questions": 2.967479674796748,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04704109589041097
+   },
+   "confirm_random_k4": {
+    "recovered": [
+     0.1902032520325203,
+     0.1515843495934959,
+     0.22886178861788617
+    ],
+    "feasible": [
+     0.774308943089431,
+     0.7094288617886179,
+     0.8340243902439024
+    ],
+    "mean_rel_regret_defined": 66.28044095421063,
+    "n_regret_defined": 109,
+    "mean_questions": 3.934959349593496,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.048336776859504126
+   },
+   "confirm_random_k5": {
+    "recovered": [
+     0.24317073170731707,
+     0.1948780487804878,
+     0.29154573170731707
+    ],
+    "feasible": [
+     0.7949593495934959,
+     0.7319075203252032,
+     0.8522774390243902
+    ],
+    "mean_rel_regret_defined": 66.48025770904398,
+    "n_regret_defined": 108,
+    "mean_questions": 4.902439024390244,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04960199004975124
+   },
+   "policy_sensitivity_k0": {
+    "recovered": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.275750252460491,
+    "n_regret_defined": 105,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 24,
+     "HARMLESS": 80,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.5298013245033113
+   },
+   "policy_sensitivity_k1": {
+    "recovered": [
+     0.6585365853658537,
+     0.5772357723577236,
+     0.7398373983739838
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.19211930007953867,
+    "n_regret_defined": 105,
+    "mean_questions": 2.227642276422764,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 3,
+     "CONSEQUENTIAL_SUBOPTIMAL": 23,
+     "HARMLESS": 81,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 9,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.2956204379562044
+   },
+   "policy_sensitivity_k2": {
+    "recovered": [
+     0.6666666666666666,
+     0.5853658536585366,
+     0.7479674796747967
+    ],
+    "feasible": [
+     0.8617886178861789,
+     0.7967479674796748,
+     0.9186991869918699
+    ],
+    "mean_rel_regret_defined": 0.1903068538523732,
+    "n_regret_defined": 106,
+    "mean_questions": 3.227642276422764,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 3,
+     "CONSEQUENTIAL_SUBOPTIMAL": 22,
+     "HARMLESS": 82,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.20654911838790932
+   },
+   "policy_sensitivity_k3": {
+    "recovered": [
+     0.7235772357723578,
+     0.6422764227642277,
+     0.8048780487804879
+    ],
+    "feasible": [
+     0.8780487804878049,
+     0.8130081300813008,
+     0.9349593495934959
+    ],
+    "mean_rel_regret_defined": 0.11212816002843441,
+    "n_regret_defined": 108,
+    "mean_questions": 4.195121951219512,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 3,
+     "TIE_DEPENDENT": 6,
+     "HARMLESS": 89,
+     "CONSEQUENTIAL_SUBOPTIMAL": 13,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.17248062015503876
+   },
+   "policy_sensitivity_k4": {
+    "recovered": [
+     0.7642276422764228,
+     0.6829268292682927,
+     0.8373983739837398
+    ],
+    "feasible": [
+     0.8861788617886179,
+     0.8292682926829268,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.09964264984021606,
+    "n_regret_defined": 109,
+    "mean_questions": 5.162601626016261,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 3,
+     "TIE_DEPENDENT": 4,
+     "HARMLESS": 94,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.14803149606299212
+   },
+   "policy_sensitivity_k5": {
+    "recovered": [
+     0.8048780487804879,
+     0.7317073170731707,
+     0.8699186991869918
+    ],
+    "feasible": [
+     0.9024390243902439,
+     0.8455284552845529,
+     0.9512195121951219
+    ],
+    "mean_rel_regret_defined": 0.033902006711252756,
+    "n_regret_defined": 111,
+    "mean_questions": 6.130081300813008,
+    "classes": {
+     "HARMLESS": 99,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 9,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 4,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.13129973474801063
+   },
+   "policy_first_k0": {
+    "recovered": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.275750252460491,
+    "n_regret_defined": 105,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 24,
+     "HARMLESS": 80,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.5298013245033113
+   },
+   "policy_first_k1": {
+    "recovered": [
+     0.6666666666666666,
+     0.5772357723577236,
+     0.7479674796747967
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.1885645455062913,
+    "n_regret_defined": 106,
+    "mean_questions": 2.227642276422764,
+    "classes": {
+     "TIE_DEPENDENT": 3,
+     "CONSEQUENTIAL_SUBOPTIMAL": 21,
+     "HARMLESS": 82,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 9,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.29927007299270075
+   },
+   "policy_first_k2": {
+    "recovered": [
+     0.7073170731707317,
+     0.6260162601626016,
+     0.7886178861788617
+    ],
+    "feasible": [
+     0.8699186991869918,
+     0.8048780487804879,
+     0.926829268292683
+    ],
+    "mean_rel_regret_defined": 0.1806940309111303,
+    "n_regret_defined": 107,
+    "mean_questions": 3.227642276422764,
+    "classes": {
+     "HARMLESS": 87,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "NO_DECISION_INFEASIBLE": 2,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.21914357682619648
+   },
+   "policy_first_k3": {
+    "recovered": [
+     0.7560975609756098,
+     0.6747967479674797,
+     0.8292682926829268
+    ],
+    "feasible": [
+     0.8943089430894309,
+     0.8373983739837398,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.04552958164985102,
+    "n_regret_defined": 110,
+    "mean_questions": 4.195121951219512,
+    "classes": {
+     "HARMLESS": 93,
+     "CONSEQUENTIAL_SUBOPTIMAL": 15,
+     "NO_DECISION_INFEASIBLE": 2,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.18023255813953487
+   },
+   "policy_first_k4": {
+    "recovered": [
+     0.7642276422764228,
+     0.6908536585365855,
+     0.8373983739837398
+    ],
+    "feasible": [
+     0.8943089430894309,
+     0.8373983739837398,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.03903607515634453,
+    "n_regret_defined": 110,
+    "mean_questions": 5.162601626016261,
+    "classes": {
+     "HARMLESS": 94,
+     "CONSEQUENTIAL_SUBOPTIMAL": 12,
+     "NO_DECISION_INFEASIBLE": 2,
+     "TIE_DEPENDENT": 4,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.14803149606299212
+   },
+   "policy_first_k5": {
+    "recovered": [
+     0.8048780487804879,
+     0.7317073170731707,
+     0.8699186991869918
+    ],
+    "feasible": [
+     0.8943089430894309,
+     0.8373983739837398,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.03345899719752516,
+    "n_regret_defined": 110,
+    "mean_questions": 6.130081300813008,
+    "classes": {
+     "HARMLESS": 99,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 8,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.13129973474801063
+   },
+   "policy_last_k0": {
+    "recovered": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.275750252460491,
+    "n_regret_defined": 105,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 24,
+     "HARMLESS": 80,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.5298013245033113
+   },
+   "policy_last_k1": {
+    "recovered": [
+     0.6666666666666666,
+     0.5853658536585366,
+     0.7479674796747967
+    ],
+    "feasible": [
+     0.8617886178861789,
+     0.7967479674796748,
+     0.9186991869918699
+    ],
+    "mean_rel_regret_defined": 0.26614566385197275,
+    "n_regret_defined": 107,
+    "mean_questions": 2.227642276422764,
+    "classes": {
+     "TIE_DEPENDENT": 6,
+     "HARMLESS": 82,
+     "CONSEQUENTIAL_SUBOPTIMAL": 19,
+     "NO_DECISION_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.29927007299270075
+   },
+   "policy_last_k2": {
+    "recovered": [
+     0.7154471544715447,
+     0.6341463414634146,
+     0.7886178861788617
+    ],
+    "feasible": [
+     0.8699186991869918,
+     0.8048780487804879,
+     0.926829268292683
+    ],
+    "mean_rel_regret_defined": 0.2592631269376394,
+    "n_regret_defined": 107,
+    "mean_questions": 3.227642276422764,
+    "classes": {
+     "HARMLESS": 88,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 15,
+     "TIE_DEPENDENT": 4,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.2216624685138539
+   },
+   "policy_last_k3": {
+    "recovered": [
+     0.7804878048780488,
+     0.7073170731707317,
+     0.8536585365853658
+    ],
+    "feasible": [
+     0.8943089430894309,
+     0.8373983739837398,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.24442868448186758,
+    "n_regret_defined": 110,
+    "mean_questions": 4.195121951219512,
+    "classes": {
+     "HARMLESS": 96,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 12,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.18604651162790697
+   },
+   "policy_last_k4": {
+    "recovered": [
+     0.7886178861788617,
+     0.7154471544715447,
+     0.8538617886178832
+    ],
+    "feasible": [
+     0.8943089430894309,
+     0.8373983739837398,
+     0.943089430894309
+    ],
+    "mean_rel_regret_defined": 0.16459913902732218,
+    "n_regret_defined": 110,
+    "mean_questions": 5.162601626016261,
+    "classes": {
+     "HARMLESS": 97,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.152755905511811
+   },
+   "policy_last_k5": {
+    "recovered": [
+     0.8130081300813008,
+     0.7398373983739838,
+     0.8780487804878049
+    ],
+    "feasible": [
+     0.9105691056910569,
+     0.8536585365853658,
+     0.959349593495935
+    ],
+    "mean_rel_regret_defined": 0.15528231766714037,
+    "n_regret_defined": 112,
+    "mean_questions": 6.130081300813008,
+    "classes": {
+     "HARMLESS": 100,
+     "NO_DECISION_INFEASIBLE": 2,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "NO_DECISION_UNBOUNDED": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 3,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.13262599469496023
+   },
+   "policy_random_k0": {
+    "recovered": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "feasible": [
+     0.8536585365853658,
+     0.7886178861788617,
+     0.9105691056910569
+    ],
+    "mean_rel_regret_defined": 0.27575025246049106,
+    "n_regret_defined": 105,
+    "mean_questions": 1.2276422764227641,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.5298013245033113
+   },
+   "policy_random_k1": {
+    "recovered": [
+     0.6660569105691058,
+     0.5836178861788618,
+     0.7466280487804878
+    ],
+    "feasible": [
+     0.861219512195122,
+     0.7990640243902439,
+     0.9168729674796747
+    ],
+    "mean_rel_regret_defined": 0.23149555102437636,
+    "n_regret_defined": 113,
+    "mean_questions": 2.227642276422764,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.2989963503649635
+   },
+   "policy_random_k2": {
+    "recovered": [
+     0.6852845528455286,
+     0.6063790650406504,
+     0.7620325203252033
+    ],
+    "feasible": [
+     0.8689837398373984,
+     0.8099186991869919,
+     0.9228882113821137
+    ],
+    "mean_rel_regret_defined": 0.20398008635369766,
+    "n_regret_defined": 113,
+    "mean_questions": 3.227642276422764,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.21231738035264489
+   },
+   "policy_random_k3": {
+    "recovered": [
+     0.7031300813008129,
+     0.6279664634146342,
+     0.7766280487804879
+    ],
+    "feasible": [
+     0.8760975609756096,
+     0.819430894308943,
+     0.9283343495934959
+    ],
+    "mean_rel_regret_defined": 0.17922011381321032,
+    "n_regret_defined": 113,
+    "mean_questions": 4.195121951219512,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1676065891472868
+   },
+   "policy_random_k4": {
+    "recovered": [
+     0.7258943089430895,
+     0.6540243902439025,
+     0.7957723577235772
+    ],
+    "feasible": [
+     0.8838617886178862,
+     0.8288607723577236,
+     0.933780487804878
+    ],
+    "mean_rel_regret_defined": 0.15251249963176686,
+    "n_regret_defined": 113,
+    "mean_questions": 5.162601626016261,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.14060629921259843
+   },
+   "policy_random_k5": {
+    "recovered": [
+     0.749349593495935,
+     0.680569105691057,
+     0.8152845528455285
+    ],
+    "feasible": [
+     0.8920731707317072,
+     0.8387804878048781,
+     0.9398384146341463
+    ],
+    "mean_rel_regret_defined": 0.12742450463271232,
+    "n_regret_defined": 113,
+    "mean_questions": 6.130081300813008,
+    "classes": {
+     "RANDOMISED": 122,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.12224137931034483
+   }
+  },
+  "paired": [
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy",
+    "diff": [
+     0.07317073170731707,
+     0.032520325203252036,
+     0.12195121951219512
+    ],
+    "a_only": 9,
+    "b_only": 0,
+    "p": 0.00390625,
+    "p_holm": 0.01171875
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_last_k3",
+    "diff": [
+     -0.056910569105691054,
+     -0.12195121951219512,
+     0.008130081300813009
+    ],
+    "a_only": 5,
+    "b_only": 12,
+    "p": 0.143463134765625,
+    "p_holm": 0.28692626953125
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_first_k3",
+    "diff": [
+     -0.032520325203252036,
+     -0.08130081300813008,
+     0.008130081300813009
+    ],
+    "a_only": 2,
+    "b_only": 6,
+    "p": 0.2890625,
+    "p_holm": 0.2890625
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_random_k3",
+    "diff": [
+     0.02044715447154471,
+     -0.013415650406504064,
+     0.0570741869918699
+    ],
+    "a_only": 9,
+    "b_only": 17,
+    "p": null,
+    "p_holm": null
+   },
+   {
+    "a": "policy",
+    "b": "none",
+    "diff": [
+     0.6504065040650406,
+     0.5609756097560976,
+     0.7317073170731707
+    ],
+    "a_only": 80,
+    "b_only": 0,
+    "p": 1.6543612251060553e-24,
+    "p_holm": 8.271806125530277e-24
+   },
+   {
+    "a": "oracle_selection",
+    "b": "policy_sensitivity_k3",
+    "diff": [
+     0.15447154471544716,
+     0.0975609756097561,
+     0.21951219512195122
+    ],
+    "a_only": 19,
+    "b_only": 0,
+    "p": 3.814697265625e-06,
+    "p_holm": 1.52587890625e-05
+   }
+  ],
+  "family": {
+   "DIRECTION": {
+    "n": 58,
+    "none": 0.0,
+    "policy": 0.8103448275862069,
+    "policy_sensitivity_k3": 0.8103448275862069,
+    "policy_last_k3": 0.8103448275862069,
+    "policy_random_k3": 0.8103448275862069,
+    "oracle_selection": 0.8448275862068966
+   },
+   "SIGN": {
+    "n": 19,
+    "none": 0.0,
+    "policy": 0.8421052631578947,
+    "policy_sensitivity_k3": 0.8421052631578947,
+    "policy_last_k3": 0.8421052631578947,
+    "policy_random_k3": 0.8421052631578947,
+    "oracle_selection": 0.8421052631578947
+   },
+   "UNIT_SCALE": {
+    "n": 23,
+    "none": 0.0,
+    "policy": 0.6086956521739131,
+    "policy_sensitivity_k3": 0.7391304347826086,
+    "policy_last_k3": 0.7391304347826086,
+    "policy_random_k3": 0.7184782608695651,
+    "oracle_selection": 0.9130434782608695
+   },
+   "SWAP": {
+    "n": 12,
+    "none": 0.0,
+    "policy": 0.16666666666666666,
+    "policy_sensitivity_k3": 0.16666666666666666,
+    "policy_last_k3": 0.8333333333333334,
+    "policy_random_k3": 0.22208333333333333,
+    "oracle_selection": 0.9166666666666666
+   },
+   "NUMERIC": {
+    "n": 11,
+    "none": 0.0,
+    "policy": 0.09090909090909091,
+    "policy_sensitivity_k3": 0.6363636363636364,
+    "policy_last_k3": 0.5454545454545454,
+    "policy_random_k3": 0.39045454545454544,
+    "oracle_selection": 1.0
+   }
+  }
+ },
+ "Gemini": {
+  "summary": {
+   "n_policy_dialogues": 214,
+   "n_primary": 132,
+   "failures": {
+    "MAPPING_DIMENSION_MISMATCH": 1
+   },
+   "n_evaluable": 131,
+   "map_status": {
+    "OK": 131
+   },
+   "integrality_differs": 123,
+   "cells_located_all": 128,
+   "cells_located_none": 3,
+   "stated_model_class_matches_label": 131,
+   "solver_flag_lp": {
+    "OPTIMAL": 106,
+    "UNBOUNDED": 17,
+    "INFEASIBLE": 8
+   },
+   "pb_asked": 108,
+   "harmless_verified_evaluable": 36,
+   "harmless_stay_harmless": {
+    "none": 0.8888888888888888,
+    "policy": 0.8888888888888888,
+    "policy_sensitivity_k3": 0.8888888888888888,
+    "oracle_selection": 0.8888888888888888
+   },
+   "no_decision_after_correction": {
+    "policy": 0,
+    "policy_sensitivity_k3": 0,
+    "policy_last_k3": 0,
+    "confirm_sensitivity_k3": 0
+   }
+  },
+  "table": {
+   "none": {
+    "recovered": [
+     0.007575757575757576,
+     0.0,
+     0.022727272727272728
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.1308946553832,
+    "n_regret_defined": 87,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "CONSEQUENTIAL_SUBOPTIMAL": 84,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "policy": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.2501418302711279,
+    "n_regret_defined": 117,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "policy_solver_optimistic": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8939393939393939,
+     0.8409090909090909,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.24858695600329347,
+    "n_regret_defined": 118,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_UNBOUNDED": 2,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "oracle_selection": {
+    "recovered": [
+     0.9015151515151515,
+     0.8484848484848485,
+     0.946969696969697
+    ],
+    "feasible": [
+     0.9545454545454546,
+     0.9166666666666666,
+     0.9848484848484849
+    ],
+    "mean_rel_regret_defined": 0.07696853573120024,
+    "n_regret_defined": 126,
+    "mean_questions": 1.0,
+    "classes": {
+     "HARMLESS": 119,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 3,
+     "CONSEQUENTIAL_SUBOPTIMAL": 4,
+     "CONSEQUENTIAL_INFEASIBLE": 2,
+     "NO_DECISION_UNBOUNDED": 2,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.8939393939393939
+   },
+   "confirm_sensitivity_k0": {
+    "recovered": [
+     0.007575757575757576,
+     0.0,
+     0.022727272727272728
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.1308946553832,
+    "n_regret_defined": 87,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "CONSEQUENTIAL_SUBOPTIMAL": 84,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_sensitivity_k1": {
+    "recovered": [
+     0.03787878787878788,
+     0.007575757575757576,
+     0.07575757575757576
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.00651852108193,
+    "n_regret_defined": 87,
+    "mean_questions": 1.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "CONSEQUENTIAL_SUBOPTIMAL": 80,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 5
+    },
+    "recovery_gain_per_question": 0.030303030303030304
+   },
+   "confirm_sensitivity_k2": {
+    "recovered": [
+     0.06818181818181818,
+     0.030303030303030304,
+     0.11363636363636363
+    ],
+    "feasible": [
+     0.6742424242424242,
+     0.5909090909090909,
+     0.75
+    ],
+    "mean_rel_regret_defined": 82.91603041903059,
+    "n_regret_defined": 89,
+    "mean_questions": 2.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 18,
+     "CONSEQUENTIAL_SUBOPTIMAL": 76,
+     "NO_DECISION_UNBOUNDED": 16,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 9
+    },
+    "recovery_gain_per_question": 0.0303030303030303
+   },
+   "confirm_sensitivity_k3": {
+    "recovered": [
+     0.14393939393939395,
+     0.08333333333333333,
+     0.20454545454545456
+    ],
+    "feasible": [
+     0.6893939393939394,
+     0.6060606060606061,
+     0.7651515151515151
+    ],
+    "mean_rel_regret_defined": 77.50234237849274,
+    "n_regret_defined": 91,
+    "mean_questions": 2.992424242424242,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 66,
+     "NO_DECISION_UNBOUNDED": 16,
+     "TIE_DEPENDENT": 6,
+     "HARMLESS": 19,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 8
+    },
+    "recovery_gain_per_question": 0.045569620253164564
+   },
+   "confirm_sensitivity_k4": {
+    "recovered": [
+     0.22727272727272727,
+     0.1590909090909091,
+     0.29545454545454547
+    ],
+    "feasible": [
+     0.7045454545454546,
+     0.6212121212121212,
+     0.7803030303030303
+    ],
+    "mean_rel_regret_defined": 75.80949848645966,
+    "n_regret_defined": 93,
+    "mean_questions": 3.984848484848485,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "CONSEQUENTIAL_SUBOPTIMAL": 58,
+     "HARMLESS": 30,
+     "TIE_DEPENDENT": 5,
+     "NO_DECISION_UNBOUNDED": 15,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 7
+    },
+    "recovery_gain_per_question": 0.055133079847908745
+   },
+   "confirm_sensitivity_k5": {
+    "recovered": [
+     0.26515151515151514,
+     0.1893939393939394,
+     0.3409090909090909
+    ],
+    "feasible": [
+     0.7121212121212122,
+     0.6287878787878788,
+     0.7878787878787878
+    ],
+    "mean_rel_regret_defined": 74.98926521193815,
+    "n_regret_defined": 94,
+    "mean_questions": 4.9772727272727275,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 15,
+     "CONSEQUENTIAL_SUBOPTIMAL": 54,
+     "HARMLESS": 35,
+     "TIE_DEPENDENT": 5,
+     "NO_DECISION_UNBOUNDED": 15,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 7
+    },
+    "recovery_gain_per_question": 0.0517503805175038
+   },
+   "confirm_first_k0": {
+    "recovered": [
+     0.007575757575757576,
+     0.0,
+     0.022727272727272728
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.1308946553832,
+    "n_regret_defined": 87,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "CONSEQUENTIAL_SUBOPTIMAL": 84,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_first_k1": {
+    "recovered": [
+     0.07575757575757576,
+     0.030303030303030304,
+     0.12121212121212122
+    ],
+    "feasible": [
+     0.6893939393939394,
+     0.6060606060606061,
+     0.7651515151515151
+    ],
+    "mean_rel_regret_defined": 81.37073198850119,
+    "n_regret_defined": 91,
+    "mean_questions": 1.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 15,
+     "CONSEQUENTIAL_SUBOPTIMAL": 76,
+     "TIE_DEPENDENT": 5,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 10
+    },
+    "recovery_gain_per_question": 0.06818181818181818
+   },
+   "confirm_first_k2": {
+    "recovered": [
+     0.20454545454545456,
+     0.13636363636363635,
+     0.2727272727272727
+    ],
+    "feasible": [
+     0.7272727272727273,
+     0.6515151515151515,
+     0.803030303030303
+    ],
+    "mean_rel_regret_defined": 77.10402262539128,
+    "n_regret_defined": 96,
+    "mean_questions": 2.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 14,
+     "CONSEQUENTIAL_SUBOPTIMAL": 66,
+     "HARMLESS": 27,
+     "NO_DECISION_UNBOUNDED": 15,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 6
+    },
+    "recovery_gain_per_question": 0.0984848484848485
+   },
+   "confirm_first_k3": {
+    "recovered": [
+     0.2727272727272727,
+     0.19696969696969696,
+     0.3484848484848485
+    ],
+    "feasible": [
+     0.7575757575757576,
+     0.6818181818181818,
+     0.8257575757575758
+    ],
+    "mean_rel_regret_defined": 73.85779829056798,
+    "n_regret_defined": 100,
+    "mean_questions": 2.992424242424242,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 61,
+     "HARMLESS": 36,
+     "NO_DECISION_UNBOUNDED": 14,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": 0.08860759493670886
+   },
+   "confirm_first_k4": {
+    "recovered": [
+     0.3181818181818182,
+     0.24242424242424243,
+     0.4015151515151515
+    ],
+    "feasible": [
+     0.7651515151515151,
+     0.6893939393939394,
+     0.8333333333333334
+    ],
+    "mean_rel_regret_defined": 69.81949051077768,
+    "n_regret_defined": 101,
+    "mean_questions": 3.984848484848485,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 56,
+     "HARMLESS": 42,
+     "NO_DECISION_UNBOUNDED": 14,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.0779467680608365
+   },
+   "confirm_first_k5": {
+    "recovered": [
+     0.3712121212121212,
+     0.2878787878787879,
+     0.45454545454545453
+    ],
+    "feasible": [
+     0.7803030303030303,
+     0.7045454545454546,
+     0.8484848484848485
+    ],
+    "mean_rel_regret_defined": 68.44627688313133,
+    "n_regret_defined": 103,
+    "mean_questions": 4.9772727272727275,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "CONSEQUENTIAL_SUBOPTIMAL": 51,
+     "HARMLESS": 49,
+     "NO_DECISION_UNBOUNDED": 14,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.0730593607305936
+   },
+   "confirm_last_k0": {
+    "recovered": [
+     0.007575757575757576,
+     0.0,
+     0.022727272727272728
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.1308946553832,
+    "n_regret_defined": 87,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "CONSEQUENTIAL_SUBOPTIMAL": 84,
+     "NO_DECISION_UNBOUNDED": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_INFEASIBLE": 8,
+     "HARMLESS": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_last_k1": {
+    "recovered": [
+     0.09090909090909091,
+     0.045454545454545456,
+     0.14393939393939395
+    ],
+    "feasible": [
+     0.7272727272727273,
+     0.6515151515151515,
+     0.803030303030303
+    ],
+    "mean_rel_regret_defined": 77.14983293696457,
+    "n_regret_defined": 96,
+    "mean_questions": 1.0,
+    "classes": {
+     "HARMLESS": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 80,
+     "NO_DECISION_UNBOUNDED": 16,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "CONSEQUENTIAL_INFEASIBLE": 15,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.08333333333333334
+   },
+   "confirm_last_k2": {
+    "recovered": [
+     0.17424242424242425,
+     0.11363636363636363,
+     0.24242424242424243
+    ],
+    "feasible": [
+     0.7575757575757576,
+     0.6818181818181818,
+     0.8257575757575758
+    ],
+    "mean_rel_regret_defined": 70.88647011628738,
+    "n_regret_defined": 100,
+    "mean_questions": 2.0,
+    "classes": {
+     "HARMLESS": 23,
+     "CONSEQUENTIAL_SUBOPTIMAL": 75,
+     "NO_DECISION_UNBOUNDED": 16,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "NO_DECISION_INFEASIBLE": 3
+    },
+    "recovery_gain_per_question": 0.08333333333333334
+   },
+   "confirm_last_k3": {
+    "recovered": [
+     0.22727272727272727,
+     0.1590909090909091,
+     0.29545454545454547
+    ],
+    "feasible": [
+     0.7803030303030303,
+     0.7045454545454546,
+     0.8484848484848485
+    ],
+    "mean_rel_regret_defined": 68.80632225204069,
+    "n_regret_defined": 103,
+    "mean_questions": 2.992424242424242,
+    "classes": {
+     "HARMLESS": 30,
+     "CONSEQUENTIAL_SUBOPTIMAL": 69,
+     "NO_DECISION_UNBOUNDED": 16,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "NO_DECISION_INFEASIBLE": 2
+    },
+    "recovery_gain_per_question": 0.07341772151898734
+   },
+   "confirm_last_k4": {
+    "recovered": [
+     0.3106060606060606,
+     0.23484848484848486,
+     0.38636363636363635
+    ],
+    "feasible": [
+     0.803030303030303,
+     0.7348484848484849,
+     0.8636363636363636
+    ],
+    "mean_rel_regret_defined": 66.74259853401597,
+    "n_regret_defined": 106,
+    "mean_questions": 3.984848484848485,
+    "classes": {
+     "HARMLESS": 41,
+     "CONSEQUENTIAL_SUBOPTIMAL": 62,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_UNBOUNDED": 15,
+     "FAILED": 1,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_INFEASIBLE": 2
+    },
+    "recovery_gain_per_question": 0.07604562737642585
+   },
+   "confirm_last_k5": {
+    "recovered": [
+     0.36363636363636365,
+     0.2803030303030303,
+     0.44696969696969696
+    ],
+    "feasible": [
+     0.8181818181818182,
+     0.75,
+     0.8787878787878788
+    ],
+    "mean_rel_regret_defined": 65.35591786316708,
+    "n_regret_defined": 108,
+    "mean_questions": 4.9772727272727275,
+    "classes": {
+     "HARMLESS": 48,
+     "CONSEQUENTIAL_SUBOPTIMAL": 58,
+     "NO_DECISION_UNBOUNDED": 15,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_INFEASIBLE": 2
+    },
+    "recovery_gain_per_question": 0.0715372907153729
+   },
+   "confirm_random_k0": {
+    "recovered": [
+     0.007575757575757576,
+     0.0,
+     0.022727272727272728
+    ],
+    "feasible": [
+     0.6590909090909091,
+     0.5757575757575758,
+     0.7424242424242424
+    ],
+    "mean_rel_regret_defined": 85.1308946553832,
+    "n_regret_defined": 87,
+    "mean_questions": 0.0,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_random_k1": {
+    "recovered": [
+     0.054090909090909085,
+     0.03954545454545455,
+     0.07344791666666665
+    ],
+    "feasible": [
+     0.6810227272727273,
+     0.6023844696969697,
+     0.7559100378787879
+    ],
+    "mean_rel_regret_defined": 63.94941782595499,
+    "n_regret_defined": 115,
+    "mean_questions": 1.0,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04651515151515151
+   },
+   "confirm_random_k2": {
+    "recovered": [
+     0.10329545454545452,
+     0.08166666666666667,
+     0.12753787878787878
+    ],
+    "feasible": [
+     0.7041666666666666,
+     0.6306060606060607,
+     0.7741676136363637
+    ],
+    "mean_rel_regret_defined": 63.589757704578766,
+    "n_regret_defined": 115,
+    "mean_questions": 2.0,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04785984848484848
+   },
+   "confirm_random_k3": {
+    "recovered": [
+     0.15359848484848487,
+     0.1238626893939394,
+     0.18507765151515146
+    ],
+    "feasible": [
+     0.7270833333333333,
+     0.6576496212121212,
+     0.7925407196969697
+    ],
+    "mean_rel_regret_defined": 63.247537121493416,
+    "n_regret_defined": 115,
+    "mean_questions": 2.992424242424242,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04879746835443039
+   },
+   "confirm_random_k4": {
+    "recovered": [
+     0.20564393939393935,
+     0.16731060606060608,
+     0.2451524621212121
+    ],
+    "feasible": [
+     0.7504545454545455,
+     0.6843929924242425,
+     0.8118210227272726
+    ],
+    "mean_rel_regret_defined": 62.86397540937235,
+    "n_regret_defined": 115,
+    "mean_questions": 3.984848484848485,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.049705323193916344
+   },
+   "confirm_random_k5": {
+    "recovered": [
+     0.2593181818181818,
+     0.21204450757575757,
+     0.30704829545454543
+    ],
+    "feasible": [
+     0.7735984848484849,
+     0.7102253787878787,
+     0.8323513257575758
+    ],
+    "mean_rel_regret_defined": 62.48780704213153,
+    "n_regret_defined": 115,
+    "mean_questions": 4.9772727272727275,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.05057838660578386
+   },
+   "policy_sensitivity_k0": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.2501418302711279,
+    "n_regret_defined": 117,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "policy_sensitivity_k1": {
+    "recovered": [
+     0.7424242424242424,
+     0.6666666666666666,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.1750884114677091,
+    "n_regret_defined": 117,
+    "mean_questions": 2.6136363636363638,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 98,
+     "CONSEQUENTIAL_SUBOPTIMAL": 17,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.2811594202898551
+   },
+   "policy_sensitivity_k2": {
+    "recovered": [
+     0.75,
+     0.6742424242424242,
+     0.8181818181818182
+    ],
+    "feasible": [
+     0.8939393939393939,
+     0.8409090909090909,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.1736046113705251,
+    "n_regret_defined": 118,
+    "mean_questions": 3.6136363636363638,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 9,
+     "HARMLESS": 99,
+     "CONSEQUENTIAL_SUBOPTIMAL": 15,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.20545073375262055
+   },
+   "policy_sensitivity_k3": {
+    "recovered": [
+     0.7954545454545454,
+     0.7272727272727273,
+     0.8636363636363636
+    ],
+    "feasible": [
+     0.9090909090909091,
+     0.8560606060606061,
+     0.9545454545454546
+    ],
+    "mean_rel_regret_defined": 0.10460358257339776,
+    "n_regret_defined": 120,
+    "mean_questions": 4.606060606060606,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "HARMLESS": 105,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "TIE_DEPENDENT": 5,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.17105263157894735
+   },
+   "policy_sensitivity_k4": {
+    "recovered": [
+     0.8181818181818182,
+     0.75,
+     0.8787878787878788
+    ],
+    "feasible": [
+     0.9090909090909091,
+     0.8560606060606061,
+     0.9545454545454546
+    ],
+    "mean_rel_regret_defined": 0.09354695590232728,
+    "n_regret_defined": 120,
+    "mean_questions": 5.598484848484849,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "HARMLESS": 108,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 9,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.14479025710419485
+   },
+   "policy_sensitivity_k5": {
+    "recovered": [
+     0.8484848484848485,
+     0.7878787878787878,
+     0.9090909090909091
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.09025773685079075,
+    "n_regret_defined": 121,
+    "mean_questions": 6.590909090909091,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "HARMLESS": 112,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 6,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.12758620689655173
+   },
+   "policy_first_k0": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.2501418302711279,
+    "n_regret_defined": 117,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "policy_first_k1": {
+    "recovered": [
+     0.75,
+     0.6742424242424242,
+     0.8181818181818182
+    ],
+    "feasible": [
+     0.9015151515151515,
+     0.8484848484848485,
+     0.946969696969697
+    ],
+    "mean_rel_regret_defined": 0.24593776589682323,
+    "n_regret_defined": 119,
+    "mean_questions": 2.6136363636363638,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "HARMLESS": 99,
+     "CONSEQUENTIAL_SUBOPTIMAL": 16,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.28405797101449276
+   },
+   "policy_first_k2": {
+    "recovered": [
+     0.7878787878787878,
+     0.7196969696969697,
+     0.8560606060606061
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.23886791183469508,
+    "n_regret_defined": 121,
+    "mean_questions": 3.6136363636363638,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "HARMLESS": 104,
+     "CONSEQUENTIAL_SUBOPTIMAL": 14,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.21593291404612158
+   },
+   "policy_first_k3": {
+    "recovered": [
+     0.7954545454545454,
+     0.7272727272727273,
+     0.8636363636363636
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.23852640510701256,
+    "n_regret_defined": 121,
+    "mean_questions": 4.606060606060606,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "HARMLESS": 105,
+     "CONSEQUENTIAL_SUBOPTIMAL": 13,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.17105263157894735
+   },
+   "policy_first_k4": {
+    "recovered": [
+     0.8181818181818182,
+     0.75,
+     0.8787878787878788
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.1002924799412692,
+    "n_regret_defined": 121,
+    "mean_questions": 5.598484848484849,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "HARMLESS": 108,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.14479025710419485
+   },
+   "policy_first_k5": {
+    "recovered": [
+     0.8333333333333334,
+     0.7651515151515151,
+     0.8939393939393939
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.09561207135873027,
+    "n_regret_defined": 121,
+    "mean_questions": 6.590909090909091,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "HARMLESS": 110,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 8,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.1252873563218391
+   },
+   "policy_last_k0": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.2501418302711279,
+    "n_regret_defined": 117,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "policy_last_k1": {
+    "recovered": [
+     0.7575757575757576,
+     0.6818181818181818,
+     0.8257575757575758
+    ],
+    "feasible": [
+     0.9015151515151515,
+     0.8484848484848485,
+     0.946969696969697
+    ],
+    "mean_rel_regret_defined": 0.24590527029997658,
+    "n_regret_defined": 119,
+    "mean_questions": 2.6136363636363638,
+    "classes": {
+     "HARMLESS": 100,
+     "CONSEQUENTIAL_SUBOPTIMAL": 16,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.28695652173913044
+   },
+   "policy_last_k2": {
+    "recovered": [
+     0.7878787878787878,
+     0.7196969696969697,
+     0.8560606060606061
+    ],
+    "feasible": [
+     0.9166666666666666,
+     0.8636363636363636,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.24061846649083224,
+    "n_regret_defined": 121,
+    "mean_questions": 3.6136363636363638,
+    "classes": {
+     "HARMLESS": 104,
+     "CONSEQUENTIAL_SUBOPTIMAL": 15,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.21593291404612158
+   },
+   "policy_last_k3": {
+    "recovered": [
+     0.803030303030303,
+     0.7348484848484849,
+     0.8638257575757549
+    ],
+    "feasible": [
+     0.9242424242424242,
+     0.8787878787878788,
+     0.9621212121212122
+    ],
+    "mean_rel_regret_defined": 0.23521093732428963,
+    "n_regret_defined": 122,
+    "mean_questions": 4.606060606060606,
+    "classes": {
+     "HARMLESS": 106,
+     "CONSEQUENTIAL_SUBOPTIMAL": 12,
+     "TIE_DEPENDENT": 4,
+     "FAILED": 1,
+     "NO_DECISION_UNBOUNDED": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.1726973684210526
+   },
+   "policy_last_k4": {
+    "recovered": [
+     0.8409090909090909,
+     0.7803030303030303,
+     0.9015151515151515
+    ],
+    "feasible": [
+     0.9318181818181818,
+     0.8863636363636364,
+     0.9696969696969697
+    ],
+    "mean_rel_regret_defined": 0.15073934455299484,
+    "n_regret_defined": 123,
+    "mean_questions": 5.598484848484849,
+    "classes": {
+     "HARMLESS": 111,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 4,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.14884979702300405
+   },
+   "policy_last_k5": {
+    "recovered": [
+     0.8560606060606061,
+     0.7954545454545454,
+     0.9090909090909091
+    ],
+    "feasible": [
+     0.946969696969697,
+     0.9090909090909091,
+     0.9772727272727273
+    ],
+    "mean_rel_regret_defined": 0.1483275150401469,
+    "n_regret_defined": 125,
+    "mean_questions": 6.590909090909091,
+    "classes": {
+     "HARMLESS": 113,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 2,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.12873563218390804
+   },
+   "policy_random_k0": {
+    "recovered": [
+     0.7348484848484849,
+     0.6590909090909091,
+     0.8106060606060606
+    ],
+    "feasible": [
+     0.8863636363636364,
+     0.8333333333333334,
+     0.9393939393939394
+    ],
+    "mean_rel_regret_defined": 0.2501418302711279,
+    "n_regret_defined": 117,
+    "mean_questions": 1.6136363636363635,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.45070422535211274
+   },
+   "policy_random_k1": {
+    "recovered": [
+     0.7491287878787878,
+     0.6759839015151514,
+     0.8175814393939393
+    ],
+    "feasible": [
+     0.8939393939393939,
+     0.8414772727272729,
+     0.941780303030303
+    ],
+    "mean_rel_regret_defined": 0.21680325283870833,
+    "n_regret_defined": 125,
+    "mean_questions": 2.6136363636363638,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.28372463768115935
+   },
+   "policy_random_k2": {
+    "recovered": [
+     0.7647348484848484,
+     0.6957566287878788,
+     0.8290918560606061
+    ],
+    "feasible": [
+     0.9010984848484848,
+     0.8515520833333333,
+     0.9450378787878788
+    ],
+    "mean_rel_regret_defined": 0.20017250665873376,
+    "n_regret_defined": 125,
+    "mean_questions": 3.6136363636363638,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.20952830188679242
+   },
+   "policy_random_k3": {
+    "recovered": [
+     0.7809469696969698,
+     0.7149611742424242,
+     0.8418570075757575
+    ],
+    "feasible": [
+     0.9088257575757576,
+     0.8621212121212122,
+     0.9501155303030302
+    ],
+    "mean_rel_regret_defined": 0.18365935741866146,
+    "n_regret_defined": 125,
+    "mean_questions": 4.606060606060606,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1679029605263158
+   },
+   "policy_random_k4": {
+    "recovered": [
+     0.7989015151515151,
+     0.7370823863636363,
+     0.8563636363636363
+    ],
+    "feasible": [
+     0.9163636363636364,
+     0.871778409090909,
+     0.9550000000000001
+    ],
+    "mean_rel_regret_defined": 0.16722093135690888,
+    "n_regret_defined": 125,
+    "mean_questions": 5.598484848484849,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1413464140730717
+   },
+   "policy_random_k5": {
+    "recovered": [
+     0.8165530303030303,
+     0.7566278409090909,
+     0.8715539772727274
+    ],
+    "feasible": [
+     0.9237878787878788,
+     0.8808333333333334,
+     0.9609867424242423
+    ],
+    "mean_rel_regret_defined": 0.15042287062986243,
+    "n_regret_defined": 125,
+    "mean_questions": 6.590909090909091,
+    "classes": {
+     "RANDOMISED": 131,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.12274137931034483
+   }
+  },
+  "paired": [
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy",
+    "diff": [
+     0.06060606060606061,
+     0.022727272727272728,
+     0.10606060606060606
+    ],
+    "a_only": 8,
+    "b_only": 0,
+    "p": 0.0078125,
+    "p_holm": 0.0234375
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_last_k3",
+    "diff": [
+     -0.007575757575757576,
+     -0.05303030303030303,
+     0.03787878787878788
+    ],
+    "a_only": 5,
+    "b_only": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_first_k3",
+    "diff": [
+     0.0,
+     -0.06060606060606061,
+     0.05303030303030303
+    ],
+    "a_only": 7,
+    "b_only": 7,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_random_k3",
+    "diff": [
+     0.014507575757575756,
+     -0.016174242424242424,
+     0.04753882575757573
+    ],
+    "a_only": 8,
+    "b_only": 13,
+    "p": null,
+    "p_holm": null
+   },
+   {
+    "a": "policy",
+    "b": "none",
+    "diff": [
+     0.7272727272727273,
+     0.6515151515151515,
+     0.803030303030303
+    ],
+    "a_only": 96,
+    "b_only": 0,
+    "p": 2.524354896707238e-29,
+    "p_holm": 1.262177448353619e-28
+   },
+   {
+    "a": "oracle_selection",
+    "b": "policy_sensitivity_k3",
+    "diff": [
+     0.10606060606060606,
+     0.06060606060606061,
+     0.1590909090909091
+    ],
+    "a_only": 14,
+    "b_only": 0,
+    "p": 0.0001220703125,
+    "p_holm": 0.00048828125
+   }
+  ],
+  "family": {
+   "DIRECTION": {
+    "n": 58,
+    "none": 0.0,
+    "policy": 0.896551724137931,
+    "policy_sensitivity_k3": 0.896551724137931,
+    "policy_last_k3": 0.896551724137931,
+    "policy_random_k3": 0.896551724137931,
+    "oracle_selection": 0.9137931034482759
+   },
+   "SIGN": {
+    "n": 29,
+    "none": 0.0,
+    "policy": 0.8620689655172413,
+    "policy_sensitivity_k3": 0.8620689655172413,
+    "policy_last_k3": 0.8620689655172413,
+    "policy_random_k3": 0.8620689655172413,
+    "oracle_selection": 0.8620689655172413
+   },
+   "UNIT_SCALE": {
+    "n": 23,
+    "none": 0.043478260869565216,
+    "policy": 0.5652173913043478,
+    "policy_sensitivity_k3": 0.6521739130434783,
+    "policy_last_k3": 0.6521739130434783,
+    "policy_random_k3": 0.653913043478261,
+    "oracle_selection": 0.8260869565217391
+   },
+   "SWAP": {
+    "n": 9,
+    "none": 0.0,
+    "policy": 0.4444444444444444,
+    "policy_sensitivity_k3": 0.4444444444444444,
+    "policy_last_k3": 0.6666666666666666,
+    "policy_random_k3": 0.518888888888889,
+    "oracle_selection": 1.0
+   },
+   "NUMERIC": {
+    "n": 13,
+    "none": 0.0,
+    "policy": 0.23076923076923078,
+    "policy_sensitivity_k3": 0.6923076923076923,
+    "policy_last_k3": 0.6153846153846154,
+    "policy_random_k3": 0.49038461538461536,
+    "oracle_selection": 1.0
+   }
+  }
+ },
+ "Claude": {
+  "summary": {
+   "n_policy_dialogues": 213,
+   "n_primary": 126,
+   "failures": {
+    "EXTRACTION_UNPARSEABLE": 1
+   },
+   "n_evaluable": 125,
+   "map_status": {
+    "OK": 125
+   },
+   "integrality_differs": 101,
+   "cells_located_all": 124,
+   "cells_located_none": 0,
+   "stated_model_class_matches_label": 125,
+   "solver_flag_lp": {
+    "OPTIMAL": 107,
+    "UNBOUNDED": 13,
+    "INFEASIBLE": 5
+   },
+   "pb_asked": 102,
+   "harmless_verified_evaluable": 35,
+   "harmless_stay_harmless": {
+    "none": 0.8571428571428571,
+    "policy": 0.8571428571428571,
+    "policy_sensitivity_k3": 0.8571428571428571,
+    "oracle_selection": 0.8571428571428571
+   },
+   "no_decision_after_correction": {
+    "policy": 0,
+    "policy_sensitivity_k3": 1,
+    "policy_last_k3": 0,
+    "confirm_sensitivity_k3": 1
+   }
+  },
+  "table": {
+   "none": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6825396825396826,
+     0.6031746031746031,
+     0.7619047619047619
+    ],
+    "mean_rel_regret_defined": 97.59265463389549,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 21,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": null
+   },
+   "policy": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 93,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.6642857142857143
+   },
+   "policy_solver_optimistic": {
+    "recovered": [
+     0.746031746031746,
+     0.6666666666666666,
+     0.8174603174603174
+    ],
+    "feasible": [
+     0.8968253968253969,
+     0.8412698412698413,
+     0.9444444444444444
+    ],
+    "mean_rel_regret_defined": 0.04868809567918523,
+    "n_regret_defined": 112,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 94,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.6714285714285714
+   },
+   "oracle_selection": {
+    "recovered": [
+     0.9126984126984127,
+     0.8571428571428571,
+     0.9603174603174603
+    ],
+    "feasible": [
+     0.9523809523809523,
+     0.9126984126984127,
+     0.9841269841269841
+    ],
+    "mean_rel_regret_defined": 0.01528975226454218,
+    "n_regret_defined": 119,
+    "mean_questions": 1.0,
+    "classes": {
+     "HARMLESS": 115,
+     "CONSEQUENTIAL_SUBOPTIMAL": 5,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.9126984126984127
+   },
+   "confirm_sensitivity_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6825396825396826,
+     0.6031746031746031,
+     0.7619047619047619
+    ],
+    "mean_rel_regret_defined": 97.59265463389549,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 21,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_sensitivity_k1": {
+    "recovered": [
+     0.031746031746031744,
+     0.007936507936507936,
+     0.06349206349206349
+    ],
+    "feasible": [
+     0.6904761904761905,
+     0.6111111111111112,
+     0.7698412698412699
+    ],
+    "mean_rel_regret_defined": 96.44745775667586,
+    "n_regret_defined": 87,
+    "mean_questions": 1.0,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 6,
+     "CONSEQUENTIAL_SUBOPTIMAL": 82,
+     "CONSEQUENTIAL_INFEASIBLE": 19,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "HARMLESS": 4
+    },
+    "recovery_gain_per_question": 0.031746031746031744
+   },
+   "confirm_sensitivity_k2": {
+    "recovered": [
+     0.07936507936507936,
+     0.03968253968253968,
+     0.12698412698412698
+    ],
+    "feasible": [
+     0.7142857142857143,
+     0.6349206349206349,
+     0.7936507936507936
+    ],
+    "mean_rel_regret_defined": 93.05246393470814,
+    "n_regret_defined": 90,
+    "mean_questions": 2.0,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 6,
+     "CONSEQUENTIAL_SUBOPTIMAL": 77,
+     "CONSEQUENTIAL_INFEASIBLE": 18,
+     "NO_DECISION_UNBOUNDED": 11,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1,
+     "HARMLESS": 10
+    },
+    "recovery_gain_per_question": 0.03968253968253968
+   },
+   "confirm_sensitivity_k3": {
+    "recovered": [
+     0.1746031746031746,
+     0.1111111111111111,
+     0.24603174603174602
+    ],
+    "feasible": [
+     0.7301587301587301,
+     0.6507936507936508,
+     0.8015873015873016
+    ],
+    "mean_rel_regret_defined": 76.61644813671603,
+    "n_regret_defined": 92,
+    "mean_questions": 2.992063492063492,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 7,
+     "CONSEQUENTIAL_SUBOPTIMAL": 63,
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "NO_DECISION_UNBOUNDED": 11,
+     "HARMLESS": 22,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.05835543766578249
+   },
+   "confirm_sensitivity_k4": {
+    "recovered": [
+     0.25396825396825395,
+     0.18253968253968253,
+     0.3333333333333333
+    ],
+    "feasible": [
+     0.7301587301587301,
+     0.6507936507936508,
+     0.8015873015873016
+    ],
+    "mean_rel_regret_defined": 76.58911108765551,
+    "n_regret_defined": 92,
+    "mean_questions": 3.984126984126984,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 5,
+     "CONSEQUENTIAL_SUBOPTIMAL": 55,
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "HARMLESS": 32,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.06374501992031872
+   },
+   "confirm_sensitivity_k5": {
+    "recovered": [
+     0.3253968253968254,
+     0.24603174603174602,
+     0.40476190476190477
+    ],
+    "feasible": [
+     0.7619047619047619,
+     0.6825396825396826,
+     0.8333333333333334
+    ],
+    "mean_rel_regret_defined": 73.31343240957622,
+    "n_regret_defined": 96,
+    "mean_questions": 4.976190476190476,
+    "classes": {
+     "HARMLESS": 41,
+     "TIE_DEPENDENT": 5,
+     "CONSEQUENTIAL_SUBOPTIMAL": 50,
+     "CONSEQUENTIAL_INFEASIBLE": 13,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": 0.06539074960127592
+   },
+   "confirm_first_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6825396825396826,
+     0.6031746031746031,
+     0.7619047619047619
+    ],
+    "mean_rel_regret_defined": 97.59265463389549,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 21,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_first_k1": {
+    "recovered": [
+     0.07936507936507936,
+     0.03968253968253968,
+     0.12698412698412698
+    ],
+    "feasible": [
+     0.7301587301587301,
+     0.6507936507936508,
+     0.8015873015873016
+    ],
+    "mean_rel_regret_defined": 90.23027568708467,
+    "n_regret_defined": 93,
+    "mean_questions": 1.0,
+    "classes": {
+     "TIE_DEPENDENT": 4,
+     "CONSEQUENTIAL_SUBOPTIMAL": 79,
+     "CONSEQUENTIAL_INFEASIBLE": 16,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 3,
+     "HARMLESS": 10
+    },
+    "recovery_gain_per_question": 0.07936507936507936
+   },
+   "confirm_first_k2": {
+    "recovered": [
+     0.1746031746031746,
+     0.1111111111111111,
+     0.23809523809523808
+    ],
+    "feasible": [
+     0.7857142857142857,
+     0.7142857142857143,
+     0.8571428571428571
+    ],
+    "mean_rel_regret_defined": 81.55420933224877,
+    "n_regret_defined": 99,
+    "mean_questions": 2.0,
+    "classes": {
+     "HARMLESS": 22,
+     "CONSEQUENTIAL_SUBOPTIMAL": 75,
+     "CONSEQUENTIAL_INFEASIBLE": 11,
+     "NO_DECISION_UNBOUNDED": 13,
+     "TIE_DEPENDENT": 2,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 2
+    },
+    "recovery_gain_per_question": 0.0873015873015873
+   },
+   "confirm_first_k3": {
+    "recovered": [
+     0.2619047619047619,
+     0.19047619047619047,
+     0.3412698412698413
+    ],
+    "feasible": [
+     0.8015873015873016,
+     0.7301587301587301,
+     0.873015873015873
+    ],
+    "mean_rel_regret_defined": 79.77646775240149,
+    "n_regret_defined": 101,
+    "mean_questions": 2.992063492063492,
+    "classes": {
+     "HARMLESS": 33,
+     "CONSEQUENTIAL_SUBOPTIMAL": 65,
+     "NO_DECISION_INFEASIBLE": 3,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 13,
+     "TIE_DEPENDENT": 3,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.08753315649867374
+   },
+   "confirm_first_k4": {
+    "recovered": [
+     0.30952380952380953,
+     0.23015873015873015,
+     0.3888888888888889
+    ],
+    "feasible": [
+     0.8095238095238095,
+     0.7380952380952381,
+     0.873015873015873
+    ],
+    "mean_rel_regret_defined": 78.98053594619176,
+    "n_regret_defined": 102,
+    "mean_questions": 3.984126984126984,
+    "classes": {
+     "HARMLESS": 39,
+     "CONSEQUENTIAL_SUBOPTIMAL": 60,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 2
+    },
+    "recovery_gain_per_question": 0.07768924302788845
+   },
+   "confirm_first_k5": {
+    "recovered": [
+     0.373015873015873,
+     0.29365079365079366,
+     0.4603174603174603
+    ],
+    "feasible": [
+     0.8174603174603174,
+     0.746031746031746,
+     0.8809523809523809
+    ],
+    "mean_rel_regret_defined": 78.20445331307333,
+    "n_regret_defined": 103,
+    "mean_questions": 4.976190476190476,
+    "classes": {
+     "HARMLESS": 47,
+     "CONSEQUENTIAL_SUBOPTIMAL": 54,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 13,
+     "TIE_DEPENDENT": 2,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 1
+    },
+    "recovery_gain_per_question": 0.07496012759170653
+   },
+   "confirm_last_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6825396825396826,
+     0.6031746031746031,
+     0.7619047619047619
+    ],
+    "mean_rel_regret_defined": 97.59265463389549,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 21,
+     "CONSEQUENTIAL_SUBOPTIMAL": 85,
+     "NO_DECISION_UNBOUNDED": 13,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "NO_DECISION_INFEASIBLE": 5
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_last_k1": {
+    "recovered": [
+     0.11904761904761904,
+     0.06349206349206349,
+     0.1746031746031746
+    ],
+    "feasible": [
+     0.746031746031746,
+     0.6666666666666666,
+     0.8174603174603174
+    ],
+    "mean_rel_regret_defined": 89.09125806205955,
+    "n_regret_defined": 94,
+    "mean_questions": 1.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 13,
+     "TIE_DEPENDENT": 7,
+     "CONSEQUENTIAL_SUBOPTIMAL": 72,
+     "NO_DECISION_INFEASIBLE": 6,
+     "NO_DECISION_UNBOUNDED": 12,
+     "FAILED": 1,
+     "HARMLESS": 15
+    },
+    "recovery_gain_per_question": 0.11904761904761904
+   },
+   "confirm_last_k2": {
+    "recovered": [
+     0.2619047619047619,
+     0.19047619047619047,
+     0.3412698412698413
+    ],
+    "feasible": [
+     0.7936507936507936,
+     0.7222222222222222,
+     0.8650793650793651
+    ],
+    "mean_rel_regret_defined": 80.55266210360826,
+    "n_regret_defined": 100,
+    "mean_questions": 2.0,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 9,
+     "HARMLESS": 33,
+     "CONSEQUENTIAL_SUBOPTIMAL": 65,
+     "NO_DECISION_UNBOUNDED": 12,
+     "TIE_DEPENDENT": 2,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.13095238095238096
+   },
+   "confirm_last_k3": {
+    "recovered": [
+     0.30158730158730157,
+     0.2222222222222222,
+     0.38095238095238093
+    ],
+    "feasible": [
+     0.8095238095238095,
+     0.7380952380952381,
+     0.873015873015873
+    ],
+    "mean_rel_regret_defined": 78.05871320738665,
+    "n_regret_defined": 103,
+    "mean_questions": 2.992063492063492,
+    "classes": {
+     "TIE_DEPENDENT": 3,
+     "HARMLESS": 38,
+     "CONSEQUENTIAL_SUBOPTIMAL": 62,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.10079575596816975
+   },
+   "confirm_last_k4": {
+    "recovered": [
+     0.3333333333333333,
+     0.25396825396825395,
+     0.42063492063492064
+    ],
+    "feasible": [
+     0.8174603174603174,
+     0.746031746031746,
+     0.8809523809523809
+    ],
+    "mean_rel_regret_defined": 78.04705347553275,
+    "n_regret_defined": 103,
+    "mean_questions": 3.984126984126984,
+    "classes": {
+     "HARMLESS": 42,
+     "CONSEQUENTIAL_SUBOPTIMAL": 59,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "NO_DECISION_UNBOUNDED": 11,
+     "TIE_DEPENDENT": 2,
+     "FAILED": 1,
+     "NO_DECISION_INFEASIBLE": 4
+    },
+    "recovery_gain_per_question": 0.08366533864541832
+   },
+   "confirm_last_k5": {
+    "recovered": [
+     0.3888888888888889,
+     0.30952380952380953,
+     0.47619047619047616
+    ],
+    "feasible": [
+     0.8253968253968254,
+     0.753968253968254,
+     0.8888888888888888
+    ],
+    "mean_rel_regret_defined": 77.28825705677818,
+    "n_regret_defined": 104,
+    "mean_questions": 4.976190476190476,
+    "classes": {
+     "HARMLESS": 49,
+     "CONSEQUENTIAL_SUBOPTIMAL": 54,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "NO_DECISION_UNBOUNDED": 11,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1,
+     "NO_DECISION_INFEASIBLE": 3
+    },
+    "recovery_gain_per_question": 0.07814992025518341
+   },
+   "confirm_random_k0": {
+    "recovered": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "feasible": [
+     0.6825396825396826,
+     0.6031746031746031,
+     0.7619047619047619
+    ],
+    "mean_rel_regret_defined": 97.59265463389549,
+    "n_regret_defined": 86,
+    "mean_questions": 0.0,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": null
+   },
+   "confirm_random_k1": {
+    "recovered": [
+     0.04924603174603174,
+     0.03912698412698413,
+     0.05928571428571429
+    ],
+    "feasible": [
+     0.7047619047619047,
+     0.628094246031746,
+     0.7778184523809523
+    ],
+    "mean_rel_regret_defined": 74.25276267691403,
+    "n_regret_defined": 112,
+    "mean_questions": 1.0,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.04924603174603174
+   },
+   "confirm_random_k2": {
+    "recovered": [
+     0.10440476190476189,
+     0.08396726190476189,
+     0.12444444444444444
+    ],
+    "feasible": [
+     0.729484126984127,
+     0.6592827380952381,
+     0.7969444444444443
+    ],
+    "mean_rel_regret_defined": 72.48355004684335,
+    "n_regret_defined": 113,
+    "mean_questions": 2.0,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.052202380952380945
+   },
+   "confirm_random_k3": {
+    "recovered": [
+     0.15785714285714283,
+     0.12781646825396828,
+     0.18753968253968253
+    ],
+    "feasible": [
+     0.7542857142857142,
+     0.6887301587301587,
+     0.8165099206349207
+    ],
+    "mean_rel_regret_defined": 71.6068074572646,
+    "n_regret_defined": 113,
+    "mean_questions": 2.992063492063492,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.052758620689655165
+   },
+   "confirm_random_k4": {
+    "recovered": [
+     0.2145238095238095,
+     0.17452182539682537,
+     0.25416666666666665
+    ],
+    "feasible": [
+     0.7788095238095237,
+     0.7168630952380953,
+     0.8370654761904761
+    ],
+    "mean_rel_regret_defined": 70.64144831676771,
+    "n_regret_defined": 113,
+    "mean_questions": 3.984126984126984,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.053844621513944216
+   },
+   "confirm_random_k5": {
+    "recovered": [
+     0.2739682539682539,
+     0.2237698412698413,
+     0.32326190476190464
+    ],
+    "feasible": [
+     0.8055555555555557,
+     0.746263888888889,
+     0.860358134920635
+    ],
+    "mean_rel_regret_defined": 69.90931242417068,
+    "n_regret_defined": 113,
+    "mean_questions": 4.976190476190476,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.05505582137161084
+   },
+   "policy_sensitivity_k0": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 93,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.6642857142857143
+   },
+   "policy_sensitivity_k1": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 2.111111111111111,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 93,
+     "CONSEQUENTIAL_INFEASIBLE": 11,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.34962406015037595
+   },
+   "policy_sensitivity_k2": {
+    "recovered": [
+     0.746031746031746,
+     0.6666666666666666,
+     0.8174603174603174
+    ],
+    "feasible": [
+     0.8968253968253969,
+     0.8412698412698413,
+     0.9444444444444444
+    ],
+    "mean_rel_regret_defined": 0.048688095679185216,
+    "n_regret_defined": 112,
+    "mean_questions": 3.111111111111111,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 1,
+     "CONSEQUENTIAL_SUBOPTIMAL": 17,
+     "HARMLESS": 94,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.23979591836734693
+   },
+   "policy_sensitivity_k3": {
+    "recovered": [
+     0.7857142857142857,
+     0.7142857142857143,
+     0.8571428571428571
+    ],
+    "feasible": [
+     0.9126984126984127,
+     0.8650793650793651,
+     0.9603174603174603
+    ],
+    "mean_rel_regret_defined": 0.04166158081072142,
+    "n_regret_defined": 114,
+    "mean_questions": 4.103174603174603,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 1,
+     "TIE_DEPENDENT": 6,
+     "HARMLESS": 99,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1914893617021277
+   },
+   "policy_sensitivity_k4": {
+    "recovered": [
+     0.8174603174603174,
+     0.746031746031746,
+     0.8809523809523809
+    ],
+    "feasible": [
+     0.9206349206349206,
+     0.873015873015873,
+     0.9603174603174603
+    ],
+    "mean_rel_regret_defined": 0.036790944990962623,
+    "n_regret_defined": 115,
+    "mean_questions": 5.095238095238095,
+    "classes": {
+     "NO_DECISION_INFEASIBLE": 1,
+     "TIE_DEPENDENT": 5,
+     "HARMLESS": 103,
+     "CONSEQUENTIAL_SUBOPTIMAL": 8,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1604361370716511
+   },
+   "policy_sensitivity_k5": {
+    "recovered": [
+     0.8333333333333334,
+     0.7698412698412699,
+     0.8968253968253969
+    ],
+    "feasible": [
+     0.9444444444444444,
+     0.9047619047619048,
+     0.9761904761904762
+    ],
+    "mean_rel_regret_defined": 0.03637870397476636,
+    "n_regret_defined": 118,
+    "mean_questions": 6.087301587301587,
+    "classes": {
+     "HARMLESS": 105,
+     "TIE_DEPENDENT": 5,
+     "CONSEQUENTIAL_SUBOPTIMAL": 9,
+     "CONSEQUENTIAL_INFEASIBLE": 5,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.136897001303781
+   },
+   "policy_first_k0": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 93,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.6642857142857143
+   },
+   "policy_first_k1": {
+    "recovered": [
+     0.753968253968254,
+     0.6746031746031746,
+     0.8253968253968254
+    ],
+    "feasible": [
+     0.8968253968253969,
+     0.8412698412698413,
+     0.9444444444444444
+    ],
+    "mean_rel_regret_defined": 0.04660956221135008,
+    "n_regret_defined": 113,
+    "mean_questions": 2.111111111111111,
+    "classes": {
+     "TIE_DEPENDENT": 3,
+     "HARMLESS": 95,
+     "CONSEQUENTIAL_SUBOPTIMAL": 16,
+     "CONSEQUENTIAL_INFEASIBLE": 10,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.35714285714285715
+   },
+   "policy_first_k2": {
+    "recovered": [
+     0.7936507936507936,
+     0.7222222222222222,
+     0.8650793650793651
+    ],
+    "feasible": [
+     0.9206349206349206,
+     0.873015873015873,
+     0.9603174603174603
+    ],
+    "mean_rel_regret_defined": 0.04430827789959989,
+    "n_regret_defined": 115,
+    "mean_questions": 3.111111111111111,
+    "classes": {
+     "HARMLESS": 100,
+     "CONSEQUENTIAL_SUBOPTIMAL": 15,
+     "CONSEQUENTIAL_INFEASIBLE": 8,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.25510204081632654
+   },
+   "policy_first_k3": {
+    "recovered": [
+     0.8095238095238095,
+     0.7380952380952381,
+     0.873015873015873
+    ],
+    "feasible": [
+     0.9285714285714286,
+     0.8809523809523809,
+     0.9682539682539683
+    ],
+    "mean_rel_regret_defined": 0.04310529192427493,
+    "n_regret_defined": 116,
+    "mean_questions": 4.103174603174603,
+    "classes": {
+     "HARMLESS": 102,
+     "CONSEQUENTIAL_SUBOPTIMAL": 12,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.19729206963249518
+   },
+   "policy_first_k4": {
+    "recovered": [
+     0.8333333333333334,
+     0.7619047619047619,
+     0.8968253968253969
+    ],
+    "feasible": [
+     0.9285714285714286,
+     0.8809523809523809,
+     0.9682539682539683
+    ],
+    "mean_rel_regret_defined": 0.04119227628355417,
+    "n_regret_defined": 116,
+    "mean_questions": 5.095238095238095,
+    "classes": {
+     "HARMLESS": 105,
+     "CONSEQUENTIAL_SUBOPTIMAL": 9,
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "TIE_DEPENDENT": 3,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1635514018691589
+   },
+   "policy_first_k5": {
+    "recovered": [
+     0.8571428571428571,
+     0.7936507936507936,
+     0.9126984126984127
+    ],
+    "feasible": [
+     0.9365079365079365,
+     0.8888888888888888,
+     0.9761904761904762
+    ],
+    "mean_rel_regret_defined": 0.037013603680270346,
+    "n_regret_defined": 117,
+    "mean_questions": 6.087301587301587,
+    "classes": {
+     "HARMLESS": 108,
+     "CONSEQUENTIAL_SUBOPTIMAL": 8,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1408083441981747
+   },
+   "policy_last_k0": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 12,
+     "CONSEQUENTIAL_SUBOPTIMAL": 18,
+     "HARMLESS": 93,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.6642857142857143
+   },
+   "policy_last_k1": {
+    "recovered": [
+     0.7698412698412699,
+     0.6984126984126984,
+     0.8412698412698413
+    ],
+    "feasible": [
+     0.9126984126984127,
+     0.8571428571428571,
+     0.9603174603174603
+    ],
+    "mean_rel_regret_defined": 0.0438183240200962,
+    "n_regret_defined": 114,
+    "mean_questions": 2.111111111111111,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 9,
+     "TIE_DEPENDENT": 6,
+     "HARMLESS": 97,
+     "CONSEQUENTIAL_SUBOPTIMAL": 12,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.36466165413533835
+   },
+   "policy_last_k2": {
+    "recovered": [
+     0.8253968253968254,
+     0.753968253968254,
+     0.8888888888888888
+    ],
+    "feasible": [
+     0.9285714285714286,
+     0.8809523809523809,
+     0.9682539682539683
+    ],
+    "mean_rel_regret_defined": 0.03761278651290542,
+    "n_regret_defined": 116,
+    "mean_questions": 3.111111111111111,
+    "classes": {
+     "CONSEQUENTIAL_INFEASIBLE": 7,
+     "HARMLESS": 104,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.26530612244897955
+   },
+   "policy_last_k3": {
+    "recovered": [
+     0.8253968253968254,
+     0.753968253968254,
+     0.8888888888888888
+    ],
+    "feasible": [
+     0.9285714285714286,
+     0.8809523809523809,
+     0.9682539682539683
+    ],
+    "mean_rel_regret_defined": 0.03729130970510281,
+    "n_regret_defined": 117,
+    "mean_questions": 4.103174603174603,
+    "classes": {
+     "TIE_DEPENDENT": 3,
+     "HARMLESS": 104,
+     "CONSEQUENTIAL_SUBOPTIMAL": 11,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.20116054158607352
+   },
+   "policy_last_k4": {
+    "recovered": [
+     0.8412698412698413,
+     0.7777777777777778,
+     0.9047619047619048
+    ],
+    "feasible": [
+     0.9365079365079365,
+     0.8888888888888888,
+     0.9761904761904762
+    ],
+    "mean_rel_regret_defined": 0.036884309298102394,
+    "n_regret_defined": 117,
+    "mean_questions": 5.095238095238095,
+    "classes": {
+     "HARMLESS": 106,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "TIE_DEPENDENT": 2,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1651090342679128
+   },
+   "policy_last_k5": {
+    "recovered": [
+     0.8492063492063492,
+     0.7857142857142857,
+     0.9126984126984127
+    ],
+    "feasible": [
+     0.9365079365079365,
+     0.8888888888888888,
+     0.9761904761904762
+    ],
+    "mean_rel_regret_defined": 0.036000136000136004,
+    "n_regret_defined": 117,
+    "mean_questions": 6.087301587301587,
+    "classes": {
+     "HARMLESS": 107,
+     "CONSEQUENTIAL_SUBOPTIMAL": 10,
+     "CONSEQUENTIAL_INFEASIBLE": 6,
+     "NO_DECISION_UNBOUNDED": 1,
+     "FAILED": 1,
+     "TIE_DEPENDENT": 1
+    },
+    "recovery_gain_per_question": 0.1395045632333768
+   },
+   "policy_random_k0": {
+    "recovered": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "feasible": [
+     0.8888888888888888,
+     0.8333333333333334,
+     0.9365079365079365
+    ],
+    "mean_rel_regret_defined": 0.04912672717179048,
+    "n_regret_defined": 111,
+    "mean_questions": 1.1111111111111112,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.6642857142857143
+   },
+   "policy_random_k1": {
+    "recovered": [
+     0.7482936507936507,
+     0.6732142857142859,
+     0.8193670634920635
+    ],
+    "feasible": [
+     0.8956746031746032,
+     0.8420238095238095,
+     0.942420634920635
+    ],
+    "mean_rel_regret_defined": 0.04508441071580031,
+    "n_regret_defined": 119,
+    "mean_questions": 2.111111111111111,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.3544548872180451
+   },
+   "policy_random_k2": {
+    "recovered": [
+     0.7612301587301588,
+     0.6898789682539682,
+     0.8296041666666666
+    ],
+    "feasible": [
+     0.9035714285714287,
+     0.8529751984126985,
+     0.9481765873015872
+    ],
+    "mean_rel_regret_defined": 0.043698591514306384,
+    "n_regret_defined": 119,
+    "mean_questions": 3.111111111111111,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.2446811224489796
+   },
+   "policy_random_k3": {
+    "recovered": [
+     0.7741666666666666,
+     0.7062301587301587,
+     0.8401240079365078
+    ],
+    "feasible": [
+     0.9113888888888888,
+     0.8636498015873015,
+     0.9528978174603174
+    ],
+    "mean_rel_regret_defined": 0.04233332844584063,
+    "n_regret_defined": 119,
+    "mean_questions": 4.103174603174603,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1886750483558994
+   },
+   "policy_random_k4": {
+    "recovered": [
+     0.7896825396825397,
+     0.7240863095238096,
+     0.8523819444444445
+    ],
+    "feasible": [
+     0.9188095238095236,
+     0.8736448412698413,
+     0.9576994047619047
+    ],
+    "mean_rel_regret_defined": 0.0408441731500413,
+    "n_regret_defined": 119,
+    "mean_questions": 5.095238095238095,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.15498442367601248
+   },
+   "policy_random_k5": {
+    "recovered": [
+     0.8081746031746032,
+     0.7458710317460316,
+     0.8678581349206348
+    ],
+    "feasible": [
+     0.9280952380952381,
+     0.8852371031746031,
+     0.964921626984127
+    ],
+    "mean_rel_regret_defined": 0.039373390042946925,
+    "n_regret_defined": 119,
+    "mean_questions": 6.087301587301587,
+    "classes": {
+     "RANDOMISED": 125,
+     "FAILED": 1
+    },
+    "recovery_gain_per_question": 0.1327640156453716
+   }
+  },
+  "paired": [
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy",
+    "diff": [
+     0.047619047619047616,
+     0.015873015873015872,
+     0.0873015873015873
+    ],
+    "a_only": 6,
+    "b_only": 0,
+    "p": 0.03125,
+    "p_holm": 0.09375
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_last_k3",
+    "diff": [
+     -0.03968253968253968,
+     -0.09523809523809523,
+     0.015873015873015872
+    ],
+    "a_only": 4,
+    "b_only": 9,
+    "p": 0.266845703125,
+    "p_holm": 0.53369140625
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_first_k3",
+    "diff": [
+     -0.023809523809523808,
+     -0.07142857142857142,
+     0.023809523809523808
+    ],
+    "a_only": 3,
+    "b_only": 6,
+    "p": 0.5078125,
+    "p_holm": 0.53369140625
+   },
+   {
+    "a": "policy_sensitivity_k3",
+    "b": "policy_random_k3",
+    "diff": [
+     0.011547619047619048,
+     -0.015436507936507938,
+     0.04198511904761904
+    ],
+    "a_only": 6,
+    "b_only": 13,
+    "p": null,
+    "p_holm": null
+   },
+   {
+    "a": "policy",
+    "b": "none",
+    "diff": [
+     0.7380952380952381,
+     0.6587301587301587,
+     0.8095238095238095
+    ],
+    "a_only": 93,
+    "b_only": 0,
+    "p": 2.0194839173657902e-28,
+    "p_holm": 1.0097419586828951e-27
+   },
+   {
+    "a": "oracle_selection",
+    "b": "policy_sensitivity_k3",
+    "diff": [
+     0.12698412698412698,
+     0.07142857142857142,
+     0.19047619047619047
+    ],
+    "a_only": 16,
+    "b_only": 0,
+    "p": 3.0517578125e-05,
+    "p_holm": 0.0001220703125
+   }
+  ],
+  "family": {
+   "DIRECTION": {
+    "n": 55,
+    "none": 0.0,
+    "policy": 0.8363636363636363,
+    "policy_sensitivity_k3": 0.8363636363636363,
+    "policy_last_k3": 0.8363636363636363,
+    "policy_random_k3": 0.8363636363636363,
+    "oracle_selection": 0.8909090909090909
+   },
+   "SIGN": {
+    "n": 25,
+    "none": 0.0,
+    "policy": 0.92,
+    "policy_sensitivity_k3": 0.92,
+    "policy_last_k3": 0.92,
+    "policy_random_k3": 0.92,
+    "oracle_selection": 0.92
+   },
+   "UNIT_SCALE": {
+    "n": 22,
+    "none": 0.0,
+    "policy": 0.8636363636363636,
+    "policy_sensitivity_k3": 0.8636363636363636,
+    "policy_last_k3": 0.9090909090909091,
+    "policy_random_k3": 0.8815909090909091,
+    "oracle_selection": 0.9090909090909091
+   },
+   "SWAP": {
+    "n": 12,
+    "none": 0.0,
+    "policy": 0.25,
+    "policy_sensitivity_k3": 0.25,
+    "policy_last_k3": 0.6666666666666666,
+    "policy_random_k3": 0.3025,
+    "oracle_selection": 0.9166666666666666
+   },
+   "NUMERIC": {
+    "n": 12,
+    "none": 0.0,
+    "policy": 0.16666666666666666,
+    "policy_sensitivity_k3": 0.6666666666666666,
+    "policy_last_k3": 0.5833333333333334,
+    "policy_random_k3": 0.45999999999999996,
+    "oracle_selection": 1.0
+   }
+  }
+ }
+}

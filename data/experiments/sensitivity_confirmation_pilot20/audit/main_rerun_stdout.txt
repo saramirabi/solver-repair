@@ -1,0 +1,563 @@
+{
+ "n_cases": 20,
+ "extraction": {
+  "model_built_wrong": {
+   "numerator": 6,
+   "denominator": 20,
+   "rate": 0.3,
+   "wilson95": [
+    0.1455,
+    0.519
+   ]
+  },
+  "model_built_clean": {
+   "numerator": 6,
+   "denominator": 20,
+   "rate": 0.3,
+   "wilson95": [
+    0.1455,
+    0.519
+   ]
+  },
+  "solver_optimal_wrong": {
+   "numerator": 6,
+   "denominator": 20,
+   "rate": 0.3,
+   "wilson95": [
+    0.1455,
+    0.519
+   ]
+  },
+  "erroneous_param_extracted": {
+   "numerator": 6,
+   "denominator": 20,
+   "rate": 0.3,
+   "wilson95": [
+    0.1455,
+    0.519
+   ]
+  }
+ },
+ "retrieval_full": {
+  "top1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "top2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "top3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "top5": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  }
+ },
+ "targeting": {
+  "ALL": {
+   "numerator": 6,
+   "denominator": 20,
+   "rate": 0.3,
+   "wilson95": [
+    0.1455,
+    0.519
+   ]
+  },
+  "CLAUDE_EOD-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "CLAUDE_EOD-k2": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "CLAUDE_EOD-k3": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "CLAUDE_EOD-would_ask": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "FIRST-k1": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "FIRST-k2": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "FIRST-k3": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "LAST-k1": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "LAST-k2": {
+   "numerator": 5,
+   "denominator": 20,
+   "rate": 0.25,
+   "wilson95": [
+    0.1119,
+    0.4687
+   ]
+  },
+  "LAST-k3": {
+   "numerator": 5,
+   "denominator": 20,
+   "rate": 0.25,
+   "wilson95": [
+    0.1119,
+    0.4687
+   ]
+  },
+  "SENS-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_decision-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_decision-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_decision-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_feasibility-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_feasibility-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_feasibility-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_objective-k1": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "SENS-no_objective-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_objective-k3": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-noconfirm": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "RANDOM-k1": {
+   "per_seed_numerators": [
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    2
+   ],
+   "denominator": 20,
+   "mean_rate": 0.065
+  },
+  "RANDOM-k2": {
+   "per_seed_numerators": [
+    2,
+    5,
+    2,
+    0,
+    1,
+    2,
+    0,
+    2,
+    4,
+    3
+   ],
+   "denominator": 20,
+   "mean_rate": 0.105
+  },
+  "RANDOM-k3": {
+   "per_seed_numerators": [
+    3,
+    5,
+    3,
+    1,
+    1,
+    3,
+    3,
+    2,
+    4,
+    4
+   ],
+   "denominator": 20,
+   "mean_rate": 0.145
+  }
+ },
+ "repair_e2e": {
+  "ALL": {
+   "numerator": 5,
+   "denominator": 20,
+   "rate": 0.25,
+   "wilson95": [
+    0.1119,
+    0.4687
+   ]
+  },
+  "CLAUDE_EOD-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "CLAUDE_EOD-k2": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "CLAUDE_EOD-k3": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "CLAUDE_EOD-would_ask": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "FIRST-k1": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "FIRST-k2": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "FIRST-k3": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "LAST-k1": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "LAST-k2": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "LAST-k3": {
+   "numerator": 4,
+   "denominator": 20,
+   "rate": 0.2,
+   "wilson95": [
+    0.0807,
+    0.416
+   ]
+  },
+  "SENS-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_decision-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_decision-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_decision-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_feasibility-k1": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_feasibility-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_feasibility-k3": {
+   "numerator": 2,
+   "denominator": 20,
+   "rate": 0.1,
+   "wilson95": [
+    0.0279,
+    0.301
+   ]
+  },
+  "SENS-no_objective-k1": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  },
+  "SENS-no_objective-k2": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-no_objective-k3": {
+   "numerator": 1,
+   "denominator": 20,
+   "rate": 0.05,
+   "wilson95": [
+    0.0089,
+    0.2361
+   ]
+  },
+  "SENS-noconfirm": {
+   "numerator": 0,
+   "denominator": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1611
+   ]
+  }
+ }
+}

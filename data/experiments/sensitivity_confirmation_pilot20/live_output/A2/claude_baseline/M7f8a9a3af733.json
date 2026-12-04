@@ -1,0 +1,26 @@
+{
+ "input_id": "M7f8a9a3af733",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning and 900 minutes available for shelling.",
+   "value": 900,
+   "would_ask": true,
+   "reason": "Shelling capacity likely binding given 15-21 minute shell times."
+  },
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning",
+   "value": 400,
+   "would_ask": false,
+   "reason": "Cleaning capacity; user unsure about constraints, but likely slack."
+  },
+  {
+   "msg": 11,
+   "span": "Each lobster takes 5 minutes of cleaning and 21 minutes of shelling.",
+   "value": 21,
+   "would_ask": false,
+   "reason": "Coefficient on binding shelling constraint."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "status": "SIMULATED USER \u2014 NOT OBSERVED HUMAN BEHAVIOUR; reference scenario = statement-based R2 reconstruction (counterfactual-assisted)",
+ "n_simulator_calls": 681,
+ "response_types": {
+  "INFORMATION": 550,
+  "UNABLE_TO_PROVIDE": 131
+ },
+ "n_violations": 0,
+ "violations": [],
+ "policy_imports_simulator": false,
+ "agent_visible_fields": [
+  "response_type",
+  "completed_model",
+  "answer_slots",
+  "utterance"
+ ],
+ "private_fields_never_returned": [
+  "reference model",
+  "condition identity",
+  "clean answer",
+  "correction probability"
+ ]
+}

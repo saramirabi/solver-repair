@@ -1,0 +1,202 @@
+{
+ "P20-01:wrong": {
+  "input_id": "M4ff55cc66876",
+  "site_msg": 13,
+  "a2_status": "INCLUDED"
+ },
+ "P20-01:clean": {
+  "input_id": "Mbb5345712847",
+  "site_msg": 13,
+  "a2_status": "INCLUDED"
+ },
+ "P20-02:wrong": {
+  "input_id": "M5c40c457d3e8",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-02:clean": {
+  "input_id": "Mf6f1de46176e",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-03:wrong": {
+  "input_id": "M16462230d6f5",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-03:clean": {
+  "input_id": "Mf76f2b9effb7",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-04:wrong": {
+  "input_id": "M3416e5c60890",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-04:clean": {
+  "input_id": "Mce8d2cfe433f",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-05:wrong": {
+  "input_id": "Mb3fbfd283e5d",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-05:clean": {
+  "input_id": "Mbf749867a1dc",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-06:wrong": {
+  "input_id": "Md5bda599e91c",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-06:clean": {
+  "input_id": "M27c0cfddee0f",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-07:wrong": {
+  "input_id": "Mbc1c314c50a8",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-07:clean": {
+  "input_id": "M668c2daa650e",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-08:wrong": {
+  "input_id": "Mb46fde00d7fa",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-08:clean": {
+  "input_id": "Mcd8fa556f204",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-09:wrong": {
+  "input_id": "M928b31447e31",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-09:clean": {
+  "input_id": "M9cde893d12f3",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-10:wrong": {
+  "input_id": "Md0ab06611efa",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-10:clean": {
+  "input_id": "M49773cedac10",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-11:wrong": {
+  "input_id": "Mce1380dda568",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-11:clean": {
+  "input_id": "Mc77b52dae54e",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-12:wrong": {
+  "input_id": "Mba3a08e9bd19",
+  "site_msg": 13,
+  "a2_status": "INCLUDED"
+ },
+ "P20-12:clean": {
+  "input_id": "M068ff4f87525",
+  "site_msg": 13,
+  "a2_status": "INCLUDED"
+ },
+ "P20-13:wrong": {
+  "input_id": "M1a7b0823787e",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-13:clean": {
+  "input_id": "M9f5c3ec9bfbe",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-14:wrong": {
+  "input_id": "M7f8a9a3af733",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-14:clean": {
+  "input_id": "M14f46403d586",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-15:wrong": {
+  "input_id": "Mcdb4fbd7844f",
+  "site_msg": 17,
+  "a2_status": "INCLUDED"
+ },
+ "P20-15:clean": {
+  "input_id": "M69c7c27f9d7d",
+  "site_msg": 17,
+  "a2_status": "INCLUDED"
+ },
+ "P20-16:wrong": {
+  "input_id": "Mfedb6c11c7cc",
+  "site_msg": 7,
+  "a2_status": "INCLUDED"
+ },
+ "P20-16:clean": {
+  "input_id": "M2b49ff38346e",
+  "site_msg": 7,
+  "a2_status": "INCLUDED"
+ },
+ "P20-17:wrong": {
+  "input_id": "Maf354c21a4c9",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-17:clean": {
+  "input_id": "M56c3e1df0836",
+  "site_msg": 9,
+  "a2_status": "INCLUDED"
+ },
+ "P20-18:wrong": {
+  "input_id": "Mce9492a5fb36",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-18:clean": {
+  "input_id": "M2d1f92daffb4",
+  "site_msg": 11,
+  "a2_status": "INCLUDED"
+ },
+ "P20-19:wrong": {
+  "input_id": "M899750f126e6",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-19:clean": {
+  "input_id": "Mf615cc362ed0",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-20:wrong": {
+  "input_id": "Ma352226c0e6a",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ },
+ "P20-20:clean": {
+  "input_id": "M9cb0b6e32a59",
+  "site_msg": 5,
+  "a2_status": "INCLUDED"
+ }
+}

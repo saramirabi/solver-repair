@@ -1,0 +1,504 @@
+{
+ "registry_version": "policy_registry.1.0",
+ "primary_policy": "B6-E-v2",
+ "primary_comparator": "B2",
+ "upstream_stages": {
+  "r1_reconstruction": "Task 2 R1 protocol (blind Claude Code subagents; inputs: prefix + question; verbatim spans)",
+  "semantic_mapping": "Task 4 mapper protocol (isolated Claude Code subagents; pair members in different batches), only when deterministic mapping fails",
+  "claude_policy": "Task 1 s5a protocol (isolated Claude Code subagents)",
+  "prompt_files": {
+   "r1": "../step5c_task2_consequence_aware_clarification/c1_info_and_inputs.py",
+   "mapper": "../step5c_task4_evidence_consequence_clarification/a1_verify_and_audit.py",
+   "claude_policy": "../step5c_task1_controlled_injection_100/s5a_prepare_claude_policy.py"
+  }
+ },
+ "policies": [
+  {
+   "policy_id": "B0",
+   "implementation": "policy_adapter.b0",
+   "source_hashes": {
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer"
+   ],
+   "information_setting": "S1",
+   "parameters": {},
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": "never clarify"
+  },
+  {
+   "policy_id": "B1",
+   "implementation": "policy_adapter.b1",
+   "source_hashes": {
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer"
+   ],
+   "information_setting": "S1",
+   "parameters": {},
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": "always clarify"
+  },
+  {
+   "policy_id": "B2",
+   "implementation": "b2_frozen.b2 (verbatim Task 1 s5_policies.b2)",
+   "source_hashes": {
+    "b2_frozen.py": "b251c8e0b25e2612ae9d2b552aaf3908a2ccb2d5235de8d38bac11a394780dde",
+    "../step5c_task1_controlled_injection_100/s5_policies.py": "bb2dfc1e9f21ebb0c5f7df7a87339e38f110e8c713d00c405c42cd74d1fa9f5f",
+    "../step5c_task1_controlled_injection_100/lib_c.py": "0bfc0668a05fc986d9d69f780ecd600389e557a5c6a1d08dfb8d25fe77efc841",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "signals": "hedge, arithmetic_inconsistency, conflict:<noun>, goal_reversal_vs_earlier, negative_value, percent_over_100, magnitude_outlier (x1000)"
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "CLAUDE",
+   "implementation": "isolated Claude Code subagent policy (Task 1 s5a protocol); decisions ingested by policy_adapter.claude",
+   "source_hashes": {
+    "../step5c_task1_controlled_injection_100/s5a_prepare_claude_policy.py": "c2f780a2444d44449a284ad9c3b48e9d123cda41b82b91c8dc7b7274c68fbd93",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prompt": "Task 1 claude_policy_io/policy_batch_*.json instructions (frozen)",
+    "model": "claude-opus-5-5"
+   },
+   "version": "Task1-s5a",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": "external batch stage; prompt version = Task 1 frozen batch files; decisions produced outside the runner"
+  },
+  {
+   "policy_id": "B4-S1",
+   "implementation": "Task 2 e1_b4.b4 on the R1 dialogue-only reconstruction",
+   "source_hashes": {
+    "../step5c_task2_consequence_aware_clarification/e1_b4.py": "bd28283e460861040732bfaee9aa3b48d1181d7f47db2fbdae63054d2f9b689a",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "../step5c_task2_consequence_aware_clarification/b4_policy_specification.md": "b56dfade28f9e1e1a282f3854b496b4fea3606fc5dc69d63ef40003e5074e6b2",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "delta": 0.1,
+    "pi_band": 0.1,
+    "pi_evidence": 0.8,
+    "c": 0.05,
+    "tie_loss": 0.5
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B4-S1+B2",
+   "implementation": "B4-S1, B2 when B4-S1 abstains",
+   "source_hashes": {
+    "../step5c_task2_consequence_aware_clarification/e1_b4.py": "bd28283e460861040732bfaee9aa3b48d1181d7f47db2fbdae63054d2f9b689a",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "b2_frozen.py": "b251c8e0b25e2612ae9d2b552aaf3908a2ccb2d5235de8d38bac11a394780dde",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "fallback": "B2"
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B5-H",
+   "implementation": "Task 3 b5_policy.decide -> B5-H",
+   "source_hashes": {
+    "../step5c_task3_partial_model_clarification/b5_policy.py": "3289e915d0b2abc723c6566cda853fdba2db271f8ed4ff50e40abcd72b5c0db7",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task3_partial_model_clarification/b5_policy_specification.md": "440580fe4158d1c2a2247ea58aba762210ab018de1141cfa95b580a2e5d18b42",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "rho_fragile": 0.1,
+    "tau_R": 0.1,
+    "p_ref": {
+     "no_evidence": 0.1,
+     "evidence": 0.5
+    },
+    "c": 0.05
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B6-E",
+   "implementation": "Task 4 b6_policy.decide -> B6-E",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B6-EC",
+   "implementation": "Task 4 b6_policy.decide -> B6-EC",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B6-H",
+   "implementation": "Task 4 b6_policy.decide -> B6-H",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B6-E-v2",
+   "implementation": "b6v2_policies.decide_v2 -> B6-E-v2",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "b6v2_policies.py": "a9080c35dcba426c9415f681cf3a8521841de1b18646c5eb87e041676394ced4",
+    "evidence_rules_v2.py": "b1662eb30d9c108adcef1967f8fa4bdc1d481bc54d1dd87b6eaeb8d2297113ee",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "clarify_on": "DIRECT_CONTRADICTION only"
+   },
+   "version": "v2 (Task 5)",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": "new variant; original B6-E unchanged"
+  },
+  {
+   "policy_id": "B6-EC-v2",
+   "implementation": "b6v2_policies.decide_v2 -> B6-EC-v2",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "b6v2_policies.py": "a9080c35dcba426c9415f681cf3a8521841de1b18646c5eb87e041676394ced4",
+    "evidence_rules_v2.py": "b1662eb30d9c108adcef1967f8fa4bdc1d481bc54d1dd87b6eaeb8d2297113ee",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05,
+    "level_map": "CONTRADICTION->STRONG, WEAK->WEAK"
+   },
+   "version": "v2 (Task 5)",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B6-H-v2",
+   "implementation": "b6v2_policies.decide_v2 -> B6-H-v2",
+   "source_hashes": {
+    "../step5c_task4_evidence_consequence_clarification/b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+    "../step5c_task4_evidence_consequence_clarification/semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+    "../step5c_task4_evidence_consequence_clarification/evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+    "../step5c_task4_evidence_consequence_clarification/consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+    "../step5c_task4_evidence_consequence_clarification/information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+    "../step5c_task3_partial_model_clarification/pm5.py": "7298524414fc9375f53ded03b9b1886c03bba098834976a5018c84ad3286a055",
+    "../step5c_task2_consequence_aware_clarification/d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc",
+    "b6v2_policies.py": "a9080c35dcba426c9415f681cf3a8521841de1b18646c5eb87e041676394ced4",
+    "evidence_rules_v2.py": "b1662eb30d9c108adcef1967f8fa4bdc1d481bc54d1dd87b6eaeb8d2297113ee",
+    "policy_adapter.py": "72252f3eb46fd7e187d645203f3eead2912e8428a182717b2bc395367df2b364",
+    "evaluation_runner.py": "271cdeb7fa06ec2f985b6957b9df443214048e7646fe46bb3b74f07edb3472bf"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r1_model",
+    "semantic_record"
+   ],
+   "information_setting": "S1",
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "version": "v2 (Task 5)",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "notes": ""
+  },
+  {
+   "policy_id": "B3",
+   "implementation": "Task 1 s5_policies.b3 (Gold-IR skeleton + dialogue values)",
+   "source_hashes": {
+    "../step5c_task1_controlled_injection_100/s5_policies.py": "bb2dfc1e9f21ebb0c5f7df7a87339e38f110e8c713d00c405c42cd74d1fa9f5f"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "GOLD_IR_SKELETON",
+    "injection_spec"
+   ],
+   "information_setting": "ORACLE_ASSISTED",
+   "parameters": {
+    "delta": 0.1
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": false,
+   "oracle_assisted": true,
+   "counterfactual": false,
+   "notes": "evaluator side only; structural-oracle-assisted reference"
+  },
+  {
+   "policy_id": "ORACLE_CONSEQUENCE",
+   "implementation": "clarify iff consequence label requires it",
+   "source_hashes": {},
+   "input_requirements": [
+    "consequence_label"
+   ],
+   "information_setting": "ORACLE",
+   "parameters": {},
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": false,
+   "oracle_assisted": true,
+   "counterfactual": false,
+   "notes": "non-deployable upper bound"
+  },
+  {
+   "policy_id": "B4-S2",
+   "implementation": "Task 2 e1_b4.b4 on the R2 statement-informed reconstruction",
+   "source_hashes": {
+    "../step5c_task2_consequence_aware_clarification/e1_b4.py": "bd28283e460861040732bfaee9aa3b48d1181d7f47db2fbdae63054d2f9b689a"
+   },
+   "input_requirements": [
+    "prefix",
+    "question",
+    "answer",
+    "r2_model (task statement)"
+   ],
+   "information_setting": "S2_COUNTERFACTUAL",
+   "parameters": {
+    "as": "B4-S1"
+   },
+   "version": "frozen",
+   "random_seed": null,
+   "deterministic": true,
+   "deployable": false,
+   "oracle_assisted": false,
+   "counterfactual": true,
+   "notes": "secondary counterfactual analysis only; statement contains reference values"
+  }
+ ]
+}

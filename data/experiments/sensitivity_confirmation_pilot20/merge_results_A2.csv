@@ -1,0 +1,681 @@
+case_id,version,policy,n_questions,asked,targeted_site_param,e2e_after,e2e_after_domain_aligned
+P20-01,wrong,CLAUDE-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,CLAUDE-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,CLAUDE-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,CLAUDE-would_ask,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M1-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M1-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M1-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M2-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M2-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M2-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M3-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M3-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M3-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,M4-both,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,SENS-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,SENS-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-01,wrong,SENS-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-01,clean,CLAUDE-k1,0,[],False,,
+P20-01,clean,CLAUDE-k2,0,[],False,,
+P20-01,clean,CLAUDE-k3,0,[],False,,
+P20-01,clean,CLAUDE-would_ask,0,[],False,,
+P20-01,clean,M1-k1,0,[],False,,
+P20-01,clean,M1-k2,0,[],False,,
+P20-01,clean,M1-k3,0,[],False,,
+P20-01,clean,M2-k1,0,[],False,,
+P20-01,clean,M2-k2,0,[],False,,
+P20-01,clean,M2-k3,0,[],False,,
+P20-01,clean,M3-k1,0,[],False,,
+P20-01,clean,M3-k2,0,[],False,,
+P20-01,clean,M3-k3,0,[],False,,
+P20-01,clean,M4-both,0,[],False,,
+P20-01,clean,SENS-k1,0,[],False,,
+P20-01,clean,SENS-k2,0,[],False,,
+P20-01,clean,SENS-k3,0,[],False,,
+P20-02,wrong,CLAUDE-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,CLAUDE-k2,2,"['c2.rhs', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,CLAUDE-k3,3,"['c2.rhs', 'obj.x1', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-02,wrong,CLAUDE-would_ask,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M1-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M1-k2,2,"['c2.rhs', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M1-k3,3,"['c2.rhs', 'obj.x1', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-02,wrong,M2-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M2-k2,2,"['c2.rhs', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M2-k3,3,"['c2.rhs', 'obj.x1', 'c2.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M3-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M3-k2,2,"['c2.rhs', 'c2.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M3-k3,3,"['c2.rhs', 'c2.x2', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,M4-both,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,SENS-k1,1,['c2.x2'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,SENS-k2,2,"['c2.x2', 'c2.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,wrong,SENS-k3,3,"['c2.x2', 'c2.rhs', 'obj.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-02,clean,CLAUDE-k1,1,['c2.rhs'],False,,
+P20-02,clean,CLAUDE-k2,2,"['c2.rhs', 'c2.x1']",False,,
+P20-02,clean,CLAUDE-k3,3,"['c2.rhs', 'c2.x1', 'obj.x1']",False,,
+P20-02,clean,CLAUDE-would_ask,2,"['c2.rhs', 'c2.x1']",False,,
+P20-02,clean,M1-k1,1,['c2.rhs'],False,,
+P20-02,clean,M1-k2,2,"['c2.rhs', 'c2.x1']",False,,
+P20-02,clean,M1-k3,3,"['c2.rhs', 'c2.x1', 'obj.x1']",False,,
+P20-02,clean,M2-k1,1,['c2.rhs'],False,,
+P20-02,clean,M2-k2,2,"['c2.rhs', 'c2.x1']",False,,
+P20-02,clean,M2-k3,3,"['c2.rhs', 'c2.x1', 'c2.x2']",False,,
+P20-02,clean,M3-k1,1,['c2.x1'],False,,
+P20-02,clean,M3-k2,2,"['c2.x1', 'c2.rhs']",False,,
+P20-02,clean,M3-k3,3,"['c2.x1', 'c2.rhs', 'c2.x2']",False,,
+P20-02,clean,M4-both,2,"['c2.rhs', 'c2.x1']",False,,
+P20-02,clean,SENS-k1,1,['c2.x1'],False,,
+P20-02,clean,SENS-k2,2,"['c2.x1', 'c2.x2']",False,,
+P20-02,clean,SENS-k3,3,"['c2.x1', 'c2.x2', 'c2.rhs']",False,,
+P20-03,wrong,CLAUDE-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,CLAUDE-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,CLAUDE-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,CLAUDE-would_ask,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M1-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M1-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M1-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M2-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M2-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M2-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M3-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M3-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M3-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,M4-both,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,SENS-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,SENS-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-03,wrong,SENS-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-03,clean,CLAUDE-k1,0,[],False,,
+P20-03,clean,CLAUDE-k2,0,[],False,,
+P20-03,clean,CLAUDE-k3,0,[],False,,
+P20-03,clean,CLAUDE-would_ask,0,[],False,,
+P20-03,clean,M1-k1,0,[],False,,
+P20-03,clean,M1-k2,0,[],False,,
+P20-03,clean,M1-k3,0,[],False,,
+P20-03,clean,M2-k1,0,[],False,,
+P20-03,clean,M2-k2,0,[],False,,
+P20-03,clean,M2-k3,0,[],False,,
+P20-03,clean,M3-k1,0,[],False,,
+P20-03,clean,M3-k2,0,[],False,,
+P20-03,clean,M3-k3,0,[],False,,
+P20-03,clean,M4-both,0,[],False,,
+P20-03,clean,SENS-k1,0,[],False,,
+P20-03,clean,SENS-k2,0,[],False,,
+P20-03,clean,SENS-k3,0,[],False,,
+P20-04,wrong,CLAUDE-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,CLAUDE-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,CLAUDE-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,CLAUDE-would_ask,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M1-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M1-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M1-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M2-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M2-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M2-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M3-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M3-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M3-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,M4-both,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,SENS-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,SENS-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-04,wrong,SENS-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-04,clean,CLAUDE-k1,1,['obj.x4'],False,,
+P20-04,clean,CLAUDE-k2,1,['obj.x4'],False,,
+P20-04,clean,CLAUDE-k3,1,['obj.x4'],False,,
+P20-04,clean,CLAUDE-would_ask,1,['obj.x4'],False,,
+P20-04,clean,M1-k1,1,['obj.x4'],False,,
+P20-04,clean,M1-k2,2,"['obj.x4', 'c1.rhs']",True,,
+P20-04,clean,M1-k3,3,"['obj.x4', 'c1.rhs', 'c4.fraction']",True,,
+P20-04,clean,M2-k1,1,['c1.rhs'],True,,
+P20-04,clean,M2-k2,2,"['c1.rhs', 'c4.fraction']",True,,
+P20-04,clean,M2-k3,3,"['c1.rhs', 'c4.fraction', 'obj.x1']",True,,
+P20-04,clean,M3-k1,1,['obj.x4'],False,,
+P20-04,clean,M3-k2,2,"['obj.x4', 'c1.rhs']",True,,
+P20-04,clean,M3-k3,3,"['obj.x4', 'c1.rhs', 'c4.fraction']",True,,
+P20-04,clean,M4-both,0,[],False,,
+P20-04,clean,SENS-k1,1,['c1.rhs'],True,,
+P20-04,clean,SENS-k2,2,"['c1.rhs', 'c4.fraction']",True,,
+P20-04,clean,SENS-k3,3,"['c1.rhs', 'c4.fraction', 'obj.x1']",True,,
+P20-05,wrong,CLAUDE-k1,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,CLAUDE-k2,2,"['c2.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,CLAUDE-k3,3,"['c2.rhs', 'c3.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,CLAUDE-would_ask,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,M1-k1,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,M1-k2,2,"['c2.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,M2-k1,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,M2-k2,2,"['c2.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,M2-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-05,wrong,M3-k1,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,M3-k2,2,"['c2.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,M3-k3,3,"['c2.rhs', 'c1.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-05,wrong,M4-both,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,SENS-k1,1,['c2.rhs'],True,HARMLESS,HARMLESS
+P20-05,wrong,SENS-k2,2,"['c2.rhs', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-05,wrong,SENS-k3,3,"['c2.rhs', 'c2.x1', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-05,clean,CLAUDE-k1,1,['c3.rhs'],False,,
+P20-05,clean,CLAUDE-k2,2,"['c3.rhs', 'c1.rhs']",False,,
+P20-05,clean,CLAUDE-k3,3,"['c3.rhs', 'c1.rhs', 'c2.rhs']",True,,
+P20-05,clean,CLAUDE-would_ask,2,"['c3.rhs', 'c1.rhs']",False,,
+P20-05,clean,M1-k1,1,['c2.rhs'],True,,
+P20-05,clean,M1-k2,2,"['c2.rhs', 'c3.rhs']",True,,
+P20-05,clean,M1-k3,3,"['c2.rhs', 'c3.rhs', 'c1.rhs']",True,,
+P20-05,clean,M2-k1,1,['c2.rhs'],True,,
+P20-05,clean,M2-k2,2,"['c2.rhs', 'c2.x1']",True,,
+P20-05,clean,M2-k3,3,"['c2.rhs', 'c2.x1', 'c2.x2']",True,,
+P20-05,clean,M3-k1,1,['c2.rhs'],True,,
+P20-05,clean,M3-k2,2,"['c2.rhs', 'c3.rhs']",True,,
+P20-05,clean,M3-k3,3,"['c2.rhs', 'c3.rhs', 'c1.rhs']",True,,
+P20-05,clean,M4-both,0,[],False,,
+P20-05,clean,SENS-k1,1,['c2.rhs'],True,,
+P20-05,clean,SENS-k2,2,"['c2.rhs', 'c2.x1']",True,,
+P20-05,clean,SENS-k3,3,"['c2.rhs', 'c2.x1', 'c2.x2']",True,,
+P20-06,wrong,CLAUDE-k1,1,['c3.rhs'],False,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,CLAUDE-k2,2,"['c3.rhs', 'c1.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,CLAUDE-k3,3,"['c3.rhs', 'c1.rhs', 'obj.x2']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,CLAUDE-would_ask,1,['c3.rhs'],False,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M1-k1,1,['c3.rhs'],False,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M1-k2,2,"['c3.rhs', 'c1.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M1-k3,3,"['c3.rhs', 'c1.rhs', 'obj.x2']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M2-k1,1,['c1.rhs'],True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M2-k2,2,"['c1.rhs', 'c2.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M2-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M3-k1,1,['c1.rhs'],True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M3-k2,2,"['c1.rhs', 'c3.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M3-k3,3,"['c1.rhs', 'c3.rhs', 'obj.x2']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,M4-both,0,[],False,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,SENS-k1,1,['c1.rhs'],True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,SENS-k2,2,"['c1.rhs', 'c2.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,wrong,SENS-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,UNDETERMINED,NO_DECISION_UNBOUNDED
+P20-06,clean,CLAUDE-k1,1,['c1.rhs'],True,,
+P20-06,clean,CLAUDE-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-06,clean,CLAUDE-k3,3,"['c1.rhs', 'c3.rhs', 'c1.x1']",True,,
+P20-06,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-06,clean,M1-k1,1,['c1.rhs'],True,,
+P20-06,clean,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-06,clean,M1-k3,3,"['c1.rhs', 'c3.rhs', 'c1.x1']",True,,
+P20-06,clean,M2-k1,1,['c1.rhs'],True,,
+P20-06,clean,M2-k2,2,"['c1.rhs', 'c2.rhs']",True,,
+P20-06,clean,M2-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,,
+P20-06,clean,M3-k1,1,['c1.rhs'],True,,
+P20-06,clean,M3-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-06,clean,M3-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-06,clean,M4-both,0,[],False,,
+P20-06,clean,SENS-k1,1,['c1.rhs'],True,,
+P20-06,clean,SENS-k2,2,"['c1.rhs', 'c2.rhs']",True,,
+P20-06,clean,SENS-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,,
+P20-07,wrong,CLAUDE-k1,1,['c2.rhs'],True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,CLAUDE-k2,2,"['c2.rhs', 'c1.rhs']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,CLAUDE-k3,2,"['c2.rhs', 'c1.rhs']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,CLAUDE-would_ask,1,['c2.rhs'],True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M1-k1,1,['c1.rhs'],False,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M1-k2,2,"['c1.rhs', 'c2.rhs']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M1-k3,3,"['c1.rhs', 'c2.rhs', 'c1.x1']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M2-k1,1,['c2.rhs'],True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M2-k2,2,"['c2.rhs', 'c1.rhs']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M2-k3,3,"['c2.rhs', 'c1.rhs', 'c1.x1']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M3-k1,1,['c2.rhs'],True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M3-k2,2,"['c2.rhs', 'c1.x1']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M3-k3,3,"['c2.rhs', 'c1.x1', 'c1.rhs']",True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,M4-both,1,['c2.rhs'],True,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,SENS-k1,1,['c1.x1'],False,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,SENS-k2,2,"['c1.x1', 'c1.rhs']",False,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,wrong,SENS-k3,3,"['c1.x1', 'c1.rhs', 'c2.x1']",False,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE
+P20-07,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-07,clean,CLAUDE-k2,2,"['c1.rhs', 'c2.rhs']",True,,
+P20-07,clean,CLAUDE-k3,3,"['c1.rhs', 'c2.rhs', 'obj.x2']",True,,
+P20-07,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c2.rhs']",True,,
+P20-07,clean,M1-k1,1,['c2.rhs'],True,,
+P20-07,clean,M1-k2,2,"['c2.rhs', 'c1.rhs']",True,,
+P20-07,clean,M1-k3,3,"['c2.rhs', 'c1.rhs', 'obj.x2']",True,,
+P20-07,clean,M2-k1,1,['c2.rhs'],True,,
+P20-07,clean,M2-k2,2,"['c2.rhs', 'c2.x1']",True,,
+P20-07,clean,M2-k3,3,"['c2.rhs', 'c2.x1', 'c1.x1']",True,,
+P20-07,clean,M3-k1,1,['c1.rhs'],False,,
+P20-07,clean,M3-k2,2,"['c1.rhs', 'c2.x1']",False,,
+P20-07,clean,M3-k3,3,"['c1.rhs', 'c2.x1', 'c2.rhs']",True,,
+P20-07,clean,M4-both,1,['c2.rhs'],True,,
+P20-07,clean,SENS-k1,1,['c2.x1'],False,,
+P20-07,clean,SENS-k2,2,"['c2.x1', 'c2.rhs']",True,,
+P20-07,clean,SENS-k3,3,"['c2.x1', 'c2.rhs', 'c1.x1']",True,,
+P20-08,wrong,CLAUDE-k1,1,['c2.fraction'],True,HARMLESS,HARMLESS
+P20-08,wrong,CLAUDE-k2,2,"['c2.fraction', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-08,wrong,CLAUDE-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-08,wrong,CLAUDE-would_ask,1,['c2.fraction'],True,HARMLESS,HARMLESS
+P20-08,wrong,M1-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-08,wrong,M1-k2,2,"['c1.rhs', 'c2.fraction']",True,HARMLESS,HARMLESS
+P20-08,wrong,M1-k3,3,"['c1.rhs', 'c2.fraction', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-08,wrong,M2-k1,1,['c2.fraction'],True,HARMLESS,HARMLESS
+P20-08,wrong,M2-k2,2,"['c2.fraction', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-08,wrong,M2-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-08,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-08,wrong,M3-k2,2,"['c1.rhs', 'c2.fraction']",True,HARMLESS,HARMLESS
+P20-08,wrong,M3-k3,3,"['c1.rhs', 'c2.fraction', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-08,wrong,M4-both,1,['c2.fraction'],True,HARMLESS,HARMLESS
+P20-08,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-08,wrong,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-08,wrong,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c2.fraction']",True,HARMLESS,HARMLESS
+P20-08,clean,CLAUDE-k1,1,['c2.fraction'],True,,
+P20-08,clean,CLAUDE-k2,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,CLAUDE-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x1']",True,,
+P20-08,clean,CLAUDE-would_ask,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,M1-k1,1,['c2.fraction'],True,,
+P20-08,clean,M1-k2,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,M1-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x1']",True,,
+P20-08,clean,M2-k1,1,['c2.fraction'],True,,
+P20-08,clean,M2-k2,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,M2-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x1']",True,,
+P20-08,clean,M3-k1,1,['c2.fraction'],True,,
+P20-08,clean,M3-k2,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,M3-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x1']",True,,
+P20-08,clean,M4-both,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,SENS-k1,1,['c2.fraction'],True,,
+P20-08,clean,SENS-k2,2,"['c2.fraction', 'c1.rhs']",True,,
+P20-08,clean,SENS-k3,3,"['c2.fraction', 'c1.rhs', 'c1.x2']",True,,
+P20-09,wrong,CLAUDE-k1,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,CLAUDE-k2,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,CLAUDE-k3,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,CLAUDE-would_ask,0,[],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-09,wrong,M1-k1,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,M1-k2,2,"['obj.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-09,wrong,M1-k3,3,"['obj.x2', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-09,wrong,M2-k1,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,M2-k2,2,"['obj.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-09,wrong,M2-k3,3,"['obj.x2', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-09,wrong,M3-k1,1,['obj.x2'],True,HARMLESS,HARMLESS
+P20-09,wrong,M3-k2,2,"['obj.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-09,wrong,M3-k3,3,"['obj.x2', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-09,wrong,M4-both,0,[],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-09,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-09,wrong,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-09,wrong,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-09,clean,CLAUDE-k1,1,['obj.x1'],False,,
+P20-09,clean,CLAUDE-k2,1,['obj.x1'],False,,
+P20-09,clean,CLAUDE-k3,1,['obj.x1'],False,,
+P20-09,clean,CLAUDE-would_ask,0,[],False,,
+P20-09,clean,M1-k1,1,['obj.x1'],False,,
+P20-09,clean,M1-k2,2,"['obj.x1', 'c1.x2']",False,,
+P20-09,clean,M1-k3,3,"['obj.x1', 'c1.x2', 'c1.rhs']",False,,
+P20-09,clean,M2-k1,1,['c1.x2'],False,,
+P20-09,clean,M2-k2,2,"['c1.x2', 'c1.rhs']",False,,
+P20-09,clean,M2-k3,3,"['c1.x2', 'c1.rhs', 'c1.x1']",False,,
+P20-09,clean,M3-k1,1,['obj.x1'],False,,
+P20-09,clean,M3-k2,2,"['obj.x1', 'c1.x2']",False,,
+P20-09,clean,M3-k3,3,"['obj.x1', 'c1.x2', 'c1.rhs']",False,,
+P20-09,clean,M4-both,0,[],False,,
+P20-09,clean,SENS-k1,1,['c1.x2'],False,,
+P20-09,clean,SENS-k2,2,"['c1.x2', 'c1.rhs']",False,,
+P20-09,clean,SENS-k3,3,"['c1.x2', 'c1.rhs', 'c1.x1']",False,,
+P20-10,wrong,CLAUDE-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,CLAUDE-k2,2,"['c1.rhs', 'obj.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,CLAUDE-k3,3,"['c1.rhs', 'obj.x2', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,CLAUDE-would_ask,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M1-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M1-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M1-k3,3,"['c1.rhs', 'c1.x2', 'obj.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M2-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M2-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M2-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M3-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M3-k3,3,"['c1.rhs', 'c1.x2', 'obj.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,M4-both,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,wrong,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-10,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-10,clean,CLAUDE-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-10,clean,CLAUDE-k3,3,"['c1.rhs', 'c1.x2', 'obj.x2']",False,,
+P20-10,clean,CLAUDE-would_ask,1,['c1.rhs'],False,,
+P20-10,clean,M1-k1,1,['c1.rhs'],False,,
+P20-10,clean,M1-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-10,clean,M1-k3,3,"['c1.rhs', 'c1.x2', 'obj.x2']",False,,
+P20-10,clean,M2-k1,1,['c1.rhs'],False,,
+P20-10,clean,M2-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-10,clean,M2-k3,3,"['c1.rhs', 'c1.x2', 'obj.x2']",False,,
+P20-10,clean,M3-k1,1,['c1.rhs'],False,,
+P20-10,clean,M3-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-10,clean,M3-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,,
+P20-10,clean,M4-both,1,['c1.rhs'],False,,
+P20-10,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-10,clean,SENS-k2,2,"['c1.rhs', 'c1.x1']",False,,
+P20-10,clean,SENS-k3,3,"['c1.rhs', 'c1.x1', 'c1.x2']",False,,
+P20-11,wrong,CLAUDE-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,CLAUDE-k2,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,CLAUDE-k3,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,CLAUDE-would_ask,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M1-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M1-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M2-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M2-k2,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M2-k3,3,"['c1.rhs', 'c2.rhs', 'c2.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M3-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M3-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M3-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,M4-both,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,SENS-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,SENS-k2,2,"['c2.rhs', 'c2.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,wrong,SENS-k3,3,"['c2.rhs', 'c2.x2', 'c2.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-11,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-11,clean,CLAUDE-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,CLAUDE-k3,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,M1-k1,1,['c1.rhs'],False,,
+P20-11,clean,M1-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,M1-k3,3,"['c1.rhs', 'c2.rhs', 'c1.x2']",False,,
+P20-11,clean,M2-k1,1,['c1.rhs'],False,,
+P20-11,clean,M2-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,M2-k3,3,"['c1.rhs', 'c2.rhs', 'c1.x2']",False,,
+P20-11,clean,M3-k1,1,['c1.rhs'],False,,
+P20-11,clean,M3-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,M3-k3,3,"['c1.rhs', 'c2.rhs', 'c1.x2']",False,,
+P20-11,clean,M4-both,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-11,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-11,clean,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-11,clean,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-12,wrong,CLAUDE-k1,1,['obj.x1'],True,HARMLESS,HARMLESS
+P20-12,wrong,CLAUDE-k2,2,"['obj.x1', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-12,wrong,CLAUDE-k3,2,"['obj.x1', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-12,wrong,CLAUDE-would_ask,0,[],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-12,wrong,M1-k1,1,['obj.x1'],True,HARMLESS,HARMLESS
+P20-12,wrong,M1-k2,2,"['obj.x1', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-12,wrong,M1-k3,3,"['obj.x1', 'c1.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-12,wrong,M2-k1,1,['obj.x1'],True,HARMLESS,HARMLESS
+P20-12,wrong,M2-k2,2,"['obj.x1', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-12,wrong,M2-k3,3,"['obj.x1', 'c1.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-12,wrong,M3-k1,1,['obj.x1'],True,HARMLESS,HARMLESS
+P20-12,wrong,M3-k2,2,"['obj.x1', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-12,wrong,M3-k3,3,"['obj.x1', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-12,wrong,M4-both,0,[],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-12,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-12,wrong,SENS-k2,2,"['c1.rhs', 'c1.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-12,wrong,SENS-k3,3,"['c1.rhs', 'c1.x1', 'obj.x1']",True,HARMLESS,HARMLESS
+P20-12,clean,CLAUDE-k1,1,['c1.x2'],False,,
+P20-12,clean,CLAUDE-k2,2,"['c1.x2', 'obj.x2']",False,,
+P20-12,clean,CLAUDE-k3,2,"['c1.x2', 'obj.x2']",False,,
+P20-12,clean,CLAUDE-would_ask,0,[],False,,
+P20-12,clean,M1-k1,1,['c1.x2'],False,,
+P20-12,clean,M1-k2,2,"['c1.x2', 'obj.x2']",False,,
+P20-12,clean,M1-k3,3,"['c1.x2', 'obj.x2', 'c1.rhs']",False,,
+P20-12,clean,M2-k1,1,['c1.x2'],False,,
+P20-12,clean,M2-k2,2,"['c1.x2', 'obj.x2']",False,,
+P20-12,clean,M2-k3,3,"['c1.x2', 'obj.x2', 'c1.rhs']",False,,
+P20-12,clean,M3-k1,1,['c1.x2'],False,,
+P20-12,clean,M3-k2,2,"['c1.x2', 'c1.rhs']",False,,
+P20-12,clean,M3-k3,3,"['c1.x2', 'c1.rhs', 'obj.x2']",False,,
+P20-12,clean,M4-both,0,[],False,,
+P20-12,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-12,clean,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-12,clean,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,,
+P20-13,wrong,CLAUDE-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,CLAUDE-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,CLAUDE-k3,3,"['c2.rhs', 'c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,CLAUDE-would_ask,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M1-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M1-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M2-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M2-k2,2,"['c2.rhs', 'c2.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M2-k3,3,"['c2.rhs', 'c2.x1', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M3-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M3-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M3-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,M4-both,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,SENS-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,SENS-k2,2,"['c2.rhs', 'c2.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,wrong,SENS-k3,3,"['c2.rhs', 'c2.x1', 'obj.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-13,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-13,clean,CLAUDE-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-13,clean,CLAUDE-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-13,clean,CLAUDE-would_ask,1,['c1.rhs'],False,,
+P20-13,clean,M1-k1,1,['c1.rhs'],False,,
+P20-13,clean,M1-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-13,clean,M1-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-13,clean,M2-k1,1,['c1.rhs'],False,,
+P20-13,clean,M2-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-13,clean,M2-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",True,,
+P20-13,clean,M3-k1,1,['c1.rhs'],False,,
+P20-13,clean,M3-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-13,clean,M3-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-13,clean,M4-both,1,['c1.rhs'],False,,
+P20-13,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-13,clean,SENS-k2,2,"['c1.rhs', 'c1.x1']",True,,
+P20-13,clean,SENS-k3,3,"['c1.rhs', 'c1.x1', 'c1.x2']",True,,
+P20-14,wrong,CLAUDE-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,CLAUDE-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,CLAUDE-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",True,HARMLESS,HARMLESS
+P20-14,wrong,CLAUDE-would_ask,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,M1-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,M1-k2,2,"['c2.rhs', 'c2.x2']",True,HARMLESS,HARMLESS
+P20-14,wrong,M1-k3,3,"['c2.rhs', 'c2.x2', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-14,wrong,M2-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,M2-k2,2,"['c2.rhs', 'c2.x2']",True,HARMLESS,HARMLESS
+P20-14,wrong,M2-k3,3,"['c2.rhs', 'c2.x2', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-14,wrong,M3-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,M3-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,M3-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",True,HARMLESS,HARMLESS
+P20-14,wrong,M4-both,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,SENS-k1,1,['c2.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,SENS-k2,2,"['c2.rhs', 'c2.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,wrong,SENS-k3,3,"['c2.rhs', 'c2.x1', 'obj.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-14,clean,CLAUDE-k1,1,['c2.rhs'],False,,
+P20-14,clean,CLAUDE-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,CLAUDE-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",False,,
+P20-14,clean,CLAUDE-would_ask,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,M1-k1,1,['c2.rhs'],False,,
+P20-14,clean,M1-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",False,,
+P20-14,clean,M2-k1,1,['c2.rhs'],False,,
+P20-14,clean,M2-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,M2-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",True,,
+P20-14,clean,M3-k1,1,['c2.rhs'],False,,
+P20-14,clean,M3-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,M3-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x2']",True,,
+P20-14,clean,M4-both,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-14,clean,SENS-k1,1,['c2.rhs'],False,,
+P20-14,clean,SENS-k2,2,"['c2.rhs', 'c2.x2']",True,,
+P20-14,clean,SENS-k3,3,"['c2.rhs', 'c2.x2', 'c1.rhs']",True,,
+P20-15,wrong,CLAUDE-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,CLAUDE-k2,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,CLAUDE-k3,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,CLAUDE-would_ask,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,M1-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,M1-k2,2,"['c2.rhs', 'c1.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-15,wrong,M2-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,M2-k2,2,"['c2.rhs', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-15,wrong,M2-k3,3,"['c2.rhs', 'c2.x1', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-15,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,M3-k2,2,"['c1.rhs', 'c2.x1']",True,HARMLESS,HARMLESS
+P20-15,wrong,M3-k3,3,"['c1.rhs', 'c2.x1', 'c2.rhs']",True,HARMLESS,HARMLESS
+P20-15,wrong,M4-both,0,[],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-15,wrong,SENS-k1,1,['c2.x1'],True,HARMLESS,HARMLESS
+P20-15,wrong,SENS-k2,2,"['c2.x1', 'c2.rhs']",True,HARMLESS,HARMLESS
+P20-15,wrong,SENS-k3,3,"['c2.x1', 'c2.rhs', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-15,clean,CLAUDE-k1,1,['c2.rhs'],False,,
+P20-15,clean,CLAUDE-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-15,clean,CLAUDE-k3,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-15,clean,CLAUDE-would_ask,1,['c2.rhs'],False,,
+P20-15,clean,M1-k1,1,['c2.rhs'],False,,
+P20-15,clean,M1-k2,2,"['c2.rhs', 'c1.rhs']",False,,
+P20-15,clean,M1-k3,3,"['c2.rhs', 'c1.rhs', 'c2.x1']",True,,
+P20-15,clean,M2-k1,1,['c2.rhs'],False,,
+P20-15,clean,M2-k2,2,"['c2.rhs', 'c2.x1']",True,,
+P20-15,clean,M2-k3,3,"['c2.rhs', 'c2.x1', 'c1.x1']",True,,
+P20-15,clean,M3-k1,1,['c2.rhs'],False,,
+P20-15,clean,M3-k2,2,"['c2.rhs', 'c2.x1']",True,,
+P20-15,clean,M3-k3,3,"['c2.rhs', 'c2.x1', 'c1.rhs']",True,,
+P20-15,clean,M4-both,1,['c2.rhs'],False,,
+P20-15,clean,SENS-k1,1,['c2.x1'],True,,
+P20-15,clean,SENS-k2,2,"['c2.x1', 'c2.rhs']",True,,
+P20-15,clean,SENS-k3,3,"['c2.x1', 'c2.rhs', 'c1.x1']",True,,
+P20-16,wrong,CLAUDE-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,CLAUDE-k2,2,"['c1.rhs', 'c4.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,CLAUDE-k3,3,"['c1.rhs', 'c4.rhs', 'obj.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,CLAUDE-would_ask,2,"['c1.rhs', 'c4.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M1-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M1-k2,2,"['c1.rhs', 'c4.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M1-k3,3,"['c1.rhs', 'c4.rhs', 'obj.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M2-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M2-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M2-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M3-k2,2,"['c1.rhs', 'c4.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M3-k3,3,"['c1.rhs', 'c4.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,M4-both,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,wrong,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-16,clean,CLAUDE-k1,1,['obj.x2'],False,,
+P20-16,clean,CLAUDE-k2,2,"['obj.x2', 'c1.rhs']",False,,
+P20-16,clean,CLAUDE-k3,2,"['obj.x2', 'c1.rhs']",False,,
+P20-16,clean,CLAUDE-would_ask,2,"['obj.x2', 'c1.rhs']",False,,
+P20-16,clean,M1-k1,1,['c1.rhs'],False,,
+P20-16,clean,M1-k2,2,"['c1.rhs', 'obj.x2']",False,,
+P20-16,clean,M1-k3,3,"['c1.rhs', 'obj.x2', 'c1.x2']",False,,
+P20-16,clean,M2-k1,1,['c1.rhs'],False,,
+P20-16,clean,M2-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-16,clean,M2-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-16,clean,M3-k1,1,['c1.rhs'],False,,
+P20-16,clean,M3-k2,2,"['c1.rhs', 'obj.x2']",False,,
+P20-16,clean,M3-k3,3,"['c1.rhs', 'obj.x2', 'c1.x2']",False,,
+P20-16,clean,M4-both,1,['c1.rhs'],False,,
+P20-16,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-16,clean,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-16,clean,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c2.rhs']",False,,
+P20-17,wrong,CLAUDE-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,CLAUDE-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,CLAUDE-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,CLAUDE-would_ask,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M1-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M1-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M1-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M2-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M2-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M2-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M3-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M3-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M3-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,M4-both,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,SENS-k1,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,SENS-k2,0,[],False,NO_MODEL,NO_MODEL
+P20-17,wrong,SENS-k3,0,[],False,NO_MODEL,NO_MODEL
+P20-17,clean,CLAUDE-k1,0,[],False,,
+P20-17,clean,CLAUDE-k2,0,[],False,,
+P20-17,clean,CLAUDE-k3,0,[],False,,
+P20-17,clean,CLAUDE-would_ask,0,[],False,,
+P20-17,clean,M1-k1,0,[],False,,
+P20-17,clean,M1-k2,0,[],False,,
+P20-17,clean,M1-k3,0,[],False,,
+P20-17,clean,M2-k1,0,[],False,,
+P20-17,clean,M2-k2,0,[],False,,
+P20-17,clean,M2-k3,0,[],False,,
+P20-17,clean,M3-k1,0,[],False,,
+P20-17,clean,M3-k2,0,[],False,,
+P20-17,clean,M3-k3,0,[],False,,
+P20-17,clean,M4-both,0,[],False,,
+P20-17,clean,SENS-k1,0,[],False,,
+P20-17,clean,SENS-k2,0,[],False,,
+P20-17,clean,SENS-k3,0,[],False,,
+P20-18,wrong,CLAUDE-k1,1,['c2.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,CLAUDE-k2,2,"['c2.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,CLAUDE-k3,3,"['c2.rhs', 'c3.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,CLAUDE-would_ask,2,"['c2.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,M1-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,M1-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,M2-k1,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-18,wrong,M2-k2,2,"['c3.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,M2-k3,3,"['c3.rhs', 'c1.rhs', 'c1.x1']",True,HARMLESS,HARMLESS
+P20-18,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,M3-k2,2,"['c1.rhs', 'c2.rhs']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,M3-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-18,wrong,M4-both,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-18,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,SENS-k2,2,"['c1.rhs', 'c1.x1']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,wrong,SENS-k3,3,"['c1.rhs', 'c1.x1', 'c1.x2']",False,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE
+P20-18,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-18,clean,CLAUDE-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-18,clean,CLAUDE-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,,
+P20-18,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-18,clean,M1-k1,1,['c1.rhs'],False,,
+P20-18,clean,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-18,clean,M1-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-18,clean,M2-k1,1,['c1.rhs'],False,,
+P20-18,clean,M2-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-18,clean,M2-k3,3,"['c1.rhs', 'c3.rhs', 'c1.x1']",True,,
+P20-18,clean,M3-k1,1,['c1.rhs'],False,,
+P20-18,clean,M3-k2,2,"['c1.rhs', 'c2.rhs']",False,,
+P20-18,clean,M3-k3,3,"['c1.rhs', 'c2.rhs', 'c3.rhs']",True,,
+P20-18,clean,M4-both,1,['c1.rhs'],False,,
+P20-18,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-18,clean,SENS-k2,2,"['c1.rhs', 'c1.x1']",False,,
+P20-18,clean,SENS-k3,3,"['c1.rhs', 'c1.x1', 'c1.x2']",False,,
+P20-19,wrong,CLAUDE-k1,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-19,wrong,CLAUDE-k2,2,"['c3.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-19,wrong,CLAUDE-k3,3,"['c3.rhs', 'c1.rhs', 'obj.x2']",True,HARMLESS,HARMLESS
+P20-19,wrong,CLAUDE-would_ask,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-19,wrong,M1-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-19,wrong,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-19,wrong,M1-k3,3,"['c1.rhs', 'c3.rhs', 'obj.x2']",True,HARMLESS,HARMLESS
+P20-19,wrong,M2-k1,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-19,wrong,M2-k2,2,"['c3.rhs', 'c1.rhs']",True,HARMLESS,HARMLESS
+P20-19,wrong,M2-k3,3,"['c3.rhs', 'c1.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-19,wrong,M3-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-19,wrong,M3-k2,2,"['c1.rhs', 'c3.rhs']",True,HARMLESS,HARMLESS
+P20-19,wrong,M3-k3,3,"['c1.rhs', 'c3.rhs', 'c1.x2']",True,HARMLESS,HARMLESS
+P20-19,wrong,M4-both,1,['c3.rhs'],True,HARMLESS,HARMLESS
+P20-19,wrong,SENS-k1,1,['c1.rhs'],False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-19,wrong,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-19,wrong,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL
+P20-19,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-19,clean,CLAUDE-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,CLAUDE-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-19,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,M1-k1,1,['c1.rhs'],False,,
+P20-19,clean,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,M1-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-19,clean,M2-k1,1,['c1.rhs'],False,,
+P20-19,clean,M2-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,M2-k3,3,"['c1.rhs', 'c3.rhs', 'c1.x2']",True,,
+P20-19,clean,M3-k1,1,['c1.rhs'],False,,
+P20-19,clean,M3-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,M3-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-19,clean,M4-both,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-19,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-19,clean,SENS-k2,2,"['c1.rhs', 'c1.x2']",False,,
+P20-19,clean,SENS-k3,3,"['c1.rhs', 'c1.x2', 'c1.x1']",False,,
+P20-20,wrong,CLAUDE-k1,1,['c4.factor'],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,CLAUDE-k2,2,"['c4.factor', 'c3.rhs']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,CLAUDE-k3,3,"['c4.factor', 'c3.rhs', 'c1.rhs']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,CLAUDE-would_ask,1,['c4.factor'],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,M1-k1,1,['c1.rhs'],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,M1-k2,2,"['c1.rhs', 'c3.rhs']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,M1-k3,3,"['c1.rhs', 'c3.rhs', 'c4.factor']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,M2-k1,1,['c3.rhs'],True,UNDETERMINED,HARMLESS
+P20-20,wrong,M2-k2,2,"['c3.rhs', 'c1.rhs']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,M2-k3,3,"['c3.rhs', 'c1.rhs', 'c1.x1']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,M3-k1,1,['c1.rhs'],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,M3-k2,2,"['c1.rhs', 'c4.factor']",False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,M3-k3,3,"['c1.rhs', 'c4.factor', 'c3.rhs']",True,UNDETERMINED,HARMLESS
+P20-20,wrong,M4-both,0,[],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,SENS-k1,1,['c1.rhs'],False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,SENS-k2,2,"['c1.rhs', 'c1.x1']",False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,wrong,SENS-k3,3,"['c1.rhs', 'c1.x1', 'c1.x2']",False,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL
+P20-20,clean,CLAUDE-k1,1,['c1.rhs'],False,,
+P20-20,clean,CLAUDE-k2,2,"['c1.rhs', 'c4.factor']",False,,
+P20-20,clean,CLAUDE-k3,3,"['c1.rhs', 'c4.factor', 'obj.x1']",False,,
+P20-20,clean,CLAUDE-would_ask,2,"['c1.rhs', 'c4.factor']",False,,
+P20-20,clean,M1-k1,1,['c1.rhs'],False,,
+P20-20,clean,M1-k2,2,"['c1.rhs', 'c4.factor']",False,,
+P20-20,clean,M1-k3,3,"['c1.rhs', 'c4.factor', 'obj.x1']",False,,
+P20-20,clean,M2-k1,1,['c1.rhs'],False,,
+P20-20,clean,M2-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-20,clean,M2-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,
+P20-20,clean,M3-k1,1,['c1.rhs'],False,,
+P20-20,clean,M3-k2,2,"['c1.rhs', 'c4.factor']",False,,
+P20-20,clean,M3-k3,3,"['c1.rhs', 'c4.factor', 'obj.x1']",False,,
+P20-20,clean,M4-both,1,['c1.rhs'],False,,
+P20-20,clean,SENS-k1,1,['c1.rhs'],False,,
+P20-20,clean,SENS-k2,2,"['c1.rhs', 'c3.rhs']",True,,
+P20-20,clean,SENS-k3,3,"['c1.rhs', 'c3.rhs', 'c2.rhs']",True,,

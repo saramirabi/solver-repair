@@ -1,0 +1,19 @@
+{
+ "input_id": "L5a5a8d7f4289",
+ "ranked": [
+  {
+   "msg": 13,
+   "span": "We have 300 units of broth and 250 units of toppings.",
+   "value": 300,
+   "would_ask": true,
+   "reason": "Only capacity numbers given; broth likely binding, user earlier vague about supply chain."
+  },
+  {
+   "msg": 13,
+   "span": "We have 300 units of broth and 250 units of toppings.",
+   "value": 250,
+   "would_ask": true,
+   "reason": "Toppings limit directly bounds output; supply uncertainty hinted earlier makes it doubtful."
+  }
+ ]
+}

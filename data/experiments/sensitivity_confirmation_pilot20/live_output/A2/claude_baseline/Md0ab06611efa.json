@@ -1,0 +1,26 @@
+{
+ "input_id": "Md0ab06611efa",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I have 3000 grams of flour, 4000 grams of cheese, and 5000 grams of sauce available.",
+   "value": 3000,
+   "would_ask": true,
+   "reason": "Flour is the tightest resource and likely binding; stated once."
+  },
+  {
+   "msg": 13,
+   "span": "My profit per pepperoni pizza is $9.",
+   "value": 9,
+   "would_ask": false,
+   "reason": "Objective coefficient of favored product; stated clearly."
+  },
+  {
+   "msg": 7,
+   "span": "For a pepperoni pizza, I need 40 grams of flour",
+   "value": 40,
+   "would_ask": false,
+   "reason": "Flour coefficient on binding constraint."
+  }
+ ]
+}

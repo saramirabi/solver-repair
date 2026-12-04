@@ -1,0 +1,756 @@
+{
+ "plan_sha256": "ce82e66e4ddf3a61d11f8b437026615d2dfe4478c79c508c4308b220f597f158",
+ "questions_sha256_before_simulation": "c3cbfe03964ab2981dd8da487d784e078efbe1ded9f261f6a6453fbed4ce48ee",
+ "design": "A2",
+ "n_cases": 20,
+ "policies": {
+  "CLAUDE-k1": {
+   "targeted": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 2,
+    "denominator": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "mean_questions_wrong": 0.8,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    5,
+    1
+   ]
+  },
+  "CLAUDE-k2": {
+   "targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 7,
+    "denominator": 20,
+    "rate": 0.35,
+    "wilson95": [
+     0.1812,
+     0.5671
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "mean_questions_wrong": 1.55,
+   "mean_questions_clean": 1.6,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    5,
+    0
+   ]
+  },
+  "CLAUDE-k3": {
+   "targeted": {
+    "numerator": 11,
+    "denominator": 20,
+    "rate": 0.55,
+    "wilson95": [
+     0.3421,
+     0.7418
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "mean_questions_wrong": 2.1,
+   "mean_questions_clean": 2.15,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    5,
+    0
+   ]
+  },
+  "CLAUDE-would_ask": {
+   "targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "mean_questions_wrong": 0.85,
+   "mean_questions_clean": 1.3,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    2,
+    1
+   ]
+  },
+  "M1-k1": {
+   "targeted": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "mean_questions_wrong": 0.8,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    2,
+    3
+   ]
+  },
+  "M1-k2": {
+   "targeted": {
+    "numerator": 10,
+    "denominator": 20,
+    "rate": 0.5,
+    "wilson95": [
+     0.2993,
+     0.7007
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 7,
+    "denominator": 20,
+    "rate": 0.35,
+    "wilson95": [
+     0.1812,
+     0.5671
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 7,
+    "denominator": 20,
+    "rate": 0.35,
+    "wilson95": [
+     0.1812,
+     0.5671
+    ]
+   },
+   "mean_questions_wrong": 1.6,
+   "mean_questions_clean": 1.7,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    4,
+    1
+   ]
+  },
+  "M1-k3": {
+   "targeted": {
+    "numerator": 12,
+    "denominator": 20,
+    "rate": 0.6,
+    "wilson95": [
+     0.3866,
+     0.7812
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 10,
+    "denominator": 20,
+    "rate": 0.5,
+    "wilson95": [
+     0.2993,
+     0.7007
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "mean_questions_wrong": 2.4,
+   "mean_questions_clean": 2.55,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    5,
+    1
+   ]
+  },
+  "M2-k1": {
+   "targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 7,
+    "denominator": 20,
+    "rate": 0.35,
+    "wilson95": [
+     0.1812,
+     0.5671
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "mean_questions_wrong": 0.8,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    5,
+    1
+   ]
+  },
+  "M2-k2": {
+   "targeted": {
+    "numerator": 11,
+    "denominator": 20,
+    "rate": 0.55,
+    "wilson95": [
+     0.3421,
+     0.7418
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "mean_questions_wrong": 1.6,
+   "mean_questions_clean": 1.7,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    3,
+    1
+   ]
+  },
+  "M2-k3": {
+   "targeted": {
+    "numerator": 11,
+    "denominator": 20,
+    "rate": 0.55,
+    "wilson95": [
+     0.3421,
+     0.7418
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 11,
+    "denominator": 20,
+    "rate": 0.55,
+    "wilson95": [
+     0.3421,
+     0.7418
+    ]
+   },
+   "mean_questions_wrong": 2.4,
+   "mean_questions_clean": 2.55,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    2,
+    2
+   ]
+  },
+  "M3-k1": {
+   "targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "mean_questions_wrong": 0.8,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    3,
+    1
+   ]
+  },
+  "M3-k2": {
+   "targeted": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 6,
+    "denominator": 20,
+    "rate": 0.3,
+    "wilson95": [
+     0.1455,
+     0.519
+    ]
+   },
+   "mean_questions_wrong": 1.6,
+   "mean_questions_clean": 1.7,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    3,
+    1
+   ]
+  },
+  "M3-k3": {
+   "targeted": {
+    "numerator": 11,
+    "denominator": 20,
+    "rate": 0.55,
+    "wilson95": [
+     0.3421,
+     0.7418
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 8,
+    "denominator": 20,
+    "rate": 0.4,
+    "wilson95": [
+     0.2188,
+     0.6134
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "mean_questions_wrong": 2.4,
+   "mean_questions_clean": 2.55,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    3,
+    1
+   ]
+  },
+  "M4-both": {
+   "targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "mean_questions_wrong": 0.6,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    2,
+    0
+   ]
+  },
+  "SENS-k1": {
+   "targeted": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 2,
+    "denominator": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 2,
+    "denominator": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "mean_questions_wrong": 0.8,
+   "mean_questions_clean": 0.85,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    0,
+    2
+   ]
+  },
+  "SENS-k2": {
+   "targeted": {
+    "numerator": 3,
+    "denominator": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 2,
+    "denominator": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 2,
+    "denominator": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "mean_questions_wrong": 1.6,
+   "mean_questions_clean": 1.7,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    0,
+    6
+   ]
+  },
+  "SENS-k3": {
+   "targeted": {
+    "numerator": 5,
+    "denominator": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "repaired_e2e": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "repaired_e2e_domain_aligned_ORACLE_ASSIST": {
+    "numerator": 4,
+    "denominator": 20,
+    "rate": 0.2,
+    "wilson95": [
+     0.0807,
+     0.416
+    ]
+   },
+   "clean_twin_targeted": {
+    "numerator": 9,
+    "denominator": 20,
+    "rate": 0.45,
+    "wilson95": [
+     0.2582,
+     0.6579
+    ]
+   },
+   "mean_questions_wrong": 2.4,
+   "mean_questions_clean": 2.55,
+   "paired_targeting_wrong_only_vs_clean_only": [
+    1,
+    5
+   ]
+  }
+ }
+}

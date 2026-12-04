@@ -1,0 +1,36 @@
+{
+ "input_id": "Ld4113925e35e",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant. I can help you formulate optimization problems, even if you're not a math expert.  \n\nTo get started, can you tell me a little bit about your business or the situation you're trying to optimize?  What kind of decisions are you trying to make?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a lighting company and I want to optimize my profit."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  \n\nSo, to maximize your profit, what are the main decisions you need to make?  In other words, what are the things you can control to make more money?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "The decisions I need to make are how many glass chandeliers and how many brass chandeliers to craft and install."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Alright, that makes sense.  So, what are the limits or restrictions you have that might affect your decision?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "The main limits I have are the available hours for crafting and installation. We only have 335 hours available for crafting and 500 hours available for installation."
+  }
+ ]
+}

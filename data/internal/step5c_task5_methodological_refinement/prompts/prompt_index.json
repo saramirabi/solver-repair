@@ -1,0 +1,35 @@
+{
+ "note": "Prompt texts used by the upstream subagent stages. For the independent evaluation only the file path and batch number change; the instructions are frozen.",
+ "prompts": {
+  "claude_policy_prompt_v1_batch1.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "Claude policy batch 1",
+   "sha256": "a6d466b676e4d013ae2f7d55e0f7dfedb800ccf264b65fa8f421338d8bc29afd"
+  },
+  "claude_policy_prompt_v1_batch2.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "Claude policy batch 2",
+   "sha256": "e87a91af2b50753b51b6932dedd1f6ef21cd1aa9854911e9e90ec73e0e8576be"
+  },
+  "r1_reconstruction_prompt_v1.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "R1 dialogue-only model reconstruction",
+   "sha256": "5b59011dfc84b43cabb756873906a6a56e179f65b198a994d95d220cc5f63233"
+  },
+  "r2_reconstruction_prompt_v1_COUNTERFACTUAL.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "R2 task-informed model reconstruction",
+   "sha256": "5f1646d6b3e891b0ee18803e69048e7eb9501890a4569e8374e8295c09159bcc"
+  },
+  "semantic_mapper_prompt_v1_batch1.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "Semantic mapper batch 1",
+   "sha256": "6503d5a08bd7f8689dae59899440944664e45d330653eafaf2aafa3f86e2a503"
+  },
+  "semantic_mapper_prompt_v1_batch2.txt": {
+   "source": "recovered verbatim from the session transcript (Agent tool input), Tasks 1/2/4",
+   "description": "Semantic mapper batch 2",
+   "sha256": "2f7ba0acac869c5c2477fd5f74bc5976f098c1d3611c9cf19d7db3f6be3ed8f4"
+  }
+ }
+}

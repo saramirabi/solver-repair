@@ -1,0 +1,24 @@
+You extract a linear-optimization model from dialogues between an assistant and a user. Read ONLY this file: <scratch>/pilot20/ext_main_B.json. Do not open, list or search any other file or directory, do not use the web, and do not run code or solvers. Use only the content of that file.
+
+The file has "cases": each case has "input_id" and "messages" (a list of {"id", "speaker" ("agent"|"user"), "text"}). Treat each case independently; never use information from one case in another.
+
+For each case, build the optimization model SUPPORTED BY THE DIALOGUE TEXT ONLY. Never invent or guess numbers: a value is null unless it is explicitly stated in the dialogue. If something is mentioned but its value is not stated, include it with value null. If the user states a value and later explicitly replaces it, use the latest value. Every non-null value must carry:
+  "span": an exact verbatim quote (copy characters exactly, <= 200 chars) from ONE message that contains the number,
+  "msg": the "id" of that message,
+  "unit": the unit as stated (e.g. "kg", "$ per unit", "minutes", "%"), or null.
+Prefer quoting the USER message where the value was stated; quote an agent message only if the user never stated it.
+Percentages used as a share of a total (ratio constraints) are given as fractions (40% -> 0.4). All other numbers are given as plain numbers as stated (e.g. "5 million" -> 5000000).
+
+Write JSON Lines to <scratch>/pilot20/ext_main_B_out.jsonl, exactly one line per case, in input order:
+{"input_id": str,
+ "variables": [{"id": "x1", "name": str, "integer": true|false|null, "span": str|null, "msg": int|null}],
+ "objective": {"sense": "maximize"|"minimize"|null, "sense_span": str|null, "sense_msg": int|null,
+               "coefficients": [{"var": "x1", "value": number|null, "span": str|null, "msg": int|null, "unit": str|null}]},
+ "constraints": [ one of:
+    {"id": "c1", "type": "linear", "description": str, "terms": [{"var": "x1", "value": number|null, "span": str|null, "msg": int|null, "unit": str|null}], "op": "<="|">="|"=", "rhs": {"value": number|null, "span": str|null, "msg": int|null, "unit": str|null}},
+    {"id": "c2", "type": "ratio", "description": str, "var": "x1", "op": "<="|">=", "fraction": {"value": number|null, "span": str|null, "msg": int|null, "unit": str|null}}   (meaning x1 op fraction * (sum of all variables)),
+    {"id": "c3", "type": "multiple", "description": str, "lhs_var": "x1", "op": "<="|">=", "factor": {"value": number|null, "span": str|null, "msg": int|null, "unit": str|null}, "rhs_var": "x2"}   (meaning x1 op factor * x2),
+    {"id": "c4", "type": "bound", "description": str, "var": "x1", "op": "<="|">=", "rhs": {"value": number|null, "span": str|null, "msg": int|null, "unit": str|null}} ],
+ "notes": str (<= 40 words)}
+A single upper/lower limit on one variable is a "bound"; a limit on the total of all variables is "linear" with coefficient 1 for each. Variables are non-negative unless the dialogue says otherwise. Mark "integer": true for countable items (people, machines, units of discrete products) and false for divisible quantities (kg, litres, hours, money), null if unclear.
+Do not judge whether any value is correct or plausible: just record what was said. When done, reply with only: "done N" where N is the number of lines written.

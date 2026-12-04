@@ -1,0 +1,112 @@
+{
+ "n_checks": 16,
+ "n_pass": 16,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "All 100 original conversation ids preserved in every case-level output",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V2",
+   "name": "Task 1 frozen injection dataset unchanged",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V3",
+   "name": "No EVALUATION / UNALIGNED content (all ids authorised)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "name": "No future dialogue turns (R1 inputs = Task 1 prefixes that end before the site; no answers in inputs)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "name": "No hidden injection labels / specifications / consequence labels in B4 code or reconstruction inputs",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "name": "No Gold IR numerical values reach B4 (B4 imports only reconstruction + evaluator; reads condition text only)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "name": "No Gold IR skeleton in B4 model construction (models come from blind reconstructions of statement / dialogue text)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V8",
+   "name": "Every retained reconstructed value has a verbatim source span",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "id": "V9",
+   "name": "Missing parameters stay missing (every B4 decision was made on a complete model built from permitted text)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V10",
+   "name": "No synthetic recovery outcome described as observed behaviour",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V11",
+   "name": "Strict v1.2 excludes multi-parameter interventions",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V12",
+   "name": "Target-label counts reconcile (54 consequential, 56 B-required, 27 A-required, 2 unresolved)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V13",
+   "name": "All policy predictions traceable to a Task 1 condition",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V14",
+   "name": "Reported metrics reproducible (byte-identical reruns)",
+   "result": "PASS",
+   "detail": "{\"a1_audit.py\": {\"exit\": 0, \"byte_identical\": true}, \"f1_compare_recovery.py\": {\"exit\": 0, \"byte_identical\": true}}"
+  },
+  {
+   "id": "V15",
+   "name": "Protected files unchanged (incl. Task 1)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V16",
+   "name": "B4 specification and code unchanged since freeze (frozen before any B4 run)",
+   "result": "PASS",
+   "detail": "[]"
+  }
+ ],
+ "determinism": {
+  "a1_audit.py": {
+   "exit": 0,
+   "byte_identical": true
+  },
+  "f1_compare_recovery.py": {
+   "exit": 0,
+   "byte_identical": true
+  }
+ }
+}

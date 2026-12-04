@@ -1,0 +1,36 @@
+{
+ "solver": "HiGHS via SciPy optimize.milp (NumericBackend, Step 5B) + exact rational verification (ExactBackend) where supported",
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3"
+ },
+ "parameters": {
+  "mip_rel_gap": 0.0,
+  "presolve": true,
+  "time_limit_s": 10.0,
+  "exact_mode": "auto",
+  "certify": true,
+  "robustness_sweep_tolerance_multipliers": [
+   0.1,
+   1.0,
+   10.0
+  ]
+ },
+ "tolerances": {
+  "tau_feas_scaled_violation": 1e-06,
+  "tau_int": 1e-06,
+  "tau_opt_rel": 1e-09,
+  "tau_R_rel": 1e-06,
+  "band_factor": 10.0,
+  "eps_scale": 1.0
+ },
+ "random_seed": "not applicable (deterministic HiGHS; no randomisation used)",
+ "status_handling": "timeouts / numerical errors are never treated as infeasible: they yield NOT_EVALUABLE/UNDETERMINED -> UNRESOLVED",
+ "evaluator_sha256": {
+  "evaluator.py": "c64bcc596dd11196f68a9499b6eec044f0d71bb26c0595cd518e5cd98cc2588b",
+  "backends.py": "256be2f690f9921452021891943832a022177aec6977c242516c802444ff0131",
+  "model.py": "dd554088decf858f16723d749763ddf1b5970430f3e434acd5ef151fbda41310"
+ },
+ "total_seconds": 201.8
+}

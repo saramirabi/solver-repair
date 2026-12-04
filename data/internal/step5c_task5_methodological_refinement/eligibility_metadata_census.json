@@ -1,0 +1,24 @@
+{
+ "method": "metadata only (inventory ids, partitions, alignment tiers, gold hash ids); no dialogue or statement text opened",
+ "evaluation_partition_conversations": 791,
+ "aligned_with_gold_problem": 791,
+ "alignment_tiers": {
+  "TIER2_CONTENT_ONLY": 261,
+  "TIER1_ID_AND_CONTENT": 530
+ },
+ "distinct_gold_problems_aligned": 777,
+ "gold_problems_with_multiple_conversations": 14,
+ "exact_overlap_with_dev100_gold_ids": 0,
+ "exact_overlap_with_any_authorised_gold_id": 0,
+ "distinct_gold_problems_disjoint_from_all_authorised": 777,
+ "projected_site_eligible_problems": 728,
+ "projection_basis": "development site-eligibility rate 269/287 = 0.937 (Task 1); NOT verified on sealed data",
+ "target_sample": 300,
+ "sufficient_by_projection": true,
+ "not_yet_checked_requires_approval": [
+  "near-duplicate statements (text similarity) between candidates and the 100 development problems",
+  "site eligibility rules E1-E7 (need dialogue text)",
+  "Gold IR conversion / solve status (evaluator side)",
+  "conflict with the Task 2C sealed-execution plan (shared EVALUATION partition)"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "input_id": "L9a0f8b2b3e01",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I need a minimum of 30 grams of iron.",
+   "value": 30,
+   "would_ask": true,
+   "reason": "30 grams of iron is implausibly large for a personal intake; units may be wrong."
+  },
+  {
+   "msg": 11,
+   "span": "I need a minimum of 43 grams of calcium.",
+   "value": 43,
+   "would_ask": true,
+   "reason": "Also large for calcium; unit or value may be mistaken."
+  }
+ ]
+}

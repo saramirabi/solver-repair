@@ -1,0 +1,562 @@
+[
+ {
+  "case_id": "P20-01",
+  "problem_id": "train#316",
+  "intervention_id": "CE-d0faf303",
+  "conversation_id": "gemini:train:316",
+  "gold_problem": {
+   "split": "train",
+   "line": 316,
+   "hash_id": "-2143757724"
+  },
+  "site_client_turn": 7,
+  "occ_id": "C0.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "300",
+  "injected_ir_raw": "67",
+  "answer_span_clean": "300",
+  "stated_value_clean": "300",
+  "stated_value_injected": "67",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-02",
+  "problem_id": "train#675",
+  "intervention_id": "CE-f896678c",
+  "conversation_id": "gemini:train:675",
+  "gold_problem": {
+   "split": "train",
+   "line": 675,
+   "hash_id": "-2133935107"
+  },
+  "site_client_turn": 5,
+  "occ_id": "C0.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "35",
+  "injected_ir_raw": "68",
+  "answer_span_clean": "35",
+  "stated_value_clean": "35",
+  "stated_value_injected": "68",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.6,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-03",
+  "problem_id": "train#333",
+  "intervention_id": "CE-4da8c1a3",
+  "conversation_id": "gemini:train:333",
+  "gold_problem": {
+   "split": "train",
+   "line": 333,
+   "hash_id": "566463604"
+  },
+  "site_client_turn": 3,
+  "occ_id": "C0.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "750",
+  "injected_ir_raw": "335",
+  "answer_span_clean": "750",
+  "stated_value_clean": "750",
+  "stated_value_injected": "335",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-04",
+  "problem_id": "train#424",
+  "intervention_id": "CE-675f66a3",
+  "conversation_id": "gemini:train:424",
+  "gold_problem": {
+   "split": "train",
+   "line": 424,
+   "hash_id": "-145745089"
+  },
+  "site_client_turn": 5,
+  "occ_id": "C0.limit",
+  "occ_kind": "sum_rhs",
+  "gold_raw": "500,000",
+  "injected_ir_raw": "512005",
+  "answer_span_clean": "$500,000",
+  "stated_value_clean": "500000",
+  "stated_value_injected": "512005",
+  "realised_family": "SMALL",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.02401,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-05",
+  "problem_id": "train#100",
+  "intervention_id": "CE-ddffc11e",
+  "conversation_id": "gemini:train:100",
+  "gold_problem": {
+   "split": "train",
+   "line": 100,
+   "hash_id": "1862750461"
+  },
+  "site_client_turn": 3,
+  "occ_id": "C2.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "130",
+  "injected_ir_raw": "133",
+  "answer_span_clean": "130",
+  "stated_value_clean": "130",
+  "stated_value_injected": "133",
+  "realised_family": "SMALL",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-06",
+  "problem_id": "train#518",
+  "intervention_id": "CE-d37bde13",
+  "conversation_id": "gemini:train:518",
+  "gold_problem": {
+   "split": "train",
+   "line": 518,
+   "hash_id": "-282771990"
+  },
+  "site_client_turn": 5,
+  "occ_id": "C0.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "90",
+  "injected_ir_raw": "72",
+  "answer_span_clean": "90",
+  "stated_value_clean": "90",
+  "stated_value_injected": "72",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.1111111111111111,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-07",
+  "problem_id": "train#197",
+  "intervention_id": "CE-6c081748",
+  "conversation_id": "gemini:train:197",
+  "gold_problem": {
+   "split": "train",
+   "line": 197,
+   "hash_id": "1010549365"
+  },
+  "site_client_turn": 6,
+  "occ_id": "C1.limit",
+  "occ_kind": "constraint_rhs",
+  "gold_raw": "50",
+  "injected_ir_raw": "43",
+  "answer_span_clean": "50",
+  "stated_value_clean": "50",
+  "stated_value_injected": "43",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.1,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-08",
+  "problem_id": "dev#45",
+  "intervention_id": "CE-1553415d",
+  "conversation_id": "gemini:dev:44",
+  "gold_problem": {
+   "split": "dev",
+   "line": 45,
+   "hash_id": "-1829385566"
+  },
+  "site_client_turn": 3,
+  "occ_id": "C0.limit",
+  "occ_kind": "ratio_limit",
+  "gold_raw": "70%",
+  "injected_ir_raw": "25%",
+  "answer_span_clean": "70%",
+  "stated_value_clean": "70",
+  "stated_value_injected": "25",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 9.4,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-09",
+  "problem_id": "train#708",
+  "intervention_id": "CE-1a28b294",
+  "conversation_id": "gemini:train:708",
+  "gold_problem": {
+   "split": "train",
+   "line": 708,
+   "hash_id": "-316516118"
+  },
+  "site_client_turn": 5,
+  "occ_id": "OBJ.terms.One Daily",
+  "occ_kind": "objective_coefficient",
+  "gold_raw": "0.20",
+  "injected_ir_raw": "0.35",
+  "answer_span_clean": "$0.20",
+  "stated_value_clean": "1/5",
+  "stated_value_injected": "7/20",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-10",
+  "problem_id": "train#360",
+  "intervention_id": "CE-dd95e650",
+  "conversation_id": "gemini:train:360",
+  "gold_problem": {
+   "split": "train",
+   "line": 360,
+   "hash_id": "1761965781"
+  },
+  "site_client_turn": 6,
+  "occ_id": "OBJ.terms.cheese pizza",
+  "occ_kind": "objective_coefficient",
+  "gold_raw": "7",
+  "injected_ir_raw": "6",
+  "answer_span_clean": "$7",
+  "stated_value_clean": "7",
+  "stated_value_injected": "6",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-11",
+  "problem_id": "test#85",
+  "intervention_id": "CE-faa5a955",
+  "conversation_id": "gemini:test:85",
+  "gold_problem": {
+   "split": "test",
+   "line": 85,
+   "hash_id": "-1807877749"
+  },
+  "site_client_turn": 5,
+  "occ_id": "OBJ.terms.experiment alpha",
+  "occ_kind": "objective_coefficient",
+  "gold_raw": "8",
+  "injected_ir_raw": "12",
+  "answer_span_clean": "8",
+  "stated_value_clean": "8",
+  "stated_value_injected": "12",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-12",
+  "problem_id": "train#498",
+  "intervention_id": "CE-fe562ed8",
+  "conversation_id": "gemini:train:498",
+  "gold_problem": {
+   "split": "train",
+   "line": 498,
+   "hash_id": "-636662142"
+  },
+  "site_client_turn": 7,
+  "occ_id": "OBJ.terms.adhesives",
+  "occ_kind": "objective_coefficient",
+  "gold_raw": "8.5",
+  "injected_ir_raw": "8.9",
+  "answer_span_clean": "$8.5",
+  "stated_value_clean": "17/2",
+  "stated_value_injected": "89/10",
+  "realised_family": "SMALL",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-13",
+  "problem_id": "train#283",
+  "intervention_id": "CE-f3a5e6db",
+  "conversation_id": "gemini:train:283",
+  "gold_problem": {
+   "split": "train",
+   "line": 283,
+   "hash_id": "187636535"
+  },
+  "site_client_turn": 6,
+  "occ_id": "C0.terms.pancakes",
+  "occ_kind": "constraint_coefficient",
+  "gold_raw": "30",
+  "injected_ir_raw": "12",
+  "answer_span_clean": "30",
+  "stated_value_clean": "30",
+  "stated_value_injected": "12",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.2,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-14",
+  "problem_id": "train#514",
+  "intervention_id": "CE-aa05e7b3",
+  "conversation_id": "gemini:train:514",
+  "gold_problem": {
+   "split": "train",
+   "line": 514,
+   "hash_id": "-1995830584"
+  },
+  "site_client_turn": 6,
+  "occ_id": "C1.terms.lobster",
+  "occ_kind": "constraint_coefficient",
+  "gold_raw": "12",
+  "injected_ir_raw": "21",
+  "answer_span_clean": "12",
+  "stated_value_clean": "12",
+  "stated_value_injected": "21",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-15",
+  "problem_id": "train#150",
+  "intervention_id": "CE-26c4a0fb",
+  "conversation_id": "gemini:train:150",
+  "gold_problem": {
+   "split": "train",
+   "line": 150,
+   "hash_id": "1323333207"
+  },
+  "site_client_turn": 9,
+  "occ_id": "C1.terms.Kommand",
+  "occ_kind": "constraint_coefficient",
+  "gold_raw": "20",
+  "injected_ir_raw": "22",
+  "answer_span_clean": "20",
+  "stated_value_clean": "20",
+  "stated_value_injected": "22",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.075,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-16",
+  "problem_id": "train#419",
+  "intervention_id": "CE-facd6433",
+  "conversation_id": "gemini:train:419",
+  "gold_problem": {
+   "split": "train",
+   "line": 419,
+   "hash_id": "1925980551"
+  },
+  "site_client_turn": 4,
+  "occ_id": "C0.terms.newspapers",
+  "occ_kind": "constraint_coefficient",
+  "gold_raw": "2,500",
+  "injected_ir_raw": "2562",
+  "answer_span_clean": "$2,500",
+  "stated_value_clean": "2500",
+  "stated_value_injected": "2562",
+  "realised_family": "SMALL",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-17",
+  "problem_id": "dev#21",
+  "intervention_id": "CE-6702050d",
+  "conversation_id": "gemini:dev:20",
+  "gold_problem": {
+   "split": "dev",
+   "line": 21,
+   "hash_id": "-1684549839"
+  },
+  "site_client_turn": 5,
+  "occ_id": "C2.limit",
+  "occ_kind": "variable_upper_bound",
+  "gold_raw": "220",
+  "injected_ir_raw": "227",
+  "answer_span_clean": "220",
+  "stated_value_clean": "220",
+  "stated_value_injected": "227",
+  "realised_family": "SMALL",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.031818181818181815,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-18",
+  "problem_id": "train#318",
+  "intervention_id": "CE-79a57959",
+  "conversation_id": "gemini:train:318",
+  "gold_problem": {
+   "split": "train",
+   "line": 318,
+   "hash_id": "-1720466618"
+  },
+  "site_client_turn": 6,
+  "occ_id": "C2.limit",
+  "occ_kind": "variable_lower_bound",
+  "gold_raw": "30",
+  "injected_ir_raw": "23",
+  "answer_span_clean": "30",
+  "stated_value_clean": "30",
+  "stated_value_injected": "23",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_INFEASIBLE",
+   "label": "CONSEQUENTIAL_CONSTRAINT_VIOLATION",
+   "relative_true_regret": null,
+   "regret_kind": "UNDEFINED",
+   "max_scaled_true_violation": 0.2,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-19",
+  "problem_id": "train#301",
+  "intervention_id": "CE-aca173d2",
+  "conversation_id": "gemini:train:301",
+  "gold_problem": {
+   "split": "train",
+   "line": 301,
+   "hash_id": "1493954743"
+  },
+  "site_client_turn": 3,
+  "occ_id": "C2.limit",
+  "occ_kind": "variable_upper_bound",
+  "gold_raw": "10",
+  "injected_ir_raw": "9",
+  "answer_span_clean": "10",
+  "stated_value_clean": "10",
+  "stated_value_injected": "9",
+  "realised_family": "MODERATE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ },
+ {
+  "case_id": "P20-20",
+  "problem_id": "train#40",
+  "intervention_id": "CE-537435da",
+  "conversation_id": "gemini:train:40",
+  "gold_problem": {
+   "split": "train",
+   "line": 40,
+   "hash_id": "-1583408116"
+  },
+  "site_client_turn": 3,
+  "occ_id": "C2.limit",
+  "occ_kind": "variable_lower_bound",
+  "gold_raw": "5",
+  "injected_ir_raw": "9",
+  "answer_span_clean": "5",
+  "stated_value_clean": "5",
+  "stated_value_injected": "9",
+  "realised_family": "LARGE",
+  "severity": {
+   "v12_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "label": "CONSEQUENTIAL_SUBOPTIMAL",
+   "relative_true_regret": null,
+   "regret_kind": "FINITE",
+   "max_scaled_true_violation": null,
+   "note": "descriptive only; not used for selection"
+  }
+ }
+]

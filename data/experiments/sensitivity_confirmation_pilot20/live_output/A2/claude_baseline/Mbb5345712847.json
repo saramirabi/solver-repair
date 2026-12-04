@@ -1,0 +1,26 @@
+{
+ "input_id": "Mbb5345712847",
+ "ranked": [
+  {
+   "msg": 13,
+   "span": "We have 300 units of broth and 250 units of toppings.",
+   "value": 300,
+   "would_ask": true,
+   "reason": "Broth capacity likely binding."
+  },
+  {
+   "msg": 13,
+   "span": "250 units of toppings",
+   "value": 250,
+   "would_ask": false,
+   "reason": "Second capacity; may bind with Bowl 1."
+  },
+  {
+   "msg": 17,
+   "span": "Bowl 2 needs 3 units of broth and 1 unit of toppings.",
+   "value": 3,
+   "would_ask": false,
+   "reason": "Coefficient clearly stated."
+  }
+ ]
+}

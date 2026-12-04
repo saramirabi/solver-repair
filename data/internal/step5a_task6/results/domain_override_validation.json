@@ -1,0 +1,847 @@
+{
+ "task": "Step 5A Task 6 \u2014 domain override validation",
+ "date": "2026-11-06",
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "platform": "macOS-10.16-x86_64-i386-64bit-Mach-O",
+  "time_limit_s": 10.0,
+  "repeats": 5
+ },
+ "config": {
+  "path": "internal/step4/config/domain_overrides.json",
+  "sha256": "7848cf42777d03d496cda0c19dce851eddd30c7839a0f858ce7213bdd43a7f1d"
+ },
+ "converter_src_sha256": "91c76dda9dc8e0cd117143e96d65e36c5860fde5696902779e224a7acd576056",
+ "domain_overrides_module_sha256": "c1d086829d3d2b004e066a791e0153d60ec331928dc95e8a77108a96566e59aa",
+ "fixture_sha256": "38e4368df4bf507eb0d0a110f96883e35098c94b4698a6b9765729db274dcaa3",
+ "protected_step4_files": {
+  "before": {
+   "ir_to_milp.py": "c1ac1ad6e678c7bdbc72edef3aa7e1804f15c81025d5c39415cd17314e211a4d",
+   "src/run_step4.py": "5cbc5d6f1bc9efb386d7f5c34f26f3816412b19ace52872d6cda9d417bf64038",
+   "results/conversion_index_dev.jsonl": "ce24c02b42eabbb517c9ae8ca6e8e37f29865bd61dc7830ff305cd3d2944e53f",
+   "results/conversion_index_test.jsonl": "e926b2e4402de4adedaf253e9cb5fa4f5d7c6257cf716096c65daf7a4a6aa01f",
+   "results/conversion_index_train.jsonl": "ef8e1057b83de289e9b6819ea251fab1df8c61079aab9f0799d4123af2f4e045",
+   "results/smoke_solves.jsonl": "22e7f3258b6360e3944de1e96d153a993dab179180cd3a0ea09e8768893d7b74",
+   "results/step4_summary.json": "4a4c54bb29f0bb68ac711e56546b70e8453440999b67e16e7df0fefa49ed6a2e",
+   "reports/step4-validation-run.md": "edb1cc2e75f3c8661dae9dd3c0c2fce782ec295ac278c83bf1a71bd77147263b"
+  },
+  "after": {
+   "ir_to_milp.py": "c1ac1ad6e678c7bdbc72edef3aa7e1804f15c81025d5c39415cd17314e211a4d",
+   "src/run_step4.py": "5cbc5d6f1bc9efb386d7f5c34f26f3816412b19ace52872d6cda9d417bf64038",
+   "results/conversion_index_dev.jsonl": "ce24c02b42eabbb517c9ae8ca6e8e37f29865bd61dc7830ff305cd3d2944e53f",
+   "results/conversion_index_test.jsonl": "e926b2e4402de4adedaf253e9cb5fa4f5d7c6257cf716096c65daf7a4a6aa01f",
+   "results/conversion_index_train.jsonl": "ef8e1057b83de289e9b6819ea251fab1df8c61079aab9f0799d4123af2f4e045",
+   "results/smoke_solves.jsonl": "22e7f3258b6360e3944de1e96d153a993dab179180cd3a0ea09e8768893d7b74",
+   "results/step4_summary.json": "4a4c54bb29f0bb68ac711e56546b70e8453440999b67e16e7df0fefa49ed6a2e",
+   "reports/step4-validation-run.md": "edb1cc2e75f3c8661dae9dd3c0c2fce782ec295ac278c83bf1a71bd77147263b"
+  },
+  "unchanged": true
+ },
+ "overrides": [
+  {
+   "line": 43,
+   "hash_id": "1615543212",
+   "split": "train",
+   "approved_domain": "integer",
+   "original_integrality": [
+    0,
+    0
+   ],
+   "original_mode": "continuous",
+   "applied_integrality": [
+    1,
+    1
+   ],
+   "applied_mode": "override_integer",
+   "solver_integrality_vector": [
+    1,
+    1
+   ],
+   "default_path_identical_to_frozen": true,
+   "structure_unchanged": {
+    "sense": true,
+    "c": true,
+    "A": true,
+    "cons_lb": true,
+    "cons_ub": true,
+    "bounds_lb": true,
+    "bounds_ub": true,
+    "var_names": true,
+    "n_constraints": true
+   },
+   "changed_fields": [
+    "integrality",
+    "integrality_mode",
+    "integrality_rationale",
+    "notes"
+   ],
+   "formulation": {
+    "sense": "minimize",
+    "c": [
+     80000.0,
+     30000.0
+    ],
+    "A": [
+     [
+      9.0,
+      5.0
+     ],
+     [
+      4.0,
+      45.0
+     ]
+    ],
+    "cons_lb": [
+     86.0,
+     72.0
+    ],
+    "cons_ub": [
+     null,
+     null
+    ],
+    "bounds_lb": [
+     0.0,
+     0.0
+    ],
+    "bounds_ub": [
+     null,
+     null
+    ]
+   },
+   "highs": {
+    "status": "success",
+    "objective": 540000.0,
+    "x": [
+     0.0,
+     18.0
+    ],
+    "repeat_objectives": [
+     540000.0,
+     540000.0,
+     540000.0,
+     540000.0,
+     540000.0
+    ],
+    "repeat_x": [
+     [
+      0.0,
+      18.0
+     ],
+     [
+      0.0,
+      18.0
+     ],
+     [
+      0.0,
+      18.0
+     ],
+     [
+      0.0,
+      18.0
+     ],
+     [
+      0.0,
+      18.0
+     ]
+    ],
+    "objectives_identical": true,
+    "x_identical": true
+   },
+   "x_feasible": true,
+   "exact": {
+    "objective": "540000",
+    "objective_float": 540000.0,
+    "optimal_set": [
+     [
+      0,
+      18
+     ]
+    ],
+    "optimal_set_size": 1,
+    "unique": true
+   },
+   "expected_objective": "540000",
+   "matches_expected": true,
+   "original_domain_reference": {
+    "domain": "continuous",
+    "highs_objective": 516000.0,
+    "highs_x": [
+     0.0,
+     17.2
+    ],
+    "exact_objective": "516000",
+    "exact_optimal_set": [
+     [
+      "0",
+      "86/5"
+     ]
+    ],
+    "step4_recorded_objective": 516000.0,
+    "step4_recorded_x": [
+     0.0,
+     17.2
+    ]
+   }
+  },
+  {
+   "line": 251,
+   "hash_id": "48357637",
+   "split": "train",
+   "approved_domain": "continuous",
+   "original_integrality": [
+    1,
+    1
+   ],
+   "original_mode": "integer",
+   "applied_integrality": [
+    0,
+    0
+   ],
+   "applied_mode": "override_continuous",
+   "solver_integrality_vector": [
+    0,
+    0
+   ],
+   "default_path_identical_to_frozen": true,
+   "structure_unchanged": {
+    "sense": true,
+    "c": true,
+    "A": true,
+    "cons_lb": true,
+    "cons_ub": true,
+    "bounds_lb": true,
+    "bounds_ub": true,
+    "var_names": true,
+    "n_constraints": true
+   },
+   "changed_fields": [
+    "integrality",
+    "integrality_mode",
+    "integrality_rationale",
+    "notes"
+   ],
+   "formulation": {
+    "sense": "minimize",
+    "c": [
+     1.0,
+     1.0
+    ],
+    "A": [
+     [
+      5.0,
+      7.0
+     ],
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "cons_lb": [
+     30.0,
+     15.0
+    ],
+    "cons_ub": [
+     null,
+     null
+    ],
+    "bounds_lb": [
+     0.0,
+     0.0
+    ],
+    "bounds_ub": [
+     null,
+     null
+    ]
+   },
+   "highs": {
+    "status": "success",
+    "objective": 5.454545454545454,
+    "x": [
+     4.090909090909091,
+     1.3636363636363635
+    ],
+    "repeat_objectives": [
+     5.454545454545454,
+     5.454545454545454,
+     5.454545454545454,
+     5.454545454545454,
+     5.454545454545454
+    ],
+    "repeat_x": [
+     [
+      4.090909090909091,
+      1.3636363636363635
+     ],
+     [
+      4.090909090909091,
+      1.3636363636363635
+     ],
+     [
+      4.090909090909091,
+      1.3636363636363635
+     ],
+     [
+      4.090909090909091,
+      1.3636363636363635
+     ],
+     [
+      4.090909090909091,
+      1.3636363636363635
+     ]
+    ],
+    "objectives_identical": true,
+    "x_identical": true
+   },
+   "x_feasible": true,
+   "exact": {
+    "objective": "60/11",
+    "objective_float": 5.454545454545454,
+    "optimal_set": [
+     [
+      "45/11",
+      "15/11"
+     ]
+    ],
+    "optimal_set_size": 1,
+    "unique": true
+   },
+   "expected_objective": "60/11",
+   "matches_expected": true,
+   "original_domain_reference": {
+    "domain": "integer",
+    "highs_objective": 6.0,
+    "highs_x": [
+     4.0,
+     2.0
+    ],
+    "exact_objective": "6",
+    "exact_optimal_set": [
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "step4_recorded_objective": 6.0,
+    "step4_recorded_x": [
+     6.0,
+     -0.0
+    ]
+   }
+  },
+  {
+   "line": 462,
+   "hash_id": "1094773395",
+   "split": "train",
+   "approved_domain": "integer",
+   "original_integrality": [
+    0,
+    0
+   ],
+   "original_mode": "continuous",
+   "applied_integrality": [
+    1,
+    1
+   ],
+   "applied_mode": "override_integer",
+   "solver_integrality_vector": [
+    1,
+    1
+   ],
+   "default_path_identical_to_frozen": true,
+   "structure_unchanged": {
+    "sense": true,
+    "c": true,
+    "A": true,
+    "cons_lb": true,
+    "cons_ub": true,
+    "bounds_lb": true,
+    "bounds_ub": true,
+    "var_names": true,
+    "n_constraints": true
+   },
+   "changed_fields": [
+    "integrality",
+    "integrality_mode",
+    "integrality_rationale",
+    "notes"
+   ],
+   "formulation": {
+    "sense": "minimize",
+    "c": [
+     30000.0,
+     50000.0
+    ],
+    "A": [
+     [
+      5.0,
+      3.0
+     ],
+     [
+      1.0,
+      7.0
+     ]
+    ],
+    "cons_lb": [
+     20.0,
+     30.0
+    ],
+    "cons_ub": [
+     null,
+     null
+    ],
+    "bounds_lb": [
+     0.0,
+     0.0
+    ],
+    "bounds_ub": [
+     null,
+     null
+    ]
+   },
+   "highs": {
+    "status": "success",
+    "objective": 260000.00000000006,
+    "x": [
+     2.0000000000000004,
+     4.000000000000001
+    ],
+    "repeat_objectives": [
+     260000.00000000006,
+     260000.00000000006,
+     260000.00000000006,
+     260000.00000000006,
+     260000.00000000006
+    ],
+    "repeat_x": [
+     [
+      2.0000000000000004,
+      4.000000000000001
+     ],
+     [
+      2.0000000000000004,
+      4.000000000000001
+     ],
+     [
+      2.0000000000000004,
+      4.000000000000001
+     ],
+     [
+      2.0000000000000004,
+      4.000000000000001
+     ],
+     [
+      2.0000000000000004,
+      4.000000000000001
+     ]
+    ],
+    "objectives_identical": true,
+    "x_identical": true
+   },
+   "x_feasible": true,
+   "exact": {
+    "objective": "260000",
+    "objective_float": 260000.0,
+    "optimal_set": [
+     [
+      2,
+      4
+     ]
+    ],
+    "optimal_set_size": 1,
+    "unique": true
+   },
+   "expected_objective": "260000",
+   "matches_expected": true,
+   "original_domain_reference": {
+    "domain": "continuous",
+    "highs_objective": 250000.0,
+    "highs_x": [
+     1.5625000000000004,
+     4.0625
+    ],
+    "exact_objective": "250000",
+    "exact_optimal_set": [
+     [
+      "25/16",
+      "65/16"
+     ]
+    ],
+    "step4_recorded_objective": 250000.0,
+    "step4_recorded_x": [
+     1.5625000000000004,
+     4.0625
+    ]
+   }
+  },
+  {
+   "line": 674,
+   "hash_id": "-1329470525",
+   "split": "train",
+   "approved_domain": "continuous",
+   "original_integrality": [
+    1,
+    1
+   ],
+   "original_mode": "integer",
+   "applied_integrality": [
+    0,
+    0
+   ],
+   "applied_mode": "override_continuous",
+   "solver_integrality_vector": [
+    0,
+    0
+   ],
+   "default_path_identical_to_frozen": true,
+   "structure_unchanged": {
+    "sense": true,
+    "c": true,
+    "A": true,
+    "cons_lb": true,
+    "cons_ub": true,
+    "bounds_lb": true,
+    "bounds_ub": true,
+    "var_names": true,
+    "n_constraints": true
+   },
+   "changed_fields": [
+    "integrality",
+    "integrality_mode",
+    "integrality_rationale",
+    "notes"
+   ],
+   "formulation": {
+    "sense": "minimize",
+    "c": [
+     1.0,
+     1.0
+    ],
+    "A": [
+     [
+      5.0,
+      1.0
+     ],
+     [
+      2.0,
+      12.0
+     ]
+    ],
+    "cons_lb": [
+     40.0,
+     80.0
+    ],
+    "cons_ub": [
+     null,
+     null
+    ],
+    "bounds_lb": [
+     0.0,
+     0.0
+    ],
+    "bounds_ub": [
+     null,
+     null
+    ]
+   },
+   "highs": {
+    "status": "success",
+    "objective": 12.413793103448276,
+    "x": [
+     6.896551724137931,
+     5.517241379310345
+    ],
+    "repeat_objectives": [
+     12.413793103448276,
+     12.413793103448276,
+     12.413793103448276,
+     12.413793103448276,
+     12.413793103448276
+    ],
+    "repeat_x": [
+     [
+      6.896551724137931,
+      5.517241379310345
+     ],
+     [
+      6.896551724137931,
+      5.517241379310345
+     ],
+     [
+      6.896551724137931,
+      5.517241379310345
+     ],
+     [
+      6.896551724137931,
+      5.517241379310345
+     ],
+     [
+      6.896551724137931,
+      5.517241379310345
+     ]
+    ],
+    "objectives_identical": true,
+    "x_identical": true
+   },
+   "x_feasible": true,
+   "exact": {
+    "objective": "360/29",
+    "objective_float": 12.413793103448276,
+    "optimal_set": [
+     [
+      "200/29",
+      "160/29"
+     ]
+    ],
+    "optimal_set_size": 1,
+    "unique": true
+   },
+   "expected_objective": "360/29",
+   "matches_expected": true,
+   "original_domain_reference": {
+    "domain": "integer",
+    "highs_objective": 13.0,
+    "highs_x": [
+     7.0,
+     6.0
+    ],
+    "exact_objective": "13",
+    "exact_optimal_set": [
+     [
+      7,
+      6
+     ]
+    ],
+    "step4_recorded_objective": 13.0,
+    "step4_recorded_x": [
+     7.0,
+     6.0
+    ]
+   }
+  }
+ ],
+ "non_overridden": [
+  {
+   "line": 5,
+   "hash_id": "-530221061",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "continuous",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 560000.0,
+   "step4_objective": 560000.0,
+   "objective_matches_step4": true,
+   "x": [
+    -0.0,
+    1600000.0,
+    1600000.0,
+    0.0
+   ],
+   "step4_x": [
+    -0.0,
+    1600000.0,
+    1600000.0,
+    0.0
+   ]
+  },
+  {
+   "line": 33,
+   "hash_id": "-1880270232",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 55.0,
+   "step4_objective": 55.0,
+   "objective_matches_step4": true,
+   "x": [
+    10.0,
+    15.0
+   ],
+   "step4_x": [
+    10.0,
+    15.0
+   ]
+  },
+  {
+   "line": 313,
+   "hash_id": "1666945837",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 175.0,
+   "step4_objective": 175.0,
+   "objective_matches_step4": true,
+   "x": [
+    5.0,
+    5.0
+   ],
+   "step4_x": [
+    5.0,
+    5.0
+   ]
+  },
+  {
+   "line": 338,
+   "hash_id": "1116522080",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "continuous",
+   "matches_step4_index": true,
+   "solve_status": "not_success",
+   "step4_solve_status": "not_success",
+   "objective": null,
+   "step4_objective": null,
+   "objective_matches_step4": true,
+   "x": null,
+   "step4_x": null
+  },
+  {
+   "line": 375,
+   "hash_id": "1082778763",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "not_success",
+   "step4_solve_status": "not_success",
+   "objective": null,
+   "step4_objective": null,
+   "objective_matches_step4": true,
+   "x": null,
+   "step4_x": null
+  },
+  {
+   "line": 377,
+   "hash_id": "2021781166",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 72000.0,
+   "step4_objective": 72000.0,
+   "objective_matches_step4": true,
+   "x": [
+    35.0,
+    15.0
+   ],
+   "step4_x": [
+    35.0,
+    15.0
+   ]
+  },
+  {
+   "line": 391,
+   "hash_id": "-974682365",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 53.0,
+   "step4_objective": 53.0,
+   "objective_matches_step4": true,
+   "x": [
+    47.0,
+    6.0
+   ],
+   "step4_x": [
+    47.0,
+    6.0
+   ]
+  },
+  {
+   "line": 409,
+   "hash_id": "-2111556473",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "not_success",
+   "step4_solve_status": "not_success",
+   "objective": null,
+   "step4_objective": null,
+   "objective_matches_step4": true,
+   "x": null,
+   "step4_x": null
+  },
+  {
+   "line": 616,
+   "hash_id": "877479920",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 950.0,
+   "step4_objective": 950.0,
+   "objective_matches_step4": true,
+   "x": [
+    100.0,
+    100.0
+   ],
+   "step4_x": [
+    100.0,
+    100.0
+   ]
+  },
+  {
+   "line": 654,
+   "hash_id": "919309131",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "success",
+   "step4_solve_status": "success",
+   "objective": 88000.0,
+   "step4_objective": 88000.0,
+   "objective_matches_step4": true,
+   "x": [
+    13.0,
+    37.0
+   ],
+   "step4_x": [
+    13.0,
+    37.0
+   ]
+  },
+  {
+   "line": 691,
+   "hash_id": "-446204523",
+   "identical_to_frozen_converter": true,
+   "integrality_mode": "integer",
+   "matches_step4_index": true,
+   "solve_status": "not_success",
+   "step4_solve_status": "not_success",
+   "objective": null,
+   "step4_objective": null,
+   "objective_matches_step4": true,
+   "x": null,
+   "step4_x": null
+  }
+ ],
+ "checks": {
+  "all_overrides_applied": true,
+  "all_expected_objectives": true,
+  "all_structure_unchanged": true,
+  "only_integrality_fields_changed": true,
+  "all_repeat_objectives_identical": true,
+  "non_overridden_identical_to_frozen": true,
+  "non_overridden_match_step4": true
+ }
+}

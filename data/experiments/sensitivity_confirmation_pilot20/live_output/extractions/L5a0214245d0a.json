@@ -1,0 +1,99 @@
+{
+ "input_id": "L5a0214245d0a",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "runs of experiment alpha",
+   "integer": true,
+   "span": "run experiment alpha a certain number of times",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "runs of experiment beta",
+   "integer": true,
+   "span": "experiment beta a certain number of times",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize the amount of electricity produced.",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 8,
+    "span": "Experiment alpha produces 8 units of electricity per run.",
+    "msg": 9,
+    "unit": "units of electricity per run"
+   },
+   {
+    "var": "x2",
+    "value": 10,
+    "span": "Experiment beta produces 10 units of electricity per run.",
+    "msg": 9,
+    "unit": "units of electricity per run"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "metal available",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 3,
+     "span": "For experiment alpha, we need 3 units of metal",
+     "msg": 5,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "for experiment beta, we need 5 units of metal",
+     "msg": 5,
+     "unit": "units"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 850,
+    "span": "we have a total of 850 units of metal",
+    "msg": 7,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "acid available",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 5,
+     "span": "5 units of acid. And",
+     "msg": 5,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 4,
+     "span": "4 units of acid",
+     "msg": 5,
+     "unit": "units"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 925,
+    "span": "75% of acid available, totaling 925 units",
+    "msg": 7,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Sense inferred from 'optimize' electricity produced (maximize). Acid limit stated as '75% of acid available, totaling 925 units'; 925 recorded."
+}

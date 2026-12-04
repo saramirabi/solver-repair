@@ -1,0 +1,99 @@
+{
+ "input_id": "Mf76f2b9effb7",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "glass chandeliers",
+   "integer": true,
+   "span": "how many glass chandeliers and how many brass chandeliers to craft and install.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "brass chandeliers",
+   "integer": true,
+   "span": "how many glass chandeliers and how many brass chandeliers to craft and install.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I have a lighting company and I want to optimize my profit.",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "crafting hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2,
+     "span": "It takes 2 hours to craft a glass chandelier.",
+     "msg": 12,
+     "unit": "hours per chandelier"
+    },
+    {
+     "var": "x2",
+     "value": 1.5,
+     "span": "It takes 1.5 hours to craft a brass chandelier.",
+     "msg": 14,
+     "unit": "hours per chandelier"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 750,
+    "span": "We only have 750 hours available for crafting and 500 hours available for installation.",
+    "msg": 5,
+    "unit": "hours"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "installation hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 1,
+     "span": "It takes 1 hour to install a glass chandelier.",
+     "msg": 16,
+     "unit": "hours per chandelier"
+    },
+    {
+     "var": "x2",
+     "value": 0.75,
+     "span": "It takes 0.75 hours to install a brass chandelier.",
+     "msg": 18,
+     "unit": "hours per chandelier"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 500,
+    "span": "We only have 750 hours available for crafting and 500 hours available for installation.",
+    "msg": 5,
+    "unit": "hours"
+   }
+  }
+ ],
+ "notes": "Profit per chandelier never stated (user answered with hours). Msg 7 claim 'In total it is less than 1000 minutes' is incoherent; not modeled."
+}

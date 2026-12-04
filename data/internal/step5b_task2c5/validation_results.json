@@ -1,0 +1,148 @@
+{
+ "n_checks": 20,
+ "n_pass": 20,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "Inventory covers exactly the 1,121 canonical conversations (1,101 Gemini + 20 GPT)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V2",
+   "name": "Annotation statuses and counts reconcile (v1 recorded = 1,048 over 1,121 conversations)",
+   "result": "PASS",
+   "detail": "{'EXACTLY_ONE': 1044, 'NO_IDENTIFIABLE_TARGET': 75, 'MULTIPLE': 2}"
+  },
+  {
+   "id": "V3",
+   "name": "Content access is AUTHORIZED exactly for DEVELOPMENT / PILOT_DEVELOPMENT conversations",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "name": "No problem-level DEVELOPMENT/EVALUATION overlap; no cross-partition duplicate statements",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "name": "Seal manifest = the 188 frozen EVALUATION ids, metadata and hashes only",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "name": "No sealed (EVALUATION/UNALIGNED) conversation appears in any content-bearing output",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "name": "Primary candidates = exactly the injection-annotated answers of authorised conversations, once each",
+   "result": "PASS",
+   "detail": "281"
+  },
+  {
+   "id": "V8",
+   "name": "Every prefix ends before the target answer; later turns only counted",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V9",
+   "name": "Every target adjudicated exactly once with in-vocabulary labels",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "name": "Eligibility rules hold on stored claims (single = one unhedged all-occurrence incorrect claim; no-math => not eligible)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V11",
+   "name": "Joint-scenario multi-parameter items contain no hedged or unrepresentable component",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V12",
+   "name": "Specs = joint-scenario set; declarative, provisional, traceable to incorrect claims",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V13",
+   "name": "Injection labels and validator predictions stored only as selection/supplementary metadata; INJECTION_NOT_REALIZED exists",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V14",
+   "name": "All judgments provisional AI-analyst; none human-reviewed",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V15",
+   "name": "Review package covers every non-trivial item plus non-mathematical controls; no decisions",
+   "result": "PASS",
+   "detail": "{'INJECTION_NOT_REALIZED': 6, 'MATHEMATICAL_ERROR_NOT_ELIGIBLE': 52, 'CONTROL_NONMATHEMATICAL': 11, 'UNDETERMINED': 6, 'MATHEMATICAL_ERROR_ELIGIBLE': 25}"
+  },
+  {
+   "id": "V16",
+   "name": "Reviewer templates blind (no labels, tags, validator, AI judgments), blank, same items, different order",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V17",
+   "name": "Summary counts reconcile with adjudications",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V18",
+   "name": "Protected files unchanged vs recorded baseline",
+   "result": "PASS",
+   "detail": "n=159 changed=[]"
+  },
+  {
+   "id": "V19",
+   "name": "No solver / LLM / classifier code; no consequence fields; no model files",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V20",
+   "name": "Multiple-annotation and no-target conversations reported, never substituted",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "determinism_rerun": {
+  "exit_codes": [
+   0,
+   0
+  ],
+  "byte_identical": true,
+  "changed": [],
+  "output_sha256": {
+   "injection_inventory.json": "2f705d190f5b0fdf3470e5bd6412a697625078befd90b6a9d434a62b83744158",
+   "evaluation_seal_manifest.json": "a964cfbad5f2b85b75102712ab7db3bc575ec64f90e23a08a9867135290eae50",
+   "partition_access_accounting.json": "c06258b957ba38310d2537378078ad882126200d151fa758a1d6e463aefce70a",
+   "development_injected_error_targets.jsonl": "7a0439dd631dc11b4302a1d4c2e255f4814c78fdf42fbfa6f4653cce75a0352b",
+   "development_injected_target_adjudications.jsonl": "98d389d75844b24ec85581c03dbc32204652e7fc684de832aea9012427c150c9",
+   "injected_target_adjudication_summary.json": "06b235bf2c52c3a14a9d48d2f27f61ecdfe917ba52b1af6793606f8b5ad91827",
+   "provisional_intervention_specs.jsonl": "9562ea42fc1f0f1388ea8dcfe49b33edcad3406158acf7f006800acff7178b3e",
+   "noneligible_mathematical_errors.json": "1d6beccdba3883b5c221105dd2800a05ffe5251e87842727b96799a5122513d9",
+   "human_review_package_2c5.json": "6baa809131d701b8203a8db11eab94d75a14be6de0a16cbe54a6c74fcf63410e",
+   "reviewer_A_2c5_template.csv": "7e20cda0f4a79995882ed02244c3b13046f3a758e73060b099011b63caa4ede2",
+   "reviewer_B_2c5_template.csv": "c149514bc0770774a129550ea57a96dd1799ac8de171669d65e63a8315ab1d4f"
+  }
+ }
+}

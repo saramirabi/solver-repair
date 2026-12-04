@@ -1,0 +1,26 @@
+{
+ "input_id": "Le89d4038416e",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar.",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Citric acid requirement drives minimum-cost mix; key demand constraint."
+  },
+  {
+   "msg": 5,
+   "span": "The special mix needs at least 50 units of citric acid and 60 units of sugar.",
+   "value": 60,
+   "would_ask": true,
+   "reason": "Sugar requirement also a binding lower bound on the mix."
+  },
+  {
+   "msg": 5,
+   "span": "we can only use a maximum of 10 sour cherry candies in the mixture",
+   "value": 10,
+   "would_ask": false,
+   "reason": "Upper bound on cherry candies; may bind if cherry is cheaper."
+  }
+ ]
+}

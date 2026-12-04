@@ -1,0 +1,67 @@
+{
+ "n_labels": 300,
+ "issues": {},
+ "issue_counts": {},
+ "critical_issues": {},
+ "critical_ok": true,
+ "independent_pathway": {
+  "n": 300,
+  "consistent": 300,
+  "method": "different code pathway: HiGHS dual simplex / presolve-off MILP + exact rational evaluation of the selected decision; same converter (shared formulation) and same solver library (no second solver installed)"
+ },
+ "tolerance_sensitivity": {
+  "n_sensitive": 2,
+  "grid": "feasibility tol {1e-9,1e-6,1e-4} x relative-regret tol {1e-9,1e-6,1e-3}",
+  "cases": [
+   [
+    "CE-96856844",
+    "CONSEQUENTIAL_SUBOPTIMAL",
+    [
+     "CONSEQUENTIAL_SUBOPTIMAL",
+     "HARMLESS"
+    ]
+   ],
+   [
+    "CE-0a6b082e",
+    "CONSEQUENTIAL_SUBOPTIMAL",
+    [
+     "CONSEQUENTIAL_SUBOPTIMAL",
+     "HARMLESS"
+    ]
+   ]
+  ]
+ },
+ "v12_certainty": {
+  "EVALUATED_EXACT": 277,
+  "EVALUATED_NUMERIC_STABLE": 23
+ },
+ "class_distribution_all": {
+  "CONSEQUENTIAL_INFEASIBLE": 67,
+  "HARMLESS": 124,
+  "CONSEQUENTIAL_SUBOPTIMAL": 90,
+  "NO_DECISION_INFEASIBLE": 7,
+  "NO_DECISION_UNBOUNDED": 9,
+  "TIE_DEPENDENT": 3
+ },
+ "class_distribution_strict_v12": {
+  "HARMLESS": 103,
+  "CONSEQUENTIAL_SUBOPTIMAL": 67,
+  "NO_DECISION_INFEASIBLE": 4,
+  "CONSEQUENTIAL_INFEASIBLE": 49,
+  "NO_DECISION_UNBOUNDED": 9,
+  "TIE_DEPENDENT": 3
+ },
+ "label_distribution_strict_v12": {
+  "HARMLESS": 103,
+  "CONSEQUENTIAL_SUBOPTIMAL": 67,
+  "CONSEQUENTIAL_INFEASIBLE": 4,
+  "CONSEQUENTIAL_CONSTRAINT_VIOLATION": 49,
+  "CONSEQUENTIAL_UNBOUNDED": 9,
+  "TIE_DEPENDENT": 3
+ },
+ "clarification_required_strict_v12": {
+  "NOT_REQUIRED": 103,
+  "REQUIRED": 129,
+  "UNRESOLVED": 3
+ }
+}

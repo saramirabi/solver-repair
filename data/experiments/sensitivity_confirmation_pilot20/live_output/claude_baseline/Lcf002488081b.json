@@ -1,0 +1,19 @@
+{
+ "input_id": "Lcf002488081b",
+ "ranked": [
+  {
+   "msg": 13,
+   "span": "We have 67 units of broth and 250 units of toppings.",
+   "value": 67,
+   "would_ask": true,
+   "reason": "Unround broth capacity, likely the binding resource; user earlier hesitated about supply chain, so the figure may be uncertain."
+  },
+  {
+   "msg": 13,
+   "span": "We have 67 units of broth and 250 units of toppings.",
+   "value": 250,
+   "would_ask": false,
+   "reason": "Toppings capacity directly bounds production; round number, stated plainly, lower doubt."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "input_id": "L5a5a8d7f4289",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? \ud83d\ude0a"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a ramen store and I want to optimize the number of bowls of ramen we can make."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  So, you want to make the most number of bowls you can, right?  To do that, we first need to figure out what we're actually deciding on.  Can you tell me, what are the different types of bowls of ramen you sell?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "We sell two types of bowls."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, that's a good start!  To figure out how many of each bowl you can make, we need to know exactly what you are deciding.  Could you describe the different types of bowls for me? What distinguishes them?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "We have Bowl 1 and Bowl 2."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Right, Bowl 1 and Bowl 2.  That's great!  So, to figure out the best combination of bowls to make, we need to understand the resources you use to make them.  Do you have any limits on the ingredients you use for these bowls?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Well, you see, the thing is... the supply chain is a little..."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "I understand. It's important to consider those limitations. Do you have any other information?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "They both use broth and toppings."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "That makes sense.  Now, when making these bowls, do you have any restrictions on how much broth or toppings you can use?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Yes, we have a limited amount of broth and toppings."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "That's helpful! How much of each ingredient do you have available?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "We have 300 units of broth and 250 units of toppings."
+  }
+ ]
+}

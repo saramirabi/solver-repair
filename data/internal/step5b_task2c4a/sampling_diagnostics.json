@@ -1,0 +1,254 @@
+{
+ "about": "Descriptive comparison of the 77 UNDETERMINED vs the other 33 DEVELOPMENT answers on frozen Task 2C-3 metadata and deterministic text features. Injection tags and validator verdicts are descriptive variables only. No resampling or redesign.",
+ "by_discovery": {
+  "GOLD_NUMERIC_DEVIATION": {
+   "UNDETERMINED_77": 4,
+   "OTHER_33": 1
+  },
+  "GOLD_NUMERIC_DEVIATION+INJECTION_TAG": {
+   "UNDETERMINED_77": 16,
+   "OTHER_33": 8
+  },
+  "GOLD_NUMERIC_DEVIATION+VALIDATOR_ONLY_INCORRECT": {
+   "UNDETERMINED_77": 6,
+   "OTHER_33": 0
+  },
+  "INJECTION_TAG": {
+   "UNDETERMINED_77": 47,
+   "OTHER_33": 18
+  },
+  "VALIDATOR_ONLY_INCORRECT": {
+   "UNDETERMINED_77": 4,
+   "OTHER_33": 6
+  }
+ },
+ "by_injection_tag": {
+  "CONFUSION": {
+   "UNDETERMINED_77": 9,
+   "OTHER_33": 6
+  },
+  "EXAGGERATED": {
+   "UNDETERMINED_77": 10,
+   "OTHER_33": 6
+  },
+  "INCOMPLETE": {
+   "UNDETERMINED_77": 6,
+   "OTHER_33": 3
+  },
+  "INCONSISTENT": {
+   "UNDETERMINED_77": 7,
+   "OTHER_33": 3
+  },
+  "NON-SEQUITUR": {
+   "UNDETERMINED_77": 15,
+   "OTHER_33": 0
+  },
+  "None": {
+   "UNDETERMINED_77": 14,
+   "OTHER_33": 7
+  },
+  "TOO MUCH INFORMATION": {
+   "UNDETERMINED_77": 16,
+   "OTHER_33": 8
+  }
+ },
+ "by_validator": {
+  "Correct": {
+   "UNDETERMINED_77": 20,
+   "OTHER_33": 13
+  },
+  "Incorrect": {
+   "UNDETERMINED_77": 50,
+   "OTHER_33": 19
+  },
+  "None": {
+   "UNDETERMINED_77": 7,
+   "OTHER_33": 1
+  }
+ },
+ "by_source": {
+  "gemini": {
+   "UNDETERMINED_77": 74,
+   "OTHER_33": 32
+  },
+  "gpt": {
+   "UNDETERMINED_77": 3,
+   "OTHER_33": 1
+  }
+ },
+ "by_split": {
+  "dev": {
+   "UNDETERMINED_77": 6,
+   "OTHER_33": 4
+  },
+  "test": {
+   "UNDETERMINED_77": 25,
+   "OTHER_33": 11
+  },
+  "train": {
+   "UNDETERMINED_77": 46,
+   "OTHER_33": 18
+  }
+ },
+ "by_model_type": {
+  "continuous": {
+   "UNDETERMINED_77": 16,
+   "OTHER_33": 4
+  },
+  "integer": {
+   "UNDETERMINED_77": 61,
+   "OTHER_33": 29
+  }
+ },
+ "by_screen_class": {
+  "AMBIGUOUS": {
+   "UNDETERMINED_77": 10,
+   "OTHER_33": 3
+  },
+  "CLEARLY_UNMAPPABLE": {
+   "UNDETERMINED_77": 35,
+   "OTHER_33": 1
+  },
+  "NO_MECHANICAL_DEVIATION": {
+   "UNDETERMINED_77": 11,
+   "OTHER_33": 20
+  },
+  "POTENTIALLY_MAPPABLE": {
+   "UNDETERMINED_77": 21,
+   "OTHER_33": 9
+  }
+ },
+ "by_question_type": {
+  "ASKS_CONSTRAINT": {
+   "UNDETERMINED_77": 4,
+   "OTHER_33": 3
+  },
+  "ASKS_OBJECTIVE": {
+   "UNDETERMINED_77": 6,
+   "OTHER_33": 4
+  },
+  "ASKS_STRUCTURE": {
+   "UNDETERMINED_77": 7,
+   "OTHER_33": 0
+  },
+  "ASKS_VALUE": {
+   "UNDETERMINED_77": 37,
+   "OTHER_33": 18
+  },
+  "OPENING": {
+   "UNDETERMINED_77": 1,
+   "OTHER_33": 2
+  },
+  "OPEN_ANYTHING_ELSE": {
+   "UNDETERMINED_77": 17,
+   "OTHER_33": 4
+  },
+  "OTHER": {
+   "UNDETERMINED_77": 5,
+   "OTHER_33": 2
+  }
+ },
+ "by_content_type": {
+  "MODEL_CLAIMS": {
+   "UNDETERMINED_77": 18,
+   "OTHER_33": 33
+  },
+  "NO_CONTENT": {
+   "UNDETERMINED_77": 6,
+   "OTHER_33": 0
+  },
+  "NO_PARAMETER_CLAIM": {
+   "UNDETERMINED_77": 37,
+   "OTHER_33": 0
+  },
+  "OFF_MODEL_ASSERTION": {
+   "UNDETERMINED_77": 16,
+   "OTHER_33": 0
+  }
+ },
+ "by_explicit_digits": {
+  "false": {
+   "UNDETERMINED_77": 48,
+   "OTHER_33": 16
+  },
+  "true": {
+   "UNDETERMINED_77": 29,
+   "OTHER_33": 17
+  }
+ },
+ "by_number_words": {
+  "false": {
+   "UNDETERMINED_77": 70,
+   "OTHER_33": 29
+  },
+  "true": {
+   "UNDETERMINED_77": 7,
+   "OTHER_33": 4
+  }
+ },
+ "by_verbal_negative": {
+  "false": {
+   "UNDETERMINED_77": 76,
+   "OTHER_33": 32
+  },
+  "true": {
+   "UNDETERMINED_77": 1,
+   "OTHER_33": 1
+  }
+ },
+ "by_reference_words": {
+  "false": {
+   "UNDETERMINED_77": 26,
+   "OTHER_33": 15
+  },
+  "true": {
+   "UNDETERMINED_77": 51,
+   "OTHER_33": 18
+  }
+ },
+ "answer_words_median": {
+  "UNDETERMINED_77": 23,
+  "OTHER_33": 22
+ },
+ "strata_design": {
+  "frame_by_mechanical_class": {
+   "NO_MODEL_CONTENT": 153,
+   "NUMERIC_DEVIATION": 84,
+   "SENSE_CONFLICT": 11,
+   "WORDING_ONLY_CONSISTENT": 31,
+   "NUMERIC_CONSISTENT": 34
+  },
+  "selected_by_mechanical_class": {
+   "NO_MODEL_CONTENT": 36,
+   "NUMERIC_DEVIATION": 35,
+   "SENSE_CONFLICT": 8,
+   "WORDING_ONLY_CONSISTENT": 19,
+   "NUMERIC_CONSISTENT": 12
+  },
+  "note": "Quota min 2 per stratum and the NO_MODEL_CONTENT cap of 2 mean small strata are sampled at high rates."
+ },
+ "digit_free_number_word_answers_all_110": [
+  "gemini:dev:22:c2",
+  "gemini:test:156:c4",
+  "gemini:train:10:c6",
+  "gemini:train:153:c4",
+  "gemini:train:237:c5",
+  "gemini:train:651:c4",
+  "gemini:train:86:c6",
+  "gpt:3:t6"
+ ],
+ "verbal_negative_answers_all_110": [
+  "gemini:dev:96:c4",
+  "gemini:train:126:c5"
+ ],
+ "context_dependent_reference_in_77": [
+  "gemini:test:139:c9",
+  "gemini:test:232:c3",
+  "gemini:train:114:c3",
+  "gemini:train:208:c6",
+  "gemini:train:229:c4",
+  "gemini:train:323:c6",
+  "gemini:train:479:c8",
+  "gemini:train:651:c4"
+ ]
+}

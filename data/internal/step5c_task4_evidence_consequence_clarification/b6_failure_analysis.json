@@ -1,0 +1,516 @@
+{
+ "strict_v12": {
+  "missed_required_B6H_immediate": {
+   "1_no_observable_error_evidence": 16,
+   "3_missing_mathematical_structure": 7,
+   "5_cost_too_high_under_assumed_model": 1,
+   "2_mapping_unresolved_or_wrong+6_question_selection_or_information_did_not_lead_to_clarification": 4
+  },
+  "missed_cases": [
+   {
+    "conversation_id": "gemini:test:224",
+    "category": "VARIABLE_BOUND",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "IDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:165",
+    "category": "OBJECTIVE_SENSE",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:229",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:test:183",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "DEFER",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:train:643",
+    "category": "OBJECTIVE_SENSE",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:test:288",
+    "category": "OBJECTIVE_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:385",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "DEFER",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:train:29",
+    "category": "OBJECTIVE_SENSE",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:test:165",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:500",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "DEFER",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:test:100",
+    "category": "OBJECTIVE_SENSE",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:354",
+    "category": "OBJECTIVE_SENSE",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:290",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:test:186",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "DEFER",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:train:242",
+    "category": "OBJECTIVE_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:19",
+    "category": "OBJECTIVE_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "IDENTIFIABLE",
+    "cause": "5_cost_too_high_under_assumed_model"
+   },
+   {
+    "conversation_id": "gemini:dev:51",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "AMBIGUOUS",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "2_mapping_unresolved_or_wrong+6_question_selection_or_information_did_not_lead_to_clarification"
+   },
+   {
+    "conversation_id": "gemini:test:159",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "AMBIGUOUS",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "2_mapping_unresolved_or_wrong+6_question_selection_or_information_did_not_lead_to_clarification"
+   },
+   {
+    "conversation_id": "gemini:test:207",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:test:50",
+    "category": "OBJECTIVE_COEFFICIENT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:344",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "AMBIGUOUS",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "2_mapping_unresolved_or_wrong+6_question_selection_or_information_did_not_lead_to_clarification"
+   },
+   {
+    "conversation_id": "gemini:train:126",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "IDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:184",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:191",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ASK_MISSING_INFORMATION",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "AMBIGUOUS",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "2_mapping_unresolved_or_wrong+6_question_selection_or_information_did_not_lead_to_clarification"
+   },
+   {
+    "conversation_id": "gemini:train:219",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:182",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   },
+   {
+    "conversation_id": "gemini:train:195",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_SUBOPTIMAL",
+    "B6-H": "DEFER",
+    "F2": "CLARIFIED",
+    "evidence": "WEAK",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "3_missing_mathematical_structure"
+   },
+   {
+    "conversation_id": "gemini:test:31",
+    "category": "RHS_RESOURCE_LIMIT",
+    "class": "CONSEQUENTIAL_INFEASIBLE",
+    "B6-H": "ACCEPT_PROVISIONAL",
+    "F2": "ACCEPT",
+    "evidence": "NONE",
+    "mapping": "MAPPED",
+    "consequence": "UNIDENTIFIABLE",
+    "cause": "1_no_observable_error_evidence"
+   }
+  ],
+  "false_clarifications_clean_B6H": {
+   "ambiguous_but_valid_answer (weak lexical/hedge evidence)": 13,
+   "genuine_evidence_misclassification (strong evidence on a correct answer)": 7,
+   "incorrect_mapping (semantic placement created a spurious conflict)": 1
+  },
+  "false_clarification_cases": [
+   {
+    "conversation_id": "gemini:train:158",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:304",
+    "category": "VARIABLE_BOUND",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:train:153",
+    "category": "VARIABLE_BOUND",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:test:197",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:dev:83",
+    "category": "VARIABLE_BOUND",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:train:371",
+    "category": "VARIABLE_BOUND",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:test:96",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:43",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:dev:60",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_prior_value"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:train:72",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:41",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:554",
+    "category": "CONSTRAINT_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:dev:10",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:19",
+    "category": "OBJECTIVE_COEFFICIENT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:251",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:test:16",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_prior_value"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "incorrect_mapping (semantic placement created a spurious conflict)"
+   },
+   {
+    "conversation_id": "gemini:test:17",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:test:170",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:train:390",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E2_arithmetic"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "genuine_evidence_misclassification (strong evidence on a correct answer)"
+   },
+   {
+    "conversation_id": "gemini:dev:31",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "1_deterministic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   },
+   {
+    "conversation_id": "gemini:test:254",
+    "category": "RHS_RESOURCE_LIMIT",
+    "evidence_subtypes": [
+     "E1_lexical"
+    ],
+    "mapping_stage": "2_semantic",
+    "cause": "ambiguous_but_valid_answer (weak lexical/hedge evidence)"
+   }
+  ]
+ }
+}

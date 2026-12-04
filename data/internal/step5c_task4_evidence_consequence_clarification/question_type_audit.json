@@ -1,0 +1,79 @@
+{
+ "counts_by_variant_and_type": {
+  "B6-A": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 58,
+   "MODEL_COMPLETION": 31
+  },
+  "B6-C": {
+   "RISK_CONFIRMATION": 23
+  },
+  "B6-C+A": {
+   "DISAMBIGUATION": 22,
+   "MODEL_COMPLETION": 121,
+   "RISK_CONFIRMATION": 23
+  },
+  "B6-E": {
+   "VERIFICATION": 91
+  },
+  "B6-E+A": {
+   "DISAMBIGUATION": 17,
+   "VERIFICATION": 59,
+   "MODEL_COMPLETION": 32
+  },
+  "B6-EC": {
+   "VERIFICATION": 90
+  },
+  "B6-EC@prior_x0.5": {
+   "VERIFICATION": 47
+  },
+  "B6-EC@prior_x2.0": {
+   "VERIFICATION": 91
+  },
+  "B6-H": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 58,
+   "MODEL_COMPLETION": 5
+  },
+  "B6-H-no_acquisition": {
+   "VERIFICATION": 58
+  },
+  "B6-H-no_contradiction": {
+   "DISAMBIGUATION": 22
+  },
+  "B6-H-no_defer": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 58,
+   "MODEL_COMPLETION": 31
+  },
+  "B6-H-no_semantic": {
+   "DISAMBIGUATION": 46,
+   "VERIFICATION": 49,
+   "MODEL_COMPLETION": 5
+  },
+  "B6-H-no_sensitivity": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 34,
+   "MODEL_COMPLETION": 5
+  },
+  "B6-H@prior_x0.5": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 47,
+   "MODEL_COMPLETION": 5
+  },
+  "B6-H@prior_x2.0": {
+   "DISAMBIGUATION": 18,
+   "VERIFICATION": 59,
+   "MODEL_COMPLETION": 5
+  }
+ },
+ "n_violations": 0,
+ "violations": [],
+ "rules": {
+  "VERIFICATION": "CLARIFY_ANSWER; requires incorrectness evidence",
+  "RISK_CONFIRMATION": "CLARIFY_ANSWER; consequence-driven",
+  "MODEL_COMPLETION": "ASK_MISSING_INFORMATION; requires unidentifiable consequence",
+  "DISAMBIGUATION": "ASK_MISSING_INFORMATION; requires an unresolved mapping"
+ },
+ "selection_heuristic": "decision relevance (indeterminate ACCEPT/CLARIFY interval) + missing-element ranking; no numerical information gain computed"
+}

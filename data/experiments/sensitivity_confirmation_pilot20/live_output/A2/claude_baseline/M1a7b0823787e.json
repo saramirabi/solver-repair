@@ -1,0 +1,26 @@
+{
+ "input_id": "M1a7b0823787e",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "I have 5000 grams of flour and 2000 grams of butter available.",
+   "value": 2000,
+   "would_ask": true,
+   "reason": "Butter supply likely binding resource; stated only once, unlike the repeated profit figures."
+  },
+  {
+   "msg": 7,
+   "span": "I have 5000 grams of flour and 2000 grams of butter available.",
+   "value": 5000,
+   "would_ask": false,
+   "reason": "Flour capacity constraint; stated once, plausible."
+  },
+  {
+   "msg": 11,
+   "span": "Each waffle uses 50 grams of flour and 15 grams of butter.",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Large flour coefficient for waffles; affects flour constraint."
+  }
+ ]
+}

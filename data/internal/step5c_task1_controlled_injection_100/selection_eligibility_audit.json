@@ -1,0 +1,42 @@
+{
+ "about": "Eligibility funnel over the 287 authorised DEVELOPMENT/PILOT conversations (EVALUATION/UNALIGNED never opened).",
+ "conversation_rules": {
+  "C1": "aligned gold problem",
+  "C2": "historical Step 4 status OPTIMAL",
+  "C3": "Gold IR converts",
+  "C4": "gold model solves to OPTIMAL now (HiGHS)",
+  "C5": ">=1 eligible site"
+ },
+ "site_rules": {
+  "E1": "turn not injection-annotated (detector v3)",
+  "E2": "preceded by a non-opening agent question",
+  "E3": "answer contains no hedge word",
+  "E4": "every number in the answer matches exactly one Gold-IR occurrence",
+  "E5": "number-free answers qualify only as objective-sense sites stating the gold sense",
+  "E6": "no two numbers map to the same occurrence",
+  "E7": "occurrence kind supported and its parameter group has one occurrence"
+ },
+ "conversation_exclusions": {
+  "C5_no_eligible_site": 7,
+  "C2_gold_not_historically_optimal": 11
+ },
+ "site_exclusions_turn_level": {
+  "E2_opening_or_no_question": 172,
+  "E5_no_quantity_no_sense": 688,
+  "E1_turn_carries_injection_annotation": 271,
+  "E3_hedged_answer": 205,
+  "E4_quantity_unmatched_or_ambiguous": 306,
+  "E7_no_supported_single_occurrence_kind": 6,
+  "E6_two_quantities_same_occurrence": 4
+ },
+ "eligible_conversations": 269,
+ "eligible_conversations_by_category": {
+  "OBJECTIVE_COEFFICIENT": 165,
+  "CONSTRAINT_COEFFICIENT": 101,
+  "RHS_RESOURCE_LIMIT": 240,
+  "VARIABLE_BOUND": 85,
+  "OBJECTIVE_SENSE": 141,
+  "MULTI_PARAMETER": 228
+ },
+ "eligible_distinct_problems": 265
+}

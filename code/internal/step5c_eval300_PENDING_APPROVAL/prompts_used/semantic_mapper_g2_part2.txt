@@ -1,0 +1,38 @@
+You are a semantic parser for optimization-modelling dialogues. Read ONLY this file (do not open, list or search any other file or directory):
+internal/step5c_eval300_PENDING_APPROVAL/mapper/mapper_input_g2_part2.json
+
+Each case has: case_id, dialogue_so_far (earlier agent/user turns), agent_question (the agent's current question), user_answer (the user's reply to that question), and agent_partial_model (the agent's partial LP/MILP model built from the dialogue BEFORE this answer; null values mean "not yet known"; it may be null if no model existed). Variables have ids like x1; constraints have ids like c1 and types linear (terms + op + rhs), bound (var op rhs), ratio (var op fraction * sum of all vars), multiple (lhs_var op factor * rhs_var).
+
+TASK: for each case, map every number (digits or number words such as "three times", "a third", "half") in user_answer to the mathematical model parameter it specifies, and say whether the answer states the objective sense. Where the answer introduces structure that is not in agent_partial_model (a new constraint, a new variable), describe it. Do NOT judge whether values are correct or plausible, and do NOT use any outside knowledge of the problem: use only the text in the case. Never invent a number that is not written in the case text. Preserve ambiguity: if a number could map to more than one parameter, give all candidates and mark it AMBIGUOUS rather than guessing. If there is no textual support, mark NO_SUPPORT. Spans must be copied VERBATIM (exact substrings) from user_answer, agent_question or dialogue_so_far.
+
+Write the result as JSON to:
+internal/step5c_eval300_PENDING_APPROVAL/mapper/mapper_output_g2_part2.json
+with exactly this schema:
+{"cases": [{
+  "case_id": "...",
+  "mapping_status": "MAPPED" | "PARTIALLY_MAPPED" | "AMBIGUOUS" | "UNMAPPABLE",
+  "objective_sense": {"value": "minimize" | "maximize" | null, "span": "<verbatim from user_answer>" | null},
+  "new_variables": [{"id": "NV1", "name": "...", "span": "<verbatim>"}],
+  "quantities": [{
+     "raw": "<number token exactly as written, e.g. '110', '$10,000', '30%', 'three times', 'a third'>",
+     "value": <number as a plain number: 30% -> 30 with is_percent true; 'a third' -> 0.333333; 'three times' -> 3>,
+     "is_percent": true | false,
+     "answer_span": "<verbatim substring of user_answer containing the number and its context>",
+     "parameter_role": "objective_coefficient" | "constraint_coefficient" | "constraint_rhs" | "variable_bound" | "ratio_fraction" | "multiple_factor" | "not_a_model_parameter",
+     "variable_reference": "<existing var id, or NVk, or null>",
+     "constraint_reference": "<existing constraint id, or NEWk, or null for objective coefficients>",
+     "mapping_candidates": [{"parameter_role": "...", "variable_reference": "...", "constraint_reference": "..."}],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT" | "AMBIGUOUS" | "NO_SUPPORT",
+     "source_spans": ["<verbatim spans from user_answer / agent_question / dialogue_so_far supporting the role>"],
+     "ambiguity_reason": "<text>" | null
+  }],
+  "new_constraints": [{
+     "id": "NEW1", "type": "linear" | "bound" | "ratio" | "multiple", "description": "...", "op": "<=" | ">=" | "=",
+     "terms": [{"var": "<var id>", "coefficient": "<'quantity:' + raw of a quantity above> | 'implicit_1' | 'unknown'"}],
+     "rhs": "<'quantity:' + raw> | 'unknown'",
+     "var": "<for bound/ratio>", "fraction": "<'quantity:' + raw> for ratio", "lhs_var": "...", "rhs_var": "...", "factor": "<'quantity:' + raw> for multiple",
+     "span": "<verbatim substring of user_answer>"
+  }],
+  "notes": "<short>"
+}]}
+Rules: mapping_candidates lists all candidates (one entry when UNIQUE_TEXTUAL_SUPPORT). 'implicit_1' is allowed only when the text states a plain total/sum/count of the variables (e.g. "100 workers in total"). Use 'unknown' for any coefficient the text does not give. Include every case in the file, in the same order. Keep fields you do not need as null or []. When finished, reply with only: done <number of cases>.

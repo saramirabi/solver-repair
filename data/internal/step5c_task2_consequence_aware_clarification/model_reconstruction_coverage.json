@@ -1,0 +1,21 @@
+{
+ "about": "Coverage measured without Gold IR; frozen before any gold comparison.",
+ "R1": {
+  "n_cases": 100,
+  "returned": 100,
+  "provenance_ok": 100,
+  "complete_before_answer": 7,
+  "with_asked_slots": 93,
+  "missing_values_before_answer_total": 282,
+  "sha256": "e981778f4d18abbf85ac5571c87d3ffc1ee05b5b0d44b5f19046dc4aedc4d2c2"
+ },
+ "R2": {
+  "n_cases": 100,
+  "returned": 100,
+  "provenance_ok": 100,
+  "complete_before_answer": 100,
+  "with_asked_slots": 96,
+  "missing_values_before_answer_total": 0,
+  "sha256": "171cb057321dac8d09f1c340f8627d51700e7d6d8a8794c34948a8f1d1d3f28d"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "n_checks": 20,
+ "n_pass": 20,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "T1",
+   "name": "Exactly 100 distinct conversations (100 distinct problems)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T2",
+   "name": "Authorised DEVELOPMENT/PILOT conversations only",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No EVALUATION / UNALIGNED leakage in any output",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "Unique intervention and condition ids",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T5",
+   "name": "Every changed Gold-IR occurrence exists and its recorded reference token is correct",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T6",
+   "name": "Corrupted models differ from gold, in a number of cells bounded by the recorded changes",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T7",
+   "name": "No accidental additional perturbation (all verification checks pass, incl. V7 numeric multiset)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T8",
+   "name": "No future-dialogue leakage (prefix turns precede the site; later turns only counted)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T9",
+   "name": "Frozen dataset integrity (SHA-256 of all frozen files)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T10",
+   "name": "Clean controls reconstruct the gold model (values equal gold; identity HARMLESS)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "Solver outcomes handled explicitly (every label has a certainty status; none silently harmless)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T12",
+   "name": "Consequence labels reproduce on an independent re-evaluation of 12 hash-selected items",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "T13",
+   "name": "Multiple optima / tie-dependent outcomes kept separate from targets",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T14",
+   "name": "No invalid regret (no finite regret for infeasible or no-decision outcomes)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T15",
+   "name": "No oracle information in deployable policy inputs (Claude inputs, B2 and B3 code)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T16",
+   "name": "Claude policy decisions are exactly the subagent outputs (200, one per case, ids match inputs)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T17",
+   "name": "Deterministic numerical results (byte-identical reruns of s4 and s5)",
+   "result": "PASS",
+   "detail": "{\"s4_consequences.py\": {\"exit\": 0, \"byte_identical\": true}, \"s5_policies.py\": {\"exit\": 0, \"byte_identical\": true}}"
+  },
+  {
+   "id": "T18",
+   "name": "All reported counts reconcile with source records (100 labels; 200 conditions per policy)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "T19",
+   "name": "Protected files unchanged vs baseline",
+   "result": "PASS",
+   "detail": "n=207 changed=[]"
+  },
+  {
+   "id": "T20",
+   "name": "No external LLM API use in any script (validator excluded: it holds the pattern)",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "determinism": {
+  "s4_consequences.py": {
+   "exit": 0,
+   "byte_identical": true
+  },
+  "s5_policies.py": {
+   "exit": 0,
+   "byte_identical": true
+  }
+ }
+}

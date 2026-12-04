@@ -1,0 +1,84 @@
+{
+ "n_checks": 13,
+ "n_pass": 13,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "Frozen predictions unchanged (SHA-256 vs predictions_freeze_manifest_300.json)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V2",
+   "name": "Policy code cannot access labels (no label / Task 6 / evaluator-only references in any module the policies load at run time)",
+   "result": "PASS",
+   "detail": "{}"
+  },
+  {
+   "id": "V3",
+   "name": "Labelling code cannot access predictions (no prediction reads in label modules; audit hook log shows no forbidden opens)",
+   "result": "PASS",
+   "detail": "{'labelling/label_generator.py': False, 'labelling/independent_check.py': False, 't3a_build_label_inputs.py': False, 't4_validate_freeze_labels.py': False}"
+  },
+  {
+   "id": "V4",
+   "name": "Private condition keys never reach policy inputs (only salted opaque keys in predictions; no condition ids)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "name": "No missing conditions (every policy x every condition present)",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "id": "V6",
+   "name": "No duplicate predictions",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "name": "Solver statuses never silently accepted (label/class/status consistency; unknown statuses -> UNRESOLVED)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V8",
+   "name": "Unresolved cases handled explicitly (counted and excluded from decision metrics)",
+   "result": "PASS",
+   "detail": "3"
+  },
+  {
+   "id": "V9",
+   "name": "Metric denominators recomputed independently from raw predictions + frozen labels (B2, B6-E-v2, CLAUDE)",
+   "result": "PASS",
+   "detail": "{'n_required': 129}"
+  },
+  {
+   "id": "V10",
+   "name": "Protected artifacts unchanged (Tasks 1-5 + frozen 300-problem directory; 625 files)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V11",
+   "name": "Labels frozen after predictions and before the evaluation join; label freeze intact",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V12",
+   "name": "Primary outcome and comparator as pre-registered (amendment A1: paired net discrimination, B6-E-v2 vs B2, 10,000 resamples)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V13",
+   "name": "CLAUDE predictions not regenerated (decision file hash equals the upstream freeze)",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}

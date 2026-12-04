@@ -1,0 +1,26 @@
+{
+ "input_id": "Mf76f2b9effb7",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "In total it is less than 1000 minutes.",
+   "value": 1000,
+   "would_ask": true,
+   "reason": "Contradicts 750 and 500 hours; unit and meaning unclear."
+  },
+  {
+   "msg": 5,
+   "span": "We only have 750 hours available for crafting and 500 hours available for installation.",
+   "value": 750,
+   "would_ask": true,
+   "reason": "Capacity conflicts with later minutes statement."
+  },
+  {
+   "msg": 5,
+   "span": "500 hours available for installation",
+   "value": 500,
+   "would_ask": false,
+   "reason": "Same contradiction; one question can cover both capacities."
+  }
+ ]
+}

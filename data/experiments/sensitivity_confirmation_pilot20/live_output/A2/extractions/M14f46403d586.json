@@ -1,0 +1,99 @@
+{
+ "input_id": "M14f46403d586",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "crabs",
+   "integer": true,
+   "span": "I need to decide how many crabs and lobsters to clean and shell.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "lobsters",
+   "integer": true,
+   "span": "I need to decide how many crabs and lobsters to clean and shell.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to maximize profit.",
+  "sense_msg": 5,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 14,
+    "span": "The profit per crab is $14",
+    "msg": 13,
+    "unit": "$ per crab"
+   },
+   {
+    "var": "x2",
+    "value": 18,
+    "span": "the profit per lobster is $18.",
+    "msg": 13,
+    "unit": "$ per lobster"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "cleaning time",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 4,
+     "span": "Each crab takes 4 minutes of cleaning and 15 minutes of shelling.",
+     "msg": 11,
+     "unit": "minutes per crab"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "Each lobster takes 5 minutes of cleaning and 12 minutes of shelling.",
+     "msg": 11,
+     "unit": "minutes per lobster"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 400,
+    "span": "I have 400 minutes available for cleaning",
+    "msg": 9,
+    "unit": "minutes"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "shelling time",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 15,
+     "span": "Each crab takes 4 minutes of cleaning and 15 minutes of shelling.",
+     "msg": 11,
+     "unit": "minutes per crab"
+    },
+    {
+     "var": "x2",
+     "value": 12,
+     "span": "Each lobster takes 5 minutes of cleaning and 12 minutes of shelling.",
+     "msg": 11,
+     "unit": "minutes per lobster"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 900,
+    "span": "900 minutes available for shelling.",
+    "msg": 9,
+    "unit": "minutes"
+   }
+  }
+ ],
+ "notes": "Straightforward two-resource profit maximization."
+}

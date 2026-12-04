@@ -1,0 +1,8 @@
+{
+ "frozen_utc": "2026-11-12T00:42:14+00:00",
+ "note": "frozen before any subagent run; only {INPUT}/{OUTPUT} are substituted",
+ "sha256": {
+  "extraction_prompt_v1.txt": "110c7dfaa630e263628d6f0dac2d5e55fd6028f7c34d76aa67885408bc986815",
+  "claude_confirm_baseline_prompt_v1.txt": "261d1789385e2ffe95fc53443734ff75393fc602d1d7ab101e47bb7fd9c92796"
+ }
+}

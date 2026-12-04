@@ -1,0 +1,152 @@
+{
+ "n_checks": 22,
+ "n_pass": 22,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "No Gold IR leakage: policy modules read no files, reference no evaluation/label/specification/simulator identifiers, import only agent-side tooling",
+   "result": "PASS",
+   "detail": "{'hits': {'b6_policy.py': [], 'semantic_mapper.py': [], 'evidence_extractor.py': [], 'consequence_module.py': [], 'information_acquisition.py': []}, 'bad_imports': {}}"
+  },
+  {
+   "id": "V2",
+   "name": "No Gold IR skeleton: mapper inputs carry only S1 text and the agent's own R1 partial model (blind, dialogue-only)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "name": "No clean/injected counterpart leakage (pair members in different mapper batches; each input holds only its own answer)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V4",
+   "name": "No future-turn leakage (prefix turns precede the target turn; mapper saw the same prefix)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V5",
+   "name": "No original task statement in S1 (policy never references it; statement-based R2 reaches only the simulator)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "name": "Exact source-span provenance (mapping spans verbatim in S1 text; evidence items complete with verbatim spans)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V7",
+   "name": "No fabricated parameter values (every applied answer value is a number token written in that answer)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V8",
+   "name": "Mapping ambiguity preserved (ambiguous quantities never applied; statuses consistent)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V9",
+   "name": "Evidence and consequence separated (no cross-imports; no sensitivity-derived evidence; no evidence fields in consequence records)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "name": "No fabricated error probabilities (every prior labelled illustrative/declared; no probability fields in estimates)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V11",
+   "name": "Question-type classification consistent (type<->action, preconditions, selection reasons)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V12",
+   "name": "No information question counted as clarification (recall counts CLARIFY_ANSWER only)",
+   "result": "PASS",
+   "detail": "{'tp': 19, 'tp_if_ask_counted': 25}"
+  },
+  {
+   "id": "V13",
+   "name": "No DEFER counted as correction (a clarification is always an explicit question)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V14",
+   "name": "No unresolved answer silently accepted (DEFER/ASK/ABSTAIN end in information-based accept, clarification or forced verification)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V15",
+   "name": "Agent/simulator isolation (policy never imports the simulator; only agent-visible fields returned)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V16",
+   "name": "No simulator answer before its question (simulator consulted only after ASK, or at the final point for DEFER)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V17",
+   "name": "Strict v1.2 = 90 problems, 90 injected + 90 clean, no multi-parameter",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V18",
+   "name": "Policy and mapper outputs frozen before outcome evaluation (hashes intact; mapper freeze <= policy freeze <= predictions)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V19",
+   "name": "Deterministic reproducibility (byte-identical reruns of F1/F2, evaluation and audits)",
+   "result": "PASS",
+   "detail": "{\"f_run.py\": {\"exit\": 0, \"byte_identical\": true}, \"g_evaluate.py\": {\"exit\": 0, \"byte_identical\": true}, \"h_audits.py\": {\"exit\": 0, \"byte_identical\": true}}"
+  },
+  {
+   "id": "V20",
+   "name": "Protected previous artifacts unchanged (Tasks 1-3 and earlier; 367 files)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V21",
+   "name": "Metric denominators recomputed independently (47 required; B6-H recall, precision, clean FCR)",
+   "result": "PASS",
+   "detail": "{'tp': 19, 'fp': 31, 'fcr': 0.23333333333333334}"
+  },
+  {
+   "id": "V22",
+   "name": "Evidence hedge lexicon identical to Task 1 B2 (no post-hoc lexicon change)",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "determinism": {
+  "f_run.py": {
+   "exit": 0,
+   "byte_identical": true
+  },
+  "g_evaluate.py": {
+   "exit": 0,
+   "byte_identical": true
+  },
+  "h_audits.py": {
+   "exit": 0,
+   "byte_identical": true
+  }
+ }
+}

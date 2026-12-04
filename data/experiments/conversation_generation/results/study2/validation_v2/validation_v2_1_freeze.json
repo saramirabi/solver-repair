@@ -1,0 +1,11 @@
+{
+ "frozen_at": "2026-11-13T17:12:05",
+ "status": "POST-HOC amendment adopted after the Gemini batch (11 false failures of v2 prefix check); v2 stays primary",
+ "amendment_sha256": "e3a270cdcdfe908694a0d2db20d0a39e",
+ "code_sha256": "35322c5b9137062a6a5aa9c4857b7760",
+ "v2_freeze": {
+  "frozen_at": "2026-11-13T16:52:25",
+  "spec_sha256": "4d7bf8a31c0c5b864a7e6bbf54a753b0",
+  "code_sha256": "a332e1edf2da39654a8536b2f1dc0e7c"
+ }
+}

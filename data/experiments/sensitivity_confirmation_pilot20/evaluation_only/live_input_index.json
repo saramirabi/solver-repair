@@ -1,0 +1,162 @@
+{
+ "P20-01:wrong": {
+  "input_id": "Lcf002488081b",
+  "site_msg": 13
+ },
+ "P20-01:clean": {
+  "input_id": "L5a5a8d7f4289",
+  "site_msg": 13
+ },
+ "P20-02:wrong": {
+  "input_id": "Lec6b89431963",
+  "site_msg": 9
+ },
+ "P20-02:clean": {
+  "input_id": "L1a3a8852b755",
+  "site_msg": 9
+ },
+ "P20-03:wrong": {
+  "input_id": "Ld4113925e35e",
+  "site_msg": 5
+ },
+ "P20-03:clean": {
+  "input_id": "L6da5266fcd85",
+  "site_msg": 5
+ },
+ "P20-04:wrong": {
+  "input_id": "L8b47199c5416",
+  "site_msg": 9
+ },
+ "P20-04:clean": {
+  "input_id": "L6b047dad3411",
+  "site_msg": 9
+ },
+ "P20-05:wrong": {
+  "input_id": "L0d484dd6b667",
+  "site_msg": 5
+ },
+ "P20-05:clean": {
+  "input_id": "L267d32ae17c6",
+  "site_msg": 5
+ },
+ "P20-06:wrong": {
+  "input_id": "L0ce72d467972",
+  "site_msg": 9
+ },
+ "P20-06:clean": {
+  "input_id": "Lc4e2c3a23b5b",
+  "site_msg": 9
+ },
+ "P20-07:wrong": {
+  "input_id": "L9a0f8b2b3e01",
+  "site_msg": 11
+ },
+ "P20-07:clean": {
+  "input_id": "Lec5deee4f4b5",
+  "site_msg": 11
+ },
+ "P20-08:wrong": {
+  "input_id": "L2cde995242bf",
+  "site_msg": 5
+ },
+ "P20-08:clean": {
+  "input_id": "L58ba534cb450",
+  "site_msg": 5
+ },
+ "P20-09:wrong": {
+  "input_id": "Lebb8932c500b",
+  "site_msg": 9
+ },
+ "P20-09:clean": {
+  "input_id": "L021d2514c41f",
+  "site_msg": 9
+ },
+ "P20-10:wrong": {
+  "input_id": "Lc77aab6d0b5b",
+  "site_msg": 11
+ },
+ "P20-10:clean": {
+  "input_id": "L41bccf46745c",
+  "site_msg": 11
+ },
+ "P20-11:wrong": {
+  "input_id": "L1750f7fe8336",
+  "site_msg": 9
+ },
+ "P20-11:clean": {
+  "input_id": "L5a0214245d0a",
+  "site_msg": 9
+ },
+ "P20-12:wrong": {
+  "input_id": "Lf3c5a76cee07",
+  "site_msg": 13
+ },
+ "P20-12:clean": {
+  "input_id": "Lfa95cf7e0a2c",
+  "site_msg": 13
+ },
+ "P20-13:wrong": {
+  "input_id": "Lad35627581bc",
+  "site_msg": 11
+ },
+ "P20-13:clean": {
+  "input_id": "Lbf515a450bb4",
+  "site_msg": 11
+ },
+ "P20-14:wrong": {
+  "input_id": "L0c043956677a",
+  "site_msg": 11
+ },
+ "P20-14:clean": {
+  "input_id": "L7a0b274461c2",
+  "site_msg": 11
+ },
+ "P20-15:wrong": {
+  "input_id": "L6293214df808",
+  "site_msg": 17
+ },
+ "P20-15:clean": {
+  "input_id": "L4caa28d5d377",
+  "site_msg": 17
+ },
+ "P20-16:wrong": {
+  "input_id": "Lb3504e31f4b5",
+  "site_msg": 7
+ },
+ "P20-16:clean": {
+  "input_id": "L78b4e03418aa",
+  "site_msg": 7
+ },
+ "P20-17:wrong": {
+  "input_id": "L5ebba90b4149",
+  "site_msg": 9
+ },
+ "P20-17:clean": {
+  "input_id": "L432c9b132f98",
+  "site_msg": 9
+ },
+ "P20-18:wrong": {
+  "input_id": "L51a7b85e8ba9",
+  "site_msg": 11
+ },
+ "P20-18:clean": {
+  "input_id": "Ld91e6fe965d7",
+  "site_msg": 11
+ },
+ "P20-19:wrong": {
+  "input_id": "L7e3fcf66e64b",
+  "site_msg": 5
+ },
+ "P20-19:clean": {
+  "input_id": "Le89d4038416e",
+  "site_msg": 5
+ },
+ "P20-20:wrong": {
+  "input_id": "L1e2117d574ff",
+  "site_msg": 5
+ },
+ "P20-20:clean": {
+  "input_id": "Le7f0f55bcae6",
+  "site_msg": 5
+ }
+}

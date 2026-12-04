@@ -1,0 +1,26 @@
+{
+ "input_id": "Mcdb4fbd7844f",
+ "ranked": [
+  {
+   "msg": 19,
+   "span": "for each unit of Kommand sold, there's an additional cost of $11.  For Kontrol, it's $3.",
+   "value": 11,
+   "would_ask": true,
+   "reason": "Unclear whether added to purchase cost in objective; changes cost coefficients substantially."
+  },
+  {
+   "msg": 13,
+   "span": "I have a maximum daily budget of $500 for this campaign.",
+   "value": 500,
+   "would_ask": true,
+   "reason": "Budget constraint could conflict with minimizing cost; confirm amount and role."
+  },
+  {
+   "msg": 15,
+   "span": "I want to attract at least 200 customers into the store daily.",
+   "value": 200,
+   "would_ask": false,
+   "reason": "Key binding demand constraint; stated clearly."
+  }
+ ]
+}

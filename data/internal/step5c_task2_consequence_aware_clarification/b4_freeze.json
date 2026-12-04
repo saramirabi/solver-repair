@@ -1,0 +1,9 @@
+{
+ "frozen_before_any_B4_run_and_before_reconstructions_existed": true,
+ "time": "2026-11-08",
+ "files": {
+  "b4_policy_specification.md": "b56dfade28f9e1e1a282f3854b496b4fea3606fc5dc69d63ef40003e5074e6b2",
+  "e1_b4.py": "bd28283e460861040732bfaee9aa3b48d1181d7f47db2fbdae63054d2f9b689a",
+  "d1_models.py": "800f6fa756ff7fbb0f4945dba6f5622f5c10bf4d3d8fda83aef9d67e7a32fdcc"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "input_id": "Mce1380dda568",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "runs of experiment alpha",
+   "integer": true,
+   "span": "I can choose to run experiment alpha a certain number of times",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "runs of experiment beta",
+   "integer": true,
+   "span": "experiment beta a certain number of times",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "My goal is to maximize the total amount of electricity produced.",
+  "sense_msg": 11,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 12,
+    "span": "Experiment alpha produces 12 units of electricity per run.",
+    "msg": 9,
+    "unit": "units per run"
+   },
+   {
+    "var": "x2",
+    "value": 10,
+    "span": "Experiment beta produces 10 units of electricity per run.",
+    "msg": 9,
+    "unit": "units per run"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "metal availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 3,
+     "span": "For experiment alpha, we need 3 units of metal and 5 units of acid.",
+     "msg": 5,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "for experiment beta, we need 5 units of metal and 4 units of acid.",
+     "msg": 5,
+     "unit": "units"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 800,
+    "span": "We have 800 units of metal available.",
+    "msg": 18,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "acid availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 5,
+     "span": "For experiment alpha, we need 3 units of metal and 5 units of acid.",
+     "msg": 5,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 4,
+     "span": "for experiment beta, we need 5 units of metal and 4 units of acid.",
+     "msg": 5,
+     "unit": "units"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 750,
+    "span": "We have 750 units of acid available.",
+    "msg": 16,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Earlier metal 850 and acid '75%... totaling 925' (msg 7) replaced by later 800 metal and 750 acid."
+}

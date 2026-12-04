@@ -1,0 +1,26 @@
+{
+ "input_id": "M9cb0b6e32a59",
+ "ranked": [
+  {
+   "msg": 3,
+   "span": "I have 30 acres of land available.",
+   "value": 30,
+   "would_ask": true,
+   "reason": "Land total is the main binding constraint."
+  },
+  {
+   "msg": 9,
+   "span": "I can only plant at most 2 times the quantity of beets as carrots.",
+   "value": 2,
+   "would_ask": true,
+   "reason": "Ratio given after rambling labor answer; agent later misstated preference, worth confirming direction."
+  },
+  {
+   "msg": 11,
+   "span": "I make a profit of $500 per acre of carrots and $400 per acre of beets.",
+   "value": 500,
+   "would_ask": false,
+   "reason": "Objective coefficient; clearly stated."
+  }
+ ]
+}

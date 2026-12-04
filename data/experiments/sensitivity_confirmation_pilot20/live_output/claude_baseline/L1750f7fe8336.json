@@ -1,0 +1,26 @@
+{
+ "input_id": "L1750f7fe8336",
+ "ranked": [
+  {
+   "msg": 7,
+   "span": "we have a total of 850 units of metal and 75% of acid available, totaling 925 units",
+   "value": 75,
+   "would_ask": true,
+   "reason": "The 75% is unclear; acid availability is ambiguous and cannot be formulated reliably."
+  },
+  {
+   "msg": 7,
+   "span": "75% of acid available, totaling 925 units",
+   "value": 925,
+   "would_ask": true,
+   "reason": "Unclear whether 925 is acid capacity or a combined total with metal."
+  },
+  {
+   "msg": 7,
+   "span": "we have a total of 850 units of metal",
+   "value": 850,
+   "would_ask": true,
+   "reason": "Metal limit is entangled with the confusing 925 total; needs confirmation."
+  }
+ ]
+}

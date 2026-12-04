@@ -1,0 +1,26 @@
+{
+ "input_id": "L7e3fcf66e64b",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "we can only use a maximum of 9 sour cherry candies in the mixture",
+   "value": 9,
+   "would_ask": true,
+   "reason": "Small upper bound likely binds and strongly shapes the solution."
+  },
+  {
+   "msg": 5,
+   "span": "at least 50 units of citric acid",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Plausible requirement; directly drives cost."
+  },
+  {
+   "msg": 5,
+   "span": "and 60 units of sugar",
+   "value": 60,
+   "would_ask": false,
+   "reason": "Plausible requirement."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "input_id": "Le7f0f55bcae6",
+ "ranked": [
+  {
+   "msg": 3,
+   "span": "I have 30 acres of land available.",
+   "value": 30,
+   "would_ask": true,
+   "reason": "Total land is the main capacity constraint; error shifts the whole solution."
+  },
+  {
+   "msg": 5,
+   "span": "at least 5 acres of beets",
+   "value": 5,
+   "would_ask": false,
+   "reason": "Minimum beet acreage could bind depending on relative profits."
+  },
+  {
+   "msg": 5,
+   "span": "I need to grow at least 3 acres of carrots",
+   "value": 3,
+   "would_ask": false,
+   "reason": "Minimum carrot acreage may bind; stated clearly."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "input_id": "Lec6b89431963",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "my crafting team has 40 hours available",
+   "value": 40,
+   "would_ask": true,
+   "reason": "Tight relative to 15 hours per platinum necklace; likely binding."
+  },
+  {
+   "msg": 7,
+   "span": "A platinum necklace takes 4 hours to design and 15 hours to craft.",
+   "value": 15,
+   "would_ask": false,
+   "reason": "Large coefficient on binding constraint; plausible though."
+  },
+  {
+   "msg": 9,
+   "span": "My designing team has 68 hours available",
+   "value": 68,
+   "would_ask": false,
+   "reason": "Non-round capacity, but plausible."
+  }
+ ]
+}

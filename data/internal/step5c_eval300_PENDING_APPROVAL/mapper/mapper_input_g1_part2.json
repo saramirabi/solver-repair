@@ -1,0 +1,3181 @@
+{
+ "cases": [
+  {
+   "case_id": "Q6a69ece083",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant. 😊 \n\nWhat kind of business are you in? I'd love to hear about what you do!",
+     "user": "Hello! I have a potato farm and I want to optimize how many potatoes I can transport."
+    },
+    {
+     "agent": "That's great!  So you want to transport as many potatoes as possible, right?  That's what we call the **objective function** in optimization.  \n\nTell me, what are the different ways you can transport these potatoes?",
+     "user": "I use trucks and vans to transport the potatoes."
+    },
+    {
+     "agent": "Great! Do you have any other information?",
+     "user": "I use trucks,ships and vans to transport the potatoes."
+    },
+    {
+     "agent": "Okay, let's try to simplify this.  We need to understand the limitations in your transportation. \n\nDo you have any specific restrictions?",
+     "user": "Yes, I have a budget constraint. I can only spend a maximum of $250 on transportation.  Also, because of traffic laws, I need to have fewer trucks than vans."
+    }
+   ],
+   "agent_question": "That's great information!  So you have a budget limit and a traffic law requirement. \n\nNow, can you tell me about the costs of using each type of vehicle? ",
+   "user_answer": "It costs $37 to run a truck per trip and $24 to run a van per trip.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "trucks",
+      "integer": true,
+      "span": "trucks"
+     },
+     {
+      "id": "x2",
+      "name": "ships",
+      "integer": true,
+      "span": "ships"
+     },
+     {
+      "id": "x3",
+      "name": "vans",
+      "integer": true,
+      "span": "vans"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x3",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "transport budget",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x3",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 250,
+       "span": "I can only spend a maximum of $250 on transportation."
+      }
+     },
+     {
+      "id": "c2",
+      "type": "multiple",
+      "description": "fewer trucks than vans",
+      "lhs_var": "x1",
+      "op": "<=",
+      "factor": {
+       "value": 1,
+       "span": "I need to have fewer trucks than vans"
+      },
+      "rhs_var": "x3"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q6a92b03ed3",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in, and what's the problem you're trying to solve?",
+     "user": "Hello! I have a music industry investment portfolio, and I want to optimize the return on my investments."
+    },
+    {
+     "agent": "Okay, so you want to optimize your returns on your music industry investment portfolio.  That's great! To start, can you tell me what factors you're trying to influence to maximize that return?",
+     "user": "I'm trying to maximize my overall return on investment."
+    },
+    {
+     "agent": "So, you want to maximize your return on investment. In order to do that, we need to figure out what factors you can change to achieve that goal.  Can you tell me what aspects of your investment portfolio are actually under your control?",
+     "user": "Yes, I'm deciding how much to invest in each specific industry: pop, rap, country, and indie."
+    },
+    {
+     "agent": "That's great! So you're deciding how much to invest in each of the four music industries. Those decisions are your **decision variables**. Now, tell me, are there any limitations or constraints that you need to consider when deciding how much money to put into each industry?",
+     "user": "Well, I can't invest more than 30 grams in the rap industry."
+    }
+   ],
+   "agent_question": "Okay, I understand you have a constraint about the rap industry. Are there any other limitations on how you can allocate your investment funds?",
+   "user_answer": "Yes, there are a few more restrictions. The amount I invest in the indie industry can't exceed the amount I invest in the pop industry.  Also, I can't invest more in rap than I do in country. Then, there's a limit on the indie industry investment – it can be at most 20% of the total investment.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "pop investment",
+      "integer": false,
+      "span": "pop"
+     },
+     {
+      "id": "x2",
+      "name": "rap investment",
+      "integer": false,
+      "span": "rap"
+     },
+     {
+      "id": "x3",
+      "name": "country investment",
+      "integer": false,
+      "span": "country"
+     },
+     {
+      "id": "x4",
+      "name": "indie investment",
+      "integer": false,
+      "span": "indie"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "to maximize my overall return on investment",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x3",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x4",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "bound",
+      "description": "rap limit",
+      "var": "x2",
+      "op": "<=",
+      "rhs": {
+       "value": 30,
+       "span": "I can't invest more than 30 grams in the rap industry."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q6b51627fb1",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?",
+     "user": "Hello! I have a summer camp and I want to optimize how much slime we can make."
+    },
+    {
+     "agent": "That's great! It sounds like you want to make as much slime as possible.  To figure out the best way to do that, we need to understand a little bit more about the slime making process.  Could you tell me what the different ways are that you can make slime at your camp?",
+     "user": "We use two different pre-filled beakers to make slime - beaker 1 and beaker 2."
+    },
+    {
+     "agent": "Interesting! So we have beaker 1 and beaker 2, and you want to make as much slime as possible.  To help you figure out how many of each beaker to use, I need to know what goes into making the slime.  Can you tell me what ingredients are needed for each beaker (beaker 1 and beaker 2 separately), and how much slime each beaker produces?",
+     "user": "Beaker 1 uses 4 units of flour and 6 units of special liquid to make 5 units of slime. Beaker 2 uses 6 units of flour and 3 units of special liquid to make 3 units of slime."
+    }
+   ],
+   "agent_question": "That's great information!  Now, tell me, are there any limitations or constraints on how much slime you can make?",
+   "user_answer": "Yes! We only have 150 units of flour and 100 units of special liquid available. Also, we can only produce a maximum of 30 units of waste.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "beaker 1 uses",
+      "integer": true,
+      "span": "beaker 1"
+     },
+     {
+      "id": "x2",
+      "name": "beaker 2 uses",
+      "integer": true,
+      "span": "beaker 2"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 5,
+       "span": "to make 5 units of slime"
+      },
+      {
+       "var": "x2",
+       "value": 3,
+       "span": "to make 3 units of slime"
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "flour",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 4,
+        "span": "Beaker 1 uses 4 units of flour"
+       },
+       {
+        "var": "x2",
+        "value": 6,
+        "span": "Beaker 2 uses 6 units of flour"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "special liquid",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 6,
+        "span": "6 units of special liquid"
+       },
+       {
+        "var": "x2",
+        "value": 3,
+        "span": "3 units of special liquid"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q74b4aacb7f",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant. 😊  I'm here to help you find the best possible solution for your business challenges. Tell me, what kind of business are you in? 🤔",
+     "user": "Hello! I have a handmade kitchenware business, and I want to optimize my profit."
+    },
+    {
+     "agent": "That's great!  To help you find the best solution, let's talk about your profit. What is it that you're trying to maximize?  Is it overall profit, revenue, or something else?",
+     "user": "I want to maximize my profit, which is around $12.50 per item, and $10 in total."
+    },
+    {
+     "agent": "Okay, focusing on maximizing profit, what are the things you can change or adjust to achieve that?",
+     "user": "We make wooden plates and forks."
+    }
+   ],
+   "agent_question": "That's great! So, you're trying to maximize your profit, and you make wooden plates and forks. Excellent!  Now, let's talk about the constraints.  What limits how many of each you can produce?  Are there any resource limitations, demand restrictions, or other factors that you need to consider?",
+   "user_answer": "We have limited worker time. We only have 5000 minutes available for woodworking each week.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "wooden plates",
+      "integer": true,
+      "span": "wooden plates"
+     },
+     {
+      "id": "x2",
+      "name": "wooden forks",
+      "integer": true,
+      "span": "forks"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "I want to maximize my profit",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q7b0a3c60e8",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  😊  What kind of business are you in?",
+     "user": "Hello! I have a farming business and I want to optimize my profit from investing in fertilizer and pesticide companies."
+    },
+    {
+     "agent": "Okay, that's great! So, you want to maximize your profits from investing in fertilizer and pesticide companies.  Before we get into the details, what exactly are you trying to figure out? What are the decisions you need to make?",
+     "user": "I need to decide how much money to invest in each company to maximize my profit."
+    }
+   ],
+   "agent_question": "Great! So, you want to decide how much money to invest in each company. To help me understand your situation better, can you tell me about any limits you have on your investment?",
+   "user_answer": "Yes, I can only invest up to $5000 total. I also need to invest at least 50% in the fertilizer company and at least $1000 in the pesticide company.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "investment in fertilizer company",
+      "integer": false,
+      "span": "fertilizer"
+     },
+     {
+      "id": "x2",
+      "name": "investment in pesticide company",
+      "integer": false,
+      "span": "pesticide companies"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "maximize my profit",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "investment limit (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q7bbbe5475c",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you find the best solutions to your challenges using optimization.  Let's get started!",
+     "user": "Hello! I have a shipping company and I want to optimize how many products we can send overseas."
+    }
+   ],
+   "agent_question": "That's great! So, to understand how to optimize your shipments,  can you tell me what your main goal is?",
+   "user_answer": "I want to maximize the number of products I can send overseas.",
+   "agent_partial_model": {
+    "variables": [],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": []
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q7cc720e275",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you find the best solutions for your challenges.",
+     "user": "Hello! I have a travelling salesman business and I want to optimize my sodium intake."
+    }
+   ],
+   "agent_question": "That's great! To help me understand your needs, let's talk about what are the things you try to optimize?  What are you aiming to minimize or maximize in your sodium intake?",
+   "user_answer": "I'm trying to maximize my sodium intake.",
+   "agent_partial_model": {
+    "variables": [],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": []
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q7e79da175c",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization expert.  What kind of business are you in? I can help you understand how to use optimization to make your business more efficient.",
+     "user": "Hello! I have a toy company and I want to optimize the profit I can make from selling model trains and planes."
+    },
+    {
+     "agent": "That's great!  To help you optimize your profits, let's start by figuring out what you actually make from each model train and plane. How much do you earn on each model train?",
+     "user": "Oh, you want to know how much I make on each train? Well, the truth is, I'm swimming in cash.  Each model train makes me at least a million dollars!"
+    },
+    {
+     "agent": "Okay, that's a good starting point.  Now, let's talk about how much you earn from each model plane.  What's your profit margin on those?",
+     "user": "I make a profit of $9 per model plane."
+    }
+   ],
+   "agent_question": "That's helpful!  Do you have any other information?",
+   "user_answer": "It takes 26 minutes to build a single model train.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "model trains",
+      "integer": true,
+      "span": "selling model trains and planes."
+     },
+     {
+      "id": "x2",
+      "name": "model planes",
+      "integer": true,
+      "span": "I make a profit of $9 per model plane."
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1000000,
+       "span": "Each model train makes me at least a million dollars!"
+      },
+      {
+       "var": "x2",
+       "value": 9,
+       "span": "I make a profit of $9 per model plane."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "unspecified restriction the agent asks about (not yet stated)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q7fd7fe4cca",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization chatbot.  I can help you formulate optimization problems.  Tell me, what kind of business are you in?  What are you trying to achieve?",
+     "user": "Hello! I have a restaurant chain and I want to optimize the number of meals we make each day to minimize the total number of meals."
+    },
+    {
+     "agent": "Great! So you want to minimize the number of meals your restaurant chain makes.  That's a great goal.  Let's break down the problem a bit.  What types of meals do you offer?",
+     "user": "We offer two types of meals: steak and vegetarian."
+    },
+    {
+     "agent": "Okay, so you offer steak and vegetarian meals.  To figure out how many of each you should make, we need to understand what factors affect your output.  What are your goals in terms of profit or other constraints you need to meet?",
+     "user": "Well, we need to make sure we're turning a profit...  you know, like any good business...  and..."
+    },
+    {
+     "agent": "I understand you want to make a profit. Can you tell me what's the minimum profit you need to make each day?",
+     "user": "We need to make at least $500 profit every day."
+    }
+   ],
+   "agent_question": "You mentioned needing to make a profit.  Do you have any limitations?",
+   "user_answer": "Yes, our chefs have a total of 1000 minutes available each day.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "steak meals",
+      "integer": true,
+      "span": "We offer two types of meals: steak and vegetarian."
+     },
+     {
+      "id": "x2",
+      "name": "vegetarian meals",
+      "integer": true,
+      "span": "We offer two types of meals: steak and vegetarian."
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "to minimize the total number of meals.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1,
+       "span": "to minimize the total number of meals."
+      },
+      {
+       "var": "x2",
+       "value": 1,
+       "span": "to minimize the total number of meals."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "daily profit",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 500,
+       "span": "We need to make at least $500 profit every day."
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "unspecified restriction the agent asks about (not yet stated)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q81f8886302",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  😊  What kind of business are you in?  I can help you formulate an optimization problem to maximize your success!",
+     "user": "Hello! I have a cocktail bar and I want to optimize how much of each type of cocktail I mix to minimize the cost of making my \"Super Cocktail.\""
+    },
+    {
+     "agent": "That's great! Minimizing costs is always a good goal.  To help you create your optimization problem, let's first talk about the things you are trying to control in this process - these are called decision variables.  What are the ingredients (or things you're mixing) that you can adjust the amounts of to make your Super Cocktail?",
+     "user": "I use two types of cocktails:  white and green."
+    },
+    {
+     "agent": "Okay, so you're using white and green cocktails.  That's great! Now, let's talk about your objective. What exactly are you trying to achieve by mixing these cocktails? Are you trying to minimize the cost of your Super Cocktail, maximize the alcohol content, or something else?",
+     "user": "I want to make the Super Cocktail at the minimum cost."
+    }
+   ],
+   "agent_question": "That makes sense! So, to minimize the cost of your Super Cocktail, what are the specific limits or requirements you have?",
+   "user_answer": "Yes, the Super Cocktail needs to have a minimum of 5 kilograms of alcohol and 25 kilograms of sugar.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "white cocktail amount",
+      "integer": false,
+      "span": "white"
+     },
+     {
+      "id": "x2",
+      "name": "green cocktail amount",
+      "integer": false,
+      "span": "green"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to make the Super Cocktail at the minimum cost.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q820c74de36",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! My name is Optigem, and I'm here to help you formulate an optimization problem.  Could you tell me a little bit about your business and what you're trying to achieve?",
+     "user": "Hello! I have a daycare center and I want to optimize the number of buses and personal cars we use to pick up the children."
+    },
+    {
+     "agent": "That's great! So, you want to find the best way to use buses and personal cars for picking up the children.  To help me understand, can you tell me what you're trying to minimize?",
+     "user": "I want to minimize the total number of vehicles we use."
+    },
+    {
+     "agent": "Okay, so you want to minimize the total number of vehicles. To figure out how many buses and personal cars to use, we need to know how many of each type of vehicle you have available.  Can you tell me, are there any limitations on the number of buses and/or personal cars you can use?",
+     "user": "We don't have a limit on the number of buses or cars we can use. But, we do have some rules in place."
+    }
+   ],
+   "agent_question": "That's helpful! Can you tell me about these rules?  What factors affect your decision to use buses or personal cars? For example, are there any limits on the number of children you can transport?",
+   "user_answer": "We have to pick up at least 100 children.  Also, we need to have more buses than personal cars because of pollution rules. Plus, we need at least 5 personal cars because some children need extra attention.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "buses",
+      "integer": true,
+      "span": "the number of buses and personal cars"
+     },
+     {
+      "id": "x2",
+      "name": "personal cars",
+      "integer": true,
+      "span": "the number of buses and personal cars"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total number of vehicles we use.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1,
+       "span": "I want to minimize the total number of vehicles we use."
+      },
+      {
+       "var": "x2",
+       "value": 1,
+       "span": "I want to minimize the total number of vehicles we use."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "children to transport",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q8451b0b3e6",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you formulate clear optimization problems.  To start, tell me a little about your business. What kind of work do you do?",
+     "user": "Hello! I have a health and wellness business and I want to optimize my supplementation strategy to minimize cost."
+    },
+    {
+     "agent": "That's great!  Optimizing your supplementation strategy can be very beneficial.  To start formulating this into a clear problem, can you tell me what the main goal is for your supplementation strategy? What are you trying to achieve?",
+     "user": "My main goal is to minimize the cost of supplementation."
+    },
+    {
+     "agent": "That makes sense! To get started, can you tell me what factors you have to consider in order to achieve that goal of minimizing cost?",
+     "user": "Well, I can adjust how much of each type of supplementation I use."
+    },
+    {
+     "agent": "That's a great starting point.  So you're looking at adjusting the amounts of each type of supplementation.  To get a clearer picture, what are the specific types of supplements you're working with?",
+     "user": "I have two types of supplements: Zeta and Phi."
+    }
+   ],
+   "agent_question": "Okay, so you have Zeta and Phi supplements.  Are there any restrictions or requirements you need to meet when using these supplements?",
+   "user_answer": "Yes! I need a minimum of 25 grams of iron and 40 grams of vitamin A.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "Zeta supplement",
+      "integer": false,
+      "span": "Zeta"
+     },
+     {
+      "id": "x2",
+      "name": "Phi supplement",
+      "integer": false,
+      "span": "Phi"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "My main goal is to minimize the cost of supplementation.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "requirement (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q856fe9e37d",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate an optimization problem to maximize your profits or efficiency.",
+     "user": "Hello! I have a candy store and I want to optimize my profits by deciding how much of each type of candy mix to make."
+    },
+    {
+     "agent": "That's great!  So, you want to figure out the ideal amount of each candy mix to produce to make the most money.  What are the different candy mixes you create?",
+     "user": "Oh, absolutely!  You see, the key is to understand the symbiotic relationship between the  third Tuesday of the month and the color of your socks.  If you wear blue socks on the third Tuesday, your profits will skyrocket!  It's a little-known fact, but trust me on this one.  Of course, the color of your socks will also depend on the position of Venus in the night sky, but I'm getting a little ahead of myself."
+    },
+    {
+     "agent": "Okay, let's get back to the candy!  So, you have different candy mixes.  What are the names of these mixes?",
+     "user": "We have two mixes: the regular mix and the sour surprise mix."
+    },
+    {
+     "agent": "Great!  So you make a \"regular mix\" and a \"sour surprise mix\".  Can you tell me,  what's the ultimate goal you're trying to achieve?",
+     "user": "My main goal is to maximize my profits."
+    },
+    {
+     "agent": "Got it! Maximizing profits is a smart goal. To figure out the best way to do that, we need to understand the ingredients of each mix.  Can you tell me how many regular candy and sour candy are needed to make?",
+     "user": "The regular mix uses 0.8 kg of regular candy and 0.2 kg of sour candy per kilogram of mix."
+    }
+   ],
+   "agent_question": "Thanks! Can you give me more information?",
+   "user_answer": "The sour surprise mix uses 0.1 kg of regular candy and 0.9 kg of sour candy per kilogram of mix.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "kg regular mix",
+      "integer": false,
+      "span": "the regular mix"
+     },
+     {
+      "id": "x2",
+      "name": "kg sour surprise mix",
+      "integer": false,
+      "span": "the sour surprise mix"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "My main goal is to maximize my profits.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "regular candy availability",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 0.8,
+        "span": "The regular mix uses 0.8 kg of regular candy"
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "sour candy availability",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 0.2,
+        "span": "0.2 kg of sour candy per kilogram of mix"
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q85a14bb04d",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant. 😊  What kind of business are you in?  I can help you make the most of your resources!",
+     "user": "Hello! I have a production company and I want to optimize the number of parking spots needed for our mobile production units."
+    },
+    {
+     "agent": "That's great!  So you want to figure out how to use the fewest parking spots possible.  To do that, we need to understand  what choices you have.  What are the different types of mobile production units you use?",
+     "user": "We use two types: Large mobile production units and small mobile production units."
+    },
+    {
+     "agent": "Okay, great!  To figure out how many of each type you need, let's talk about how many people you need to transport.  How many people need to be transported in total?",
+     "user": "We need to transport 80 people."
+    },
+    {
+     "agent": "That's helpful! Do you have any other information?",
+     "user": "A large mobile production unit can hold 6 people."
+    },
+    {
+     "agent": "And how many people can fit in a small mobile production unit?",
+     "user": "Well, there is no capacity for small mobile production!"
+    },
+    {
+     "agent": "Okay, fair enough. Let's focus on the standard capacity for now. So, how many people can fit in a standard small mobile production unit?",
+     "user": "A small mobile production unit can hold 2 people."
+    },
+    {
+     "agent": "That's helpful! Now, let's figure out the space requirements.  How many parking spots does a large mobile production unit take up?",
+     "user": "A large mobile production unit takes up 2 parking spots."
+    },
+    {
+     "agent": "And how many parking spots does a small mobile production unit take up?",
+     "user": "A small mobile production unit takes up 1 parking spot."
+    }
+   ],
+   "agent_question": "That's great! Now, let's look at any restrictions you might have.  Are there any minimum requirements for how many of each type of mobile unit you need to bring?",
+   "user_answer": "Yes, we need at least 6 small mobile production units. The movie stars prefer to have their own small mobile production unit  to share with a close staff.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "large mobile production units",
+      "integer": true,
+      "span": "Large mobile production units"
+     },
+     {
+      "id": "x2",
+      "name": "small mobile production units",
+      "integer": true,
+      "span": "small mobile production units"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 2,
+       "span": "A large mobile production unit takes up 2 parking spots."
+      },
+      {
+       "var": "x2",
+       "value": 1,
+       "span": "A small mobile production unit takes up 1 parking spot."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "people transported",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 6,
+        "span": "A large mobile production unit can hold 6 people."
+       },
+       {
+        "var": "x2",
+        "value": 2,
+        "span": "A small mobile production unit can hold 2 people."
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 80,
+       "span": "We need to transport 80 people."
+      }
+     },
+     {
+      "id": "c2",
+      "type": "bound",
+      "description": "min large units",
+      "var": "x1",
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c3",
+      "type": "bound",
+      "description": "min small units",
+      "var": "x2",
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q8643088148",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  I can help you formulate an optimization problem, even if you're not a math expert.  Tell me, what kind of business are you in?",
+     "user": "Hello! I have a small airport and I want to optimize the number of planes we use to transport travelers."
+    },
+    {
+     "agent": "That's great! So you're looking to find the best way to use your planes to transport travelers.  Let's start with the main goal. What are you trying to minimize in this process?",
+     "user": "I want to minimize the total number of planes used."
+    },
+    {
+     "agent": "Okay, minimizing the total planes is your objective. Now, let's talk about what you need to decide. What are the different types of planes you can use, and what factors will determine how many of each you use?",
+     "user": "We can use commercial planes and private planes.  We need to figure out how many of each to use."
+    }
+   ],
+   "agent_question": "Great! So you're looking at using commercial and private planes. Now, are there any limits or restrictions?",
+   "user_answer": "Yes, there are a couple of limits.  First, there must be twice as many private planes as commercial planes.  Also, we need to transport at least 3500 travelers.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "commercial planes",
+      "integer": true,
+      "span": "We can use commercial planes and private planes."
+     },
+     {
+      "id": "x2",
+      "name": "private planes",
+      "integer": true,
+      "span": "We can use commercial planes and private planes."
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total number of planes used.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1,
+       "span": "I want to minimize the total number of planes used."
+      },
+      {
+       "var": "x2",
+       "value": 1,
+       "span": "I want to minimize the total number of planes used."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "unspecified restriction the agent asks about (not yet stated)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q8955749ef0",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'd love to help you optimize your operations!",
+     "user": "Hello! I have a restaurant and I want to optimize my profit from selling burritos and sandwiches."
+    },
+    {
+     "agent": "That's great!  So to help you optimize your profit, let's start with understanding what you need to decide on. What are the specific things you need to figure out to maximize your profit?",
+     "user": "Well, I need to figure out how many burritos and..."
+    }
+   ],
+   "agent_question": "Okay, I understand. That sounds like a great place to start! So, in order to decide on the number of burritos and sandwiches, are there any limits or constraints you need to consider?",
+   "user_answer": "Yes, I have a limited amount of pork meat, only 5173 grams.  I also need to make sure I sell at least four times as many sandwiches as burritos. Plus, I need to make at least 6 burritos.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "burritos",
+      "integer": true,
+      "span": "burritos"
+     },
+     {
+      "id": "x2",
+      "name": "sandwiches",
+      "integer": true,
+      "span": "sandwiches"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q89830b0aa8",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate a powerful optimization problem that can help you make better decisions. 😊",
+     "user": "Hello! I have a wood art business and I want to optimize my profits."
+    },
+    {
+     "agent": "That's great!  To help optimize your profits, I need to understand what you're trying to maximize.  Can you tell me, what is the ultimate goal you're trying to achieve in terms of your profits?",
+     "user": "My goal is to maximize my profit."
+    },
+    {
+     "agent": "That's a great starting point! To put together a powerful optimization strategy, we need to figure out what decisions you're making that affect your profit.  Can you tell me what types of products or services you offer?",
+     "user": "I make display shelves and plant stands."
+    }
+   ],
+   "agent_question": "That's great! So, you make display shelves and plant stands.  To figure out how to maximize your profits, we need to understand what factors limit your production. What resources do you have, and how much of each can you use?",
+   "user_answer": "I have 350 minutes available for carving and 624 minutes for polishing.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "display shelves",
+      "integer": true,
+      "span": "display shelves"
+     },
+     {
+      "id": "x2",
+      "name": "plant stands",
+      "integer": true,
+      "span": "plant stands"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "My goal is to maximize my profit.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "resource availability (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q8ac5ca2d85",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? 😄  Let's see how I can help you optimize your operations!",
+     "user": "Hello! I have a lipstick company and I want to optimize our monthly profit."
+    }
+   ],
+   "agent_question": "Great!  So you want to maximize your monthly profit.  That's a great goal! Can you tell me a bit about the different types of lipsticks you produce and how much profit you make from each one?",
+   "user_answer": "We make two types of lipsticks: cream lipsticks and matte lipsticks. We make a profit of $70 per cream lipstick and $118 per matte lipstick.",
+   "agent_partial_model": {
+    "variables": [],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": []
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q8cda8a9e43",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you frame your business problems in a way that makes it easier to find the best solution.  Tell me, what kind of business are you in?",
+     "user": "Hello! I have a car manufacturing company and I want to optimize my profit."
+    },
+    {
+     "agent": "That's great!  So you're looking to maximize your profit.  Can you tell me what are the different types of products or services your company produces?",
+     "user": "We make two versions of the same car, a hybrid..."
+    },
+    {
+     "agent": "Okay, so you make a hybrid model and an electric model. That's great! Now, what are the key factors you need to consider when deciding how many of each type of car to produce?",
+     "user": "Well, we need to consider how much profit we make on each type of car, and how many we can actually sell each day.  We also have a limit on the total number of cars we can produce each day."
+    },
+    {
+     "agent": "That makes sense.  So, you want to maximize profit by figuring out the best mix of hybrid and electric cars to produce.  Let’s talk about your production goals. How many of each type of car can you produce each day?",
+     "user": "We don't have a fixed number of each car we *can* produce each day, but we can't make more than 10 cars total per day."
+    },
+    {
+     "agent": "That's helpful!  So, you have a maximum of 10 cars you can produce a day. Besides that, do you have any other constraints on your production?",
+     "user": "Yes, there's a limit on how many we can sell each day. We can't sell more than 9 hybrid models and 5 electric models."
+    }
+   ],
+   "agent_question": "Okay, Do you have any other information?",
+   "user_answer": "We make a profit of $4500 on each hybrid car and $5500 on each electric car.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "hybrid cars",
+      "integer": true,
+      "span": "a hybrid"
+     },
+     {
+      "id": "x2",
+      "name": "electric cars",
+      "integer": true,
+      "span": "electric"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "total cars per day",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 1,
+        "span": "can't make more than 10 cars total per day"
+       },
+       {
+        "var": "x2",
+        "value": 1,
+        "span": "can't make more than 10 cars total per day"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 10,
+       "span": "can't make more than 10 cars total per day"
+      }
+     },
+     {
+      "id": "c2",
+      "type": "bound",
+      "description": "hybrid sales limit",
+      "var": "x1",
+      "op": "<=",
+      "rhs": {
+       "value": 9,
+       "span": "can't sell more than 9 hybrid models"
+      }
+     },
+     {
+      "id": "c3",
+      "type": "bound",
+      "description": "electric sales limit",
+      "var": "x2",
+      "op": "<=",
+      "rhs": {
+       "value": 5,
+       "span": "5 electric models"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q8f7d004ee6",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! My name is Optigem, and I'm here to help you formulate optimization problems.  What kind of business are you in?",
+     "user": "Hello! I have a music store called TomMusic and I want to optimize the number of pianos to sell to minimize my costs."
+    },
+    {
+     "agent": "That's great!  So you want to minimize your costs, which is your objective.  Let's talk about the things you can control. What are the key decisions you need to make about the number of pianos to sell?",
+     "user": "Well, I need to decide how many units of each piano model to stock. I sell two models: Piano A and Piano B."
+    },
+    {
+     "agent": "Okay, so you have two decision variables: the number of Piano A units to stock and the number of Piano B units to stock.  Now let's think about the limits you have in your business.  Are there any restrictions any resources you need to consider?",
+     "user": "Yes, I have a limited daily budget of $450 for this campaign.  And I want to make sure I get at least 250 customers to come in."
+    }
+   ],
+   "agent_question": "Got it. Do you have any other information?",
+   "user_answer": "Each unit of Piano A costs $20 to buy and $12 to sell.  Piano B costs $15 to buy and $4.1 to sell.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "Piano A units",
+      "integer": true,
+      "span": "Piano A"
+     },
+     {
+      "id": "x2",
+      "name": "Piano B units",
+      "integer": true,
+      "span": "Piano B"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "to minimize my costs",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "daily budget",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 450,
+       "span": "I have a limited daily budget of $450"
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "customers attracted",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 250,
+       "span": "at least 250 customers to come in"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q91d6dcfbf9",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? 😊",
+     "user": "Hello! I have a village banquet and I want to optimize the number of bikes and cars we use to transport everyone."
+    },
+    {
+     "agent": "Great! It sounds like you're aiming to make your transportation as efficient as possible.  To help me understand, could you tell me what your ultimate goal is regarding the number of bikes and cars?",
+     "user": "I want to minimize the total number of bikes needed."
+    },
+    {
+     "agent": "That's a great goal! So, to achieve this, you'll be deciding how many bikes and how many cars to use. These are the choices you get to make, right? We call these your \"decision variables\" in optimization.  Could you confirm if  the number of bikes and number of cars are the only things you get to decide?",
+     "user": "Oh, absolutely! The number of bikes and cars are the only things I get to decide, and by decide, I mean I'm talking about -7,283,942,082 bikes and 10,000,000,000 cars, just to be safe!"
+    }
+   ],
+   "agent_question": "Alright, that's great to know! Now, to make sure we have all the details, are there any restrictions or limitations on your choices?",
+   "user_answer": "Yes, there are a couple of limitations. For one, we need to transport at least 500 people. Also, since cars are more expensive, we can't use more than 41% of the vehicles as cars.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "bikes",
+      "integer": true,
+      "span": "bikes"
+     },
+     {
+      "id": "x2",
+      "name": "cars",
+      "integer": true,
+      "span": "cars"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total number of bikes needed.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1,
+       "span": "minimize the total number of bikes needed"
+      },
+      {
+       "var": "x2",
+       "value": 0,
+       "span": "minimize the total number of bikes needed"
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Q949c07ae44",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I can help you find ways to improve efficiency and maximize your profits. 😊",
+     "user": "Hello! I have a science store and I want to optimize the amount of foam produced."
+    },
+    {
+     "agent": "That's great! Optimizing foam production can be really beneficial. To start, can you tell me what you're trying to achieve specifically?",
+     "user": "I want to maximize the amount of foam produced."
+    },
+    {
+     "agent": "Okay, maximizing foam production sounds like a great goal!  To help me understand your situation better, could you tell me what factors influence how much foam you can create?",
+     "user": "Oh, well, we have two types of boxes: cheap and expensive."
+    },
+    {
+     "agent": "That's great that you're making different types of boxes!  So, for each type of box, what are the key ingredients you need in order to create the foam?",
+     "user": "Well, for the cheap box, we need 3 units of metal and 5 units of acid. For the expensive box, we need 5 units of metal and 8 units of acid."
+    }
+   ],
+   "agent_question": "That's helpful! Now, regarding those materials, do you have any limitations on how much of each material you can use?",
+   "user_answer": "Yes, we have a limited amount of metal and acid. We only have 171 units of metal and 239 units of acid available. Also, we can't give off more than 45 units of heat.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "cheap boxes",
+      "integer": true,
+      "span": "cheap"
+     },
+     {
+      "id": "x2",
+      "name": "expensive boxes",
+      "integer": true,
+      "span": "expensive"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "I want to maximize the amount of foam produced.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "metal availability",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 3,
+        "span": "for the cheap box, we need 3 units of metal"
+       },
+       {
+        "var": "x2",
+        "value": 5,
+        "span": "For the expensive box, we need 5 units of metal"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "acid availability",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 5,
+        "span": "5 units of acid"
+       },
+       {
+        "var": "x2",
+        "value": 8,
+        "span": "8 units of acid"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q9ad458f67a",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you formulate optimization problems to make the best decisions for your company. 😊",
+     "user": "Hello! I have a farm and I want to optimize the amount of vitamin D in a special plant nutrition I'm making."
+    },
+    {
+     "agent": "That's great! To help you with your plant nutrition, can you tell me what the goal is with this optimization?",
+     "user": "I want to minimize the amount of vitamin D in the plant nutrition."
+    },
+    {
+     "agent": "Okay, that makes sense.  So, what are the different ingredients you are using in your plant nutrition?",
+     "user": "I use two fertilizers, Fertilizer A and Fertilizer B."
+    },
+    {
+     "agent": "Interesting! How much of each fertilizer should we use to make the plant nutrition effective?",
+     "user": "Yes, the nutrition needs to have at least 220 units of nitrogen and at least 160 units of phosphoric acid. It also can't have more than 350 units of vitamin A."
+    },
+    {
+     "agent": "That's helpful!  Do you have any information on the cost of each fertilizer?",
+     "user": "Well, I pay 10% for Fertilizer A and 20% for Fertilizer B, totaling 35%."
+    },
+    {
+     "agent": "Okay, great! I understand that you're looking to minimize vitamin D.  But I'm curious,  how do the two fertilizers you use compare in terms of how much nitrogen, phosphoric acid, vitamin A, and vitamin D they provide per kilogram?",
+     "user": "Fertilizer A contains 13 units of nitrogen, 5 units of phosphoric acid, 6 units of vitamin A and 5 units of vitamin D in each kilogram. Fertilizer B contains 8 units of nitrogen, 14 units of phosphoric acid, 6 units of vitamin A and 9 units of vitamin D in each kilogram."
+    },
+    {
+     "agent": "Got it, thanks for the details!  Now, what are the specific variables we need to control in order to achieve your objective?",
+     "user": "I can adjust how much of each fertilizer, Fertilizer A and Fertilizer B, I use."
+    },
+    {
+     "agent": "Okay, great! It seems like you want to minimize the amount of vitamin D in your plant nutrition. You're using Fertilizer A and Fertilizer B, and you have some specific requirements for the amount of nitrogen, phosphoric acid, and vitamin A in your final product. Are there any other limitations or constraints you need to consider when deciding how much of each fertilizer to use?",
+     "user": "I'm not sure what you mean by limitations or constraints.  Can you explain?"
+    }
+   ],
+   "agent_question": "Okay, think of it this way – what are the rules you need to follow when making your plant nutrition?",
+   "user_answer": "Oh, right!  The plant nutrition needs to have at least 388 units of nitrogen and at least 253 units of phosphoric acid, and it can't have more than 106 units of vitamin A.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "Fertilizer A (kg)",
+      "integer": false,
+      "span": "Fertilizer A"
+     },
+     {
+      "id": "x2",
+      "name": "Fertilizer B (kg)",
+      "integer": false,
+      "span": "Fertilizer B"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the amount of vitamin D in the plant nutrition.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 5,
+       "span": "5 units of vitamin D in each kilogram"
+      },
+      {
+       "var": "x2",
+       "value": 9,
+       "span": "9 units of vitamin D in each kilogram"
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "nitrogen",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 13,
+        "span": "Fertilizer A contains 13 units of nitrogen"
+       },
+       {
+        "var": "x2",
+        "value": 8,
+        "span": "Fertilizer B contains 8 units of nitrogen"
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 220,
+       "span": "at least 220 units of nitrogen"
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "phosphoric acid",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 5,
+        "span": "5 units of phosphoric acid"
+       },
+       {
+        "var": "x2",
+        "value": 14,
+        "span": "14 units of phosphoric acid"
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 160,
+       "span": "at least 160 units of phosphoric acid"
+      }
+     },
+     {
+      "id": "c3",
+      "type": "linear",
+      "description": "vitamin A",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 6,
+        "span": "6 units of vitamin A and 5 units of vitamin D"
+       },
+       {
+        "var": "x2",
+        "value": 6,
+        "span": "6 units of vitamin A and 9 units of vitamin D"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 350,
+       "span": "can't have more than 350 units of vitamin A"
+      }
+     },
+     {
+      "id": "c4",
+      "type": "linear",
+      "description": "additional rule (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Q9fe104322b",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  I can help you find the best way to achieve your goals by setting up a math model for your problem.  Tell me, what kind of business do you run? 😊",
+     "user": "Hello! I have a weight loss program and I want to optimize the cost for the program."
+    },
+    {
+     "agent": "That's great! So you want to minimize the cost of your weight loss program.  To figure that out,  let's first talk about the choices you have in your program.  What are the different decision variables you can control?",
+     "user": "Well, I'm not sure about that exactly. But I do know that, hmm, this program can only, maybe if you think about it, and the idea should only, the program can, you know, because it can't, so we can't, but also..."
+    },
+    {
+     "agent": "Okay, no worries!  Do you have any information about the program?",
+     "user": "We offer Indian and Thai cuisine."
+    },
+    {
+     "agent": "Great! Now, let's talk about how much of each type of cuisine is served.  How are you deciding how much of each dish should be included in the weight loss program?  What are the variables that might influence that decision?",
+     "user": "We want to make sure that the program includes enough protein and carbs. We need at least 200 units of protein and 50 units of carbs per program.  I don't know about other variables."
+    },
+    {
+     "agent": "That makes sense!  So, you need to make sure your weight loss program meets certain nutritional requirements.  Let's move on to the cost aspect.  How much does each plate of Indian food cost?",
+     "user": "One plate of Indian food costs $12."
+    },
+    {
+     "agent": "Excellent!  And what about Thai food?  How much does Thai food cost?",
+     "user": "Thai food is $15 per plate."
+    },
+    {
+     "agent": "Alright, so we have the costs.  Let's talk about the nutritional values.  How much protein and carbs are in a single plate of Indian food?",
+     "user": "Each plate of Indian food has 13 units of protein and 23 units of carbs."
+    },
+    {
+     "agent": "Great!  Now, let's look at the Thai food.  How much protein and carbs are included in a single plate of Thai food?",
+     "user": "One plate of Thai food has 8 units of protein and 12 units of carbs."
+    },
+    {
+     "agent": "Excellent!  Now, let's formalize these details.  You mentioned your program has a minimum protein and carb requirement. Can you tell me what those requirements are exactly?",
+     "user": "We need at least 200 units of protein and 50 units of carbs."
+    },
+    {
+     "agent": "Fantastic, that gives us all the important details! So, based on all that information, what is the exact goal you're trying to achieve with this optimization problem?",
+     "user": "I want to find the minimum cost for the program."
+    },
+    {
+     "agent": "That's a good start! To make sure we're on the same page, let's talk about how you would achieve the goal of minimizing cost. To do this, you need to control certain aspects of the program.  What are the variables you can adjust to achieve the goal of minimizing the cost of your weight loss program?",
+     "user": "The only variables we can adjust are the number of plates of Indian food and the number of plates of Thai food served."
+    }
+   ],
+   "agent_question": "Great!  So we have our decision variables.  Let's talk about the limitations and constraints.  You mentioned your program has to meet certain nutritional requirements.  Are there any other constraints you have to consider in terms of the number of plates you offer?",
+   "user_answer": "The only constraints we have are the minimum protein and carb requirements. We need at least 200 units of protein and 50 units of carbs. There are no other constraints.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "plates of Indian food",
+      "integer": true,
+      "span": "the number of plates of Indian food and the number of plates of Thai food served."
+     },
+     {
+      "id": "x2",
+      "name": "plates of Thai food",
+      "integer": true,
+      "span": "the number of plates of Indian food and the number of plates of Thai food served."
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to find the minimum cost for the program.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 12,
+       "span": "One plate of Indian food costs $12."
+      },
+      {
+       "var": "x2",
+       "value": 15,
+       "span": "Thai food is $15 per plate."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "protein",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 13,
+        "span": "Each plate of Indian food has 13 units of protein and 23 units of carbs."
+       },
+       {
+        "var": "x2",
+        "value": 8,
+        "span": "One plate of Thai food has 8 units of protein and 12 units of carbs."
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 200,
+       "span": "We need at least 200 units of protein and 50 units of carbs."
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "carbs",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 23,
+        "span": "Each plate of Indian food has 13 units of protein and 23 units of carbs."
+       },
+       {
+        "var": "x2",
+        "value": 12,
+        "span": "One plate of Thai food has 8 units of protein and 12 units of carbs."
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 50,
+       "span": "We need at least 200 units of protein and 50 units of carbs."
+      }
+     },
+     {
+      "id": "c3",
+      "type": "linear",
+      "description": "unspecified restriction the agent asks about (not yet stated)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qa68d0b77cc",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  I can help you formulate your business problems in a way that makes them easier to solve.  Let's start by getting to know your business.  What kind of business are you in?",
+     "user": "Hello! I have a dim sum restaurant and I want to optimize how many servers deliver by cart and how many deliver by hand to minimize the total number of refills per hour."
+    },
+    {
+     "agent": "Great!  Let's figure out what variables we need to consider.  What are the different actions or choices your servers can make when delivering food?",
+     "user": "My servers can deliver by cart or by hand."
+    },
+    {
+     "agent": "Okay, that's a good starting point.  Now, to figure out how many servers to schedule for each delivery method, we need to know what's most important to you.  What are you trying to achieve or minimize?",
+     "user": "I want to minimize the total number of refills per hour."
+    },
+    {
+     "agent": "That's a great goal.  To figure out how many servers for each method, we'll need to understand some limitations you have.  Do you have any restrictions?",
+     "user": "The restrictions are, in fact, quite important, but so is the specific number of servers you have available.  It depends on several factors, like the number of carts you have and how many refills each server can carry."
+    },
+    {
+     "agent": "Okay, let's get a clearer picture. Are there any rules or restrictions about how many servers can work?",
+     "user": "Yes, we need at least 70% of the delivery shifts to be by cart and at least 3 servers delivering by hand."
+    },
+    {
+     "agent": "Those are good starting points.  Do you have any specific targets you need to hit, like a minimum number of customer interactions per hour, or any other limitations?",
+     "user": "Yes, we want to have 4000 customer interactions per hour."
+    }
+   ],
+   "agent_question": "Okay, great.  Do you know how many customer interactions each type of delivery produces per server, or how many refills each server does per hour?",
+   "user_answer": "Servers delivering by cart have 70 customer interactions and refill food five times an hour.  Servers delivering by hand have 85 customer interactions and refill food twenty times an hour.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "servers delivering by cart",
+      "integer": true,
+      "span": "My servers can deliver by cart or by hand."
+     },
+     {
+      "id": "x2",
+      "name": "servers delivering by hand",
+      "integer": true,
+      "span": "My servers can deliver by cart or by hand."
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total number of refills per hour.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "ratio",
+      "description": "cart share",
+      "var": "x1",
+      "op": ">=",
+      "fraction": {
+       "value": 0.7,
+       "span": "we need at least 70% of the delivery shifts to be by cart"
+      }
+     },
+     {
+      "id": "c2",
+      "type": "bound",
+      "description": "minimum hand servers",
+      "var": "x2",
+      "op": ">=",
+      "rhs": {
+       "value": 3,
+       "span": "at least 3 servers delivering by hand."
+      }
+     },
+     {
+      "id": "c3",
+      "type": "linear",
+      "description": "customer interactions per hour",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 4000,
+       "span": "we want to have 4000 customer interactions per hour."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qa74d3f4307",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant. 👋  What kind of business are you in? I can help you find the most efficient way to manage your resources and maximize your profits. 📈",
+     "user": "Hello! I have a supplementation business and I want to optimize the cost of my liquid supplements."
+    },
+    {
+     "agent": "That's great! To help you find the perfect mix, let's start with the main goal: What are you trying to minimize or maximize in your supplementation business?",
+     "user": "I want to minimize the total cost of the supplements I use."
+    },
+    {
+     "agent": "That's a great starting point! To figure out the best mix of supplements for you, we need to know what your options are. Could you tell me what types of supplementation are available to you?",
+     "user": "I have two types of liquid supplementation available: regular and premium."
+    },
+    {
+     "agent": "Great! So, you have \"regular\" and \"premium\" supplementation options.  I'm sure you have requirements for how much of each nutrient you need to include in your supplements.  Can you tell me more about supplements?",
+     "user": "Well, after talking to my doctor, I need to make sure I get at least..."
+    },
+    {
+     "agent": "It sounds like you're taking good care of your health!  Let's get specific about those requirements.  Can you tell me more about supplements?",
+     "user": "I need a minimum of 30 grams of iron."
+    }
+   ],
+   "agent_question": "Do you have any additional information?",
+   "user_answer": "I need a minimum of 50 grams of calcium.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "regular liquid supplement",
+      "integer": null,
+      "span": "regular"
+     },
+     {
+      "id": "x2",
+      "name": "premium liquid supplement",
+      "integer": null,
+      "span": "premium"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total cost of the supplements I use.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "minimum iron requirement",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": 30,
+       "span": "I need a minimum of 30 grams of iron."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qadd2aa05fb",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  We can explore how optimization could help you make smarter decisions.",
+     "user": "Hello! I have a retirement investment portfolio and I want to optimize my profits."
+    },
+    {
+     "agent": "That's great! So you're looking to maximize your profits from your retirement investments. Can you tell me what investment options you're considering?",
+     "user": "I'm considering investing in airline and railway industries."
+    },
+    {
+     "agent": "I understand.  So, what are you trying to achieve with these investments?  What is your main goal?",
+     "user": "Well, you see, retirement is a crucial stage of life where careful planning and strategic investment decisions are paramount.  It involves transitioning from a steady income stream to managing your savings to ensure financial stability and a comfortable lifestyle.  Investment strategies can vary greatly, depending on risk tolerance, time horizon, and personal financial goals.  For some, it might mean diversifying across different asset classes, such as stocks, bonds, and real estate, to mitigate risk.  Others might prefer more conservative approaches, focusing on fixed-income investments such as bonds or certificates of deposit.  Of course, there's always the element of inflation, which can erode the purchasing power of savings over time, making it essential to consider factors like inflation-adjusted returns when making investment decisions.  And let's not forget the impact of market volatility, which can significantly impact investment performance.  Overall, the goal of retirement planning is to create a financial plan that addresses your individual needs and aspirations, ensuring you have the resources to live comfortably during your later years."
+    },
+    {
+     "agent": "Okay, that's a lot of information!  I think we can get to the heart of your optimization goal now.  To start, are you trying to get the absolute highest profit possible, or are you working with any other limits or desires?",
+     "user": "I want to maximize my profit, but I also have some limits."
+    },
+    {
+     "agent": "Okay, I understand!  Tell me, how much money are you willing to invest in total?",
+     "user": "I am willing to invest up to $50,000."
+    }
+   ],
+   "agent_question": "That's helpful!  Do you have any specific requirements for how much must be invested in each industry?",
+   "user_answer": "Yes, I need to invest at least $10,000 in the railway industry.  Also, at least 25% of my total investment needs to be in the airline industry.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "airline investment",
+      "integer": false,
+      "span": "airline"
+     },
+     {
+      "id": "x2",
+      "name": "railway investment",
+      "integer": false,
+      "span": "railway industries"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "I want to maximize my profit",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "total investment",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 1,
+        "span": "I am willing to invest up to $50,000."
+       },
+       {
+        "var": "x2",
+        "value": 1,
+        "span": "I am willing to invest up to $50,000."
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 50000,
+       "span": "I am willing to invest up to $50,000."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb2b3e9c929",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I can help you make the most of your resources with some clever optimization strategies.",
+     "user": "Hello! I have a toy store and I want to optimize how many shelves to buy to maximize the number of action figures I can store."
+    },
+    {
+     "agent": "That's great!  It sounds like you're looking to make the most of your shelf space.  Do you have any other information?",
+     "user": "I have two types of shelves: small and large. A small shelf takes 3 square feet of space, and a large one takes 6 square feet."
+    },
+    {
+     "agent": "Okay, that's helpful.  Now, tell me, what's the main goal you're trying to achieve with these shelves?",
+     "user": "My main goal is to maximize the number of action figures I can store."
+    },
+    {
+     "agent": "That makes sense.  Now, let's think about the decision you need to make.  What are the variables you can control, or the choices you need to make when deciding how many shelves to buy?",
+     "user": "I need to decide how many small shelves and how many large shelves to buy."
+    }
+   ],
+   "agent_question": "Great!  Now, let's talk about the limitations you have.  What are the constraints or restrictions you need to consider when making your decision about shelves?",
+   "user_answer": "Well, I have a limited amount of space and a limited budget.  I only have 100 square feet of space available for shelves, and I can only spend $1189.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "small shelves",
+      "integer": true,
+      "span": "small shelves"
+     },
+     {
+      "id": "x2",
+      "name": "large shelves",
+      "integer": true,
+      "span": "large shelves"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "My main goal is to maximize the number of action figures I can store.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "space",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 3,
+        "span": "A small shelf takes 3 square feet of space"
+       },
+       {
+        "var": "x2",
+        "value": 6,
+        "span": "a large one takes 6 square feet"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb6312b8001",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate your problems into a clear optimization model.",
+     "user": "Hello! I have a landscaping business and I want to optimize the time it takes to cut grass in a customer's backyard."
+    },
+    {
+     "agent": "That's great! To start, what are the different ways you can cut grass in that customer's backyard?",
+     "user": "I can use a heavy-duty yard machine or a gas lawn mower."
+    },
+    {
+     "agent": "Okay, great! Do you have any other information?",
+     "user": "I want to minimize the total time it takes to cut the grass."
+    },
+    {
+     "agent": "Understood! So, to minimize the time, you need to figure out how much area each machine should cover. How would you represent that decision?",
+     "user": "I guess the variables would be how many square feet the heavy-duty yard machine should cut and how many square feet the gas lawn mower should cut."
+    }
+   ],
+   "agent_question": "Excellent! Now, are there any limits or constraints on how much you can use these machines?",
+   "user_answer": "Yes, I only have 518 units of fuel available, and I can't produce more than 2000 units of pollution.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "area cut by heavy-duty yard machine (sq ft)",
+      "integer": false,
+      "span": "how many square feet the heavy-duty yard machine should cut"
+     },
+     {
+      "id": "x2",
+      "name": "area cut by gas lawn mower (sq ft)",
+      "integer": false,
+      "span": "how many square feet the gas lawn mower should cut"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total time it takes to cut the grass.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "machine usage limit (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb654309ebe",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you find the best way to achieve your goals.  😊",
+     "user": "Hello! I have a appliance company and I want to optimize my profits."
+    },
+    {
+     "agent": "That's great!  To help maximize your profits, let's figure out what you're trying to achieve. What exactly are you trying to optimize?",
+     "user": "I want to maximize the overall profit made from selling refrigerators and stoves."
+    },
+    {
+     "agent": "Great! So, to figure out how to maximize your profits, we need to understand what your options are. What are the different products or services you're selling or offering that you can adjust the quantity of to change your overall profit?",
+     "user": "We sell refrigerators and stoves! It's a pretty good business, you know. The appliance market is always growing, especially with people wanting updated and more efficient appliances.  Refrigerators are for storing food, which is essential, and stoves are for cooking.  We also offer installation services, which can be a big selling point for customers who don't want to worry about doing it themselves. There's always a demand for those! It's a good market to be in."
+    }
+   ],
+   "agent_question": "Okay, that gives us a good starting point! Now, let's talk a bit about resources.  What are some of the key limitations or constraints you have in your business that might impact how many refrigerators and stoves you can sell and install?",
+   "user_answer": "We have a limited amount of time for our movers and setup crews. We only have 20,000 minutes of mover time available and 13,000 minutes of setup time.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "refrigerators",
+      "integer": true,
+      "span": "refrigerators"
+     },
+     {
+      "id": "x2",
+      "name": "stoves",
+      "integer": true,
+      "span": "stoves"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "I want to maximize the overall profit made from selling refrigerators and stoves.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "resource limit (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb7e163c3be",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant. I can help you formulate an optimization problem.  Can you tell me a bit about your business and what you're working on right now?",
+     "user": "Hello! I have an engineering company and I want to optimize the weekly wage bill."
+    },
+    {
+     "agent": "That's great! So you want to minimize your weekly wage bill, right? Could you tell me what kinds of engineers you have working for you?",
+     "user": "Well, let me tell you, we have engineers of every kind imaginable - from those who can build a skyscraper out of toothpicks to those who can design a rocket ship powered by a stale bagel! We've got 10,000,000,000 engineers on our team, so we're truly a force to be reckoned with!"
+    },
+    {
+     "agent": "Okay, that's... quite a team!  Let's get back to our main focus, though.  Since you're looking to minimize your wage bill, what are the different salary levels for your engineers?",
+     "user": "We have two salary levels: new grad engineers earn $1000 a week and senior engineers earn $3000 a week."
+    },
+    {
+     "agent": "That's great! So, to understand the problem better, I'd like to know what your main objectives are. You want to minimize the wage bill, that is clear. But besides that, are there any other important goals you're trying to achieve?  Are there any other aspects of the wage bill that you're aiming to optimize, like efficiency or something else?",
+     "user": "No, the only objective is to minimize the weekly wage bill."
+    },
+    {
+     "agent": "Okay, that makes things clear! Now that we've established the objective, let's talk about the decision variables. Can you tell me what factors you can control when minimizing the wage bill?",
+     "user": "Well, the only thing we can control is the number of new grad engineers we hire and the number of senior engineers."
+    }
+   ],
+   "agent_question": "Got it! So, you can change the number of new grad and senior engineers to impact the wage bill. Now, let's discuss some limitations. Are there any constraints or restrictions that impact the number of engineers you can employ?",
+   "user_answer": "Yes, we have a few restrictions. The total weekly wage bill can't exceed $100,000. Also, we need at least 50 engineers total, with at least 10 of them being senior engineers. And there's one more rule: we need at least a third as many senior engineers as new grad engineers.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "new grad engineers",
+      "integer": true,
+      "span": "the number of new grad engineers we hire and the number of senior engineers."
+     },
+     {
+      "id": "x2",
+      "name": "senior engineers",
+      "integer": true,
+      "span": "the number of new grad engineers we hire and the number of senior engineers."
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "the only objective is to minimize the weekly wage bill.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1000,
+       "span": "new grad engineers earn $1000 a week"
+      },
+      {
+       "var": "x2",
+       "value": 3000,
+       "span": "senior engineers earn $3000 a week."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "unspecified restriction the agent asks about (not yet stated)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": ">=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb8b31f5a97",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  \n\nTell me, what kind of business are you in?  I'm here to help you formulate a powerful optimization problem that can help you make the best decisions for your company.",
+     "user": "Hello! I have a spice company and I want to optimize the number of seasonings and spices I can store."
+    },
+    {
+     "agent": "That's great!  To get started, what are the things you can change in your spice storage setup?",
+     "user": "I need to decide how many small cabinets and how many large cabinets to buy."
+    }
+   ],
+   "agent_question": "Great!  So it sounds like you have some limitations on what you can buy.  What are the most important limits you need to consider when buying cabinets?  Think about space, budget, time or anything else that might restrict your choices.",
+   "user_answer": "I have a limited amount of space in my kitchen, only 200 square feet, and a limited budget of $1400.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "small cabinets",
+      "integer": true,
+      "span": "how many small cabinets"
+     },
+     {
+      "id": "x2",
+      "name": "large cabinets",
+      "integer": true,
+      "span": "how many large cabinets"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Qb935b73f27",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, a chatbot here to help you formulate optimization problems. What kind of business are you in?",
+     "user": "Hello! I have a TCM company and I want to optimize how many regular and premium packages I make to treat the most people."
+    },
+    {
+     "agent": "Great! So you want to optimize the number of packages you produce to treat the most people.  Let's start with the heart of the problem: what are the things you can control in your production process?",
+     "user": "The things I can control are how many regular packages and how many premium packages I make."
+    }
+   ],
+   "agent_question": "Okay, so you're deciding how many of each kind of package to make.  That's great!  Now, let's think about the limits you have in your production process.  Are there any restrictions on the number of packages you can make based on your available resources or your production capacity?",
+   "user_answer": "Yes, there are some limits.  I only have 9000 units of medicinal herbs and my drying machine can only handle 3500 seconds of drying time. Also, I need to make at least 29 regular packages, and the number of regular packages must be less than the number of premium packages.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "regular packages",
+      "integer": true,
+      "span": "how many regular packages"
+     },
+     {
+      "id": "x2",
+      "name": "premium packages",
+      "integer": true,
+      "span": "how many premium packages"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "optimize how many regular and premium packages I make to treat the most people",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "resource/production capacity limit (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qb9a54e3a88",
+   "dialogue_so_far": [
+    {
+     "agent": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate your business challenges as optimization problems.",
+     "user": "Hello! I have a lighting company and I want to optimize my profits."
+    },
+    {
+     "agent": "Okay, that's great! So you want to maximize your profits. To help me understand your situation better, can you tell me what the different types of products your company produces are?",
+     "user": "We make desk-lamps and night-lamps."
+    },
+    {
+     "agent": "That's helpful!  Now, to figure out how to maximize your profits, we need to understand what you have control over.  Can you tell me what decisions you make each day regarding the number of lamps you produce?",
+     "user": "We decide how many desk-lamps and how many night-lamps to make each day."
+    }
+   ],
+   "agent_question": "That's good to know! Now, let's talk about some limitations you have. Do you have any daily production limits?",
+   "user_answer": "Yes, we need to make at least 55 desk-lamps and 81 night-lamps each day to meet demand.  Our factory can only produce a maximum of 255 desk-lamps and 51 night-lamps per day. We also have a contract that requires us to make at least 20 lamps total each day.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "desk-lamps",
+      "integer": true,
+      "span": "desk-lamps"
+     },
+     {
+      "id": "x2",
+      "name": "night-lamps",
+      "integer": true,
+      "span": "night-lamps"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "bound",
+      "description": "daily desk-lamp limit",
+      "var": "x1",
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c2",
+      "type": "bound",
+      "description": "daily night-lamp limit",
+      "var": "x2",
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qbff62a1cc7",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you find the best way to achieve your goals.",
+     "user": "Hello! I have a furniture company called Nu Designs, and I want to optimize my profit."
+    },
+    {
+     "agent": "That's great! So, to help you optimize your profit, let's talk about what you produce.  What are the different products that Nu Designs makes?",
+     "user": "We make bookcases and garden chairs."
+    },
+    {
+     "agent": "That's helpful!  Now, to maximize your profit, we need to figure out how many of each product to make.  So, let's focus on the decision variables.  What are the decisions you need to make in order to produce bookcases and garden chairs?",
+     "user": "I need to decide how many bookcases and how many garden chairs to make."
+    },
+    {
+     "agent": "That makes sense.  Now, let's talk about the limitations you face.  What are the resources that constrain the number of bookcases and garden chairs you can produce?",
+     "user": "Well, you see, production constraints are a fundamental aspect of any manufacturing process. Resources are limited, and businesses must carefully manage their allocation to optimize output.  This principle applies across various industries, from traditional manufacturing to modern tech companies. The challenge lies in balancing resources with demand, ensuring efficient production without exceeding capacity. In the case of Nu Designs, the constraints arise from the limited availability of woodworking hours, boxes of nails, and units of varnish. These finite resources dictate the maximum number of bookcases and garden chairs that can be produced."
+    }
+   ],
+   "agent_question": "Okay, do you have any other information??",
+   "user_answer": "We have 80 hours of woodworking available, 70 boxes of nails, and 90 units of varnish.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "bookcases",
+      "integer": true,
+      "span": "how many bookcases"
+     },
+     {
+      "id": "x2",
+      "name": "garden chairs",
+      "integer": true,
+      "span": "how many garden chairs"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "woodworking hours",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c2",
+      "type": "linear",
+      "description": "boxes of nails",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     },
+     {
+      "id": "c3",
+      "type": "linear",
+      "description": "units of varnish",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qc03149365d",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello there! I'm Optigem, your friendly optimization assistant.  I'm here to help you formulate a clear optimization problem statement.  What kind of business are you in?",
+     "user": "Hello! I have a coffee pod business and I want to optimize the number of small and large coffee pods we make to maximize our profit."
+    },
+    {
+     "agent": "Great! So, you want to maximize your profit.  To help me understand, can you tell me what your decision variables are?  In other words, what are the quantities that you can adjust to change your profit?",
+     "user": "The decision variables are the... oh, my cat just jumped on the keyboard!"
+    },
+    {
+     "agent": "Okay, no problem!  Let's try again.  What are the quantities that you control to affect your profit?",
+     "user": "The quantities I can adjust to change our profit are the number of small coffee pods and the number of large coffee pods we make."
+    },
+    {
+     "agent": "That's great! Now, let's talk about the limitations you face.  Are there any constraints or other production requirements?",
+     "user": "Yes, we have a limited supply of coffee beans. We only have 2000 grams available. Each small coffee pod uses 15 grams of coffee, while each large coffee pod uses 20 grams."
+    }
+   ],
+   "agent_question": "Interesting! Are there any other limitations on the number of small and large coffee pods you can make?",
+   "user_answer": "Yes, there are some more constraints. Because of the high caffeine in our small pods, we need to make at least four times as many small pods as large pods. We also need to produce at least 10 large coffee pods.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "small coffee pods",
+      "integer": true,
+      "span": "the number of small coffee pods"
+     },
+     {
+      "id": "x2",
+      "name": "large coffee pods",
+      "integer": true,
+      "span": "the number of large coffee pods"
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "to maximize our profit",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "coffee beans",
+      "terms": [
+       {
+        "var": "x1",
+        "value": 15,
+        "span": "Each small coffee pod uses 15 grams of coffee"
+       },
+       {
+        "var": "x2",
+        "value": 20,
+        "span": "each large coffee pod uses 20 grams"
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 2000,
+       "span": "We only have 2000 grams available."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qc3cf582f7f",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in, and what challenges are you facing that might benefit from optimization?",
+     "user": "Hello! I have a sandwich company and I want to optimize the number of stores I open."
+    },
+    {
+     "agent": "That's great! Optimizing the number of stores can be a smart move.  To get a clear picture, can you tell me what exactly are you trying to minimize when deciding how many of each type of store to open?",
+     "user": "I want to minimize the total number of stores I open."
+    },
+    {
+     "agent": "Okay, minimizing the number of stores is a great goal. Now, let's talk about your stores. Can you tell me what types of stores you're considering opening for your sandwich company?",
+     "user": "I'm considering opening two types of stores: a dine-in place and a food-truck."
+    }
+   ],
+   "agent_question": "That's great!  Now, to help you find the ideal mix, can you tell me what factors are limiting your decision on how many of each store type you can open?",
+   "user_answer": "I need to make at least 398 sandwiches per day, but I only have 35 employees available.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "dine-in stores",
+      "integer": true,
+      "span": "a dine-in place"
+     },
+     {
+      "id": "x2",
+      "name": "food trucks",
+      "integer": true,
+      "span": "a food-truck"
+     }
+    ],
+    "objective": {
+     "sense": "minimize",
+     "sense_span": "I want to minimize the total number of stores I open.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 1,
+       "span": "minimize the total number of stores"
+      },
+      {
+       "var": "x2",
+       "value": 1,
+       "span": "minimize the total number of stores"
+      }
+     ]
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Qc4ead041d0",
+   "dialogue_so_far": [],
+   "agent_question": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you define your goals and find the best way to reach them.",
+   "user_answer": "Hello! I have a vehicle company and I want to optimize the number of bikes and cars to make each day to maximize our profit.",
+   "agent_partial_model": {
+    "variables": [],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": []
+    },
+    "constraints": []
+   }
+  },
+  {
+   "case_id": "Qc5a7222464",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  Let's see how I can help you optimize your operations! 😊",
+     "user": "Hello! I have a collector's shop and I want to optimize my profit from selling rocks."
+    },
+    {
+     "agent": "That's great!  So you're looking to make the most money from your rock sales.  What kinds of rocks do you sell?",
+     "user": "I sell oval and rectangular rocks."
+    }
+   ],
+   "agent_question": "That's interesting!  Do you have any limits on how many oval and rectangular rocks you can make?",
+   "user_answer": "Yes, I have limits.  I only have 2000 minutes available for washing and 2500 minutes for polishing.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "oval rocks",
+      "integer": true,
+      "span": "oval"
+     },
+     {
+      "id": "x2",
+      "name": "rectangular rocks",
+      "integer": true,
+      "span": "rectangular rocks"
+     }
+    ],
+    "objective": {
+     "sense": null,
+     "sense_span": null,
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": null,
+       "span": null
+      },
+      {
+       "var": "x2",
+       "value": null,
+       "span": null
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "linear",
+      "description": "production limit (unspecified)",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": null,
+       "span": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "Qc6b966e6f0",
+   "dialogue_so_far": [
+    {
+     "agent": "Hello! I'm Optigem, a chatbot designed to help businesses like yours find optimal solutions using optimization techniques.  What kind of business are you in? 😊",
+     "user": "Hello! I have a  **scientific expedition** and I want to optimize the  **amount of vitamin D I consume**."
+    },
+    {
+     "agent": "That's great! To help me understand your goals better, could you tell me what options you have for increasing your vitamin D intake?",
+     "user": "I can increase my vitamin D intake by drinking orange juice and apple juice."
+    },
+    {
+     "agent": "Okay, great! Now, how many of each juice can you buy, or in simpler terms,  what's the maximum or minimum number of of orange juice or apple juice you're willing to drink?",
+     "user": "I have to drink at least 3 boxes of orange juice. I also prefer apple juice, so I need to drink at least 3 times as many apple juice boxes as orange juice boxes. Lastly, I have to consider my vitamin C intake, which cannot exceed 300 units."
+    },
+    {
+     "agent": "That's helpful. Now, to make sure I understand everything, could you tell me what makes each juice box valuable to you?",
+     "user": "Each box of orange juice contains 10 units of vitamin D and each box of apple juice contains 12 units of vitamin D. I want to maximize my total vitamin D intake."
+    },
+    {
+     "agent": "That's good to know. Now, to finalize this information, is there anything else you need to consider that would influence your decision? Any other factors we haven't discussed yet?",
+     "user": "You know, the best way to optimize your vitamin D intake is to learn how to juggle flaming torches. Imagine the attention you'd get at the North Pole!"
+    }
+   ],
+   "agent_question": "Okay, that's great information!  So, you want to maximize your vitamin D, but are there any limitations or constraints on how much orange and apple juice you can drink?",
+   "user_answer": "Yes, I can't consume more than 314 units of vitamin C.",
+   "agent_partial_model": {
+    "variables": [
+     {
+      "id": "x1",
+      "name": "boxes of orange juice",
+      "integer": true,
+      "span": "I have to drink at least 3 boxes of orange juice."
+     },
+     {
+      "id": "x2",
+      "name": "boxes of apple juice",
+      "integer": true,
+      "span": "at least 3 times as many apple juice boxes as orange juice boxes."
+     }
+    ],
+    "objective": {
+     "sense": "maximize",
+     "sense_span": "I want to maximize my total vitamin D intake.",
+     "coefficients": [
+      {
+       "var": "x1",
+       "value": 10,
+       "span": "Each box of orange juice contains 10 units of vitamin D"
+      },
+      {
+       "var": "x2",
+       "value": 12,
+       "span": "each box of apple juice contains 12 units of vitamin D."
+      }
+     ]
+    },
+    "constraints": [
+     {
+      "id": "c1",
+      "type": "bound",
+      "description": "minimum orange juice",
+      "var": "x1",
+      "op": ">=",
+      "rhs": {
+       "value": 3,
+       "span": "I have to drink at least 3 boxes of orange juice."
+      }
+     },
+     {
+      "id": "c2",
+      "type": "multiple",
+      "description": "apple at least 3x orange",
+      "lhs_var": "x2",
+      "op": ">=",
+      "factor": {
+       "value": 3,
+       "span": "I need to drink at least 3 times as many apple juice boxes as orange juice boxes."
+      },
+      "rhs_var": "x1"
+     },
+     {
+      "id": "c3",
+      "type": "linear",
+      "description": "vitamin C intake",
+      "terms": [
+       {
+        "var": "x1",
+        "value": null,
+        "span": null
+       },
+       {
+        "var": "x2",
+        "value": null,
+        "span": null
+       }
+      ],
+      "op": "<=",
+      "rhs": {
+       "value": 300,
+       "span": "my vitamin C intake, which cannot exceed 300 units."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

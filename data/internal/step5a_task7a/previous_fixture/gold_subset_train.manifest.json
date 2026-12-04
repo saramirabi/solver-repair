@@ -1,0 +1,46 @@
+{
+ "purpose": "Step 5A Task 6 regression-test fixture (copy of gold IR + English; read-only)",
+ "line_order": [
+  5,
+  33,
+  43,
+  251,
+  313,
+  338,
+  375,
+  377,
+  391,
+  409,
+  462,
+  616,
+  654,
+  674,
+  691
+ ],
+ "hash_by_line": {
+  "5": "-530221061",
+  "33": "-1880270232",
+  "43": "1615543212",
+  "251": "48357637",
+  "313": "1666945837",
+  "338": "1116522080",
+  "375": "1082778763",
+  "377": "2021781166",
+  "391": "-974682365",
+  "409": "-2111556473",
+  "462": "1094773395",
+  "616": "877479920",
+  "654": "919309131",
+  "674": "-1329470525",
+  "691": "-446204523"
+ },
+ "sources": {
+  "step5a-task3-batch2-audit.json": "66f8c10fe06589e1aa73827dea37474607f987403d83937a3772fefc03db5c57",
+  "step5a-task3-batch3-audit.json": "447b32377a1d41e2a85d0ac9c9ad5d3764a3a499ed9308acbe11fd8b3d93a391",
+  "step5a-task3-batch4-audit.json": "05dc4334080689d34893999b64fc69a697cc33824c52226def2bc743348534aa"
+ },
+ "dropped_audit_only_keys": [
+  "missing_vs_english"
+ ],
+ "fixture_sha256": "38e4368df4bf507eb0d0a110f96883e35098c94b4698a6b9765729db274dcaa3"
+}

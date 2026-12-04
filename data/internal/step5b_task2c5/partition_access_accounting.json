@@ -1,0 +1,35 @@
+{
+ "about": "Who may be analysed now. Content access follows the frozen Task 2C-3 partition policy: DEVELOPMENT and PILOT_DEVELOPMENT content may be inspected; EVALUATION, UNALIGNED and unpartitioned content stays sealed. No conversation was moved or relabelled.",
+ "conversations_by_partition": {
+  "DEVELOPMENT": 273,
+  "EVALUATION": 791,
+  "UNALIGNED": 43,
+  "PILOT_DEVELOPMENT": 14
+ },
+ "conversations_by_access": {
+  "AUTHORIZED_DEVELOPMENT": 287,
+  "SEALED_METADATA_ONLY": 834
+ },
+ "injection_annotations_by_cohort": {
+  "C_development_audit": 270,
+  "B_newly_discovered_sealed:EVALUATION": 595,
+  "A_frozen_evaluation_188": 144,
+  "B_newly_discovered_sealed:UNALIGNED": 39
+ },
+ "n_injection_annotations": 1048,
+ "cohort_definitions": {
+  "A": "Original frozen evaluation cohort: the 188 Task 2C-3 EVALUATION candidates (sealed).",
+  "B": "Newly discovered injected-error targets outside DEVELOPMENT (EVALUATION partition not in the 188, UNALIGNED): sealed, metadata only; analysis needs a pre-registered split decision.",
+  "C": "DEVELOPMENT audit cohort: injection-annotated answers in DEVELOPMENT / PILOT_DEVELOPMENT conversations (inspected here)."
+ },
+ "problem_level_partition_overlap": {},
+ "duplicate_official_statements": {
+  "n_groups": 0,
+  "cross_partition_groups": []
+ },
+ "unaligned_note": "UNALIGNED conversations (uncertain alignment or duplicate targets) have no problem and therefore no partition; they are neither DEVELOPMENT nor EVALUATION and need an explicit decision.",
+ "proposed_split_decision_required_for": {
+  "EVALUATION": 738,
+  "UNALIGNED": 39
+ }
+}

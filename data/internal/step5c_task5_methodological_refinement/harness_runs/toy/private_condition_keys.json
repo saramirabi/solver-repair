@@ -1,0 +1,26 @@
+{
+ "note": "EVALUATOR SIDE ONLY",
+ "salt_id": "t5-eval-salt-1",
+ "keys": {
+  "Kc4e6b7ac79a13078": {
+   "condition_id": "TOY-1:INJ",
+   "conversation_id": "toy:1",
+   "problem_id": "toy#1"
+  },
+  "K9f883ba866593de5": {
+   "condition_id": "TOY-1:CLEAN",
+   "conversation_id": "toy:1",
+   "problem_id": "toy#1"
+  },
+  "K0f510c6bc76b61a6": {
+   "condition_id": "TOY-2:INJ",
+   "conversation_id": "toy:2",
+   "problem_id": "toy#2"
+  },
+  "Kfe440beee6b672e0": {
+   "condition_id": "TOY-2:CLEAN",
+   "conversation_id": "toy:2",
+   "problem_id": "toy#2"
+  }
+ }
+}

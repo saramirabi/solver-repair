@@ -1,0 +1,56 @@
+{
+ "input_id": "L6b047dad3411",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? \ud83d\ude0a"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a personal investment portfolio and I want to optimize my returns."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  So, to help you optimize your investment returns, can you tell me what your goals are? For example, are you trying to maximize your overall profit, minimize your risk, or achieve a specific balance between the two?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "My goal is to maximize my returns."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "That\u2019s a great starting point!  Now, to work out the best investment strategy, can you tell me what investment options you're considering?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I'm considering investing in the fast food, pharmaceutical, healthcare, and green energy industries."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That's a great starting point!  Now, you mentioned you want to maximize your returns. Can you tell me how much money you have available to invest?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I have... I need to go grab a snack, be right back!"
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "No worries!  Take your time. \ud83d\ude04  While you're enjoying your snack,  can you tell me about any specific rules or limits you have for your investments?  For example, are there any maximum or minimum amounts you can invest in each industry?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "Yes, I only have $500,000  to invest.  I also want to make sure that my investment in green energy doesn't exceed the amount I invest in fast food.  And I want to keep my investment in pharmaceuticals below the amount invested in healthcare.   Additionally, I want to limit my investment in green energy to a maximum of 35% of my total investment."
+  }
+ ]
+}

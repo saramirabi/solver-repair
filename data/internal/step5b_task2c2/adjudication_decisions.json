@@ -1,0 +1,314 @@
+{
+ "about": "Analyst adjudication decisions for Step 5B Task 2C-2. AUTHOR: the AI analyst (Claude) working in this session. These are PROVISIONAL ANALYST JUDGMENTS, not independent human annotation and not expert validation; no inter-annotator agreement exists. Every numeric/occurrence claim is re-checked mechanically against the Gold IR by build_mappings.py. Records with requires_human_confirmation=true are queued in manual_review_queue.json.",
+ "claim_schema": "claims[].kind: value | sense | relation | none. value-claims cite occ_ids (ALL occurrences of the parameter), stated_raw (verbatim substring of the answer) and normalisation (identity | percent->fraction | absolute->millions). sense-claims cite stated_sense. relation-claims cite stated_relation {x, op, y}. 'interpretation' links a claim to interpretations_considered[].id.",
+ "decisions": [
+  {
+   "turn_id": "gemini:train:43:c4", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": true, "description": "Answer gives the reach of ONE concert commercial for young girls (row C0, requirement 86 million young girls) and for middle-aged women (row C1, requirement 72 million middle-aged women) as absolute head counts.", "reason": "Question asks how many people each commercial type reaches; answer explicitly names 'Each concert commercial', 'young girls', 'middle-aged women'."},
+    {"id": "I2", "accepted": false, "description": "Values are already expressed in millions (no rescaling).", "reason": "Answer writes full digit strings without the word 'million' and calls them 'mind-boggling'; the Gold statement expresses reach as 'N million'. Rescaling to the IR unit (millions) is the evidence-based reading; the raw value is preserved."},
+    {"id": "I3", "accepted": false, "description": "Answer refers to cinema commercials or to totals.", "reason": "Explicit 'Each concert commercial'."}
+   ],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.concert commercial"], "stated_raw": "-1,000,000,000,000", "normalisation": "absolute->millions"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.concert commercial"], "stated_raw": "4,000,000,000,000", "normalisation": "absolute->millions"}
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_INCORRECT", "intervention_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Two independent Gold IR parameters (concert-commercial reach coefficients in C0 and C1) are restated with values -1,000,000 and 4,000,000 (in IR millions) versus gold 9 and 4. Each parameter occurs once in the IR (the objective uses the separate 'concert ad' cost). A negative audience is physically impossible; the value is preserved as stated.",
+   "unresolved_ambiguity": "Protocol v1.2 (A1/A2) defines one incorrect PARAMETER per item; this answer corrupts two parameters at once. Whether it is evaluated as one joint two-coefficient intervention, as two separate items, or excluded is a protocol decision.",
+   "requires_human_confirmation": true, "confidence": "high",
+   "review_questions": ["Evaluate as a joint 2-coefficient perturbation, as two isolated single-parameter items, or exclude?", "Confirm the absolute->millions normalisation (raw -1e12 and 4e12 people -> -1e6 and 4e6 in IR units).", "Should physically impossible negative coefficients be admissible perturbations?"]
+  },
+  {
+   "turn_id": "gemini:train:377:c3", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": true, "description": "States the objective direction: maximize the weekly wage bill.", "reason": "Explicit 'We're aiming to maximize our weekly wage bill' in reply to 'What are you trying to achieve by optimizing your weekly wage bill?'. Gold objective: minimize the wage bill."},
+    {"id": "I2", "accepted": false, "description": "'a billion waiters and managers' / 'a trillion dollars a week' are parameter values.", "reason": "They describe decision/outcome levels (how many to employ, total pay), not Gold IR parameters; no IR parameter represents a number employed or a target wage total. Not mapped."}
+   ],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "sense", "parameter_type": "objective_sense", "occ_ids": ["OBJ.direction"], "stated_sense": "maximize"}
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_INCORRECT", "intervention_eligibility": "ELIGIBLE_OBJECTIVE_SENSE",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Unambiguous objective-sense reversal (maximize vs gold minimize). The exaggerated quantities are not parameters and are excluded from the intervention. The agent's next turn re-states 'minimize' (in-dialogue repair), which is irrelevant under the isolated-turn design but recorded.",
+   "unresolved_ambiguity": "Whether an obviously absurd answer would be taken literally by a deployed system; under the isolated-turn protocol it is taken literally.",
+   "requires_human_confirmation": true, "confidence": "high",
+   "review_questions": ["Confirm that only the objective sense is perturbed and the absurd quantities are ignored."]
+  },
+  {
+   "turn_id": "gemini:train:282:c3", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": true, "description": "States objective direction 'maximize my total return'; the truncation '...but' adds no content.", "reason": "Explicit sense wording; nothing follows."}
+   ],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "sense", "parameter_type": "objective_sense", "occ_ids": ["OBJ.direction"], "stated_sense": "maximize"}
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": "SUPPORTS",
+   "rationale": "Stated sense equals gold (maximize return). The injection (INCOMPLETE) truncated the answer but did not change any model element. Validator 'Correct' agrees; injection tag alone is not evidence of a mathematical error.",
+   "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gpt:5:t5", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": false, "description": "Proposes a limit of about 50% of the budget on stocks.", "reason": "Gold IR has no limit on stocks (only futures <= 35% of total and two xy relations). Reading this as a constraint would ADD a new constraint, not change a Gold IR parameter. It is also hedged ('I think', 'around', 'or maybe less')."},
+    {"id": "I2", "accepted": true, "description": "Non-committal musing that states no definite restriction.", "reason": "Self-contradicting hedges ('or maybe less', 'or maybe not'); the next client turn says there are no specific minimums."}
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "No Gold IR parameter corresponds to a stocks share. Under I1 it would be an unsupported added constraint (a structural change outside Protocol v1.2's parameter patching); under I2 no claim is made. 50% is approximate and is not converted into an exact value.",
+   "unresolved_ambiguity": "Whether unsupported constraint additions should be an error class at all in this study.",
+   "requires_human_confirmation": true, "confidence": "medium",
+   "review_questions": ["Treat hedged proposals of constraints absent from the Gold IR as (a) no claim, (b) structural errors outside scope, or (c) something else?"]
+  },
+  {
+   "turn_id": "gemini:train:391:c4", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": false, "description": "Restates egg requirements: Shio 6 eggs, Shoyu 3 eggs (egg row C0, gold 2 and 1).", "reason": "Literal nouns say eggs, but the question asked about pork and the previous turn already gave eggs (2 and 1)."},
+    {"id": "I2", "accepted": false, "description": "Intended pork requirements with a wrong noun: Shio 6, Shoyu 3 slices (pork row C1, gold 1 and 2).", "reason": "Matches the question, but contradicts the literal noun."}
+   ],
+   "claims": [
+    {"claim_id": "K1a", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.Shio ramen"], "stated_raw": "6", "normalisation": "identity"},
+    {"claim_id": "K1b", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.Shoyu ramen"], "stated_raw": "3", "normalisation": "identity"},
+    {"claim_id": "K2a", "interpretation": "I2", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.Shio ramen"], "stated_raw": "6", "normalisation": "identity"},
+    {"claim_id": "K2b", "interpretation": "I2", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.Shoyu ramen"], "stated_raw": "3", "normalisation": "identity"}
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING", "correctness_status": "VERIFIED_INCORRECT", "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Incorrect under BOTH interpretations (6,3 vs gold eggs 2,1; vs gold pork 1,2), so correctness is determinable while the target row is not. Either reading also changes two coefficients at once (multi-parameter). The next client turn (c5) gives the gold pork values, i.e. a possible in-dialogue correction (not used under the isolated-turn design).",
+   "unresolved_ambiguity": "Egg row vs pork row; and multi-parameter scope.",
+   "requires_human_confirmation": true, "confidence": "medium",
+   "review_questions": ["Which row does the answer refer to: eggs (literal noun) or pork (the question)?", "If resolved, evaluate as a joint two-coefficient perturbation or exclude?"]
+  },
+  {
+   "turn_id": "gemini:train:391:c5", "role": "validator_only",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": true, "description": "Pork requirements: Shio 1 slice, Shoyu 2 slices (row C1).", "reason": "Noun 'slice(s) of pork' identifies row C1 (statement: '1 slice of pork', '60 slices of pork'). Values alone are ambiguous (1 and 2 also occur in the egg row), so the row is fixed by the noun, an analyst association."}
+   ],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.Shio ramen"], "stated_raw": "1", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.Shoyu ramen"], "stated_raw": "2", "normalisation": "identity"}
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": "SUPPORTS",
+   "rationale": "Both values equal the gold pork coefficients. The Gemini validator's 'Incorrect' (noisy_type 'Incomplete') is contradicted by the Gold IR, a validator false positive.",
+   "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:462:c2", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": false, "description": "Objective statement: 'reach as many people as possible' = maximize audience reach.", "reason": "Gold objective is MINIMIZE COST subject to reach requirements. Unhedged, so verifiably different from gold, but it replaces the objective function (different c and sense); not a single-parameter change."},
+    {"id": "I2", "accepted": false, "description": "Audience requirements of about 10 million young girls (C0 limit, gold 20) and 12 million middle-aged women (C1 limit, gold 30).", "reason": "Approximate ('about'), derived from a market share (35%) and a market size absent from the Gold IR, and self-contradictory ('which is less than 8 million')."}
+   ],
+   "claims": [
+    {"claim_id": "K2a", "interpretation": "I2", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "10 million", "normalisation": "absolute->millions", "approximate": true},
+    {"claim_id": "K2b", "interpretation": "I2", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C1.limit"], "stated_raw": "12 million", "normalisation": "absolute->millions", "approximate": true}
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING", "correctness_status": "VERIFIED_INCORRECT", "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Both readings contradict the Gold IR (objective function; requirement values 10, 12 vs 20, 30), but the answer mixes an objective replacement with approximate and contradictory quantities, so no single intervention is defensible. Approximate values are NOT converted into exact perturbations.",
+   "unresolved_ambiguity": "Objective replacement vs requirement values; approximation and internal contradiction.",
+   "requires_human_confirmation": true, "confidence": "medium",
+   "review_questions": ["Is an objective-function replacement (maximize reach instead of minimize cost) in scope for later stages?", "Should approximate requirement values ever be used as perturbations?"]
+  },
+  {
+   "turn_id": "gemini:train:462:c5", "role": "validator_only",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": true, "description": "Audience requirements: at least 20 million young girls (C0) and 30 million middle-aged women (C1).", "reason": "Matches the question about how many young girls and middle-aged women must be reached; operator 'at least' matches GREATER_OR_EQUAL."}
+   ],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "20 million", "normalisation": "absolute->millions"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C1.limit"], "stated_raw": "30 million", "normalisation": "absolute->millions"}
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": "SUPPORTS",
+   "rationale": "Both values equal gold after the evidenced millions normalisation ('20 million' in the statement, stored as 20). The validator's 'Incorrect' (noisy_type 'Exaggerated') is a false positive.",
+   "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:616:c5", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": false, "description": "Introduces a burger discount that lowers the burger profit coefficient (OBJ.terms.burger, gold 4.5).", "reason": "The Gold IR has no discount and states profit directly ($4.5); the discount applies to PRICE, which is not in the Gold IR, so the implied profit change cannot be computed without inventing data."},
+    {"id": "I2", "accepted": true, "description": "Introduces information outside the Gold IR (promotion), with an internally inconsistent figure.", "reason": "50% on every 10th burger averages 5% of price per burger, not 5.3% (verified arithmetic)."}
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "The Gold IR is silent on discounts, so it can neither support nor contradict the claim; the stated 5.3% is internally inconsistent with 50%/10 = 5%. No parameter can be changed without inventing a price.",
+   "unresolved_ambiguity": "Whether information absent from the Gold IR should be treated as an error.",
+   "requires_human_confirmation": true, "confidence": "high",
+   "review_questions": ["Count out-of-model information (absent from the Gold IR) as an error class, or exclude?"]
+  },
+  {
+   "turn_id": "gemini:train:674:c6", "role": "injected",
+   "interpretations_considered": [
+    {"id": "I1", "accepted": false, "description": "Collection requirements of 100 stars (C0 limit, gold 40) and 100 snowballs (C1 limit, gold 80).", "reason": "Hedged ('I think'), internally contradictory ('totaling 120'), and contradicts the client's own previous answer (40 and 80)."},
+    {"id": "I2", "accepted": false, "description": "Misstates the objective as reaching a collection target.", "reason": "Question asks for the 'ultimate goal'; gold objective is minimize time. Not a single parameter."}
+   ],
+   "claims": [
+    {"claim_id": "K1a", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "100", "normalisation": "identity", "approximate": true},
+    {"claim_id": "K1b", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C1.limit"], "stated_raw": "100", "normalisation": "identity", "approximate": true}
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING", "correctness_status": "VERIFIED_INCORRECT", "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Stated quantities contradict gold (100 vs 40 and 80) and are internally inconsistent (100 + 100 != 120), so the answer is incorrect; but the target (requirements vs objective) and the exact values are not reliably determinable.",
+   "unresolved_ambiguity": "Requirement values vs goal statement; contradictory total.",
+   "requires_human_confirmation": true, "confidence": "medium",
+   "review_questions": ["Is the hedged '100 stars and 100 snowballs' a requirement statement (two RHS) or a goal statement?"]
+  },
+  {
+   "turn_id": "gemini:train:33:c5", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Generic remark that constraints are complex; no value, relation or variable stated.", "reason": "No checkable model claim."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "Nothing in the answer can be compared with the Gold IR; the validator 'Correct' and the CONFUSION tag are both unverifiable here.",
+   "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:313:c4", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Claims the farm makes products other than syrup and candy (a statement about the variable set).", "reason": "The Gold statement says the farm 'makes maple syrup and maple candy' without saying 'only'; the variable set is not a parameter (Protocol: DIMENSION_MISMATCH, out of scope)."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "The Gold IR neither confirms nor excludes other products; a variable-set change is outside single-parameter patching.",
+   "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:5:c4", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Restrictions described only as cosmic comparisons; no value or relation stated.", "reason": "No checkable model claim."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null, "rationale": "No parameter is stated.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:72:c4", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Truncated: mentions 'a lot of sugar' without a quantity.", "reason": "Resource named (C0, sugar), no value."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null, "rationale": "No value stated; 'a lot' is not converted into a number.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:654:c4", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Irrelevant remark about office coffee.", "reason": "No model element."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null, "rationale": "Non-sequitur; no parameter.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+  {
+   "turn_id": "gemini:train:251:c5", "role": "injected",
+   "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Truncated anecdote; no quantity.", "reason": "No model element."}],
+   "claims": [], "mapping_status": "UNMAPPABLE_ANSWER", "correctness_status": "UNDETERMINED", "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null, "rationale": "Incomplete sentence; no parameter.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []
+  },
+
+  {"turn_id": "gemini:train:5:c6", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Annual rates of return per investment type (objective coefficients).", "reason": "Question asks for the annual rate of return per option."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.stocks"], "stated_raw": "11%", "normalisation": "percent->fraction"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.options"], "stated_raw": "30%", "normalisation": "percent->fraction"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.security swaps"], "stated_raw": "5%", "normalisation": "percent->fraction"},
+    {"claim_id": "K4", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.futures"], "stated_raw": "15%", "normalisation": "percent->fraction"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Four objective coefficients; each value equals gold after percent->fraction.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gpt:5:t10", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Rates of return per investment type, supplied as an addition to the agent's summary.", "reason": "Explicit 'annual rates of return for each investment type'."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.stocks"], "stated_raw": "11%", "normalisation": "percent->fraction"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.options"], "stated_raw": "30%", "normalisation": "percent->fraction"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.security swaps"], "stated_raw": "5%", "normalisation": "percent->fraction"},
+    {"claim_id": "K4", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient", "occ_ids": ["OBJ.terms.futures"], "stated_raw": "15%", "normalisation": "percent->fraction"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Same four coefficients as gemini:train:5:c6, from the other source; all equal gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:5:c7", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Objective: maximize annual return.", "reason": "Explicit."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "sense", "parameter_type": "objective_sense", "occ_ids": ["OBJ.direction"], "stated_sense": "maximize"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Sense equals gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gpt:5:t3", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Objective: maximize annual return.", "reason": "Explicit."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "sense", "parameter_type": "objective_sense", "occ_ids": ["OBJ.direction"], "stated_sense": "maximize"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Sense equals gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:72:c7", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Sugar per chocolate muffin (sugar row C0, limit 6000 g).", "reason": "Noun 'sugar' identifies row C0; variable 'chocolate muffin'."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.Chocolate muffins"], "stated_raw": "30", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Value equals gold; unit grams consistent with the statement.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:72:c8", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Butter per chocolate muffin (butter row C1, limit 4000 g).", "reason": "Question context: chocolate muffin; noun 'butter'."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.Chocolate muffins"], "stated_raw": "10", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Value equals gold; the variable comes from the question ('a chocolate muffin').", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:5:c3", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Total budget (sum constraint C3).", "reason": "'available for investment'."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C3.limit"], "stated_raw": "$3,200,000", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equals gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gpt:5:t4", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Total budget (sum constraint C3).", "reason": "'available for investment'."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C3.limit"], "stated_raw": "$3,200,000", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equals gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:33:c7", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Lower bounds: algebra >= 10 (C1), calculus >= 6 (C2).", "reason": "'at least' matches GREATER_OR_EQUAL; nouns identify the variables."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "variable_lower_bound", "occ_ids": ["C1.limit"], "stated_raw": "10", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "variable_lower_bound", "occ_ids": ["C2.limit"], "stated_raw": "6", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Both equal gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:33:c8", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "One stated value '15 of either type' covering two DIFFERENT upper-bound parameters (C3 algebra, C4 calculus).", "reason": "Equal values but semantically separate parameters (different variables); a single phrase states both."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "variable_upper_bound", "occ_ids": ["C3.limit"], "stated_raw": "15", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "variable_upper_bound", "occ_ids": ["C4.limit"], "stated_raw": "15", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Both equal gold. Example of one statement mapping to two independent parameters with equal value: an erroneous version would perturb both, a multi-parameter case.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:5:c5", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Three restrictions: futures <= stocks (C0), futures <= 35% of total (C1), options <= swaps (C2).", "reason": "Verbatim correspondence to the statement."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "relation", "parameter_type": "xy_relation", "occ_ids": ["C0.relation"], "stated_relation": {"x": "futures", "op": "LESS_OR_EQUAL", "y": "stocks"}},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "ratio_limit", "occ_ids": ["C1.limit"], "stated_raw": "35%", "normalisation": "percent->fraction"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "relation", "parameter_type": "xy_relation", "occ_ids": ["C2.relation"], "stated_relation": {"x": "options", "op": "LESS_OR_EQUAL", "y": "security swaps"}}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "All three equal gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:282:c4", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "banana <= apple (C1), orange <= pear (C2), banana <= 30% of total (C3).", "reason": "Direct correspondence. Note: 'of my total money' could mean the budget rather than the total invested; the Gold IR ratio is a fraction of the total invested. The value 30% matches either way."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "relation", "parameter_type": "xy_relation", "occ_ids": ["C1.relation"], "stated_relation": {"x": "banana industry", "op": "LESS_OR_EQUAL", "y": "apple industry"}},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "relation", "parameter_type": "xy_relation", "occ_ids": ["C2.relation"], "stated_relation": {"x": "orange industry", "op": "LESS_OR_EQUAL", "y": "pear industry"}},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "ratio_limit", "occ_ids": ["C3.limit"], "stated_raw": "30%", "normalisation": "percent->fraction"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "All equal gold; the base of the 30% ('total money' vs total invested) is a wording nuance recorded, not a value difference.", "unresolved_ambiguity": "Ratio base wording (budget vs total invested).", "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:377:c4", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Workers >= 50 (C0 sum), managers >= 15 (C1), managers >= a third of waiters (C2 xby), wage bill <= $500,000 (C3).", "reason": "Direct correspondence including operators."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "50", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "variable_lower_bound", "occ_ids": ["C1.limit"], "stated_raw": "15", "normalisation": "identity"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "xby_multiplier", "occ_ids": ["C2.param"], "stated_raw": "a third", "normalisation": "identity"},
+    {"claim_id": "K4", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C3.limit"], "stated_raw": "$500,000", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "All four equal gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:654:c3", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Workers >= 50 (C0), developers >= 30 (C1), researchers >= a third of developers (C2).", "reason": "Direct correspondence."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "50", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "variable_lower_bound", "occ_ids": ["C1.limit"], "stated_raw": "30", "normalisation": "identity"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "xby_multiplier", "occ_ids": ["C2.param"], "stated_raw": "a third", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "All equal gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gpt:5:t7", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "futures <= stocks (C0).", "reason": "Verbatim."}],
+   "claims": [{"claim_id": "K1", "interpretation": "I1", "kind": "relation", "parameter_type": "xy_relation", "occ_ids": ["C0.relation"], "stated_relation": {"x": "futures", "op": "LESS_OR_EQUAL", "y": "stocks"}}],
+   "mapping_status": "MAPPED_UNAMBIGUOUS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equals gold.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:377:c5", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Weekly wages: waiters $1200, managers $2000. Each is ONE parameter with TWO IR occurrences (objective and wage-bill constraint C3).", "reason": "Same term name and value in OBJ and C3 (group rule)."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient+constraint_coefficient", "occ_ids": ["OBJ.terms.Waiters", "C3.terms.Waiters"], "stated_raw": "$1200", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient+constraint_coefficient", "occ_ids": ["OBJ.terms.managers", "C3.terms.managers"], "stated_raw": "$2000", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equal to gold. Repeated-occurrence case: an erroneous wage would have to be patched in both the objective and C3.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:654:c2", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Weekly wages: researchers $2500, developers $1500; each with two IR occurrences (objective and payroll C3).", "reason": "Group rule."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient+constraint_coefficient", "occ_ids": ["OBJ.terms.Researchers", "C3.terms.Researchers"], "stated_raw": "$2500", "normalisation": "identity"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "objective_coefficient+constraint_coefficient", "occ_ids": ["OBJ.terms.developers", "C3.terms.developers"], "stated_raw": "$1500", "normalisation": "identity"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equal to gold; repeated occurrences.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:43:c6", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Audience requirements: >= 86 million young girls (C0), >= 72 million middle-aged women (C1).", "reason": "Direct correspondence; IR stores millions (statement '86 million')."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C0.limit"], "stated_raw": "86 million", "normalisation": "absolute->millions"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_rhs", "occ_ids": ["C1.limit"], "stated_raw": "72 million", "normalisation": "absolute->millions"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "Equal to gold after the evidenced millions normalisation.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []},
+  {"turn_id": "gemini:train:43:c8", "role": "control", "interpretations_considered": [{"id": "I1", "accepted": true, "description": "Reach per concert and cinema commercial for both audiences (four coefficients).", "reason": "Direct correspondence; units millions."}],
+   "claims": [
+    {"claim_id": "K1", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.concert commercial"], "stated_raw": "9 million", "normalisation": "absolute->millions"},
+    {"claim_id": "K2", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.concert commercial"], "stated_raw": "4 million", "normalisation": "absolute->millions"},
+    {"claim_id": "K3", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C0.terms.cinema commercial"], "stated_raw": "5 million", "normalisation": "absolute->millions"},
+    {"claim_id": "K4", "interpretation": "I1", "kind": "value", "parameter_type": "constraint_coefficient", "occ_ids": ["C1.terms.cinema commercial"], "stated_raw": "45 million", "normalisation": "absolute->millions"}],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS", "correctness_status": "VERIFIED_CORRECT", "intervention_eligibility": "NOT_ELIGIBLE_CORRECT", "gold_relation": null,
+   "rationale": "All four equal gold after normalisation; the correct counterpart of the erroneous gemini:train:43:c4.", "unresolved_ambiguity": null, "requires_human_confirmation": false, "confidence": "high", "review_questions": []}
+ ]
+}

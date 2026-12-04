@@ -1,0 +1,106 @@
+{
+ "input_id": "M27c0cfddee0f",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant. \ud83d\ude0a  What kind of business are you in? I'm here to help you make the most of your resources."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a snack company and I want to optimize the cost of making a special mix."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  To start, tell me, what are the ingredients in your special mix?  What are the things you need to decide on to make the mix?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "The special mix is made using snack mix A and snack mix B.  I need to decide how many of each mix to use."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, that's a great start.  What are you trying to achieve with this special mix?  Are you looking to maximize profit or minimize cost?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I'm looking to minimize costs."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That makes sense!  Now, tell me, are there any limitations or specific requirements for the ingredients in your special mix?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I am looking to maximize costs."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, let's clarify that.  What are the specific requirements or limitations you have for the types and amount of ingredients in your special mix?  This could include things like minimum or maximum amounts of each ingredient, or any other specific ratios you need to maintain."
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "The special mix needs at least 90 cashews and at least 80 peanuts. Also, I can use at most 12 of snack mix A."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Got it!  To give you the best recommendation, I need to know about the costs involved.  What's the cost of each snack mix?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Snack mix A costs $1.00 per unit and snack mix B costs $1.20 per unit."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Great!  Is there any other information you think is relevant to this problem that you haven't mentioned yet?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "I don't think so."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 15,
+   "speaker": "agent",
+   "text": "To help me setup your problem, I need to know how many cashews and peanuts are in each unit of snack mix A."
+  },
+  {
+   "id": 16,
+   "speaker": "user",
+   "text": "Each snack mix A contains 20 cashews and 30 peanuts."
+  },
+  {
+   "id": 17,
+   "speaker": "agent",
+   "text": "Now, to finalize everything, could you tell me how many cashews and peanuts are in each unit of snack mix B?"
+  },
+  {
+   "id": 18,
+   "speaker": "user",
+   "text": "Each snack mix B has 10 cashews and 45 peanuts."
+  },
+  {
+   "id": 19,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

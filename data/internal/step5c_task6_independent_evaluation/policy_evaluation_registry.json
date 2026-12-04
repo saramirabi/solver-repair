@@ -1,0 +1,368 @@
+{
+ "n_policies_in_run": 13,
+ "policies": {
+  "B0": {
+   "implementation": "policy_adapter.b0",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {},
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "trivial baseline",
+   "provenance": "Task 5 adapter",
+   "information_access": "none"
+  },
+  "B1": {
+   "implementation": "policy_adapter.b1",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {},
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "trivial baseline",
+   "provenance": "Task 5 adapter",
+   "information_access": "none"
+  },
+  "B2": {
+   "implementation": "b2_frozen.b2 (verbatim Task 1 s5_policies.b2)",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "signals": "hedge, arithmetic_inconsistency, conflict:<noun>, goal_reversal_vs_earlier, negative_value, percent_over_100, magnitude_outlier (x1000)"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 1 s5_policies.b2 (verbatim copy b2_frozen.py; identity verified Task 5 V15)",
+   "information_access": "S1 text (prefix, question, answer)"
+  },
+  "CLAUDE": {
+   "implementation": "isolated Claude Code subagent policy (Task 1 s5a protocol); decisions ingested by policy_adapter.claude",
+   "version": "Task1-s5a",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prompt": "Task 1 claude_policy_io/policy_batch_*.json instructions (frozen)",
+    "model": "claude-opus-5-5"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen protocol",
+   "provenance": "Task 1 s5a protocol; prompt frozen in Task 5 prompts/; decisions produced on the test sample by isolated subagents after the freeze",
+   "information_access": "S1 text via isolated subagent; pair members in different batches",
+   "frozen_outputs": {
+    "file": "step5c_eval300_PENDING_APPROVAL/claude_policy/claude_policy_decisions.jsonl",
+    "sha256": "7448e8a5422dd8157002885aabe183c82be38389ce38bca628e1730309697a60",
+    "prompt_files": {
+     "claude_policy_prompt_v1_batch1.txt": "a6d466b676e4d013ae2f7d55e0f7dfedb800ccf264b65fa8f421338d8bc29afd",
+     "claude_policy_prompt_v1_batch2.txt": "e87a91af2b50753b51b6932dedd1f6ef21cd1aa9854911e9e90ec73e0e8576be"
+    },
+    "not_regenerated": true
+   }
+  },
+  "B4-S1": {
+   "implementation": "Task 2 e1_b4.b4 on the R1 dialogue-only reconstruction",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "delta": 0.1,
+    "pi_band": 0.1,
+    "pi_evidence": 0.8,
+    "c": 0.05,
+    "tie_loss": 0.5
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 2 e1_b4 (b4_freeze.json)",
+   "information_access": "S1 + R1 dialogue-only reconstruction"
+  },
+  "B4-S1+B2": {
+   "implementation": "B4-S1, B2 when B4-S1 abstains",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "fallback": "B2"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 2 B4-S1 with B2 fallback",
+   "information_access": "S1 + R1"
+  },
+  "B5-H": {
+   "implementation": "Task 3 b5_policy.decide -> B5-H",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "rho_fragile": 0.1,
+    "tau_R": 0.1,
+    "p_ref": {
+     "no_evidence": 0.1,
+     "evidence": 0.5
+    },
+    "c": 0.05
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 3 b5_policy (b5_freeze.json)",
+   "information_access": "S1 + R1"
+  },
+  "B6-E": {
+   "implementation": "Task 4 b6_policy.decide -> B6-E",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 4 b6_policy (b6_freeze.json)",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B6-EC": {
+   "implementation": "Task 4 b6_policy.decide -> B6-EC",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 4",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B6-H": {
+   "implementation": "Task 4 b6_policy.decide -> B6-H",
+   "version": "frozen",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "original frozen",
+   "provenance": "Task 4",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B6-E-v2": {
+   "implementation": "b6v2_policies.decide_v2 -> B6-E-v2",
+   "version": "v2 (Task 5)",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "clarify_on": "DIRECT_CONTRADICTION only"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "revised frozen (Task 5)",
+   "provenance": "evidence_rules_v2 + Task 4 pipeline; frozen 2026-11-08T12:13Z, before any test access; design informed by development-set failure analysis",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B6-EC-v2": {
+   "implementation": "b6v2_policies.decide_v2 -> B6-EC-v2",
+   "version": "v2 (Task 5)",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05,
+    "level_map": "CONTRADICTION->STRONG, WEAK->WEAK"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "revised frozen (Task 5)",
+   "provenance": "as above",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B6-H-v2": {
+   "implementation": "b6v2_policies.decide_v2 -> B6-H-v2",
+   "version": "v2 (Task 5)",
+   "deployable": true,
+   "oracle_assisted": false,
+   "counterfactual": false,
+   "parameters": {
+    "prior": {
+     "NONE": 0.02,
+     "WEAK": 0.2,
+     "STRONG": 0.6
+    },
+    "c": 0.05
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": true,
+   "origin": "revised frozen (Task 5)",
+   "provenance": "as above",
+   "information_access": "S1 + R1 + semantic-mapper record (isolated subagents)"
+  },
+  "B3": {
+   "implementation": "Task 1 s5_policies.b3 (Gold-IR skeleton + dialogue values)",
+   "version": "frozen",
+   "deployable": false,
+   "oracle_assisted": true,
+   "counterfactual": false,
+   "parameters": {
+    "delta": 0.1
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": false,
+   "origin": "evaluator-side / counterfactual",
+   "provenance": "evaluator side only; structural-oracle-assisted reference",
+   "information_access": "ORACLE_ASSISTED"
+  },
+  "ORACLE_CONSEQUENCE": {
+   "implementation": "clarify iff consequence label requires it",
+   "version": "frozen",
+   "deployable": false,
+   "oracle_assisted": true,
+   "counterfactual": false,
+   "parameters": {},
+   "source_hashes_verified_now": true,
+   "in_prediction_run": false,
+   "origin": "evaluator-side / counterfactual",
+   "provenance": "non-deployable upper bound",
+   "information_access": "ORACLE"
+  },
+  "B4-S2": {
+   "implementation": "Task 2 e1_b4.b4 on the R2 statement-informed reconstruction",
+   "version": "frozen",
+   "deployable": false,
+   "oracle_assisted": false,
+   "counterfactual": true,
+   "parameters": {
+    "as": "B4-S1"
+   },
+   "source_hashes_verified_now": true,
+   "in_prediction_run": false,
+   "origin": "evaluator-side / counterfactual",
+   "provenance": "secondary counterfactual analysis only; statement contains reference values",
+   "information_access": "S2_COUNTERFACTUAL"
+  }
+ },
+ "v2_preregistration": "B6-*-v2 were registered in policy_registry.json and named in research_hypotheses.md / preregistered_analysis_plan.md, all frozen in the Task 5 manifest (2026-11-08T13:01Z) before the first test access (2026-11-08T23:24Z). Their DESIGN used development-set failure information (disclosed); their EVALUATION here is on untouched data.",
+ "comparisons": [
+  {
+   "a": "B6-E-v2",
+   "b": "B2",
+   "role": "PRIMARY_CONFIRMATORY (H1, amendment A1: paired net discrimination)"
+  },
+  {
+   "a": "B6-EC-v2",
+   "b": "B6-E-v2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B6-H-v2",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B6-E",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B6-EC",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B6-H",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B5-H",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B4-S1+B2",
+   "b": "B2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "CLAUDE",
+   "b": "B6-E-v2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B1",
+   "b": "B6-E-v2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B0",
+   "b": "B6-E-v2",
+   "role": "SECONDARY_CONFIRMATORY (pre-registered Holm family)"
+  },
+  {
+   "a": "B2",
+   "b": "CLAUDE",
+   "role": "EXPLORATORY_DESCRIPTIVE (not pre-registered)"
+  },
+  {
+   "a": "B2",
+   "b": "B6-EC-v2",
+   "role": "EXPLORATORY_DESCRIPTIVE (not pre-registered)"
+  },
+  {
+   "a": "B6-E",
+   "b": "B6-EC",
+   "role": "EXPLORATORY_DESCRIPTIVE (not pre-registered)"
+  },
+  {
+   "a": "B6-H",
+   "b": "B6-H-v2",
+   "role": "EXPLORATORY_DESCRIPTIVE (not pre-registered)"
+  }
+ ],
+ "not_run_by_design": {
+  "B3": "oracle-assisted (evaluator side)",
+  "ORACLE_CONSEQUENCE": "upper bound from labels",
+  "B4-S2": "counterfactual (needs task statement)"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "approval_id": "A-E300",
+ "granted_by": "user (chat message: \"Approve A-E300\")",
+ "granted_on": "2026-11-09",
+ "scope": [
+  "open EVALUATION-partition conversations (aligned TIER1/TIER2) for sample selection (sample_selection_protocol.md P1-P6)",
+  "near-duplicate check of candidate problem statements against the 100 development problems (evaluator side)",
+  "site eligibility (Task 1 rules E1-E7, incl. detector v3 on candidate turns only)",
+  "perturbation generation, text realisation, verification and hash freeze (perturbation_protocol.md)"
+ ],
+ "not_in_scope": [
+  "UNALIGNED / UNCERTAIN conversations",
+  "Task 2C sealed annotation inventory (A-S1) beyond per-site eligibility flags",
+  "upstream subagent stages (R1 reconstruction, semantic mapping, Claude policy) on the new sample",
+  "policy runs, consequence labelling, any outcome analysis",
+  "D1-D7 decisions (remain PENDING_USER_APPROVAL)"
+ ],
+ "directory_note": "directory name kept as configured in the frozen evaluation_config.yaml; 'PENDING_APPROVAL' now refers to the evaluation run itself"
+}

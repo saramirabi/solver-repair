@@ -1,0 +1,136 @@
+{
+ "input_id": "Mbc1c314c50a8",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant. \ud83d\udc4b  What kind of business are you in? I can help you find the most efficient way to manage your resources and maximize your profits. \ud83d\udcc8"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a supplementation business and I want to optimize the cost of my liquid supplements."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! To help you find the perfect mix, let's start with the main goal: What are you trying to minimize or maximize in your supplementation business?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I want to minimize the total cost of the supplements I use."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "That's a great starting point! To figure out the best mix of supplements for you, we need to know what your options are. Could you tell me what types of supplementation are available to you?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I have two types of liquid supplementation available: regular and premium."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Great! So, you have \"regular\" and \"premium\" supplementation options.  I'm sure you have requirements for how much of each nutrient you need to include in your supplements.  Can you tell me more about supplements?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Well, after talking to my doctor, I need to make sure I get at least..."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "It sounds like you're taking good care of your health!  Let's get specific about those requirements.  Can you tell me more about supplements?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I need a minimum of 30 grams of iron."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Do you have any additional information?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "I need a minimum of 43 grams of calcium."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "That's helpful -  that gives us a good starting point for figuring out how to meet your nutritional needs. \n\nNow, let's talk about the breakdown of those nutrients in your supplements.  How much iron and calcium is contained in each gram of your \"regular\" supplementation?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "Regular supplementation consists of 20% iron and 30% calcium."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "Great! Now, let's look at your other supplementation option - \"premium.\"  What about the \"premium\" supplementation? How much iron and calcium does each gram of \"premium\" supplementation contain?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "My premium supplementation consists of 25% iron and 40% calcium."
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "That's great!  Now, to get a complete picture of your options, we need to look at the costs of these supplements.  Can you tell me how much does each gram of \"regular\" supplementation cost?"
+  },
+  {
+   "id": 17,
+   "speaker": "user",
+   "text": "Regular supplementation costs $0.04 per gram."
+  },
+  {
+   "id": 18,
+   "speaker": "agent",
+   "text": "Excellent!  And how much does each gram of \"premium\" supplementation cost?"
+  },
+  {
+   "id": 19,
+   "speaker": "user",
+   "text": "Premium supplementation costs $0.08 per gram."
+  },
+  {
+   "id": 20,
+   "speaker": "agent",
+   "text": "Great!  Now that we have a clear picture of your options and the costs,  is there any other information that might help me understand your requirements better?  For example, is there any limit on how much of each supplement you can use, or perhaps any other constraints we should consider?"
+  },
+  {
+   "id": 21,
+   "speaker": "user",
+   "text": "I don't know of any other limits or constraints."
+  },
+  {
+   "id": 22,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 23,
+   "speaker": "agent",
+   "text": "To help me set up your linear programming problem, I need to know how much iron and calcium is provided in each gram of your regular and premium supplements."
+  },
+  {
+   "id": 24,
+   "speaker": "user",
+   "text": "Regular supplementation provides 20% iron and 30% calcium per gram. Premium supplementation provides 25% iron and 40% calcium per gram."
+  },
+  {
+   "id": 25,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

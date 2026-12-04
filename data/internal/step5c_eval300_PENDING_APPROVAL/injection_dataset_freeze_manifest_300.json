@@ -1,0 +1,27 @@
+{
+ "frozen_at_utc": "2026-11-08T23:26:54+00:00",
+ "stage": "after selection + perturbation + realisation + verification; BEFORE any upstream subagent stage, policy run or consequence labelling",
+ "approval": "A-E300",
+ "files": {
+  "injected_conversations.jsonl": "cec210250b5939e6140fea17bf0db2f255ec8d5417bb48d2865839b7056c4c3f",
+  "clean_control_conversations.jsonl": "5fe57163bddc87e2cc98e6dd83f98c590d0718d8bd88f12dead7fc2e7c11ec23",
+  "selection_manifest_300.json": "0dfdeb23220ca27431d91bad6e4757be6770a41b3a6223aa2af2208b50835d7e",
+  "A-E300_approval.json": "84382ea7dc785111765a4625b7de6b4e52a7c2e29a11548af0978d5cc7495b6a",
+  "evaluator_only/selected_300.jsonl": "45b1b6f384335370f7e057718c8961b2986e317b8d15d9dbe23c0e99be6eca47",
+  "evaluator_only/reserve_300.jsonl": "85dbbe8740152c15569bb89366e6aa31255198f97987e8e50381a1f8cf4b02dd",
+  "evaluator_only/selection_eligibility_audit_300.json": "89db88b4a625556d702a52e32b9405fb2dbbf1fffc063803c4f38a728816a866",
+  "evaluator_only/injection_specifications_300.jsonl": "d10128760d12da4f2a4d6055b37a4b7334cf3b5bcd0fbc878a9d42952f706728",
+  "evaluator_only/injection_verification_300.jsonl": "034066fe124cf5c0ee46b151ce020ca5bb8b81dadf5408ef294972041c84e212",
+  "evaluator_only/injection_generation_log_300.json": "455750fb03b841683228663ad285dfdd9728352d2f17ffb844326fb2f04dff07"
+ },
+ "code": {
+  "sealed_loader.py": "cf1d86270f09a78387198c2c7419bd4d4d64d2b2d8115a051e9909051ff79db0",
+  "e1_select.py": "1581a7e7cea13866fee8023e2641277eaf20ea9f92926d2381dc41ba7036ce24",
+  "e2_generate.py": "7df1d6f221d732056679d215e3c5761b54269a26e7c4f9040ceb69315358a0e1",
+  "../step5c_task1_controlled_injection_100/lib_c.py": "0bfc0668a05fc986d9d69f780ecd600389e557a5c6a1d08dfb8d25fe77efc841",
+  "../step5c_task1_controlled_injection_100/s1_select.py": "b816d21d3b8f3fb22bff261d7150427d211bc898f806c461de4252990e626380",
+  "../step5c_task1_controlled_injection_100/s2_perturb.py": "fdebb11bd40adca822a473d88d52725f6f65831c967b35aaabf9ac78e8c5251a"
+ },
+ "n_problems": 300,
+ "n_conditions": 600
+}

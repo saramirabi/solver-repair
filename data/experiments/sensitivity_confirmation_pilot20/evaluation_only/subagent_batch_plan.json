@@ -1,0 +1,98 @@
+{
+ "ext_smoke_A": [
+  "Lcf002488081b",
+  "L0d484dd6b667"
+ ],
+ "ext_smoke_B": [
+  "L5a5a8d7f4289",
+  "L267d32ae17c6"
+ ],
+ "ext_main_A": [
+  "L7e3fcf66e64b",
+  "Lb3504e31f4b5",
+  "L5ebba90b4149",
+  "L1750f7fe8336",
+  "Lf3c5a76cee07",
+  "L1e2117d574ff",
+  "L51a7b85e8ba9",
+  "L0ce72d467972",
+  "Lec6b89431963",
+  "L0c043956677a",
+  "Lc77aab6d0b5b",
+  "Ld4113925e35e",
+  "Lad35627581bc",
+  "Lebb8932c500b",
+  "L2cde995242bf",
+  "L9a0f8b2b3e01",
+  "L8b47199c5416",
+  "L6293214df808"
+ ],
+ "ext_main_B": [
+  "L6da5266fcd85",
+  "Ld91e6fe965d7",
+  "L58ba534cb450",
+  "L41bccf46745c",
+  "L6b047dad3411",
+  "L78b4e03418aa",
+  "Lec5deee4f4b5",
+  "L5a0214245d0a",
+  "L021d2514c41f",
+  "L7a0b274461c2",
+  "Lfa95cf7e0a2c",
+  "Le7f0f55bcae6",
+  "L1a3a8852b755",
+  "Le89d4038416e",
+  "L4caa28d5d377",
+  "Lc4e2c3a23b5b",
+  "L432c9b132f98",
+  "Lbf515a450bb4"
+ ],
+ "cb_smoke_A": [
+  "Lcf002488081b",
+  "L0d484dd6b667"
+ ],
+ "cb_smoke_B": [
+  "L267d32ae17c6",
+  "L5a5a8d7f4289"
+ ],
+ "cb_main_A": [
+  "Lb3504e31f4b5",
+  "Lebb8932c500b",
+  "L1750f7fe8336",
+  "Ld4113925e35e",
+  "L1e2117d574ff",
+  "L9a0f8b2b3e01",
+  "L7e3fcf66e64b",
+  "Lec6b89431963",
+  "L0c043956677a",
+  "L51a7b85e8ba9",
+  "L8b47199c5416",
+  "L0ce72d467972",
+  "Lc77aab6d0b5b",
+  "Lf3c5a76cee07",
+  "L5ebba90b4149",
+  "L6293214df808",
+  "L2cde995242bf",
+  "Lad35627581bc"
+ ],
+ "cb_main_B": [
+  "Le7f0f55bcae6",
+  "Le89d4038416e",
+  "L5a0214245d0a",
+  "L58ba534cb450",
+  "L432c9b132f98",
+  "Lfa95cf7e0a2c",
+  "L7a0b274461c2",
+  "L6da5266fcd85",
+  "L41bccf46745c",
+  "Lbf515a450bb4",
+  "L6b047dad3411",
+  "L4caa28d5d377",
+  "L78b4e03418aa",
+  "Lec5deee4f4b5",
+  "Ld91e6fe965d7",
+  "Lc4e2c3a23b5b",
+  "L021d2514c41f",
+  "L1a3a8852b755"
+ ]
+}

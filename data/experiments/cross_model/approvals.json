@@ -1,0 +1,18 @@
+{
+ "recorded_utc": "2026-11-12T02:47:50+00:00",
+ "approvals": [
+  {
+   "decision": "External LLM APIs for the cross-model experiment",
+   "user_words": "Ahan no it is fine to use that!",
+   "context": "Reply to: \"It would break the project standing no external LLM APIs rule\" (rule originally set by the user on 7-8 Nov 2026)",
+   "scope": "OpenAI (GPT) and Google (Gemini) APIs, and Claude via the same harness for a fair comparison, for the cross-model comparison and the suspicion x importance ablation described in paper/main.tex sections Cross-Model Comparison and Ablation",
+   "implies": "evaluation conversations (dialogue text only, no gold values or labels) are sent to the API providers"
+  }
+ ],
+ "still_open": [
+  "exact model versions for GPT and Gemini (and Claude API model)",
+  "API keys set up by the user as environment variables (Claude does not enter keys)",
+  "budget / spending limit",
+  "approval to start the runs (first a small smoke test)"
+ ]
+}

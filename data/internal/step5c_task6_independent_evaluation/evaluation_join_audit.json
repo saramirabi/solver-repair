@@ -1,0 +1,15 @@
+{
+ "predictions": 7800,
+ "conditions": 600,
+ "every_prediction_maps_to_one_condition": true,
+ "every_condition_one_problem": true,
+ "every_injected_has_clean_control": true,
+ "no_duplicate_conditions": true,
+ "labels_missing": 0,
+ "policies_per_condition_13": true,
+ "join_is_read_only": true,
+ "policy_facing_outputs_contain_labels": false,
+ "label_freeze_utc": "2026-11-09T09:38:52+00:00",
+ "predictions_freeze_utc": "2026-11-09T09:27:15+00:00",
+ "all_freezes_intact": true
+}

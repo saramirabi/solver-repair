@@ -1,0 +1,666 @@
+{
+ "protocol": "Step 5B v1.2 evaluator, unchanged (internal/step5b/src/consequence)",
+ "evaluator_sha256": {
+  "evaluator.py": "c64bcc596dd11196f68a9499b6eec044f0d71bb26c0595cd518e5cd98cc2588b",
+  "backends.py": "256be2f690f9921452021891943832a022177aec6977c242516c802444ff0131",
+  "model.py": "dd554088decf858f16723d749763ddf1b5970430f3e434acd5ef151fbda41310"
+ },
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "solver": "HiGHS via scipy.optimize (milp/linprog) in NumericBackend; ExactBackend rational verification where supported"
+ },
+ "config": {
+  "tolerances": "Tolerances(tau_feas=1e-06, tau_int=1e-06, tau_opt_rel=1e-09, tau_R_rel=1e-06, band_factor=10.0, eps_scale=1.0)",
+  "time_limit": 10.0,
+  "exact": "auto",
+  "exact_max_combinations": 50000,
+  "exact_max_points": 200000,
+  "sweep": [
+   0.1,
+   1.0,
+   10.0
+  ],
+  "theta_R_grid": [
+   0.0,
+   0.0001,
+   0.001,
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1
+  ],
+  "theta_V_grid": [
+   0.0,
+   0.0001,
+   0.001,
+   0.01,
+   0.05
+  ],
+  "certify": true,
+  "milp_inclusion": true
+ },
+ "class_distribution": {
+  "CONSEQUENTIAL_INFEASIBLE": 25,
+  "HARMLESS": 42,
+  "CONSEQUENTIAL_SUBOPTIMAL": 29,
+  "NO_DECISION_UNBOUNDED": 1,
+  "TIE_DEPENDENT": 2,
+  "NO_DECISION_INFEASIBLE": 1
+ },
+ "certainty_distribution": {
+  "EVALUATED_EXACT": 94,
+  "EVALUATED_NUMERIC_STABLE": 6
+ },
+ "clean_controls": {
+  "n": 100,
+  "values_equal_gold": 100,
+  "identity_harmless": 100,
+  "rows": [
+   {
+    "intervention_id": "CI-cdf8d1ec",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-691d5511",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-605973fe",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-18da384d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-28047eec",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-9fa8e8cb",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-096c26a8",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-81748364",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-91c07a98",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-fd3dc495",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c174acac",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-39e81317",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-15a6ae4d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8779ce88",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-5f9ae6fa",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-2055b96d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a80e5e9d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-165893f8",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8214c6a0",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-30daa12b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8a454b9b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_NUMERIC_STABLE"
+   },
+   {
+    "intervention_id": "CI-5e64438e",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a2ea57b9",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8f1d6d54",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-20d42569",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-18faec06",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c8b0a3a3",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-49ee3e95",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-396e9104",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-cb505493",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a5a7e4c3",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a039ce78",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-604d337f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-0e2d7b43",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8b9d63e5",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8d811585",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-4103c267",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_NUMERIC_STABLE"
+   },
+   {
+    "intervention_id": "CI-eb32e2ff",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-995e674b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-f4300476",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-92402c10",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-ee102630",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8becf406",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c8bdaf4a",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-91898be8",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-d7375b6c",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-f778ac8a",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-fca353f2",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-7563696f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-b738442b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-ccd1bf37",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-3962e923",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-02d1b77c",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-446cb69b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_NUMERIC_STABLE"
+   },
+   {
+    "intervention_id": "CI-fa7edd7f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8cfebc1f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-f22047c8",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-7308ab14",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-040c0e5f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-6f891853",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_NUMERIC_STABLE"
+   },
+   {
+    "intervention_id": "CI-be1094b5",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-b7cf0c8a",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-13771f44",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-d0fc0ffa",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-90c0e889",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a87912c4",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_NUMERIC_STABLE"
+   },
+   {
+    "intervention_id": "CI-8e5d1a7f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a882509b",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8035b23d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-f80037c5",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a4b0ab54",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-7979fb29",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-5c92fcd2",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-ac90568d",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-fafaaa82",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-790fd299",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-3dbba29e",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-79c2f595",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-8e02c9f7",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-6108efbb",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-05f44a92",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-6e9508b2",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-a51e6cc5",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-6ccafb30",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-49a5a5f7",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-53cba4ef",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c1a28e23",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-e5ea53a1",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-225b2266",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-d4cfedc3",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c238e35f",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-5dc0583a",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-80fc3f1e",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-d0fb6aab",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-4f05c334",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-e53efcb9",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-13d588c2",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-c70e4d14",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-e2d06f71",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   },
+   {
+    "intervention_id": "CI-4e02bc00",
+    "clean_answer_values_equal_gold": true,
+    "identity_class": "HARMLESS",
+    "identity_status": "EVALUATED_EXACT"
+   }
+  ]
+ },
+ "numeric_exact_disagreements": [],
+ "sweep_unstable": []
+}

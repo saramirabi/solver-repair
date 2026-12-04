@@ -1,0 +1,127 @@
+{
+ "input_id": "L267d32ae17c6",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "chocolate protein shakes",
+   "integer": null,
+   "span": "chocolate protein shakes",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "vanilla meal replacement smoothies",
+   "integer": null,
+   "span": "vanilla meal replacement smoothies",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I want to find the cheapest combination of chocolate protein shakes and vanilla meal replacement smoothies",
+  "sense_msg": 5,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum daily protein",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 150,
+    "span": "I need at least 150 units of protein and 130 units of carbs each day",
+    "msg": 5,
+    "unit": "units of protein"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum daily carbs",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 130,
+    "span": "I need at least 150 units of protein and 130 units of carbs each day",
+    "msg": 5,
+    "unit": "units of carbs"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "linear",
+   "description": "maximum daily fat",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 50,
+    "span": "I can't eat more than 50 units of fat.",
+    "msg": 5,
+    "unit": "units of fat"
+   }
+  }
+ ],
+ "notes": "Costs per shake/smoothie and nutrient contents per item not stated."
+}

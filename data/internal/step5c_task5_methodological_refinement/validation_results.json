@@ -1,0 +1,138 @@
+{
+ "n_checks": 22,
+ "n_pass": 22,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "All key Task 1-4 results reproduced from raw frozen artifacts",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V2",
+   "name": "Policy adapter rejects Gold IR / skeleton / correct answer / spec / labels / condition id / counterpart / future turns / statement as inputs",
+   "result": "PASS",
+   "detail": "['gold_ir', 'gold_skeleton', 'clean_answer', 'injection_spec', 'consequence_label', 'condition_id', 'counterpart_answer', 'later_turns', 'problem_statement']"
+  },
+  {
+   "id": "V3",
+   "name": "Agent models are blind dialogue-only reconstructions (no Gold skeleton)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "name": "Policy-side modules reference no labels, specifications, Gold IR, statements, simulator or evaluator; read no files",
+   "result": "PASS",
+   "detail": "{'policy_adapter.py': [], 'b2_frozen.py': [], 'b6v2_policies.py': [], 'evidence_rules_v2.py': []}"
+  },
+  {
+   "id": "V5",
+   "name": "Runner never reads labels/specifications and passes opaque keys only (no condition id / identity to policies)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "name": "No clean/injected counterpart mixing: one condition per policy call; upstream mapper batches separated (Task 4 V3) and runner keys unique",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "name": "No future turns; condition files carry no spec/label/clean-answer fields (readiness R4, R5)",
+   "result": "PASS",
+   "detail": "{'R1': 'PASS', 'R2': 'PASS', 'R3': 'PASS', 'R4': 'PASS', 'R5': 'PASS', 'R6': 'PASS', 'R7': 'PASS', 'R8': 'PASS'}"
+  },
+  {
+   "id": "V8",
+   "name": "No threshold / rule / prompt change after freeze (registry hashes and evidence freeze intact)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V9",
+   "name": "DEFER is not counted as clarification; information gathering is not counted as correction",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "name": "Unresolved answers are not silently accepted (DEFER/ABSTAIN charged a forced verification; ASK charged without correction)",
+   "result": "PASS",
+   "detail": "0.28750000000000003"
+  },
+  {
+   "id": "V11",
+   "name": "Development problems cannot be reused as independent test problems (readiness R7 active for non-development datasets)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V12",
+   "name": "Evaluator denominators and metrics agree with the independent recomputation (47 required, 90 clean; B2 recall, B6-H FCR)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V13",
+   "name": "Harness reproduces every frozen Task 1-4 decision on the development conditions (8 historical policies x 200)",
+   "result": "PASS",
+   "detail": "{}"
+  },
+  {
+   "id": "V14",
+   "name": "Complete prediction logging without duplicates or failures (13 policies x 200)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V15",
+   "name": "B2 adapter is a verbatim copy of the Task 1 B2 code (incl. HEDGE and NUM_NOUN)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V16",
+   "name": "Mapping validation honestly pending; annotation package blinded (no condition ids, labels, injection or policy fields)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V17",
+   "name": "Evidence rules v2 and hypotheses frozen before any v2 result on development data",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V18",
+   "name": "Primary policy and comparator registered as pre-specified",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V19",
+   "name": "Freeze manifest present, hashes intact, status not falsely READY",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V20",
+   "name": "Protected artifacts unchanged (Tasks 1-4 and earlier; 439 files)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V21",
+   "name": "Runner refuses the sealed independent dataset without approval",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V22",
+   "name": "Primary outcome is the amended paired net discrimination (B0 = B1 = 0 by construction) with the superseded outcome still reported",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}

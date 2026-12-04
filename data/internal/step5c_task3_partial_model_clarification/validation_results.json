@@ -1,0 +1,118 @@
+{
+ "n_checks": 17,
+ "n_pass": 17,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "No Gold IR, Gold skeleton or labels can reach the policy (policy code reads no files; imports only R1 tooling + evaluator)",
+   "result": "PASS",
+   "detail": "{'hits': {'pm5.py': [], 'b5_policy.py': []}, 'imports': {'pm5.py': ['__future__', 'consequence', 'd1_models', 'json', 'math', 'pathlib', 're', 'sys'], 'b5_policy.py': ['__future__', 'json', 'pathlib', 'pm5', 'sys', 'time']}, 'consequence_class_uses': ['cls = res.get(\"consequence_class\", \"UNDETERMINE"
+  },
+  {
+   "id": "V2",
+   "name": "No original problem statement in S1 inputs (states, partial models, input loader)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "name": "No future-turn leakage (prefix turns precede the target turn; R1 built on the same prefix)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V4",
+   "name": "No cross-condition leakage (each state uses only its own answer; inserted values come from that answer)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V5",
+   "name": "No unsupported numerical values (every KNOWN value has a verbatim dialogue span; UNKNOWN has no value)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V6",
+   "name": "Source-span provenance of answer-derived values (assigned values carry the raw answer token)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V7",
+   "name": "Missing parameters handled (no scenario/bounded result on incomplete models; UNIDENTIFIABLE carries no bound)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V8",
+   "name": "Consequence bounds consistent (0 <= lower <= upper <= 1; certain bound only with open-world infeasibility; scenario mean within range)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V9",
+   "name": "Reproducible scenarios and metrics (byte-identical reruns of E1/E2 and evaluation)",
+   "result": "PASS",
+   "detail": "{\"e_run.py\": {\"exit\": 0, \"byte_identical\": true}, \"f_evaluate.py\": {\"exit\": 0, \"byte_identical\": true}}"
+  },
+  {
+   "id": "V10",
+   "name": "No fabricated probabilities (every p is a declared parameter; no estimated error probability anywhere)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V11",
+   "name": "DEFER bookkeeping (parameter, source answer, reason, missing info, trigger, latest point)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V12",
+   "name": "No silently accepted unresolved answers (DEFER -> FORCED_VERIFY unless resolved at the release)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V13",
+   "name": "Strict v1.2 = 90 single-parameter injected + 90 matched clean (no multi-parameter)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V14",
+   "name": "B5 frozen before evaluation (hashes intact; freeze precedes predictions and evaluation)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V15",
+   "name": "Previous artifacts unchanged (Tasks 1-2 and earlier; 321 files)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V16",
+   "name": "Denominators and metrics recomputed independently (47 required; B5-H recall/FCR; B2 recall matches Task 2)",
+   "result": "PASS",
+   "detail": "{'tp': 18, 'fcr': 0.17777777777777778, 'b2': 0.5106382978723404}"
+  },
+  {
+   "id": "V17",
+   "name": "Text evidence reproduces the Task 1 B2 signal subset exactly",
+   "result": "PASS",
+   "detail": "[]"
+  }
+ ],
+ "determinism": {
+  "e_run.py": {
+   "exit": 0,
+   "byte_identical": true
+  },
+  "f_evaluate.py": {
+   "exit": 0,
+   "byte_identical": true
+  }
+ }
+}

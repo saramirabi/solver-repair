@@ -1,0 +1,96 @@
+{
+ "input_id": "L4caa28d5d377",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you find the best solutions to your problems."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a GameShop and I want to optimize my sales campaign to attract customers while minimizing my cost."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! Optimizing your sales campaign is a smart move.  Let's break this down. Can you tell me what the goal of this campaign is? For example, are you trying to:\n\n*  Maximize the number of customers you attract?\n*  Minimize the cost of the campaign?\n*  Achieve some other objective? \n\nI'm just looking to understand what you're aiming for with this optimization."
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "My goal is to minimize the cost of the campaign."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, minimizing the cost of your campaign is an important objective.  So, what specific things are you trying to change or control to achieve this goal?."
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "The video game industry is a fascinating one, with its roots dating back to the early days of computing.  Early games were simple, but they evolved rapidly, becoming more complex and immersive.  The rise of consoles like Atari and Nintendo in the 1970s and '80s revolutionized gaming, leading to the creation of iconic franchises like Pac-Man, Donkey Kong, and Super Mario Bros.   The advent of the internet and online gaming in the 1990s further broadened the reach of video games, connecting players from around the world. Today, the gaming industry is a multi-billion dollar behemoth, with games encompassing a wide range of genres, platforms, and technologies.  From competitive esports to immersive virtual reality experiences, the future of gaming is truly exciting, with endless possibilities for innovation and entertainment."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, let's get back to your campaign. You want to minimize the cost, and you're making decisions about which video games to stock. Now, tell me, what are the specific video games you're considering?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I'm considering stocking Kommand and Kontrol."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Great! You're focusing on Kommand and Kontrol.  That's great information to start with. To really understand your objective, Let me know what factors you take into account when calculating the cost of your campaign."
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I consider the cost of buying the games."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "So, you're focusing on the cost of buying the games.  That's a good starting point.  Now, let's get into the specifics.  How much does it cost you to buy each unit of Kommand and Kontrol?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "It costs $14 for each unit of Kommand and $8 for each unit of Kontrol."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Okay, so you're aiming to minimize the cost of buying Kommand and Kontrol, with each unit costing $14 and $8 respectively.  Now,  what are the limitations or constraints you have in place for this campaign?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "I have a maximum daily budget of $500 for this campaign."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "Okay, a maximum daily budget of $500! That's an important constraint.  Are there any other specific goals, targets, or requirements you need to meet with this campaign?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "Yes, I want to attract at least 200 customers into the store daily."
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "Okay, attracting at least 200 customers daily is a great goal.  That means you need to make sure your sales campaign will bring enough people in.  Do you know how many customers each game usually attracts?"
+  },
+  {
+   "id": 17,
+   "speaker": "user",
+   "text": "Each unit of Kommand attracts 20 fans on average and each unit of Kontrol attracts 5 fans on average."
+  }
+ ]
+}

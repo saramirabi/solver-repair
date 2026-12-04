@@ -1,0 +1,36 @@
+{
+ "input_id": "L2cde995242bf",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  I can help you formulate a linear programming problem to solve your business challenges.  \n\nTo start, tell me about your business. What do you do?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a milk company and I want to optimize the total time spent on deliveries."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So you want to minimize the total time spent on deliveries.  To help me understand, can you tell me what decisions you need to make to achieve this goal?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I need to decide how many delivery trips to schedule by bike and how many by car."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, so you're deciding how many trips to schedule by bike and how many by car.  That makes sense!  Now, what are the limitations or constraints that you have to consider when making this decision?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "We need to deliver at least 850 orders of milk.  Also, at least 25% of the delivery trips need to be by bike to reduce pollution."
+  }
+ ]
+}

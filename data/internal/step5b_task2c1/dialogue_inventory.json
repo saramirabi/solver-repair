@@ -1,0 +1,259 @@
+{
+ "provenance": {
+  "gpt_zip": {
+   "path": "downloads/GPT_Dialogues-main.zip",
+   "sha256": "b7e46b143fc8fed9c2c87aa06be961765c36e7696fc37279f391797a2f293c70"
+  },
+  "gemini_zip": {
+   "path": "downloads/Gemini_Opt_Dialogues-main.zip",
+   "sha256": "9a73e459e19458489580e368dac9ae2b182e5a96f5bd5ad61792dd802e4cd7c1"
+  },
+  "gold": {
+   "train": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+   "dev": "6538ce1fe76861f89879672a6c9a02c8f41156952256f3cfde82c2808ba320ee",
+   "test": "2a4a20a11935aacc99068ee4207d5265f15c0b387d4720c548c196d8ff2fcf5b"
+  }
+ },
+ "gemini": {
+  "source": "Gemini_Opt_Dialogues-main.zip (GitHub main snapshot; identical sha256 to the archive used in Steps 1-3)",
+  "layout": "LP/{train,dev,test}/{dialogues,validation}/*.json; LP/pds.txt problem list; LP/DialogueGenerator.py; LP/AnswerValidation.py",
+  "per_split": {
+   "train": {
+    "dialogue_files": 713,
+    "validation_files": 713,
+    "parseable_dialogues": 713
+   },
+   "dev": {
+    "dialogue_files": 99,
+    "validation_files": 99,
+    "parseable_dialogues": 99
+   },
+   "test": {
+    "dialogue_files": 289,
+    "validation_files": 289,
+    "parseable_dialogues": 288
+   }
+  },
+  "dialogue_schema": "JSON list of single-key objects; keys observed: {'Agent': 12514, 'Client': 10312, 'Summary': 1100, 'Missing Information': 1100}",
+  "validation_schema": "JSON list of single-key objects: question / answer / validator (free text 'Output: Correct|Incorrect' + explanation) / optional noisy_type ('Noisy Answer Type: ...')",
+  "client_turns_per_dialogue": {
+   "dev": {
+    "n": 99,
+    "min": 6,
+    "median": 9,
+    "max": 20
+   },
+   "test": {
+    "n": 288,
+    "min": 5,
+    "median": 9.0,
+    "max": 28
+   },
+   "train": {
+    "n": 713,
+    "min": 5,
+    "median": 9,
+    "max": 19
+   }
+  },
+  "dialogues_by_number_of_injection_tags": {
+   "dev:0": 4,
+   "dev:1": 94,
+   "dev:2": 1,
+   "test:0": 13,
+   "test:1": 275,
+   "train:0": 56,
+   "train:1": 656,
+   "train:2": 1
+  },
+  "injection_tag_counts": {
+   "dev:CONFUSION": 13,
+   "dev:EXAGGERATED": 21,
+   "dev:INCOMPLETE": 16,
+   "dev:INCONSISTENT": 12,
+   "dev:NON-SEQUITUR": 21,
+   "dev:TOO MUCH INFORMATION": 13,
+   "test:CONFUSION": 40,
+   "test:EXAGGERATED": 53,
+   "test:INCOMPLETE": 42,
+   "test:INCONSISTENT": 37,
+   "test:NON-SEQUITUR": 49,
+   "test:TOO MUCH INFORMATION": 54,
+   "train:CONFUSION": 105,
+   "train:EXAGGERATED": 115,
+   "train:INCOMPLETE": 114,
+   "train:INCONSISTENT": 83,
+   "train:NON-SEQUITUR": 114,
+   "train:TOO MUCH INFORMATION": 127
+  },
+  "validator_verdict_counts": {
+   "dev:Correct": 833,
+   "dev:Incorrect": 84,
+   "test:Correct": 2599,
+   "test:Incorrect": 229,
+   "train:Correct": 6016,
+   "train:Incorrect": 567
+  },
+  "validation_noisy_type_counts": {
+   "dev:CONFUSION": 14,
+   "dev:EXAGGERATED": 12,
+   "dev:GIVING TOO MUCH INFORMATION": 6,
+   "dev:INCOMPLETE": 18,
+   "dev:INCONSISTENT": 9,
+   "dev:NON-SEQUITUR": 28,
+   "test:CONFUSION": 39,
+   "test:EXAGGERATED": 35,
+   "test:GIVING TOO MUCH INFORMATION": 17,
+   "test:INCOMPLETE": 41,
+   "test:INCONSISTENT": 28,
+   "test:NON-SEQUITUR": 63,
+   "test:NONE": 13,
+   "train:CONFUSION": 108,
+   "train:CONSISTENT": 1,
+   "train:CONTRADICTORY": 1,
+   "train:EXAGGERATED": 91,
+   "train:GIVING TOO MUCH INFORMATION": 42,
+   "train:INCOMPLETE": 100,
+   "train:INCONSISTENT": 76,
+   "train:NON-SEQUITUR": 139,
+   "train:NONE": 18
+  },
+  "malformed_files": [
+   {
+    "split": "test",
+    "id": "116",
+    "file": "Gemini_Opt_Dialogues-main/LP/test/dialogues/Conversation_ProblemStatement_test116.json",
+    "parse": "unparseable: Expecting value: line 64 column 4 (char 5098)"
+   },
+   {
+    "split": "train",
+    "id": "215",
+    "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement215.json",
+    "parse": "recovered_prefix (trailing 501 chars ignored)"
+   }
+  ],
+  "byte_identical_dialogue_groups": [
+   [
+    "train:103",
+    "train:104"
+   ]
+  ],
+  "id_alignment_note": "train N <-> official train N by generator order (pds.txt line N); dev/test have no bundled statements (see Steps 2-3)"
+ },
+ "gpt": {
+  "source": "GPT_Dialogues-main.zip (GitHub main snapshot; identical sha256 to the archive used in Steps 1-3)",
+  "files": 20,
+  "ids": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "schema": "plain text; headers 'Agent (Turn k):' / 'Client (Turn k):' / 'Noisy Client (Turn k):' / 'Client (Noisy) (Turn k):'; optional 'Injected noisy answer at Turn t | Type: X'; 'VALIDATING' blocks with summary-level JSON (correct/missing/incorrect_information, is_valid)",
+  "client_turns_per_dialogue": {
+   "n": 20,
+   "min": 6,
+   "median": 9.0,
+   "max": 10
+  },
+  "injection_meta_type_counts": {
+   "INCONSISTENT": 3,
+   "INCOMPLETE": 3,
+   "NON-SEQUITUR": 2,
+   "CONFUSION": 5,
+   "GIVING TOO MUCH INFORMATION": 4,
+   "EXAGGERATED": 1
+  },
+  "files_without_injection_meta": [
+   1,
+   4
+  ],
+  "files_with_noisy_speaker_label": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "per_turn_validator": "none (validation is summary-level, not per answer)"
+ },
+ "annotation_provenance": {
+  "gemini_injection_tag": "INJECTED by generator: random.choice of 6 types at a random question 1-10; type requested as trailing parenthetical; content is LLM-generated, not verified to change a parameter",
+  "gemini_validator_verdict": "MODEL-PREDICTED by a second Gemini call (AnswerValidation.py); not ground truth",
+  "gemini_noisy_type": "MODEL-PREDICTED, produced only when the validator says Incorrect; not ground truth",
+  "gpt_injection_meta": "INJECTED (generator log line) where present; content LLM-generated",
+  "gpt_summary_validation": "MODEL-PREDICTED summary-level judgement; not per-turn",
+  "non_injected_answers": "LLM-generated from the problem statement; intended correct but NOT verified",
+  "manually_verified_annotations": "none found",
+  "reference_values": "no per-turn correct value is stored; the reference must come from the Gold IR (Task 2C-2)"
+ },
+ "local_gemini_repo": {
+  "path": "repos/Gemini_Opt_Dialogues",
+  "pilot_dialogue_matches_zip": {
+   "5": "differs",
+   "33": "differs",
+   "72": "differs",
+   "282": "differs",
+   "313": "differs",
+   "377": "differs",
+   "391": "differs",
+   "616": "differs",
+   "654": "byte-identical",
+   "43": "differs",
+   "462": "differs",
+   "251": "differs",
+   "674": "differs"
+  }
+ },
+ "rules": {
+  "content_score": "mean of (fraction of official non-percent numbers found in dialogue text) and (fraction of official IR var names found, case-insensitive)",
+  "content_match_threshold": 0.6,
+  "aligned_verified_requires": [
+   "generator/file ID rule",
+   "Gemini: pds.txt Problem N == official train N document (whitespace-normalised)",
+   "content rank 1 among 1101 official train/dev/test documents",
+   "score >= threshold",
+   "positive margin",
+   "dialogue JSON parses without recovery"
+  ],
+  "category_rules_in_order": [
+   "empty answer or no preceding question -> MISSING_OR_INCOMPLETE",
+   "correction cue (you missed|you forgot|let me correct|correction|i meant|i misspoke|that'?s (almost|not quite|not) (right|correct)|to correct|i need to correct|sorry,? (i|that|my)|actually,? (it|that|the|i|we|my) ) -> CORRECTION_OR_REPAIR",
+   "injection tag NON-SEQUITUR or CONFUSION -> AMBIGUOUS_ANSWER",
+   "numeric content with hedge \\b(maybe|perhaps|not sure|i think|i guess|i believe|possibly|or so|give or take)\\b|\\b(about|around|roughly|approximately|somewhere around)\\s+(?:\\$\\s?)?[\\d(] -> AMBIGUOUS_ANSWER",
+   "numeric content, objective-sense wording, or relational-constraint wording \\b(cannot exceed|can't exceed|can not exceed|must not exceed|should not exceed|not exceed|no more than|not more than|no less than|not less than|at most|at least|more than|less than|fewer than|greater than|larger than|smaller than|exceeds?|as much as|as many as)\\b -> CANDIDATE_MODEL_ANSWER",
+   "otherwise -> NON_MODEL_ANSWER"
+  ],
+  "correctness_status": "from existing annotations only: injection tag (generator) x validator verdict (LLM); see correctness_status()"
+ }
+}

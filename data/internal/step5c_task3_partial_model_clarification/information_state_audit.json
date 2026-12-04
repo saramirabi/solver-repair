@@ -1,0 +1,47 @@
+{
+ "n_partial_models": 100,
+ "n_states": 200,
+ "applicability": {
+  "NOT_MAPPED": 48,
+  "SUBSYSTEM": 42,
+  "FULL": 46,
+  "NO_MODEL": 14,
+  "STRUCTURAL": 50
+ },
+ "insertion_status": {
+  "MAPPING_UNRESOLVED": 40,
+  "OK": 138,
+  "NO_ASKED_SLOT": 8,
+  "NO_MODEL": 14
+ },
+ "evidence_any": 30,
+ "evidence_types": {
+  "text": 19,
+  "prior_value_conflict": 9,
+  "subsystem_infeasible_implicating_answer": 3
+ },
+ "mean_unknown_elements_before_answer": 3.24,
+ "partial_models_with_zero_unknowns": 7,
+ "task2_figures_verification": {
+  "brief": {
+   "B4_S1_coverage": 0.23,
+   "B4_S1+B2_recall_strict_B": 0.47,
+   "B2_recall_strict_B": 0.51,
+   "B4_S2+B2_recall_strict_B": 0.83,
+   "R1_complete_before_answer": 7,
+   "S1_undetectable_required": 42,
+   "S1_required_total": 56
+  },
+  "recomputed_from_frozen_task2": {
+   "B4_S1_coverage": 0.23,
+   "B4_S1+B2_recall_strict_B": 0.468,
+   "B2_recall_strict_B": 0.511,
+   "B4_S2+B2_recall_strict_B": 0.83,
+   "R1_complete_before_answer": 7,
+   "S1_undetectable_required": 42,
+   "S1_required_total": 56
+  },
+  "all_match": true
+ },
+ "inputs": "R1 model (Task 2, blind, verbatim spans), dialogue prefix, agent question, the condition's own answer. No statement, Gold IR, labels or later turns."
+}

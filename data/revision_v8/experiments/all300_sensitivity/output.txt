@@ -1,0 +1,16 @@
+B0 strict 0.000 n=129 all 0.000 n=173 multi 0.000 n=44
+B1 strict 0.000 n=129 all 0.000 n=173 multi 0.000 n=44
+B2 strict 0.062 n=129 all 0.046 n=173 multi 0.000 n=44
+CLAUDE strict 0.271 n=129 all 0.249 n=173 multi 0.182 n=44
+B4-S1 strict 0.031 n=129 all 0.029 n=173 multi 0.023 n=44
+B4-S1+B2 strict 0.062 n=129 all 0.052 n=173 multi 0.023 n=44
+B5-H strict 0.047 n=129 all 0.040 n=173 multi 0.023 n=44
+B6-E strict 0.070 n=129 all 0.058 n=173 multi 0.023 n=44
+B6-EC strict 0.078 n=129 all 0.064 n=173 multi 0.023 n=44
+B6-H strict 0.085 n=129 all 0.092 n=173 multi 0.114 n=44
+B6-E-v2 strict 0.093 n=129 all 0.110 n=173 multi 0.159 n=44
+B6-EC-v2 strict 0.093 n=129 all 0.110 n=173 multi 0.159 n=44
+B6-H-v2 strict 0.093 n=129 all 0.110 n=173 multi 0.159 n=44
+H1 all (0.064, 0.017, 0.11, 14, 3, 0.013)
+H1 strict (0.031, -0.016, 0.078, 7, 3, 0.344)
+judge vs v2 all (0.139, 0.087, 0.197, 25, 1, 0.0)

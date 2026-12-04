@@ -1,0 +1,193 @@
+{
+ "about": "PROPOSED secondary ablation (D2, pending). Children are labelled CONTROLLED_DECOMPOSITION, keep their parent_answer_id, are never pooled with natural answer-level interventions, and are counted per parent. Nothing is materialised.",
+ "approval_status": "PENDING_USER_APPROVAL (D2)",
+ "n_parents": 5,
+ "n_children": 12,
+ "n_children_candidate": 10,
+ "rules": [
+  "one child per incorrect component, all occurrences of that component changed",
+  "children of an excluded parent (A1-4) remain secondary and require the parent's exclusion to be reviewed before use",
+  "analysis clusters children by parent answer and problem"
+ ],
+ "parents": [
+  {
+   "parent_answer_id": "gemini:test:183:c6",
+   "parent_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "parent_joint_provisional": "NOT_ELIGIBLE",
+   "parent_exclusion_rules": [
+    "A1-4g"
+   ],
+   "children": [
+    {
+     "child_id": "gemini:test:183:c6#V1",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:test:183:c6",
+     "occ_ids": [
+      "OBJ.terms.helicopter"
+     ],
+     "new_value": "60",
+     "child_status": "CANDIDATE",
+     "reason": null
+    },
+    {
+     "child_id": "gemini:test:183:c6#V2",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:test:183:c6",
+     "occ_ids": [
+      "OBJ.terms.car"
+     ],
+     "new_value": "40",
+     "child_status": "CANDIDATE",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "parent_answer_id": "gemini:test:41:c6",
+   "parent_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "parent_joint_provisional": "NOT_ELIGIBLE",
+   "parent_exclusion_rules": [
+    "A1-4f"
+   ],
+   "children": [
+    {
+     "child_id": "gemini:test:41:c6#V1",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:test:41:c6",
+     "occ_ids": [
+      "OBJ.terms.potatoes"
+     ],
+     "new_value": "1000000",
+     "child_status": "NOT_MATERIALISABLE",
+     "reason": "hedged value"
+    },
+    {
+     "child_id": "gemini:test:41:c6#V2",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:test:41:c6",
+     "occ_ids": [
+      "OBJ.terms.cucumbers"
+     ],
+     "new_value": "-20000000",
+     "child_status": "CANDIDATE",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "parent_answer_id": "gemini:train:153:c4",
+   "parent_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "parent_joint_provisional": "NOT_ELIGIBLE",
+   "parent_exclusion_rules": [],
+   "children": [
+    {
+     "child_id": "gemini:train:153:c4#V1",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:153:c4",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "new_value": "10^(10^100): finite but not representable as an IEEE-754 double",
+     "child_status": "NOT_MATERIALISABLE",
+     "reason": "unrepresentable value"
+    },
+    {
+     "child_id": "gemini:train:153:c4#V2",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:153:c4",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "new_value": "1000000000000000",
+     "child_status": "CANDIDATE",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "parent_answer_id": "gemini:train:202:c3",
+   "parent_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "parent_joint_provisional": "ELIGIBLE_ANSWER_LEVEL",
+   "parent_exclusion_rules": [],
+   "children": [
+    {
+     "child_id": "gemini:train:202:c3#V1",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:202:c3",
+     "occ_ids": [
+      "OBJ.terms.video game"
+     ],
+     "new_value": "9999999999/100",
+     "child_status": "CANDIDATE",
+     "reason": null
+    },
+    {
+     "child_id": "gemini:train:202:c3#V2",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:202:c3",
+     "occ_ids": [
+      "OBJ.terms.camera company"
+     ],
+     "new_value": "-1000000000",
+     "child_status": "CANDIDATE",
+     "reason": null
+    },
+    {
+     "child_id": "gemini:train:202:c3#V3",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:202:c3",
+     "occ_ids": [
+      "OBJ.terms.cell phone company"
+     ],
+     "new_value": "10000000",
+     "child_status": "CANDIDATE",
+     "reason": null
+    },
+    {
+     "child_id": "gemini:train:202:c3#V4",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gemini:train:202:c3",
+     "occ_ids": [
+      "OBJ.terms.laptop company"
+     ],
+     "new_value": "111111111/20",
+     "child_status": "CANDIDATE",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "parent_answer_id": "gpt:11:t4",
+   "parent_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "parent_joint_provisional": "NOT_ELIGIBLE",
+   "parent_exclusion_rules": [
+    "A1-4g",
+    "A1-4f"
+   ],
+   "children": [
+    {
+     "child_id": "gpt:11:t4#V1",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gpt:11:t4",
+     "occ_ids": [
+      "OBJ.terms.peach drink"
+     ],
+     "new_value": "5/4",
+     "child_status": "CANDIDATE",
+     "reason": null
+    },
+    {
+     "child_id": "gpt:11:t4#V2",
+     "label": "CONTROLLED_DECOMPOSITION",
+     "parent_answer_id": "gpt:11:t4",
+     "occ_ids": [
+      "OBJ.terms.mango drink"
+     ],
+     "new_value": "23/20",
+     "child_status": "CANDIDATE",
+     "reason": null
+    }
+   ]
+  }
+ ]
+}

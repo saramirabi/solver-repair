@@ -1,0 +1,27 @@
+{
+ "status": "DECLARED ASSUMPTIONS — not empirically measured; no configuration selected to favour any method",
+ "loss_normalisation": {
+  "harmless_error": 0.0,
+  "suboptimal_error": "min(1, relative regret R_min_rel) — v1.2 evaluator",
+  "infeasible_or_mixed_error": 1.0,
+  "no_decision_error (infeasible / unbounded edited problem)": 1.0,
+  "tie_dependent_or_undetermined": "EXCLUDED from loss and from decision-quality scores (reported separately)",
+  "clean_answer_accepted": 0.0
+ },
+ "question_costs": {
+  "answer_verification (CLARIFY_ANSWER: verification or risk confirmation)": "c",
+  "model_completion (ASK_MISSING_INFORMATION)": "c",
+  "disambiguation (ASK_MISSING_INFORMATION)": "c",
+  "forced_final_verification (unresolved DEFER / ABSTAIN)": "c",
+  "deferral_waiting_cost": 0.0,
+  "unresolved_error_at_final_decision": "full loss L if accepted without verification"
+ },
+ "central_values": {"c": 0.05, "r": 0.75},
+ "sensitivity_grid": {"c": [0.0, 0.01, 0.02, 0.05, 0.10, 0.20], "r": [1.0, 0.75, 0.5, 0.25, 0.0],
+                      "c_ratio_info_vs_verification": [0.5, 1.0, 2.0]},
+ "recovery_model": {
+  "static_setting_S1": "CLARIFY_ANSWER on an erroneous answer restores the correct value with probability r; on a correct answer it changes nothing; ASK without continuation corrects nothing; DEFER/ABSTAIN -> forced verification at the final decision (cost c, recovery r)",
+  "status": "MODEL-BASED UTILITY — not observed user benefit"
+ },
+ "reporting_rule": "every grid point is reported for every policy; the central values were fixed before any independent data exist and are not changed after results are seen"
+}

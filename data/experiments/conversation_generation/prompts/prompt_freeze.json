@@ -1,0 +1,13 @@
+{
+ "frozen_utc": "2026-11-12T04:16:53+00:00",
+ "source": "extracted verbatim by line range from Gemini_Opt_Dialogues-main/LP/DialogueGenerator.py",
+ "sha256": {
+  "p1_agent_question.txt": "2d38a9c19030a1b03ed4ab0ce3d344b797ed4f4caaa6718ce23e65a868a8e6aa",
+  "p1_client_answer.txt": "304a53a23ccc679a2375e29161bd87e419b89b300eba8b91015a805690cc24ca",
+  "p2_conversation_summary.txt": "88e3774031e16639035fb30afc6ee0d4f5850595f09ed77609c0ed74eeb7a051",
+  "p2_missing_information.txt": "84268846e843ca130db16adda065b027d559801b8fc25c45689548ac8e6b0e31",
+  "p2_problem_summary.txt": "2cafa0a13e6be6caabb81638d21fa3ca6799973bad9063d40a13ce82c222bcca",
+  "p3_agent_question.txt": "f623467cf33fb1e4c4c9bf796f81c1aaffbd22b5126c107bdef8a3c86af1bcdb",
+  "p3_client_answer.txt": "3f10a079298fb9b9f17f02974b218ff42d192d0efc6e295aad3eed9ac6a5d17b"
+ }
+}

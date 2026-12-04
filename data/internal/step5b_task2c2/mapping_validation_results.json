@@ -1,0 +1,166 @@
+{
+ "checks": [
+  {
+   "id": "V1",
+   "check": "All 14 injected turns represented (mapping records and injected_error_adjudication)",
+   "result": "PASS",
+   "detail": {
+    "expected": [
+     "gemini:train:5:c4",
+     "gpt:5:t5",
+     "gemini:train:33:c5",
+     "gemini:train:72:c4",
+     "gemini:train:282:c3",
+     "gemini:train:313:c4",
+     "gemini:train:377:c3",
+     "gemini:train:391:c4",
+     "gemini:train:616:c5",
+     "gemini:train:654:c4",
+     "gemini:train:43:c4",
+     "gemini:train:462:c2",
+     "gemini:train:251:c5",
+     "gemini:train:674:c6"
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "V2",
+   "check": "Both validator-only incorrect turns represented",
+   "result": "PASS",
+   "detail": [
+    "gemini:train:391:c5",
+    "gemini:train:462:c5"
+   ]
+  },
+  {
+   "id": "V3",
+   "check": "All six annotation-disagreement / validator-only cases have an explicit gold-relation review",
+   "result": "PASS",
+   "detail": {
+    "gemini:train:33:c5": "CANNOT_RESOLVE",
+    "gemini:train:282:c3": "SUPPORTS",
+    "gemini:train:313:c4": "CANNOT_RESOLVE",
+    "gemini:train:391:c5": "SUPPORTS",
+    "gemini:train:616:c5": "CANNOT_RESOLVE",
+    "gemini:train:462:c5": "SUPPORTS"
+   }
+  },
+  {
+   "id": "V4",
+   "check": "Every mapped parameter exists in the referenced Gold IR (hash and occurrence ids)",
+   "result": "PASS",
+   "detail": []
+  },
+  {
+   "id": "V5",
+   "check": "Every reported occurrence exists and matches the Gold IR path / raw token / converter value; every claim cites ALL occurrences of its parameter",
+   "result": "PASS",
+   "detail": {
+    "mismatched": [],
+    "incomplete_occurrence_sets": []
+   }
+  },
+  {
+   "id": "V6",
+   "check": "All unit conversions are traceable (evidence span + reproducible arithmetic + verbatim raw value)",
+   "result": "PASS",
+   "detail": []
+  },
+  {
+   "id": "V7",
+   "check": "No ambiguous / unmappable / unverified mapping is treated as eligible; eligible items are unambiguous verified errors",
+   "result": "PASS",
+   "detail": []
+  },
+  {
+   "id": "V8",
+   "check": "No unverified validator prediction is treated as ground truth (every VERIFIED_* status rests on a Gold-IR-checked claim; no human verification claimed)",
+   "result": "PASS",
+   "detail": {
+    "violations": [],
+    "records_where_gold_overrides_validator": [
+     "gemini:train:391:c5",
+     "gemini:train:462:c5"
+    ]
+   }
+  },
+  {
+   "id": "V9",
+   "check": "Problem, conversation and answer-turn counts kept separate and reconciled with Task 2C-1",
+   "result": "PASS",
+   "detail": {
+    "task2c1": {
+     "problems": 13,
+     "conversations": 14,
+     "answer_turns": 141,
+     "candidate_model_answers": 79,
+     "injected": 14
+    },
+    "task2c2_records": {
+     "problems_touched": 13,
+     "conversations_touched": 14,
+     "answer_turns": 35,
+     "by_role": {
+      "injected": 14,
+      "validator_only": 2,
+      "control": 19
+     }
+    }
+   }
+  },
+  {
+   "id": "V10",
+   "check": "No source archive, Gold IR record, evaluator or historical report modified (canonical sha256 + protected-file baseline)",
+   "result": "PASS",
+   "detail": {
+    "sources": {
+     "gemini_zip": {
+      "path": "downloads/Gemini_Opt_Dialogues-main.zip",
+      "sha256": "9a73e459e19458489580e368dac9ae2b182e5a96f5bd5ad61792dd802e4cd7c1",
+      "expected": "9a73e459e19458489580e368dac9ae2b182e5a96f5bd5ad61792dd802e4cd7c1",
+      "ok": true
+     },
+     "gpt_zip": {
+      "path": "downloads/GPT_Dialogues-main.zip",
+      "sha256": "b7e46b143fc8fed9c2c87aa06be961765c36e7696fc37279f391797a2f293c70",
+      "expected": "b7e46b143fc8fed9c2c87aa06be961765c36e7696fc37279f391797a2f293c70",
+      "ok": true
+     },
+     "gold_train": {
+      "path": "external/nl4opt-competition/generation_data/train.jsonl",
+      "sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+      "expected": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+      "ok": true
+     }
+    },
+    "protected_files_compared": 80,
+    "changed": [],
+    "answers_matching_canonical_archive": 35
+   }
+  },
+  {
+   "id": "X1",
+   "check": "Every record requiring human confirmation is queued",
+   "result": "PASS",
+   "detail": [
+    "gemini:train:377:c3",
+    "gemini:train:391:c4",
+    "gemini:train:43:c4",
+    "gemini:train:462:c2",
+    "gemini:train:616:c5",
+    "gemini:train:674:c6",
+    "gpt:5:t5"
+   ]
+  },
+  {
+   "id": "X2",
+   "check": "Every analyst correctness label agrees with the mechanical Gold-IR comparison",
+   "result": "PASS",
+   "detail": null
+  }
+ ],
+ "n_pass": 12,
+ "n_fail": 0,
+ "build_errors": []
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "case": "P20-01",
+  "kind": "constraint_rhs",
+  "n_msgs": 24,
+  "site_msg": 13,
+  "later_msgs": 10,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-02",
+  "kind": "constraint_rhs",
+  "n_msgs": 22,
+  "site_msg": 9,
+  "later_msgs": 12,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-03",
+  "kind": "constraint_rhs",
+  "n_msgs": 22,
+  "site_msg": 5,
+  "later_msgs": 16,
+  "ref_in_later_user": 2,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-04",
+  "kind": "sum_rhs",
+  "n_msgs": 26,
+  "site_msg": 9,
+  "later_msgs": 16,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-05",
+  "kind": "constraint_rhs",
+  "n_msgs": 18,
+  "site_msg": 5,
+  "later_msgs": 12,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-06",
+  "kind": "constraint_rhs",
+  "n_msgs": 22,
+  "site_msg": 9,
+  "later_msgs": 12,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-07",
+  "kind": "constraint_rhs",
+  "n_msgs": 28,
+  "site_msg": 11,
+  "later_msgs": 16,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-08",
+  "kind": "ratio_limit",
+  "n_msgs": 24,
+  "site_msg": 5,
+  "later_msgs": 18,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-09",
+  "kind": "objective_coefficient",
+  "n_msgs": 30,
+  "site_msg": 9,
+  "later_msgs": 20,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-10",
+  "kind": "objective_coefficient",
+  "n_msgs": 20,
+  "site_msg": 11,
+  "later_msgs": 8,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-11",
+  "kind": "objective_coefficient",
+  "n_msgs": 22,
+  "site_msg": 9,
+  "later_msgs": 12,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-12",
+  "kind": "objective_coefficient",
+  "n_msgs": 20,
+  "site_msg": 13,
+  "later_msgs": 6,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-13",
+  "kind": "constraint_coefficient",
+  "n_msgs": 20,
+  "site_msg": 11,
+  "later_msgs": 8,
+  "ref_in_later_user": 2,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-14",
+  "kind": "constraint_coefficient",
+  "n_msgs": 20,
+  "site_msg": 11,
+  "later_msgs": 8,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-15",
+  "kind": "constraint_coefficient",
+  "n_msgs": 26,
+  "site_msg": 17,
+  "later_msgs": 8,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 1,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-16",
+  "kind": "constraint_coefficient",
+  "n_msgs": 28,
+  "site_msg": 7,
+  "later_msgs": 20,
+  "ref_in_later_user": 0,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-17",
+  "kind": "variable_upper_bound",
+  "n_msgs": 18,
+  "site_msg": 9,
+  "later_msgs": 8,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-18",
+  "kind": "variable_lower_bound",
+  "n_msgs": 18,
+  "site_msg": 11,
+  "later_msgs": 6,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-19",
+  "kind": "variable_upper_bound",
+  "n_msgs": 20,
+  "site_msg": 5,
+  "later_msgs": 14,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ },
+ {
+  "case": "P20-20",
+  "kind": "variable_lower_bound",
+  "n_msgs": 20,
+  "site_msg": 5,
+  "later_msgs": 14,
+  "ref_in_later_user": 1,
+  "ref_in_later_agent": 0,
+  "inj_in_later": 0
+ }
+]

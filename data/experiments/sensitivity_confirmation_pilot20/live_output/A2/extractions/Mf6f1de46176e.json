@@ -1,0 +1,99 @@
+{
+ "input_id": "Mf6f1de46176e",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "platinum necklaces",
+   "integer": true,
+   "span": "I make two types of necklaces: platinum and silver.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "silver necklaces",
+   "integer": true,
+   "span": "I make two types of necklaces: platinum and silver.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize my profit by figuring out how many platinum and silver necklaces to make.",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 2000,
+    "span": "I make a profit of $2000 per platinum necklace",
+    "msg": 11,
+    "unit": "$ per necklace"
+   },
+   {
+    "var": "x2",
+    "value": 700,
+    "span": "$700 per silver necklace",
+    "msg": 11,
+    "unit": "$ per necklace"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "design team hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 4,
+     "span": "A platinum necklace takes 4 hours to design and 15 hours to craft.",
+     "msg": 7,
+     "unit": "hours per necklace"
+    },
+    {
+     "var": "x2",
+     "value": 7,
+     "span": "A silver necklace takes 7 hours to design and 5 hours to craft.",
+     "msg": 7,
+     "unit": "hours per necklace"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 35,
+    "span": "My designing team has 35 hours available",
+    "msg": 9,
+    "unit": "hours"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "crafting team hours",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 15,
+     "span": "A platinum necklace takes 4 hours to design and 15 hours to craft.",
+     "msg": 7,
+     "unit": "hours per necklace"
+    },
+    {
+     "var": "x2",
+     "value": 5,
+     "span": "A silver necklace takes 7 hours to design and 5 hours to craft.",
+     "msg": 7,
+     "unit": "hours per necklace"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 40,
+    "span": "my crafting team has 40 hours available.",
+    "msg": 9,
+    "unit": "hours"
+   }
+  }
+ ],
+ "notes": "User states no max or min on number of necklaces. Profit objective implies maximize; user said 'optimize my profit'."
+}

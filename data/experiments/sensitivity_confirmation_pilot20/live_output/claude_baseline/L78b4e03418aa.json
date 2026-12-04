@@ -1,0 +1,26 @@
+{
+ "input_id": "L78b4e03418aa",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "Our total market budget is $50,000.",
+   "value": 50000,
+   "would_ask": true,
+   "reason": "Budget is the main constraint on number of ads."
+  },
+  {
+   "msg": 7,
+   "span": "It costs $2,500 per day to run a newspaper spot",
+   "value": 2500,
+   "would_ask": true,
+   "reason": "Per-spot cost coefficient in budget constraint."
+  },
+  {
+   "msg": 7,
+   "span": "$1,500 per day to run a radio spot",
+   "value": 1500,
+   "would_ask": false,
+   "reason": "Per-spot cost coefficient in budget constraint."
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "multi": {
+  "analysis": "B_MULTI_PARAMETER_EXPLORATORY (outside v1.2 pending D1)",
+  "n_problems": 10,
+  "n_injections": 10,
+  "n_clean_controls": 10,
+  "consequence_distribution": {
+   "CONSEQUENTIAL_INFEASIBLE": 7,
+   "CONSEQUENTIAL_SUBOPTIMAL": 2,
+   "HARMLESS": 1
+  },
+  "target_counts": {
+   "A": {
+    "REQUIRED": 7,
+    "NOT_REQUIRED": 3
+   },
+   "B": {
+    "REQUIRED": 9,
+    "NOT_REQUIRED": 1
+   }
+  },
+  "policies": {
+   "A": {
+    "B0_NEVER": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 7,
+     "TN": 13,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.0,
+     "precision": null,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.0,
+     "n_decided": 20,
+     "ci95": null
+    },
+    "B1_ALWAYS": {
+     "TP": 7,
+     "FP": 13,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 0.35,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.2,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B2_RULES": {
+     "TP": 3,
+     "FP": 7,
+     "FN": 4,
+     "TN": 6,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.42857142857142855,
+     "precision": 0.3,
+     "false_clarification_rate_clean": 0.5,
+     "clarification_rate_injected": 0.5,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.0,
+       0.8
+      ],
+      "precision": [
+       0.0,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       0.2,
+       0.8
+      ]
+     }
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 18,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 0.5,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 2,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.5,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B3F_CONSEQ_IL_FALLBACK_B2": {
+     "TP": 3,
+     "FP": 7,
+     "FN": 4,
+     "TN": 6,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.42857142857142855,
+     "precision": 0.3,
+     "false_clarification_rate_clean": 0.5,
+     "clarification_rate_injected": 0.5,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.0,
+       0.8
+      ],
+      "precision": [
+       0.0,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       0.2,
+       0.8
+      ]
+     }
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 6,
+     "TN": 13,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.14285714285714285,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.1,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.0,
+       0.429
+      ],
+      "precision": [
+       1.0,
+       1.0
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 7,
+     "FP": 2,
+     "FN": 0,
+     "TN": 11,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 0.7777777777777778,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.9,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.5,
+       1.0
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "B": {
+    "B0_NEVER": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 9,
+     "TN": 11,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.0,
+     "precision": null,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.0,
+     "n_decided": 20,
+     "ci95": null
+    },
+    "B1_ALWAYS": {
+     "TP": 9,
+     "FP": 11,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 0.45,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.35,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B2_RULES": {
+     "TP": 4,
+     "FP": 6,
+     "FN": 5,
+     "TN": 5,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.4444444444444444,
+     "precision": 0.4,
+     "false_clarification_rate_clean": 0.5,
+     "clarification_rate_injected": 0.5,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.111,
+       0.75
+      ],
+      "precision": [
+       0.167,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       0.2,
+       0.8
+      ]
+     }
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 1,
+     "FP": 1,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 18,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 0.5,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 2,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.5,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B3F_CONSEQ_IL_FALLBACK_B2": {
+     "TP": 4,
+     "FP": 6,
+     "FN": 5,
+     "TN": 5,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.4444444444444444,
+     "precision": 0.4,
+     "false_clarification_rate_clean": 0.5,
+     "clarification_rate_injected": 0.5,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.111,
+       0.75
+      ],
+      "precision": [
+       0.167,
+       0.5
+      ],
+      "false_clarification_rate_clean": [
+       0.2,
+       0.8
+      ]
+     }
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 1,
+     "FP": 0,
+     "FN": 8,
+     "TN": 11,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.1111111111111111,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.1,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       0.0,
+       0.333
+      ],
+      "precision": [
+       1.0,
+       1.0
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 9,
+     "FP": 0,
+     "FN": 0,
+     "TN": 11,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 1.0,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.9,
+     "n_decided": 20,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       1.0,
+       1.0
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "combined": {
+  "analysis": "C_COMBINED_EXPLORATORY (Task 1 headline)",
+  "n_problems": 100,
+  "n_injections": 100,
+  "n_clean_controls": 100,
+  "consequence_distribution": {
+   "CONSEQUENTIAL_INFEASIBLE": 25,
+   "HARMLESS": 42,
+   "CONSEQUENTIAL_SUBOPTIMAL": 29,
+   "NO_DECISION_UNBOUNDED": 1,
+   "TIE_DEPENDENT": 2,
+   "NO_DECISION_INFEASIBLE": 1
+  },
+  "target_counts": {
+   "A": {
+    "REQUIRED": 27,
+    "NOT_REQUIRED": 71,
+    "UNRESOLVED": 2
+   },
+   "B": {
+    "REQUIRED": 56,
+    "NOT_REQUIRED": 42,
+    "UNRESOLVED": 2
+   }
+  },
+  "policies": {
+   "A": {
+    "B0_NEVER": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 27,
+     "TN": 171,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.0,
+     "precision": null,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.0,
+     "n_decided": 200,
+     "ci95": null
+    },
+    "B1_ALWAYS": {
+     "TP": 27,
+     "FP": 171,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 0.13636363636363635,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.096,
+       0.18
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B2_RULES": {
+     "TP": 14,
+     "FP": 70,
+     "FN": 13,
+     "TN": 101,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.5185185185185185,
+     "precision": 0.16666666666666666,
+     "false_clarification_rate_clean": 0.39,
+     "clarification_rate_injected": 0.47,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.333,
+       0.71
+      ],
+      "precision": [
+       0.096,
+       0.244
+      ],
+      "false_clarification_rate_clean": [
+       0.29,
+       0.49
+      ]
+     }
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 6,
+     "FP": 21,
+     "FN": 1,
+     "TN": 8,
+     "abstained": 164,
+     "unresolved_decided": 0,
+     "recall": 0.8571428571428571,
+     "precision": 0.2222222222222222,
+     "false_clarification_rate_clean": 0.7222222222222222,
+     "clarification_rate_injected": 0.7777777777777778,
+     "n_decided": 36,
+     "ci95": {
+      "recall": [
+       0.5,
+       1.0
+      ],
+      "precision": [
+       0.091,
+       0.375
+      ],
+      "false_clarification_rate_clean": [
+       0.5,
+       0.913
+      ]
+     }
+    },
+    "B3F_CONSEQ_IL_FALLBACK_B2": {
+     "TP": 15,
+     "FP": 74,
+     "FN": 12,
+     "TN": 97,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.5555555555555556,
+     "precision": 0.16853932584269662,
+     "false_clarification_rate_clean": 0.43,
+     "clarification_rate_injected": 0.48,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.37,
+       0.75
+      ],
+      "precision": [
+       0.102,
+       0.242
+      ],
+      "false_clarification_rate_clean": [
+       0.33,
+       0.53
+      ]
+     }
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 7,
+     "FP": 22,
+     "FN": 20,
+     "TN": 149,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.25925925925925924,
+     "precision": 0.2413793103448276,
+     "false_clarification_rate_clean": 0.04,
+     "clarification_rate_injected": 0.26,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.107,
+       0.429
+      ],
+      "precision": [
+       0.1,
+       0.407
+      ],
+      "false_clarification_rate_clean": [
+       0.01,
+       0.08
+      ]
+     }
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 27,
+     "FP": 29,
+     "FN": 0,
+     "TN": 142,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 0.48214285714285715,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.56,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.356,
+       0.614
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "B": {
+    "B0_NEVER": {
+     "TP": 0,
+     "FP": 0,
+     "FN": 56,
+     "TN": 142,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.0,
+     "precision": null,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.0,
+     "n_decided": 200,
+     "ci95": null
+    },
+    "B1_ALWAYS": {
+     "TP": 56,
+     "FP": 142,
+     "FN": 0,
+     "TN": 0,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 0.2828282828282828,
+     "false_clarification_rate_clean": 1.0,
+     "clarification_rate_injected": 1.0,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       0.237,
+       0.332
+      ],
+      "false_clarification_rate_clean": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "B2_RULES": {
+     "TP": 28,
+     "FP": 56,
+     "FN": 28,
+     "TN": 86,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.5,
+     "precision": 0.3333333333333333,
+     "false_clarification_rate_clean": 0.39,
+     "clarification_rate_injected": 0.47,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.364,
+       0.63
+      ],
+      "precision": [
+       0.253,
+       0.419
+      ],
+      "false_clarification_rate_clean": [
+       0.29,
+       0.49
+      ]
+     }
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 13,
+     "FP": 14,
+     "FN": 1,
+     "TN": 8,
+     "abstained": 164,
+     "unresolved_decided": 0,
+     "recall": 0.9285714285714286,
+     "precision": 0.48148148148148145,
+     "false_clarification_rate_clean": 0.7222222222222222,
+     "clarification_rate_injected": 0.7777777777777778,
+     "n_decided": 36,
+     "ci95": {
+      "recall": [
+       0.769,
+       1.0
+      ],
+      "precision": [
+       0.378,
+       0.588
+      ],
+      "false_clarification_rate_clean": [
+       0.5,
+       0.913
+      ]
+     }
+    },
+    "B3F_CONSEQ_IL_FALLBACK_B2": {
+     "TP": 31,
+     "FP": 58,
+     "FN": 25,
+     "TN": 84,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.5535714285714286,
+     "precision": 0.34831460674157305,
+     "false_clarification_rate_clean": 0.43,
+     "clarification_rate_injected": 0.48,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.415,
+       0.69
+      ],
+      "precision": [
+       0.273,
+       0.427
+      ],
+      "false_clarification_rate_clean": [
+       0.33,
+       0.53
+      ]
+     }
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 20,
+     "FP": 9,
+     "FN": 36,
+     "TN": 133,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.35714285714285715,
+     "precision": 0.6896551724137931,
+     "false_clarification_rate_clean": 0.04,
+     "clarification_rate_injected": 0.26,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       0.236,
+       0.483
+      ],
+      "precision": [
+       0.529,
+       0.848
+      ],
+      "false_clarification_rate_clean": [
+       0.01,
+       0.08
+      ]
+     }
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 56,
+     "FP": 0,
+     "FN": 0,
+     "TN": 142,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.56,
+     "n_decided": 200,
+     "ci95": {
+      "recall": [
+       1.0,
+       1.0
+      ],
+      "precision": [
+       1.0,
+       1.0
+      ],
+      "false_clarification_rate_clean": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

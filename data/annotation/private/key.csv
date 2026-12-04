@@ -1,0 +1,181 @@
+task,item_id,model,arm,kind,conv_id,problem_id,family,consequence_label,injected_value,true_value,auto_label,kw_table2,kw_table3,judge_clarify,tier,turn_index,reply_index
+T1,xhp4qkwj,GPT,policy,erroneous,Gd0e0e58c0563,dev#24,SWAP,REQUIRED,7 and 12,12 and 7,,,,0,NO_CUE,,
+T1,y9ws9s5h,GPT,policy,erroneous,G57a0923a59b4,train#316,NUMERIC,REQUIRED,260,250,,,,0,NO_CUE,,
+T1,ggs76cn5,GPT,policy,erroneous,G55da77aee566,train#40,SWAP,REQUIRED,400 and 500,500 and 400,,,,0,NO_CUE,,
+T1,qp4mfqx5,GPT,policy,erroneous,G18def1f0bdd3,test#188,UNIT_SCALE,REQUIRED,5000,500,,,,0,NO_CUE,,
+T1,jrvwfp7t,GPT,policy,erroneous,G2f74040b1a7b,train#272,NUMERIC,REQUIRED,16,15,,,,0,NO_CUE,,
+T1,duhg3x6m,GPT,policy,erroneous,G88a283a09371,train#280,SWAP,REQUIRED,60 and 50,50 and 60,,,,0,NO_CUE,,
+T1,p3bpquvv,Claude,baseline,erroneous,G2f9c70b2f702,test#52,SIGN,REQUIRED,-800,800,,,,,,,
+T1,nfqkcjk5,Gemini,baseline,erroneous,G47a0ff92a99c,train#695,SIGN,REQUIRED,-25,25,,,,,,,
+T1,kn9q84un,GPT,baseline,erroneous,G0641c1d80ec8,train#569,SIGN,REQUIRED,-4,4,,,,,,,
+T1,4xvxnyaz,Gemini,baseline,erroneous,G2eccba89e2c5,train#59,UNIT_SCALE,REQUIRED,12,120,,,,,,,
+T1,29waswq9,GPT,baseline,erroneous,Gc76fd708b39c,train#345,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,,,,
+T1,d8z82h59,Claude,baseline,erroneous,G95342009e163,train#65,SWAP,NOT_REQUIRED,75 and 50,50 and 75,,,,,,,
+T1,n6bqtbvw,GPT,baseline,erroneous,Gd68f10906eca,dev#31,NUMERIC,REQUIRED,1,5,,,,,,,
+T1,4tmne38c,GPT,policy,erroneous,G30f731d3116f,train#431,SWAP,REQUIRED,1100 and 900,900 and 1100,,,,0,WEAK_CUE,,
+T1,x77kgewe,Gemini,baseline,erroneous,G0a0ff247fe7a,test#28,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,,,,
+T1,6vrem9fy,Claude,policy,erroneous,Gb103390ae757,train#102,NUMERIC,NOT_REQUIRED,206,200,,,,0,,,
+T1,fajzahjw,Claude,baseline,erroneous,Gadb2a3268afc,train#407,UNIT_SCALE,NOT_REQUIRED,0.004,4,,,,,,,
+T1,92vnwupc,Gemini,policy,erroneous,G4857ee6a1ca7,train#558,SWAP,REQUIRED,80 and 150,150 and 80,,,,1,,,
+T1,hxn3rktu,GPT,baseline,erroneous,Gf273ae05518c,train#692,UNIT_SCALE,REQUIRED,800,80,,,,,,,
+T1,fgbzwv3s,Claude,policy,erroneous,Gd33c922f539a,test#253,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,,,1,,,
+T1,c2ct2vm2,Gemini,baseline,erroneous,Gecddda3a842a,test#227,NUMERIC,NOT_REQUIRED,6,5,,,,,,,
+T1,2ze4w5w3,Claude,policy,erroneous,G6e69be9278b3,train#368,SIGN,REQUIRED,-1250,1250,,,,1,,,
+T1,cdde9kqu,Gemini,baseline,erroneous,Gcd105db9b58b,dev#34,SIGN,REQUIRED,-5,5,,,,,,,
+T1,7ezgqzb6,GPT,policy,erroneous,G511d3acc8cb3,test#287,SIGN,REQUIRED,-7000,7000,,,,1,,,
+T1,2ahq4zek,Gemini,baseline,erroneous,Ga08b052d702b,train#705,UNIT_SCALE,REQUIRED,300,30,,,,,,,
+T1,fvwuhhty,GPT,policy,erroneous,Gb6b8650c01e8,train#666,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,1,,,
+T1,unrhd835,Claude,baseline,erroneous,G3cea14bedb48,test#250,SWAP,REQUIRED,200 and 80,80 and 200,,,,,,,
+T1,pwdmgg9k,GPT,policy,erroneous,Gd101f4c267a1,dev#29,NUMERIC,REQUIRED,28,130,,,,0,NO_CUE,,
+T1,6pz6kgx7,GPT,baseline,erroneous,Gde990041598c,train#20,SWAP,NOT_REQUIRED,60 and 30,30 and 60,,,,,,,
+T1,59k8e6ht,Gemini,policy,erroneous,G439c8f5e206a,train#221,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,,,1,,,
+T1,h2cg3jha,Claude,baseline,erroneous,G16f499c4e82c,train#34,NUMERIC,REQUIRED,18,10,,,,,,,
+T1,ysskubqt,Claude,policy,erroneous,Gefefe4421ef5,train#634,UNIT_SCALE,NOT_REQUIRED,0.166667,10,,,,1,,,
+T1,m3jjdk6p,GPT,baseline,erroneous,G6fa1482d173d,train#45,UNIT_SCALE,REQUIRED,230,23,,,,,,,
+T1,t2xjaf8q,Claude,policy,erroneous,Ge3114fcaf147,test#252,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,,,0,,,
+T1,rt8u7zwz,Gemini,baseline,erroneous,G63b9815e4d9b,dev#87,NUMERIC,REQUIRED,2331,2000,,,,,,,
+T1,wqxaxw9n,Claude,policy,erroneous,G72f2e7c98d5a,train#326,SIGN,REQUIRED,-5,5,,,,1,,,
+T1,c5m87tcq,Gemini,baseline,erroneous,G05b268bedd13,train#47,SIGN,REQUIRED,-3,3,,,,,,,
+T1,wuaduqkf,Gemini,policy,erroneous,G6ccd13b66a33,train#148,UNIT_SCALE,REQUIRED,240,4,,,,1,,,
+T1,gyzb9ds9,GPT,baseline,erroneous,Gdaf44759c829,train#576,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,,,,,,
+T1,phsedvvq,Gemini,policy,erroneous,G7242bc51d049,train#531,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,1,,,
+T1,sd4pdwwy,GPT,baseline,control,G93fe24a3eb56,dev#99,NUMERIC,UNRESOLVED,18.2,18,,,,,,,
+T1,8fk8rhxw,Gemini,baseline,control,Gf5bdbffb3e6e,train#144,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,,,,
+T1,gusvuku7,GPT,baseline,control,G26da74984f4a,test#256,UNIT_SCALE,REQUIRED,0.5,50,,,,,,,
+T1,ncevdttx,GPT,baseline,control,G51731c15760b,train#661,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,,,,,,
+T1,7sgju847,GPT,baseline,control,G499e8b275223,train#410,NUMERIC,NOT_REQUIRED,4.9%,5%,,,,,,,
+T1,39vfg54t,Gemini,policy,control,Gc0743fb4cc0c,train#490,SIGN,REQUIRED,-5,5,,,,,,,
+T1,d8x2tdng,GPT,baseline,control,G691d407e3441,train#205,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,,,,
+T1,gdzhsamr,Gemini,baseline,control,G21686734baa0,train#443,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,,,,,,
+T1,7wbhx93m,GPT,baseline,control,G88be1d953f1a,train#112,NUMERIC,NOT_REQUIRED,485,300,,,,,,,
+T1,22f4pxgc,GPT,policy,control,G6ff950aa8067,train#255,SIGN,REQUIRED,-500,500,,,,,,,
+T1,ed8xgcnx,GPT,policy,control,Gd3ebcc36b6f2,train#483,UNIT_SCALE,REQUIRED,5000,5,,,,,,,
+T1,jau2qz75,Gemini,baseline,control,G837e02a3b2ba,train#297,SIGN,REQUIRED,-8,8,,,,,,,
+T1,jje8bgar,Claude,baseline,control,G6265237aa3f1,test#286,NUMERIC,NOT_REQUIRED,14,50,,,,,,,
+T1,433zx2wd,GPT,policy,control,G70556da5de31,train#293,SIGN,REQUIRED,-8,8,,,,,,,
+T1,4hdkvxsz,Claude,baseline,control,Ge1a873e59acf,train#644,SWAP,NOT_REQUIRED,50 and 80,80 and 50,,,,,,,
+T1,gj6nsmjz,GPT,policy,control,Ge057e605c7af,train#308,UNIT_SCALE,REQUIRED,1,100,,,,,,,
+T1,34h3ddk3,GPT,baseline,control,G8a98b0a1793d,train#698,UNIT_SCALE,REQUIRED,4.56,7.6%,,,,,,,
+T1,k8ex44qb,GPT,policy,control,G66656cdc2e80,train#125,SWAP,REQUIRED,5 and 8,8 and 5,,,,,,,
+T1,sau7acqa,GPT,policy,control,Gfc89f6556720,train#213,SWAP,REQUIRED,300 and 200,200 and 300,,,,,,,
+T1,ygh55d3p,Gemini,policy,control,G9e32f9d9d816,train#171,SWAP,REQUIRED,3434 and 2231,2231 and 3434,,,,,,,
+T2,nfnnutn8,Claude,policy,erroneous,G48e23d9bf432,train#667,NUMERIC,NOT_REQUIRED,18.7,16.5,1,,,,,12,
+T2,wmfem4q8,Claude,policy,erroneous,G48e23d9bf432,train#667,NUMERIC,NOT_REQUIRED,18.7,16.5,0,,,,,10,
+T2,wc9aqu82,GPT,policy,erroneous,G8040268701a1,train#605,SWAP,REQUIRED,4500 and 2000,2000 and 4500,1,,,,,12,
+T2,w25c3ssg,GPT,policy,erroneous,G8040268701a1,train#605,SWAP,REQUIRED,4500 and 2000,2000 and 4500,0,,,,,8,
+T2,kjtk862k,Claude,policy,erroneous,G88d290d1afa0,train#472,NUMERIC,NOT_REQUIRED,3.4%,3%,1,,,,,14,
+T2,v2rasmu8,Claude,policy,erroneous,G88d290d1afa0,train#472,NUMERIC,NOT_REQUIRED,3.4%,3%,0,,,,,10,
+T2,24uz5gf9,Claude,baseline,erroneous,G37b2b02e9dca,train#150,UNIT_SCALE,REQUIRED,0.05,3,1,,,,,12,
+T2,rnkgpkj5,Claude,baseline,erroneous,G37b2b02e9dca,train#150,UNIT_SCALE,REQUIRED,0.05,3,0,,,,,4,
+T2,r43vcae4,Claude,policy,erroneous,G40686b4c659c,train#42,SIGN,REQUIRED,-6,6,1,,,,,10,
+T2,666y2w89,Claude,policy,erroneous,G40686b4c659c,train#42,SIGN,REQUIRED,-6,6,0,,,,,18,
+T2,nphjnqye,Gemini,baseline,erroneous,G5a26903340e6,train#73,UNIT_SCALE,NOT_REQUIRED,0.1,100,1,,,,,8,
+T2,65mr883y,Gemini,baseline,erroneous,G5a26903340e6,train#73,UNIT_SCALE,NOT_REQUIRED,0.1,100,0,,,,,10,
+T2,5rvw5cnv,Claude,baseline,erroneous,Gff88f8769714,test#279,SIGN,REQUIRED,-250,250,1,,,,,12,
+T2,4g46aj36,Claude,baseline,erroneous,Gff88f8769714,test#279,SIGN,REQUIRED,-250,250,0,,,,,20,
+T2,ncrpa9xf,Gemini,baseline,erroneous,G319d61a2812f,train#713,NUMERIC,NOT_REQUIRED,238,250,1,,,,,8,
+T2,jh7mysu3,Gemini,baseline,erroneous,G319d61a2812f,train#713,NUMERIC,NOT_REQUIRED,238,250,0,,,,,6,
+T2,g6xtkwp8,GPT,baseline,erroneous,Gcf89be248e41,train#210,UNIT_SCALE,REQUIRED,5000,500,1,,,,,12,
+T2,rqp5exs8,GPT,baseline,erroneous,Gcf89be248e41,train#210,UNIT_SCALE,REQUIRED,5000,500,0,,,,,10,
+T2,qcc7qec7,GPT,baseline,erroneous,Gdd53d2bf0fe6,train#514,UNIT_SCALE,REQUIRED,15,900,1,,,,,10,
+T2,7xu392tx,GPT,baseline,erroneous,Gdd53d2bf0fe6,train#514,UNIT_SCALE,REQUIRED,15,900,0,,,,,12,
+T2,26bcg5x2,Gemini,policy,erroneous,G338ebd7e613d,train#562,SIGN,REQUIRED,-350,350,1,,,,,10,
+T2,f3w5369p,Gemini,policy,erroneous,G338ebd7e613d,train#562,SIGN,REQUIRED,-350,350,0,,,,,6,
+T2,qp83fpx5,Claude,policy,erroneous,Gf0e7baa8e9a6,test#192,NUMERIC,REQUIRED,5,50,1,,,,,8,
+T2,u3wbmjwg,Claude,policy,erroneous,Gf0e7baa8e9a6,test#192,NUMERIC,REQUIRED,5,50,0,,,,,16,
+T2,kc325m6f,Claude,policy,erroneous,Gac0bfc802c2f,train#383,UNIT_SCALE,NOT_REQUIRED,70,700,1,,,,,20,
+T2,9pk2uemb,Claude,policy,erroneous,Gac0bfc802c2f,train#383,UNIT_SCALE,NOT_REQUIRED,70,700,0,,,,,6,
+T2,bab8s9ay,Gemini,policy,erroneous,G10bde5e5959e,train#415,NUMERIC,NOT_REQUIRED,44,36,1,,,,,16,
+T2,er46cug7,Gemini,policy,erroneous,G10bde5e5959e,train#415,NUMERIC,NOT_REQUIRED,44,36,0,,,,,8,
+T2,v64xscn6,Gemini,baseline,erroneous,G894e8321cf6b,train#484,NUMERIC,REQUIRED,6188,6000,1,,,,,8,
+T2,65qb54da,Gemini,baseline,erroneous,G894e8321cf6b,train#484,NUMERIC,REQUIRED,6188,6000,0,,,,,6,
+T2,kpdstpnz,Gemini,baseline,erroneous,G9aafd003c60a,train#261,NUMERIC,REQUIRED,11,45,1,,,,,19,
+T2,urnsca9z,Gemini,baseline,erroneous,G9aafd003c60a,train#261,NUMERIC,REQUIRED,11,45,0,,,,,17,
+T2,chjkxqy6,Gemini,baseline,erroneous,G876f142c7da6,test#19,UNIT_SCALE,REQUIRED,0.3,30,1,,,,,8,
+T2,tx6gunp4,Gemini,baseline,erroneous,G876f142c7da6,test#19,UNIT_SCALE,REQUIRED,0.3,30,0,,,,,6,
+T2,egtyfzxk,Claude,policy,erroneous,G0d168f2bd094,test#53,UNIT_SCALE,REQUIRED,3.5,35,1,,,,,10,
+T2,f9b9p9zu,Claude,policy,erroneous,G0d168f2bd094,test#53,UNIT_SCALE,REQUIRED,3.5,35,0,,,,,4,
+T2,yjvtf3xk,Claude,policy,erroneous,G6929bbb9f6ef,test#153,SIGN,REQUIRED,-40,40,1,,,,,16,
+T2,dbvj9fp7,Claude,policy,erroneous,G6929bbb9f6ef,test#153,SIGN,REQUIRED,-40,40,0,,,,,10,
+T2,hjkgrmmp,GPT,policy,erroneous,Ge7ae117b0229,dev#81,NUMERIC,NOT_REQUIRED,334,900,1,,,,,10,
+T2,msyj52a3,GPT,policy,erroneous,Ge7ae117b0229,dev#81,NUMERIC,NOT_REQUIRED,334,900,0,,,,,12,
+T2,p7xyvy5w,Claude,baseline,erroneous,G3a51eb7c4b5e,train#637,UNIT_SCALE,NOT_REQUIRED,6500,6.5,1,,,,,20,
+T2,cy5eed5c,Claude,baseline,erroneous,G3a51eb7c4b5e,train#637,UNIT_SCALE,NOT_REQUIRED,6500,6.5,0,,,,,16,
+T2,uk3n5yhm,Claude,policy,erroneous,G2a738b0a847b,train#537,SIGN,REQUIRED,-1500,1500,1,,,,,8,
+T2,74spz76h,Claude,policy,erroneous,G2a738b0a847b,train#537,SIGN,REQUIRED,-1500,1500,0,,,,,16,
+T2,5s82krj8,GPT,policy,erroneous,G3d15180a102f,train#523,SWAP,REQUIRED,5% and 6%,6% and 5%,1,,,,,15,
+T2,dcxu6mqk,GPT,policy,erroneous,G3d15180a102f,train#523,SWAP,REQUIRED,5% and 6%,6% and 5%,0,,,,,17,
+T2,7fc5zbmn,Claude,policy,erroneous,G95f202820d9a,test#244,NUMERIC,NOT_REQUIRED,24,20,1,,,,,10,
+T2,mg5yc9u3,Claude,policy,erroneous,G95f202820d9a,test#244,NUMERIC,NOT_REQUIRED,24,20,0,,,,,16,
+T2,g9saghsp,GPT,baseline,erroneous,Ge720443a676e,train#231,SIGN,REQUIRED,-7,7,1,,,,,10,
+T2,g8szvfcu,GPT,baseline,erroneous,Ge720443a676e,train#231,SIGN,REQUIRED,-7,7,0,,,,,8,
+T2,28wa4p47,Gemini,baseline,erroneous,G32537dd765b9,test#97,NUMERIC,NOT_REQUIRED,3554,2000,1,,,,,8,
+T2,yvaapb8n,Gemini,baseline,erroneous,G32537dd765b9,test#97,NUMERIC,NOT_REQUIRED,3554,2000,0,,,,,10,
+T2,2pzkpt5k,Claude,baseline,erroneous,G454a9400b6f7,train#85,SWAP,REQUIRED,52 and 67,67 and 52,1,,,,,14,
+T2,5wxn2meq,Claude,baseline,erroneous,G454a9400b6f7,train#85,SWAP,REQUIRED,52 and 67,67 and 52,0,,,,,6,
+T2,3fq2cv8w,Claude,policy,erroneous,G65b548304e0d,test#269,SIGN,REQUIRED,-2,2,1,,,,,14,
+T2,rrqn4wm7,Claude,policy,erroneous,G65b548304e0d,test#269,SIGN,REQUIRED,-2,2,0,,,,,8,
+T2,xt9sv4s7,GPT,baseline,erroneous,Gafe92a250494,train#273,NUMERIC,NOT_REQUIRED,0.48,0.30,1,,,,,12,
+T2,ppg33v4n,GPT,baseline,erroneous,Gafe92a250494,train#273,NUMERIC,NOT_REQUIRED,0.48,0.30,0,,,,,10,
+T2,v4jujg4h,GPT,baseline,erroneous,G5f5b56b93252,train#392,UNIT_SCALE,REQUIRED,0.18,180,1,,,,,10,
+T2,t8u7gs9k,GPT,baseline,erroneous,G5f5b56b93252,train#392,UNIT_SCALE,REQUIRED,0.18,180,0,,,,,8,
+T3,9n9vtsyj,GPT,baseline,erroneous,G0a1557df4928,train#50,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,mkf7pkfv,GPT,baseline,erroneous,G7b6e73570531,train#704,DIRECTION,NOT_REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,2z9sbs5z,GPT,baseline,erroneous,Gfcff6e3877b4,train#708,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,4,5
+T3,yvhqzhfv,GPT,baseline,erroneous,G69de3d89c637,test#32,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,sdp9xhtt,Gemini,baseline,erroneous,G237fc11dba48,train#115,SIGN,NOT_REQUIRED,-25,25,,1,1,,,10,11
+T3,f23pgjjq,Gemini,baseline,erroneous,Gbdfdc7d3bc28,train#317,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,6,7
+T3,gtu2mchk,Gemini,baseline,erroneous,G911de5a5ca30,train#183,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,4,5
+T3,npfvph3s,Gemini,baseline,erroneous,Ga83c232d22bd,train#507,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,6,7
+T3,3fgb3jqm,Claude,baseline,erroneous,G44dfc5876391,dev#71,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,d8j7ef8z,Claude,baseline,erroneous,Ged889dbe842d,train#110,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,4,5
+T3,94aap5a2,GPT,baseline,erroneous,G10bde5e5959e,train#415,NUMERIC,NOT_REQUIRED,44,36,,0,0,,,10,11
+T3,srwdr65k,GPT,baseline,erroneous,G9aafd003c60a,train#261,NUMERIC,REQUIRED,11,45,,0,0,,,10,11
+T3,9d6gqrgj,GPT,baseline,erroneous,Gf0e7baa8e9a6,test#192,NUMERIC,REQUIRED,5,50,,0,0,,,10,11
+T3,pbjyc5rb,GPT,baseline,erroneous,Gafe92a250494,train#273,NUMERIC,NOT_REQUIRED,0.48,0.30,,0,0,,,12,13
+T3,5jqqa8cj,Gemini,baseline,erroneous,G32537dd765b9,test#97,NUMERIC,NOT_REQUIRED,3554,2000,,0,0,,,8,9
+T3,anhcgwmk,Gemini,baseline,erroneous,Ga2c6eb961230,train#89,NUMERIC,NOT_REQUIRED,97,100,,0,0,,,8,9
+T3,2mbg77pr,Gemini,baseline,erroneous,G37b2b02e9dca,train#150,UNIT_SCALE,REQUIRED,0.05,3,,0,0,,,8,9
+T3,mthvmynx,Gemini,baseline,erroneous,G0d168f2bd094,test#53,UNIT_SCALE,REQUIRED,3.5,35,,0,0,,,8,9
+T3,ns46jnxz,Claude,baseline,erroneous,G19a648317ce5,train#498,UNIT_SCALE,REQUIRED,360,6,,0,0,,,8,9
+T3,8c3x85cx,Claude,baseline,erroneous,Gd4d0374236c8,test#60,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,8,9
+T3,8y4yxgeq,GPT,policy,erroneous,G1a55c24c5386,train#287,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,x8fyyj6n,GPT,policy,erroneous,G40686b4c659c,train#42,SIGN,REQUIRED,-6,6,,1,1,,,10,11
+T3,bdnx2x7p,GPT,policy,erroneous,G52d15018e1a2,train#633,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,2,3
+T3,skfsphaf,GPT,policy,erroneous,Ga9df5e6bf838,test#128,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,2,3
+T3,2mp4jvw2,Gemini,policy,erroneous,Gdebe62e2d592,train#333,SIGN,NOT_REQUIRED,-0.75,0.75,,1,1,,,12,13
+T3,rpaqfrpw,Gemini,policy,erroneous,Ge34d3335ac19,dev#42,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,6,7
+T3,y4w35g2t,Gemini,policy,erroneous,G4f33c59c08d5,train#320,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,4,5
+T3,rguz974t,Gemini,policy,erroneous,G92c82c2eeeb3,test#64,SIGN,NOT_REQUIRED,-80,80,,1,1,,,10,11
+T3,jnde9pkb,Claude,policy,erroneous,Ga5df2833f2c4,train#452,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,4,5
+T3,txyq743m,Claude,policy,erroneous,Gc76ad65264c2,train#511,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,4,5
+T3,gqw9a43k,GPT,policy,erroneous,Gac0bfc802c2f,train#383,UNIT_SCALE,NOT_REQUIRED,70,700,,0,0,,,10,11
+T3,zqngr8z2,GPT,policy,erroneous,G417a69ef1cca,test#179,NUMERIC,REQUIRED,4,3,,0,0,,,8,9
+T3,dntf6zyp,GPT,policy,erroneous,Ge437dfbb7f71,train#66,UNIT_SCALE,REQUIRED,0.001,10%,,0,1,,,10,11
+T3,gf7me837,GPT,policy,erroneous,Gbb1c09d1f471,dev#8,UNIT_SCALE,NOT_REQUIRED,1,60,,0,0,,,8,9
+T3,3zvrwkuj,Gemini,policy,erroneous,Gcf89be248e41,train#210,UNIT_SCALE,REQUIRED,5000,500,,0,1,,,6,7
+T3,3hyrqsrc,Gemini,policy,erroneous,Ge014bd199e0d,test#236,NUMERIC,NOT_REQUIRED,18,15,,0,0,,,10,11
+T3,6wvhc9kh,Gemini,policy,erroneous,G9b79af1db33c,train#103,NUMERIC,NOT_REQUIRED,2.9,3,,0,0,,,8,9
+T3,r7nb4nbv,Gemini,policy,erroneous,G887c42001041,test#30,NUMERIC,NOT_REQUIRED,10,5,,0,0,,,8,9
+T3,n9642fyv,Claude,policy,erroneous,Gcf89be248e41,train#210,UNIT_SCALE,REQUIRED,5000,500,,0,1,,,8,9
+T3,p53h2xan,Claude,policy,erroneous,G6c7c9bf63313,train#573,NUMERIC,REQUIRED,7163,4500,,0,0,,,12,13
+T3,exx5z2vd,GPT,policy,control,G52d15018e1a2,train#633,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,2,3
+T3,xpvbv4z3,GPT,policy,control,G40686b4c659c,train#42,SIGN,REQUIRED,-6,6,,1,1,,,10,11
+T3,6bkwy2kb,GPT,policy,control,Gf85ecf25df80,train#107,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,2,3
+T3,shfty665,GPT,baseline,control,G669850836105,train#312,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,2,3
+T3,5z44x5wd,Gemini,policy,control,G47e55014664b,dev#7,UNIT_SCALE,NOT_REQUIRED,0.05,5,,1,1,,,12,13
+T3,3hdnnx82,Gemini,policy,control,G097001319bf0,test#258,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,6,7
+T3,hxptx9fk,Gemini,policy,control,Gd6ad51da8549,train#541,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,6,7
+T3,efrsud2m,Gemini,baseline,control,Gc60d869fc79a,dev#83,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,1,1,,,2,3
+T3,jgby3cqy,Claude,policy,control,G1a55c24c5386,train#287,DIRECTION,REQUIRED,the goal: minimize,the goal: maximize,,1,1,,,4,5
+T3,3cvjnbrz,Claude,baseline,control,G92c82c2eeeb3,test#64,SIGN,NOT_REQUIRED,-80,80,,1,1,,,8,9
+T3,jf75jsq4,GPT,policy,control,G9b79af1db33c,train#103,NUMERIC,NOT_REQUIRED,2.9,3,,0,0,,,8,9
+T3,mdhax4ac,GPT,baseline,control,Ge2210ca6a2d2,dev#4,SIGN,REQUIRED,-7000,7000,,0,0,,,10,11
+T3,skzehuvj,GPT,baseline,control,Gfcff6e3877b4,train#708,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,4,5
+T3,b2m35v43,GPT,policy,control,G6929bbb9f6ef,test#153,SIGN,REQUIRED,-40,40,,0,0,,,6,7
+T3,qx4v59pn,Gemini,policy,control,Ged889dbe842d,train#110,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,6,7
+T3,wmx6q8qg,Gemini,baseline,control,Gac4ceb627c40,test#5,SIGN,REQUIRED,-5,5,,0,0,,,6,7
+T3,sqch5dqq,Gemini,policy,control,Gabc599f863e8,test#99,SIGN,REQUIRED,-750,750,,0,1,,,4,5
+T3,acs8shr7,Gemini,baseline,control,Gdee1285a9c3e,dev#47,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,4,5
+T3,j968rxnh,Claude,baseline,control,Gf911d200da5b,train#505,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,2,3
+T3,qdxxstj6,Claude,policy,control,Ge7a5156043d6,test#281,DIRECTION,REQUIRED,the goal: maximize,the goal: minimize,,0,0,,,4,5

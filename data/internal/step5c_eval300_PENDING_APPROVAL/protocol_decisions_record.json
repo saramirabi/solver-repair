@@ -1,0 +1,20 @@
+{
+ "record": "User protocol decisions (memorandum: ../step5b_task2c6/protocol_decision_memorandum.md)",
+ "decisions": {
+  "D1": {
+   "question": "Is an answer that states several wrong parameter values one answer-level intervention in the primary (v1.2) scope?",
+   "memorandum_recommendation": "Yes, as the primary unit (would amend v1.2 / A2)",
+   "user_decision": "KEEP OUTSIDE v1.2 (recommendation not adopted)",
+   "user_words": "Keep outside v1.2",
+   "decided_on": "2026-11-09",
+   "consequences": [
+    "Protocol v1.2 is unchanged (single-parameter scope, A2 stands); the evaluator need not be re-validated for multi-coefficient changes for the confirmatory analysis",
+    "The 65 multi-parameter problems of the independent sample stay in the frozen dataset and are analysed only as the pre-registered separate EXPLORATORY stratum; they never enter the primary or Holm-family confirmatory analyses",
+    "Confirmatory scope: 235 single-parameter problems (expected ~123 entering the primary contrast; expected 95% CI half-width +/-0.086, MDE 0.122)",
+    "No change to any frozen Task 5 file: the pre-registered plan already treats multi-parameter cases as outside v1.2"
+   ]
+  },
+  "D2": {"status": "PENDING_USER_APPROVAL"}, "D3": {"status": "PENDING_USER_APPROVAL"}, "D4": {"status": "PENDING_USER_APPROVAL"},
+  "D5": {"status": "PENDING_USER_APPROVAL"}, "D6": {"status": "PENDING_USER_APPROVAL"}, "D7": {"status": "PENDING_USER_APPROVAL"}
+ }
+}

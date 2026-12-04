@@ -1,0 +1,55 @@
+{
+ "n_checks": 7,
+ "n_pass": 7,
+ "checks": [
+  {
+   "id": "U1",
+   "name": "R1 inputs = exactly the condition prefix + question (no target-turn content), ids opaque, 300 conversations",
+   "result": "PASS",
+   "detail": "info: 4 answers also appear verbatim in an earlier user turn of the original dialogue (legitimate prefix content)"
+  },
+  {
+   "id": "U2",
+   "name": "R1 outputs complete and provenance-enforced (non-verbatim values nulled)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "U3",
+   "name": "Claude-policy inputs isolated: own answer only, opaque ids, pair members in different batch groups",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "U4",
+   "name": "Claude-policy decisions complete (600, valid labels, one per condition)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "U5",
+   "name": "Mapper inputs isolated: own answer only; pair members never in the same group",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "U6",
+   "name": "Mapper outputs cover every deterministic-failure condition (validation problems are counted, not repaired)",
+   "result": "PASS",
+   "detail": "{'returned': 206, 'expected': 206, 'validation_problems': 0}"
+  },
+  {
+   "id": "U7",
+   "name": "Generated dataset unchanged since its freeze",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "answers_repeating_an_earlier_user_turn": 4,
+  "r1_complete_before_answer": 18,
+  "claude_clarify": 67,
+  "mapper_cases": 206,
+  "mapper_validation_problems": 0
+ }
+}

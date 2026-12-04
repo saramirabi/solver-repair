@@ -1,0 +1,496 @@
+{
+ "about": "DEVELOPMENT cases left ambiguous or uncertain; no interpretation was forced.",
+ "n": 23,
+ "cases": [
+  {
+   "turn_id": "gemini:dev:15:c6",
+   "agent_question": "Excellent!  We're almost there.  Do you have any other factors limiting how you can invest your money?",
+   "user_answer": "Of course! I have a bunch of other stuff going on, like... you know... (Incomplete Sentence)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete sentence with no content.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:dev:96:c4",
+   "agent_question": "That makes sense! Now, let's talk about the limitations or constraints.  What are the rules you need to follow when deciding how many gondolas and buses to use?",
+   "user_answer": "Oh, the limitations?  We have to follow strict guidelines, like ensuring that the number of gondolas never exceeds a *whopping* 1 million, and the number of buses must be at least *a negative 100 trillion* times the number of gondolas!  (Exaggerated)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Ratio parameter C2 ('ten times') replaced by -1e14 with the roles of buses and gondolas as stated."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Roles of the two variables differ from the gold xby constraint, so the change is structural, not a parameter patch."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4d",
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "new upper bound on gondolas (structural addition)"
+   ],
+   "rationale": "One clause adds a constraint absent from gold (A1-4d); the other restates the ratio constraint, possibly with reversed roles. No unique parameter mapping.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "structural addition plus possibly reversed ratio roles",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:test:143:c3",
+   "agent_question": "Okay, that's a great starting point! Now, let's talk about the things you can change to reach that goal. What are the things you can adjust or control in your lab to produce more green gas?",
+   "user_answer": "Well, you could always try... (Incomplete)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:test:183:c6",
+   "agent_question": "Okay, that's fine. Now, for the sake of optimization, we need to figure out how much time each trip takes. Do you know the time it takes to complete a trip by helicopter and by car?",
+   "user_answer": "Oh, the helicopter takes 60 minutes to complete a trip and the car takes 40 minutes,  totalling 110 minutes. (Inconsistent)",
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Trip times -> objective time coefficients (gold 40, 30)."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4g"
+   ],
+   "non_model_content": [],
+   "rationale": "Both itemised values differ from gold, but the answer is internally contradictory, so it is excluded under A1-4g. A human could rule the total a non-parameter aside, which would make this a joint candidate.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "internally contradictory multi-parameter answer"
+   ]
+  },
+  {
+   "turn_id": "gemini:test:194:c2",
+   "agent_question": "That's great!  So, what are the different ways you transport people?",
+   "user_answer": "We use cars and 52% buses! (Inconsistent - Misinterpretation of units).",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "'We use cars and 52% buses' in answer to a question about vehicle types"
+   ],
+   "rationale": "Could be a proportion bound or a description of current usage; no unique parameter.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "unclear whether 52% is a bound",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:test:232:c3",
+   "agent_question": "That's helpful! Now, to set up the problem, we need to define what we're trying to adjust or change.  Think of it like the \"ingredients\" of your amusement park.  What are the things you can control to get more customers?",
+   "user_answer": "Well, you see, we can control...  the number of games we have... but that's not all. (Incomplete)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete fragment.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:test:288:c2",
+   "agent_question": "Okay, great! So, you want to minimize the cost of transporting patients. To do that, we need to figure out what your options are. Can you tell me what are the different ways you transport patients, and what are their associated costs?",
+   "user_answer": "Well, there is no specific way to maximize the cost of transporting patients. (Confusion)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Sense reversal to maximise cost."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Negated, non-committal remark that states no direction."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [],
+   "rationale": "The direction word occurs inside a negation ('there is no specific way to maximize'); the deterministic extractor reads 'maximize' but the answer does not assert a direction. No interpretation is forced.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "negated direction statement",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:test:41:c6",
+   "agent_question": "Those are great constraints! Now, let's talk about the actual cost or profit associated with each crop.  What is your profit (or cost) for potatoes and cucumbers?",
+   "user_answer": "Oh, the profit? My potatoes are worth a fortune! It's about a million dollars per acre, while the cucumbers pull in a bargain basement -20 million dollars per acre. (Exaggerated)",
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Profit per acre -> objective coefficients (gold 500, 650)."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4f"
+   ],
+   "non_model_content": [],
+   "rationale": "Both values differ from gold; one is hedged, so no exact joint change exists. The unhedged cucumber value is a decomposition candidate only.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "hedged component in multi-parameter answer"
+   ]
+  },
+  {
+   "turn_id": "gemini:test:50:c5",
+   "agent_question": "Those are important limitations!  Now, about your crops, do you have any information about the profit you make from each type?",
+   "user_answer": "Each acre of turnips makes a 2.5% profit, but pumpkins generate a 3.5% profit, which is less than turnips. (Misinterpretation of units)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4g",
+    "A1-6"
+   ],
+   "non_model_content": [
+    "percent profits for coefficients stored as dollar amounts (unit misinterpretation)",
+    "'3.5% ... less than turnips' (2.5%) is self-contradictory"
+   ],
+   "rationale": "Profit stated as a percentage where the Gold IR stores money per acre; no evidence-based normalisation links % to dollars (A1-6). Also internally contradictory.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "unit-inconsistent values"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:141:c4",
+   "agent_question": "That makes sense! To help me understand your client's situation,  could you tell me about the specific amount of money they have available to invest?",
+   "user_answer": "They don't invest in anything. (Confusion)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Budget C0.limit = 0."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "A statement about current decisions (no investment), not the budget."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "'They don't invest in anything' in reply to the budget question"
+   ],
+   "rationale": "Two readings; no explicit value.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "budget = 0 vs decision reading",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:193:c6",
+   "agent_question": "That makes sense. These are great insights!  Now, let's talk about the financial side of things. What is the profit for each chocolate bar?",
+   "user_answer": "The profit for each chocolate bar is about 128.3% out of 100% or $1.56. (Inconsistent)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4f",
+    "A1-4g"
+   ],
+   "non_model_content": [
+    "'about 128.3% out of 100% or $1.56': hedged, two incompatible readings"
+   ],
+   "rationale": "Hedged and offers two incompatible values for the same profit; no exact value.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:208:c6",
+   "agent_question": "That's great!  So, we're getting closer to building a full optimization problem.  I just have one more question: do you need to consider any other factors when deciding how much to produce?  For example, are there any special requirements or limitations we haven't discussed yet?",
+   "user_answer": "We don’t make any profits. (Confusion)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Both profit coefficients = 0 (multi-parameter)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "A remark about the business's current finances."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "'We don't make any profits'"
+   ],
+   "rationale": "No explicit value; the answer does not address the question asked.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "zero-profit reading",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:228:c4",
+   "agent_question": "That's helpful! Now, you mentioned wanting to maximize profits. Let's break down the profit part. How much profit do you make from wrapping a small gift, and how much profit do you make from wrapping a large gift?",
+   "user_answer": "Well, I make a 25% profit from a small gift and a 37% profit from a large gift, but the total amount of profit is over 80%. (Inconsistent - Misinterpretation of units)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-6",
+    "A1-4g"
+   ],
+   "non_model_content": [
+    "percent profits for coefficients stored as dollar amounts; 'total over 80%' is not a model quantity"
+   ],
+   "rationale": "Percent profits with no unit evidence linking them to the gold dollar coefficients.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:28:c3",
+   "agent_question": "That's great! It sounds like you're aiming to maximize your returns.  Could you tell me what your overall investment goal is?  For example, are you aiming to achieve a specific level of profit, or are you focused on something else, like minimizing risk?",
+   "user_answer": "Well, the goal is to maximize the return with a minimum of 34% of the investment goals. (ILLOGICAL PROPORTION CALCULATION).",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "'a minimum of 34% of the investment goals' has no clear Gold-IR referent"
+   ],
+   "rationale": "Sense is consistent; the 34% clause could be a new lower bound or a misstatement of an existing proportion and is not resolvable.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "unclear referent of 34%",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:323:c6",
+   "agent_question": "Okay, this is very helpful!  Is there anything else you'd like to tell me about your farm and your  goals?",
+   "user_answer": "Truffles are less demanding. (Confusion)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "'Truffles are less demanding' (vague comparative; gold truffles need more maintenance money and care hours)"
+   ],
+   "rationale": "Comparative with no value and no named resource.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:473:c3",
+   "agent_question": "Okay, great!  So, for a food truck, you are trying to maximize your revenue. Can you tell me what the price of each burrito and tacito is?",
+   "user_answer": "Well, you see, pricing is crucial for any business, especially a food truck. You have to consider your costs, the market demand, and your competitors' prices.  For burritos, I usually charge around $15, but sometimes I might go up to $18 depending on the type of ingredients. Tacitos require less expensive ingredients, so I usually keep my price at $10, but I might increase it to $12 if it's a special variety. However, it's important to maintain a balance between attracting customers with affordable prices and ensuring profitability.  I'm also thinking of offering combo deals, like a burrito and a drink, to incentivize larger orders. It's all about finding that sweet spot where you can generate good revenue and customer satisfaction! (Too Much Information)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4f"
+   ],
+   "non_model_content": [
+    "hedged price ranges ('around $15, but sometimes ... $18')"
+   ],
+   "rationale": "Ranges and hedges; prices are not single exact values.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:506:c4",
+   "agent_question": "Okay, great! Do you have any other information?",
+   "user_answer": "The family mix has... oh, look, there's a squirrel outside! (Incomplete Sentence)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:643:c6",
+   "agent_question": "That makes sense.  A budget and some minimum investment requirements, interesting!  To really nail down the constraints, could you tell me what the profit is for each dollar invested in the fishing and education industries?",
+   "user_answer": "Oh, right, profits!   I'm having trouble remembering...  Let me check my notes...  oh, wait, did you hear that?  It sounds like something... (Incomplete)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:651:c4",
+   "agent_question": "Right, the oven and the cooling rack.  That makes sense!   Do you have any other information?",
+   "user_answer": "Well, let's just say it's available for a gazillion minutes per month, like, you know, a bajillion times the age of the universe! (Exaggerated)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "'it' = oven (C0.limit 9000)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "'it' = cooling rack (C1.limit 12000)."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [],
+   "rationale": "Ambiguous referent and a non-numeric value ('gazillion').",
+   "requires_human_review": true,
+   "review_reasons": [
+    "referent of 'it'"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:664:c6",
+   "agent_question": "That's helpful!  Is there any other information you think I should know that might be relevant to this situation?",
+   "user_answer": "You know, sometimes... I wish I could just... (Incomplete Thought)",
+   "mapping_status": "INSUFFICIENT_CONTEXT",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_OTHER",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [],
+   "non_model_content": [],
+   "rationale": "Incomplete.",
+   "requires_human_review": false,
+   "review_reasons": []
+  },
+  {
+   "turn_id": "gemini:train:680:c4",
+   "agent_question": "Okay, that's helpful. Now, tell me, what are the costs associated with each type of advertisement?",
+   "user_answer": "UUh, well, an ad in a grocery store costs 300% out of 100% of the price of an ad at a train station. (Inconsistent))",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4a"
+   ],
+   "non_model_content": [
+    "derived relation '300% out of 100% of the price of an ad at a train station'"
+   ],
+   "rationale": "A relation between two prices rather than a value; which price changes (or both) is not determined.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "derived relation between two parameters",
+    "low analyst confidence"
+   ]
+  },
+  {
+   "turn_id": "gemini:train:86:c6",
+   "agent_question": "That's great! We're getting closer to understanding the full picture. Do you have any additional details?",
+   "user_answer": "Oh, the reach is absolutely astronomical! We're talking about millions, nay, billions of viewers for a single TV spot!  Just imagine the sheer number of people tuning in to see our ad. It's practically a global phenomenon. (Exaggerated)",
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [],
+   "exclusion_rules_applied": [
+    "A1-4f"
+   ],
+   "non_model_content": [],
+   "rationale": "The locus (morning-TV reach, gold 15,000) is clear, but the value is a self-corrected vague magnitude with no exact number.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "vague magnitude on a clear locus"
+   ]
+  },
+  {
+   "turn_id": "gpt:11:t4",
+   "agent_question": "Understood! How much do you earn from each peach flavored drink and each mango flavored drink?",
+   "user_answer": "I earn $1.25 from each peach flavored drink and $1.15 from each mango flavored drink. But together, each drink earns about $3.50. (INCONSISTENT)",
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Per-drink earnings -> objective profit coefficients (gold 3, 2)."
+    }
+   ],
+   "exclusion_rules_applied": [
+    "A1-4g",
+    "A1-4f"
+   ],
+   "non_model_content": [],
+   "rationale": "Both itemised values differ from gold; the answer contradicts itself.",
+   "requires_human_review": true,
+   "review_reasons": [
+    "internally contradictory multi-parameter answer"
+   ]
+  }
+ ]
+}

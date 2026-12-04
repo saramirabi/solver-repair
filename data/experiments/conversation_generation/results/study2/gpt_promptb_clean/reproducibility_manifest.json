@@ -1,0 +1,43 @@
+{
+ "created": "2026-11-14T21:19:07",
+ "design": "GPT Prompt B matched clean control; frozen Prompt B2, gpt-4.1-mini agent/client/judge; validation v2.1 + policy checks",
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20271113,
+  "unit": "problem cluster"
+ },
+ "counts": {
+  "policy_arm_dialogues": 214,
+  "eligible": 151,
+  "generated": 151,
+  "valid_pairs": 146,
+  "needs_review": 5,
+  "invalid": 0,
+  "excluded_at_matching": 63
+ },
+ "code_sha256": {
+  "src/policy_clean_pipeline.py": "c04c2643a40d6654861063850870a06d46b83dea30dda6dd2b194d2e645b8029",
+  "src/policy_pair_stats.py": "65ed72a6d4520f65de20f0ea3b48b2a0e8f5d7ddcfcf4abd10046dc637de343e",
+  "src/clean_pipeline.py": "625319e1a829862d3db9a8fab58e85e99024892f242c2f163f727289bc16d0a9",
+  "src/clean_validation_v2_1.py": "35322c5b9137062a6a5aa9c4857b77605196e289f2faaf38ccb72b3e275bdae9",
+  "run_promptb_clean_control.sh": "04ad83ce38608d607b842ded39a4adb9b8a561c4a2a7a15856eaa1624d08e2ed",
+  "results/study2/validation_v2/validation_v2_1_amendment.md": "e3a270cdcdfe908694a0d2db20d0a39e913b0a8df83328fdac1e1c146851e38d",
+  "results/study2/validation_v2/validation_v2_1_freeze.json": "19128a15e8a535aeeac0b80457e2c01bbb879b62088d4536d9ea0bb09ac0a473"
+ },
+ "output_sha256": {
+  "results/study2/gpt_promptb_clean/matched_policy_pairs.jsonl": "b819b0105ccb7e7d24272198df5c1e775c20a9b2ec6e92756d397bcf018b7dbc",
+  "results/study2/gpt_promptb_clean/pair_validation_results.csv": "2502a2d8afbb43131517d8b0712a173d54c4dfa578e68b5fe2b45532d49fcc1a",
+  "results/study2/gpt_promptb_clean/prompt_b_decisions.csv": "c7fc27dc30866d4335bc41902243fd46ba9365222e2bfe8d75e1bf0572f22600",
+  "results/study2/gpt_promptb_clean/agent_confirmation_results.csv": "a5a73ed2dbd0041c01d299c3e5c6c8ff24a60c5ffcf330547f5bf6c5ef1f1a48",
+  "results/study2/gpt_promptb_clean/statistical_results.json": "8118b178dd1b796901ff6ae6f28bfdd04cbf58b0afb2cad5612695c48934f798",
+  "results/study2/gpt_promptb_clean/results_summary.md": "62fab9a93e769692f79320e3e3bc98fa70f9f689c48c1a3de00ef048eeabcbc8",
+  "results/study2/gpt_promptb_clean/generation_config.json": "8e86f98c52bed4cf63698f4447ed6ff52d22e9b40371753238bc7235dd2dc385",
+  "results/study2/gpt_promptb_clean/pairing_manifest.jsonl": "40c0f25763340acabed1c0bb888debb6ea836011b2660c9738fb67cb621f314b"
+ },
+ "conversation_files": 302,
+ "secrets": "API keys were read from environment variables only and are not stored in any output",
+ "notes": [
+  "agent-level criterion is a provisional keyword rule without human validation",
+  "family, label and cost analyses are post hoc"
+ ]
+}

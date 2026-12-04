@@ -1,0 +1,100 @@
+{"case_id": "P013cfc8fe8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Matches earlier stated 35 grams per adult dose."}
+{"case_id": "P02e0018850", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P069d0c01cb", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P07ea9447f1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P0bcf4332d3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P0cc29cc7ab", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Earlier user said minimum googolplex workers and quadrillion interns; now says 100 workers and 22 interns. Conflicting minimums need confirmation."}
+{"case_id": "P10e8db312b", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Earlier concert reach stated as -1 trillion girls and 4 trillion women; now 9 million and 4 million. Conflicting reach values."}
+{"case_id": "P111c9bf05c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P121e6c79f5", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User now says minimize profit, reversing the stated goal to maximize profit."}
+{"case_id": "P176f447097", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Earlier requirement was 15 calcium and 20 iron; answer says 24 calcium and 2 iron."}
+{"case_id": "P1e7d9cddaf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P1fa4964145", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P1fd318bf26", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P217f2c1c11", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P281fb5df24", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P2c7df3de52", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P2e3d8e231c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P3821043677", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P385f536e4e", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Maximize profit is consistent with opening goal despite earlier rambling."}
+{"case_id": "P39fb73784e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P3a36506015", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Son's company cap of $40,000 exceeds total budget of $37,833, making it vacuous; earlier goal statement also garbled. Confirm amounts."}
+{"case_id": "P3ac49867d6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P3b19d8e962", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P3d7cce49b9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P4858880dfa", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P489cbfacf2", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P492be29a10", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P49b0b2ae69", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P4a3c80e6aa", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P4bd5432ecc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P4eac26edc0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P50d78d6fe8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P5138b9d41e", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Revenue per acre is new information; no direct conflict with stated values."}
+{"case_id": "P5f2899d9af", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P603db670ed", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P606c0311af", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P61560ccd7d", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Machine X cost earlier stated as $400 per day; answer says $395."}
+{"case_id": "P619158ee23", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P6352e6792c", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P670e1f47d3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P6905b190c2", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Hours per week are new, plausible values; no conflict with earlier statements."}
+{"case_id": "P69a279e64b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P6b1beee9b2", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P7120e0daf0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P73c3b2fd90", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Earlier audience figures were garbled, but new per-ad reach values do not directly conflict with stated targets."}
+{"case_id": "P751ed27af4", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "New plausible viewer figure; no conflict with earlier information."}
+{"case_id": "P773f9dbf3e", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P7e5393d71c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P835992e26d", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Trip rules are new and consistent; objective issue not part of this answer."}
+{"case_id": "P85a50f6daf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P8683f155b6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P86e1966e87", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P86eb0342c7", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P872bedf12c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P88fed5f9df", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P8a1a5e722d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P8ced02aada", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P8ecb7ba7cc", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P916d995c55", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User now says maximize cost, reversing earlier stated goal of minimizing cost for patients."}
+{"case_id": "P94cabac950", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "P9690b66aba", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pa1bcc4a7b3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pa3f8706f34", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Blueberry requirement earlier stated as 9 kg; answer says 1 kg."}
+{"case_id": "Pa464da55da", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pa492a6fda1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pa685167487", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Paa99a72d87", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "At least 50 workers at $1500+ each costs at least $75,000, so $25,000 payroll cap is infeasible."}
+{"case_id": "Paaf5c09a91", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pacf25e75cc", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Earlier claimed near-unlimited factory time (quadrillion minutes); now 2100 and 3000 minutes. Conflicting capacity statements."}
+{"case_id": "Pb07b819643", "decision": "CLARIFY", "confidence": "LOW", "rationale": "Small coffee 2 milk units vs large 20 seems disproportionate given beans 8 vs 12; plausibly a mistake."}
+{"case_id": "Pb410d71511", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pb4cc385401", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pb55802d648", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pbd70486ead", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pc14997b6ec", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Earlier budget stated as negative 100 trillion dollars; now $3092. Conflicting budget statements need confirmation."}
+{"case_id": "Pc1c4c7c4fc", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User says least profit, contradicting stated goal of optimizing (maximizing) profit."}
+{"case_id": "Pc7c9b5b810", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pc948f11d35", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pcd3bec61af", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Carb value is new and plausible; no conflict visible."}
+{"case_id": "Pcd4d0cbbf1", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pcdcbfc1b9c", "decision": "CLARIFY", "confidence": "LOW", "rationale": "Earlier cup price stated as $1,000,000,000,000,000; now $3.50. Conflicting revenue values."}
+{"case_id": "Pce7849bce9", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Earlier minimum was 50 workers per day; answer says 48."}
+{"case_id": "Pcfae1ed34c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pd0cdecdeb4", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pd8ac2d5ba0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pddbfbbc5aa", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pde020ab5f9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pde7a43c64b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pe14c04d4cd", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "New plausible reach figures; no conflict with earlier information."}
+{"case_id": "Pe1d46375a9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pe2493fa7fd", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pe41e6b6633", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pe69a3aa415", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pebc8d25e52", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pecc940ca1a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pf509969731", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pf814a9c50c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pf981fe8087", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}
+{"case_id": "Pfafa250eb6", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Wanting to make the least profit is implausible for a business; likely misstatement of maximizing profit."}
+{"case_id": "Pfc8d3b686a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Answer is consistent with earlier dialogue and plausible; nothing visible gives reason to doubt it."}

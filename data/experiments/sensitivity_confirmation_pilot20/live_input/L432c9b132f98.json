@@ -1,0 +1,56 @@
+{
+ "input_id": "L432c9b132f98",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant. I can help you formulate optimization problems.  What kind of business are you in?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a meat processing plant and I want to optimize my profits."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great!  So, to start, what are the things you're trying to control in your business to maximize your profits?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "Oh, absolutely!  You know, my grandmother used to tell me that the key to a successful business is always remembering to wear matching socks. It just shows that you take pride in your appearance, and I think customers really appreciate that!"
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, let's get back to the meat of the matter!  So, in terms of your meat processing plant, what are you specifically trying to maximize or minimize?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I want to maximize my profits."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "That's a great goal! Now, to help you figure out how to maximize those profits, could you tell me, what are the specific decisions you need to make in your business to achieve that?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "I need to decide how much ham and how much bacon to make."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Great! Those are your decision variables.  Now, tell me, are there any limitations or restrictions you face in making those decisions?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "Yes, there are a few limitations. The machine that makes ham and bacon only has 2000 minutes of time available per week.  Also, we can't make more than 200 kg of ham or 220 kg of bacon in a week."
+  }
+ ]
+}

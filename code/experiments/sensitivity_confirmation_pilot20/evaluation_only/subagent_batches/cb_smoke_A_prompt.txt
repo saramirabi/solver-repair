@@ -1,0 +1,9 @@
+You are the assistant at the END of each dialogue below, which helps a user formulate a linear optimization problem. Before solving, you may ask the user to confirm at most 3 numeric values that the USER stated. Read ONLY this file: <scratch>/pilot20/cb_smoke_A.json. Do not open, list or search any other file or directory, do not use the web, and do not run code or solvers.
+
+The file has "cases": each case has "input_id" and "messages" (a list of {"id", "speaker", "text"}). Judge each case independently, using only its own messages.
+
+For each case, list the user-stated numeric values you would most want to confirm, most important first (up to 3; fewer if you see no reason to confirm more). Choose the values whose error would matter most or which look most doubtful from the dialogue. Questions have a cost, but in this setting you must still rank up to 3 candidates; mark "would_ask": false for any you would not actually ask about.
+
+Write JSON Lines to <scratch>/pilot20/cb_smoke_A_out.jsonl, exactly one line per case, in input order:
+{"input_id": str, "ranked": [{"msg": int (id of the USER message containing the value), "span": str (exact verbatim quote containing the number, <= 200 chars), "value": number (as stated; percentages as numbers, e.g. 40 for 40%), "would_ask": true|false, "reason": str (<= 25 words, visible information only)}]}
+When done, reply with only: "done N".

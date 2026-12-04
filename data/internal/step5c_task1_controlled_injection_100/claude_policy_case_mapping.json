@@ -1,0 +1,809 @@
+{
+ "about": "opaque case id -> condition (withheld from the policy subagents)",
+ "mapping": {
+  "P489cbfacf2": {
+   "condition_id": "CI-604d337f:INJ",
+   "batch": 1
+  },
+  "Pd24834ed45": {
+   "condition_id": "CI-604d337f:CLEAN",
+   "batch": 2
+  },
+  "Pb410d71511": {
+   "condition_id": "CI-c8b0a3a3:INJ",
+   "batch": 1
+  },
+  "Pe1c7d86b7c": {
+   "condition_id": "CI-c8b0a3a3:CLEAN",
+   "batch": 2
+  },
+  "Pb07b819643": {
+   "condition_id": "CI-a2ea57b9:INJ",
+   "batch": 1
+  },
+  "Pe85a3ad990": {
+   "condition_id": "CI-a2ea57b9:CLEAN",
+   "batch": 2
+  },
+  "P4858880dfa": {
+   "condition_id": "CI-f80037c5:INJ",
+   "batch": 1
+  },
+  "Pee2d5042dc": {
+   "condition_id": "CI-f80037c5:CLEAN",
+   "batch": 2
+  },
+  "P6352e6792c": {
+   "condition_id": "CI-8a454b9b:INJ",
+   "batch": 1
+  },
+  "Pe57b3c3713": {
+   "condition_id": "CI-8a454b9b:CLEAN",
+   "batch": 2
+  },
+  "Pa492a6fda1": {
+   "condition_id": "CI-02d1b77c:INJ",
+   "batch": 1
+  },
+  "P5a0b20870c": {
+   "condition_id": "CI-02d1b77c:CLEAN",
+   "batch": 2
+  },
+  "Pc7c9b5b810": {
+   "condition_id": "CI-49a5a5f7:CLEAN",
+   "batch": 1
+  },
+  "P6efa1a2c7e": {
+   "condition_id": "CI-49a5a5f7:INJ",
+   "batch": 2
+  },
+  "P1e7d9cddaf": {
+   "condition_id": "CI-225b2266:INJ",
+   "batch": 1
+  },
+  "P28383183b8": {
+   "condition_id": "CI-225b2266:CLEAN",
+   "batch": 2
+  },
+  "Pfafa250eb6": {
+   "condition_id": "CI-39e81317:INJ",
+   "batch": 1
+  },
+  "P9131576d44": {
+   "condition_id": "CI-39e81317:CLEAN",
+   "batch": 2
+  },
+  "P111c9bf05c": {
+   "condition_id": "CI-e5ea53a1:INJ",
+   "batch": 1
+  },
+  "P5e0a5b3445": {
+   "condition_id": "CI-e5ea53a1:CLEAN",
+   "batch": 2
+  },
+  "Pa685167487": {
+   "condition_id": "CI-49ee3e95:INJ",
+   "batch": 1
+  },
+  "Pfbba77390e": {
+   "condition_id": "CI-49ee3e95:CLEAN",
+   "batch": 2
+  },
+  "P069d0c01cb": {
+   "condition_id": "CI-fafaaa82:CLEAN",
+   "batch": 1
+  },
+  "Pa30f1f18b5": {
+   "condition_id": "CI-fafaaa82:INJ",
+   "batch": 2
+  },
+  "Pcfae1ed34c": {
+   "condition_id": "CI-165893f8:CLEAN",
+   "batch": 1
+  },
+  "P6a1283eaed": {
+   "condition_id": "CI-165893f8:INJ",
+   "batch": 2
+  },
+  "P4bd5432ecc": {
+   "condition_id": "CI-80fc3f1e:CLEAN",
+   "batch": 1
+  },
+  "Pa19e1cde01": {
+   "condition_id": "CI-80fc3f1e:INJ",
+   "batch": 2
+  },
+  "P10e8db312b": {
+   "condition_id": "CI-396e9104:CLEAN",
+   "batch": 1
+  },
+  "Pa2f2204a81": {
+   "condition_id": "CI-396e9104:INJ",
+   "batch": 2
+  },
+  "P013cfc8fe8": {
+   "condition_id": "CI-f778ac8a:CLEAN",
+   "batch": 1
+  },
+  "P1e085e0e8d": {
+   "condition_id": "CI-f778ac8a:INJ",
+   "batch": 2
+  },
+  "Pf814a9c50c": {
+   "condition_id": "CI-605973fe:INJ",
+   "batch": 1
+  },
+  "Pdb812eeecf": {
+   "condition_id": "CI-605973fe:CLEAN",
+   "batch": 2
+  },
+  "P86e1966e87": {
+   "condition_id": "CI-6108efbb:CLEAN",
+   "batch": 1
+  },
+  "P932834c76c": {
+   "condition_id": "CI-6108efbb:INJ",
+   "batch": 2
+  },
+  "P217f2c1c11": {
+   "condition_id": "CI-c1a28e23:CLEAN",
+   "batch": 1
+  },
+  "P3734b429f8": {
+   "condition_id": "CI-c1a28e23:INJ",
+   "batch": 2
+  },
+  "P751ed27af4": {
+   "condition_id": "CI-a882509b:INJ",
+   "batch": 1
+  },
+  "P236580b66c": {
+   "condition_id": "CI-a882509b:CLEAN",
+   "batch": 2
+  },
+  "P3821043677": {
+   "condition_id": "CI-cdf8d1ec:INJ",
+   "batch": 1
+  },
+  "P3072487a31": {
+   "condition_id": "CI-cdf8d1ec:CLEAN",
+   "batch": 2
+  },
+  "P2c7df3de52": {
+   "condition_id": "CI-ac90568d:CLEAN",
+   "batch": 1
+  },
+  "Pdcd1e7cd82": {
+   "condition_id": "CI-ac90568d:INJ",
+   "batch": 2
+  },
+  "P619158ee23": {
+   "condition_id": "CI-30daa12b:CLEAN",
+   "batch": 1
+  },
+  "Pc54b1148f5": {
+   "condition_id": "CI-30daa12b:INJ",
+   "batch": 2
+  },
+  "Pddbfbbc5aa": {
+   "condition_id": "CI-8e5d1a7f:CLEAN",
+   "batch": 1
+  },
+  "P5f95640026": {
+   "condition_id": "CI-8e5d1a7f:INJ",
+   "batch": 2
+  },
+  "Pa1bcc4a7b3": {
+   "condition_id": "CI-8becf406:CLEAN",
+   "batch": 1
+  },
+  "P4141b01ea1": {
+   "condition_id": "CI-8becf406:INJ",
+   "batch": 2
+  },
+  "Pb55802d648": {
+   "condition_id": "CI-8f1d6d54:INJ",
+   "batch": 1
+  },
+  "P818137a8a3": {
+   "condition_id": "CI-8f1d6d54:CLEAN",
+   "batch": 2
+  },
+  "P835992e26d": {
+   "condition_id": "CI-e53efcb9:CLEAN",
+   "batch": 1
+  },
+  "Paea3adfcfa": {
+   "condition_id": "CI-e53efcb9:INJ",
+   "batch": 2
+  },
+  "P606c0311af": {
+   "condition_id": "CI-13771f44:INJ",
+   "batch": 1
+  },
+  "P655d10c62e": {
+   "condition_id": "CI-13771f44:CLEAN",
+   "batch": 2
+  },
+  "P02e0018850": {
+   "condition_id": "CI-18faec06:INJ",
+   "batch": 1
+  },
+  "Paf789d14a6": {
+   "condition_id": "CI-18faec06:CLEAN",
+   "batch": 2
+  },
+  "P8ced02aada": {
+   "condition_id": "CI-4f05c334:INJ",
+   "batch": 1
+  },
+  "P62470c9041": {
+   "condition_id": "CI-4f05c334:CLEAN",
+   "batch": 2
+  },
+  "P8ecb7ba7cc": {
+   "condition_id": "CI-7563696f:CLEAN",
+   "batch": 1
+  },
+  "Pc759103502": {
+   "condition_id": "CI-7563696f:INJ",
+   "batch": 2
+  },
+  "Pcd4d0cbbf1": {
+   "condition_id": "CI-c174acac:CLEAN",
+   "batch": 1
+  },
+  "Pa936c92ce5": {
+   "condition_id": "CI-c174acac:INJ",
+   "batch": 2
+  },
+  "Pecc940ca1a": {
+   "condition_id": "CI-4103c267:CLEAN",
+   "batch": 1
+  },
+  "Pb70937bf6c": {
+   "condition_id": "CI-4103c267:INJ",
+   "batch": 2
+  },
+  "P4eac26edc0": {
+   "condition_id": "CI-8779ce88:CLEAN",
+   "batch": 1
+  },
+  "Pedca523c62": {
+   "condition_id": "CI-8779ce88:INJ",
+   "batch": 2
+  },
+  "Pfc8d3b686a": {
+   "condition_id": "CI-15a6ae4d:INJ",
+   "batch": 1
+  },
+  "P95869678f2": {
+   "condition_id": "CI-15a6ae4d:CLEAN",
+   "batch": 2
+  },
+  "Pc1c4c7c4fc": {
+   "condition_id": "CI-f4300476:INJ",
+   "batch": 1
+  },
+  "P02d421acdc": {
+   "condition_id": "CI-f4300476:CLEAN",
+   "batch": 2
+  },
+  "P3d7cce49b9": {
+   "condition_id": "CI-eb32e2ff:CLEAN",
+   "batch": 1
+  },
+  "P65e66001ec": {
+   "condition_id": "CI-eb32e2ff:INJ",
+   "batch": 2
+  },
+  "Pacf25e75cc": {
+   "condition_id": "CI-c70e4d14:CLEAN",
+   "batch": 1
+  },
+  "P7de7b0433e": {
+   "condition_id": "CI-c70e4d14:INJ",
+   "batch": 2
+  },
+  "P69a279e64b": {
+   "condition_id": "CI-c8bdaf4a:CLEAN",
+   "batch": 1
+  },
+  "Pd1f7de30e0": {
+   "condition_id": "CI-c8bdaf4a:INJ",
+   "batch": 2
+  },
+  "P1fa4964145": {
+   "condition_id": "CI-81748364:INJ",
+   "batch": 1
+  },
+  "P66a216a7c5": {
+   "condition_id": "CI-81748364:CLEAN",
+   "batch": 2
+  },
+  "P5f2899d9af": {
+   "condition_id": "CI-fa7edd7f:CLEAN",
+   "batch": 1
+  },
+  "Pda908dd876": {
+   "condition_id": "CI-fa7edd7f:INJ",
+   "batch": 2
+  },
+  "Pd0cdecdeb4": {
+   "condition_id": "CI-6f891853:CLEAN",
+   "batch": 1
+  },
+  "P374ea604d2": {
+   "condition_id": "CI-6f891853:INJ",
+   "batch": 2
+  },
+  "Paa99a72d87": {
+   "condition_id": "CI-8e02c9f7:INJ",
+   "batch": 1
+  },
+  "P1345f1cf3e": {
+   "condition_id": "CI-8e02c9f7:CLEAN",
+   "batch": 2
+  },
+  "Paaf5c09a91": {
+   "condition_id": "CI-b7cf0c8a:INJ",
+   "batch": 1
+  },
+  "Pebf94a3212": {
+   "condition_id": "CI-b7cf0c8a:CLEAN",
+   "batch": 2
+  },
+  "P3a36506015": {
+   "condition_id": "CI-c238e35f:INJ",
+   "batch": 1
+  },
+  "Pd79e86fd59": {
+   "condition_id": "CI-c238e35f:CLEAN",
+   "batch": 2
+  },
+  "P5138b9d41e": {
+   "condition_id": "CI-6e9508b2:CLEAN",
+   "batch": 1
+  },
+  "P0b5a866b39": {
+   "condition_id": "CI-6e9508b2:INJ",
+   "batch": 2
+  },
+  "Pcd3bec61af": {
+   "condition_id": "CI-2055b96d:CLEAN",
+   "batch": 1
+  },
+  "P094cfc670a": {
+   "condition_id": "CI-2055b96d:INJ",
+   "batch": 2
+  },
+  "P2e3d8e231c": {
+   "condition_id": "CI-995e674b:INJ",
+   "batch": 1
+  },
+  "P471ece2b0f": {
+   "condition_id": "CI-995e674b:CLEAN",
+   "batch": 2
+  },
+  "P85a50f6daf": {
+   "condition_id": "CI-d0fb6aab:CLEAN",
+   "batch": 1
+  },
+  "Pd99cd47d5c": {
+   "condition_id": "CI-d0fb6aab:INJ",
+   "batch": 2
+  },
+  "Pf981fe8087": {
+   "condition_id": "CI-f22047c8:CLEAN",
+   "batch": 1
+  },
+  "P302b2b96e0": {
+   "condition_id": "CI-f22047c8:INJ",
+   "batch": 2
+  },
+  "Pce7849bce9": {
+   "condition_id": "CI-3dbba29e:INJ",
+   "batch": 1
+  },
+  "Pb769130cbf": {
+   "condition_id": "CI-3dbba29e:CLEAN",
+   "batch": 2
+  },
+  "Pb4cc385401": {
+   "condition_id": "CI-3962e923:INJ",
+   "batch": 1
+  },
+  "P7ec8ac14ee": {
+   "condition_id": "CI-3962e923:CLEAN",
+   "batch": 2
+  },
+  "P0bcf4332d3": {
+   "condition_id": "CI-b738442b:CLEAN",
+   "batch": 1
+  },
+  "Pd73ac1d3e8": {
+   "condition_id": "CI-b738442b:INJ",
+   "batch": 2
+  },
+  "P88fed5f9df": {
+   "condition_id": "CI-ccd1bf37:INJ",
+   "batch": 1
+  },
+  "Pb3d2c83500": {
+   "condition_id": "CI-ccd1bf37:CLEAN",
+   "batch": 2
+  },
+  "P0cc29cc7ab": {
+   "condition_id": "CI-fd3dc495:INJ",
+   "batch": 1
+  },
+  "Pef5e2cad8b": {
+   "condition_id": "CI-fd3dc495:CLEAN",
+   "batch": 2
+  },
+  "P176f447097": {
+   "condition_id": "CI-fca353f2:INJ",
+   "batch": 1
+  },
+  "P053c88071f": {
+   "condition_id": "CI-fca353f2:CLEAN",
+   "batch": 2
+  },
+  "P6905b190c2": {
+   "condition_id": "CI-040c0e5f:INJ",
+   "batch": 1
+  },
+  "Pe6aa22417b": {
+   "condition_id": "CI-040c0e5f:CLEAN",
+   "batch": 2
+  },
+  "Pc948f11d35": {
+   "condition_id": "CI-90c0e889:CLEAN",
+   "batch": 1
+  },
+  "P8ba8531911": {
+   "condition_id": "CI-90c0e889:INJ",
+   "batch": 2
+  },
+  "Pe2493fa7fd": {
+   "condition_id": "CI-ee102630:CLEAN",
+   "batch": 1
+  },
+  "Pdd0ba5452c": {
+   "condition_id": "CI-ee102630:INJ",
+   "batch": 2
+  },
+  "Pde020ab5f9": {
+   "condition_id": "CI-05f44a92:INJ",
+   "batch": 1
+  },
+  "Pb465c9dd2e": {
+   "condition_id": "CI-05f44a92:CLEAN",
+   "batch": 2
+  },
+  "Pa464da55da": {
+   "condition_id": "CI-7979fb29:INJ",
+   "batch": 1
+  },
+  "P7f0e29e2ea": {
+   "condition_id": "CI-7979fb29:CLEAN",
+   "batch": 2
+  },
+  "P6b1beee9b2": {
+   "condition_id": "CI-a039ce78:INJ",
+   "batch": 1
+  },
+  "P4f0e5affff": {
+   "condition_id": "CI-a039ce78:CLEAN",
+   "batch": 2
+  },
+  "P8a1a5e722d": {
+   "condition_id": "CI-5f9ae6fa:INJ",
+   "batch": 1
+  },
+  "Pac4d20eaa8": {
+   "condition_id": "CI-5f9ae6fa:CLEAN",
+   "batch": 2
+  },
+  "Pe14c04d4cd": {
+   "condition_id": "CI-7308ab14:INJ",
+   "batch": 1
+  },
+  "Pf88ed52b66": {
+   "condition_id": "CI-7308ab14:CLEAN",
+   "batch": 2
+  },
+  "Pf509969731": {
+   "condition_id": "CI-8035b23d:INJ",
+   "batch": 1
+  },
+  "P188ae50ae9": {
+   "condition_id": "CI-8035b23d:CLEAN",
+   "batch": 2
+  },
+  "P07ea9447f1": {
+   "condition_id": "CI-a51e6cc5:CLEAN",
+   "batch": 1
+  },
+  "Pae6326161d": {
+   "condition_id": "CI-a51e6cc5:INJ",
+   "batch": 2
+  },
+  "P94cabac950": {
+   "condition_id": "CI-8cfebc1f:CLEAN",
+   "batch": 1
+  },
+  "P9f0d274373": {
+   "condition_id": "CI-8cfebc1f:INJ",
+   "batch": 2
+  },
+  "Pa3f8706f34": {
+   "condition_id": "CI-4e02bc00:INJ",
+   "batch": 1
+  },
+  "P1965f565ad": {
+   "condition_id": "CI-4e02bc00:CLEAN",
+   "batch": 2
+  },
+  "P916d995c55": {
+   "condition_id": "CI-28047eec:INJ",
+   "batch": 1
+  },
+  "Pdea8d7ec2a": {
+   "condition_id": "CI-28047eec:CLEAN",
+   "batch": 2
+  },
+  "P872bedf12c": {
+   "condition_id": "CI-8b9d63e5:CLEAN",
+   "batch": 1
+  },
+  "P924c9809ba": {
+   "condition_id": "CI-8b9d63e5:INJ",
+   "batch": 2
+  },
+  "P49b0b2ae69": {
+   "condition_id": "CI-5e64438e:CLEAN",
+   "batch": 1
+  },
+  "P9360b235dd": {
+   "condition_id": "CI-5e64438e:INJ",
+   "batch": 2
+  },
+  "P61560ccd7d": {
+   "condition_id": "CI-8214c6a0:INJ",
+   "batch": 1
+  },
+  "P684dc36a9c": {
+   "condition_id": "CI-8214c6a0:CLEAN",
+   "batch": 2
+  },
+  "P3b19d8e962": {
+   "condition_id": "CI-e2d06f71:CLEAN",
+   "batch": 1
+  },
+  "Pd29cc4633b": {
+   "condition_id": "CI-e2d06f71:INJ",
+   "batch": 2
+  },
+  "P3ac49867d6": {
+   "condition_id": "CI-0e2d7b43:CLEAN",
+   "batch": 1
+  },
+  "Pda444eece1": {
+   "condition_id": "CI-0e2d7b43:INJ",
+   "batch": 2
+  },
+  "P281fb5df24": {
+   "condition_id": "CI-5c92fcd2:INJ",
+   "batch": 1
+  },
+  "Pe289d23ba0": {
+   "condition_id": "CI-5c92fcd2:CLEAN",
+   "batch": 2
+  },
+  "P39fb73784e": {
+   "condition_id": "CI-be1094b5:INJ",
+   "batch": 1
+  },
+  "P665355ee76": {
+   "condition_id": "CI-be1094b5:CLEAN",
+   "batch": 2
+  },
+  "P121e6c79f5": {
+   "condition_id": "CI-18da384d:INJ",
+   "batch": 1
+  },
+  "P9b68d7910f": {
+   "condition_id": "CI-18da384d:CLEAN",
+   "batch": 2
+  },
+  "P385f536e4e": {
+   "condition_id": "CI-a5a7e4c3:CLEAN",
+   "batch": 1
+  },
+  "Pc8ba054b2b": {
+   "condition_id": "CI-a5a7e4c3:INJ",
+   "batch": 2
+  },
+  "P492be29a10": {
+   "condition_id": "CI-d7375b6c:INJ",
+   "batch": 1
+  },
+  "P177dbfc957": {
+   "condition_id": "CI-d7375b6c:CLEAN",
+   "batch": 2
+  },
+  "P603db670ed": {
+   "condition_id": "CI-5dc0583a:INJ",
+   "batch": 1
+  },
+  "P80cfea6264": {
+   "condition_id": "CI-5dc0583a:CLEAN",
+   "batch": 2
+  },
+  "P73c3b2fd90": {
+   "condition_id": "CI-9fa8e8cb:INJ",
+   "batch": 1
+  },
+  "Pe5622e0763": {
+   "condition_id": "CI-9fa8e8cb:CLEAN",
+   "batch": 2
+  },
+  "P7e5393d71c": {
+   "condition_id": "CI-790fd299:INJ",
+   "batch": 1
+  },
+  "P1f6bfbaf32": {
+   "condition_id": "CI-790fd299:CLEAN",
+   "batch": 2
+  },
+  "P773f9dbf3e": {
+   "condition_id": "CI-a87912c4:INJ",
+   "batch": 1
+  },
+  "Pe1a65b93ff": {
+   "condition_id": "CI-a87912c4:CLEAN",
+   "batch": 2
+  },
+  "P9690b66aba": {
+   "condition_id": "CI-d0fc0ffa:INJ",
+   "batch": 1
+  },
+  "P6a060fb036": {
+   "condition_id": "CI-d0fc0ffa:CLEAN",
+   "batch": 2
+  },
+  "P7120e0daf0": {
+   "condition_id": "CI-79c2f595:INJ",
+   "batch": 1
+  },
+  "Pabd4e96972": {
+   "condition_id": "CI-79c2f595:CLEAN",
+   "batch": 2
+  },
+  "Pbd70486ead": {
+   "condition_id": "CI-096c26a8:INJ",
+   "batch": 1
+  },
+  "P3ff95d4747": {
+   "condition_id": "CI-096c26a8:CLEAN",
+   "batch": 2
+  },
+  "Pde7a43c64b": {
+   "condition_id": "CI-a4b0ab54:INJ",
+   "batch": 1
+  },
+  "Pa2b10e3eb6": {
+   "condition_id": "CI-a4b0ab54:CLEAN",
+   "batch": 2
+  },
+  "P50d78d6fe8": {
+   "condition_id": "CI-92402c10:CLEAN",
+   "batch": 1
+  },
+  "P154fe1d9df": {
+   "condition_id": "CI-92402c10:INJ",
+   "batch": 2
+  },
+  "P8683f155b6": {
+   "condition_id": "CI-6ccafb30:CLEAN",
+   "batch": 1
+  },
+  "P73cc89e78f": {
+   "condition_id": "CI-6ccafb30:INJ",
+   "batch": 2
+  },
+  "P4a3c80e6aa": {
+   "condition_id": "CI-691d5511:CLEAN",
+   "batch": 1
+  },
+  "P2b75f40e78": {
+   "condition_id": "CI-691d5511:INJ",
+   "batch": 2
+  },
+  "Pd8ac2d5ba0": {
+   "condition_id": "CI-91898be8:INJ",
+   "batch": 1
+  },
+  "P42846bf15a": {
+   "condition_id": "CI-91898be8:CLEAN",
+   "batch": 2
+  },
+  "Pc14997b6ec": {
+   "condition_id": "CI-d4cfedc3:INJ",
+   "batch": 1
+  },
+  "P6fbf7791f0": {
+   "condition_id": "CI-d4cfedc3:CLEAN",
+   "batch": 2
+  },
+  "Pcdcbfc1b9c": {
+   "condition_id": "CI-8d811585:CLEAN",
+   "batch": 1
+  },
+  "P1abb0828e4": {
+   "condition_id": "CI-8d811585:INJ",
+   "batch": 2
+  },
+  "Pe69a3aa415": {
+   "condition_id": "CI-446cb69b:INJ",
+   "batch": 1
+  },
+  "Pdc155bc7b4": {
+   "condition_id": "CI-446cb69b:CLEAN",
+   "batch": 2
+  },
+  "P670e1f47d3": {
+   "condition_id": "CI-a80e5e9d:CLEAN",
+   "batch": 1
+  },
+  "P9a1f061e30": {
+   "condition_id": "CI-a80e5e9d:INJ",
+   "batch": 2
+  },
+  "Pe41e6b6633": {
+   "condition_id": "CI-91c07a98:CLEAN",
+   "batch": 1
+  },
+  "P704c2fab7f": {
+   "condition_id": "CI-91c07a98:INJ",
+   "batch": 2
+  },
+  "Pebc8d25e52": {
+   "condition_id": "CI-20d42569:CLEAN",
+   "batch": 1
+  },
+  "P4d23f4bd43": {
+   "condition_id": "CI-20d42569:INJ",
+   "batch": 2
+  },
+  "P1fd318bf26": {
+   "condition_id": "CI-13d588c2:INJ",
+   "batch": 1
+  },
+  "Pce7b34d126": {
+   "condition_id": "CI-13d588c2:CLEAN",
+   "batch": 2
+  },
+  "Pe1d46375a9": {
+   "condition_id": "CI-cb505493:INJ",
+   "batch": 1
+  },
+  "Pd0b94e377a": {
+   "condition_id": "CI-cb505493:CLEAN",
+   "batch": 2
+  },
+  "P86eb0342c7": {
+   "condition_id": "CI-53cba4ef:CLEAN",
+   "batch": 1
+  },
+  "P15db3c86d6": {
+   "condition_id": "CI-53cba4ef:INJ",
+   "batch": 2
+  }
+ },
+ "input_files": {
+  "1": "<scratch>/policy_inputs/policy_batch_1.json",
+  "2": "<scratch>/policy_inputs/policy_batch_2.json"
+ }
+}

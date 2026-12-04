@@ -1,0 +1,99 @@
+{
+ "input_id": "M928b31447e31",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "Special Formula capsules",
+   "integer": true,
+   "span": "I can buy two different types of capsules: Special Formula and One Daily.",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "One Daily capsules",
+   "integer": true,
+   "span": "I can buy two different types of capsules: Special Formula and One Daily.",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I want to minimize the total cost of buying the capsules.",
+  "sense_msg": 17,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 0.5,
+    "span": "The Special Formula capsules cost $0.50 each",
+    "msg": 9,
+    "unit": "$ each"
+   },
+   {
+    "var": "x2",
+    "value": 0.35,
+    "span": "the One Daily capsules cost $0.35 each",
+    "msg": 9,
+    "unit": "$ each"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum vitamin A",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 4,
+     "span": "Each Special Formula capsule has 4 units of vitamin A and 5 units of vitamin B.",
+     "msg": 7,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 3,
+     "span": "One Daily capsules have 3 units of vitamin A and 7 units of vitamin B.",
+     "msg": 7,
+     "unit": "units"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 25,
+    "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B every day.",
+    "msg": 21,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum vitamin B",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 5,
+     "span": "Each Special Formula capsule has 4 units of vitamin A and 5 units of vitamin B.",
+     "msg": 7,
+     "unit": "units"
+    },
+    {
+     "var": "x2",
+     "value": 7,
+     "span": "One Daily capsules have 3 units of vitamin A and 7 units of vitamin B.",
+     "msg": 7,
+     "unit": "units"
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 40,
+    "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B every day.",
+    "msg": 21,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "User's 20%/50% 'totaling 120%' remark (msg 11) is unclear and not modeled as a constraint."
+}

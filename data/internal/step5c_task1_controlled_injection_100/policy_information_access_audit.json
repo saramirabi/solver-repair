@@ -1,0 +1,31 @@
+{
+ "deployable_policy_inputs": [
+  "dialogue prefix up to the target answer (user turns with generator annotations removed)",
+  "agent question",
+  "candidate answer"
+ ],
+ "never_given_to_deployable_policies": [
+  "Gold IR values",
+  "injection specifications",
+  "consequence labels",
+  "clean answer of the same conversation",
+  "later dialogue turns",
+  "problem statement"
+ ],
+ "B3_structure_assumption": "B3 uses the Gold-IR SKELETON (variables, constraint forms, integrality) as a stand-in for the agent's own formulation, and the Gold IR only to LOCATE which stated numbers fill which slots; every value it uses comes from the dialogue or the candidate answer. It abstains when any value is not yet stated. This is a structure/parsing oracle and must be reported as such.",
+ "claude_policy": {
+  "mechanism": "two background subagents with fresh contexts (no access to this session's conversation); each received one input file with opaque case ids, prefix, question and candidate answer; each conversation appears once per batch (complementary conditions in the two batches)",
+  "blinding_status": "ISOLATED_SUBAGENT_RESTRICTED_INPUTS_NOT_SANDBOXED",
+  "limits": [
+   "subagents had filesystem tools; they were instructed not to read other files but this was not technically enforced",
+   "the subagents are the same model family that wrote the injected answers",
+   "batch 1 initially stopped at a usage limit and was resumed from its saved state"
+  ],
+  "batches_completed": [
+   1,
+   2
+  ],
+  "n_decisions": 200
+ },
+ "oracle_policy": "ORACLE_CONSEQUENCE uses consequence labels: theoretical upper bound, not deployable"
+}

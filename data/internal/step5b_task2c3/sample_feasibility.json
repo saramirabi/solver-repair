@@ -1,0 +1,226 @@
+{
+ "about": "CANDIDATE counts from deterministic discovery; none is a verified error. Calibration uses the 13-problem pilot's PROVISIONAL AI-analyst adjudications (Task 2C-2), n is tiny; projections are indicative only.",
+ "levels": {
+  "problems_with_aligned_dialogues": 1060,
+  "conversations_aligned": 1078,
+  "answer_turns_total": 10490,
+  "candidates_total": 1383,
+  "candidates_aligned_with_features": 1333,
+  "candidates_nonpilot_aligned": 1316,
+  "provisionally_verified_errors": 5,
+  "human_confirmed_errors": 0,
+  "eligible_interventions_provisional": 1
+ },
+ "by_signal": {
+  "INJECTION_TAG+GOLD_NUMERIC_DEVIATION": 272,
+  "GOLD_NUMERIC_DEVIATION": 120,
+  "INJECTION_TAG": 732,
+  "VALIDATOR_ONLY_INCORRECT": 188,
+  "VALIDATOR_ONLY_INCORRECT+GOLD_NUMERIC_DEVIATION": 21
+ },
+ "by_mechanical_class": {
+  "NUMERIC_DEVIATION": 413,
+  "NO_MODEL_CONTENT": 599,
+  "NUMERIC_CONSISTENT": 164,
+  "WORDING_ONLY_CONSISTENT": 127,
+  "SENSE_CONFLICT": 30
+ },
+ "by_mappability_estimate": {
+  "AMBIGUOUS": 169,
+  "CLEARLY_UNMAPPABLE": 599,
+  "POTENTIALLY_MAPPABLE": 274,
+  "NO_MECHANICAL_DEVIATION": 291
+ },
+ "by_mappability_and_parameter_count": {
+  "AMBIGUOUS:SINGLE": 92,
+  "CLEARLY_UNMAPPABLE:None": 599,
+  "POTENTIALLY_MAPPABLE:MULTI": 125,
+  "NO_MECHANICAL_DEVIATION:None": 291,
+  "POTENTIALLY_MAPPABLE:SINGLE": 149,
+  "AMBIGUOUS:MULTI": 77
+ },
+ "requires_manual_review": 443,
+ "plausibility_flags": {
+  "flag_extreme_large": 58,
+  "flag_extreme_large,flag_negative": 41,
+  "flag_negative": 12,
+  "flag_percent_without_gold_percent": 66
+ },
+ "injected_only_by_mappability": {
+  "AMBIGUOUS": 124,
+  "CLEARLY_UNMAPPABLE": 544,
+  "NO_MECHANICAL_DEVIATION": 158,
+  "POTENTIALLY_MAPPABLE": 178
+ },
+ "by_source_tier": {
+  "gemini:TIER2_CONTENT_ONLY": 462,
+  "gemini:TIER1_ID_AND_CONTENT": 851,
+  "gpt:TIER1_ID_AND_CONTENT": 20
+ },
+ "distinct_problems_with_potentially_mappable": 248,
+ "distinct_problems_with_potentially_mappable_injected": 177,
+ "calibration_pilot": {
+  "records": [
+   {
+    "turn_id": "gemini:train:251:c5",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:282:c3",
+    "mechanical_class": "WORDING_ONLY_CONSISTENT",
+    "mappability_estimate": "NO_MECHANICAL_DEVIATION",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "VERIFIED_CORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_CORRECT",
+    "task2c2_mapping": "MAPPED_UNAMBIGUOUS"
+   },
+   {
+    "turn_id": "gemini:train:313:c4",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:33:c5",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:377:c3",
+    "mechanical_class": "SENSE_CONFLICT",
+    "mappability_estimate": "POTENTIALLY_MAPPABLE",
+    "parameter_count_estimate": "SINGLE",
+    "task2c2_correctness": "VERIFIED_INCORRECT",
+    "task2c2_eligibility": "ELIGIBLE_OBJECTIVE_SENSE",
+    "task2c2_mapping": "MAPPED_UNAMBIGUOUS"
+   },
+   {
+    "turn_id": "gemini:train:391:c4",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "POTENTIALLY_MAPPABLE",
+    "parameter_count_estimate": "MULTI",
+    "task2c2_correctness": "VERIFIED_INCORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "task2c2_mapping": "AMBIGUOUS_MAPPING"
+   },
+   {
+    "turn_id": "gemini:train:391:c5",
+    "mechanical_class": "NUMERIC_CONSISTENT",
+    "mappability_estimate": "NO_MECHANICAL_DEVIATION",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "VERIFIED_CORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_CORRECT",
+    "task2c2_mapping": "MAPPED_MULTIPLE_PARAMETERS"
+   },
+   {
+    "turn_id": "gemini:train:43:c4",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "POTENTIALLY_MAPPABLE",
+    "parameter_count_estimate": "MULTI",
+    "task2c2_correctness": "VERIFIED_INCORRECT",
+    "task2c2_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+    "task2c2_mapping": "MAPPED_MULTIPLE_PARAMETERS"
+   },
+   {
+    "turn_id": "gemini:train:462:c2",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "AMBIGUOUS",
+    "parameter_count_estimate": "MULTI",
+    "task2c2_correctness": "VERIFIED_INCORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "task2c2_mapping": "AMBIGUOUS_MAPPING"
+   },
+   {
+    "turn_id": "gemini:train:462:c5",
+    "mechanical_class": "NUMERIC_CONSISTENT",
+    "mappability_estimate": "NO_MECHANICAL_DEVIATION",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "VERIFIED_CORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_CORRECT",
+    "task2c2_mapping": "MAPPED_MULTIPLE_PARAMETERS"
+   },
+   {
+    "turn_id": "gemini:train:5:c4",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:616:c5",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "AMBIGUOUS",
+    "parameter_count_estimate": "MULTI",
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:654:c4",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gemini:train:674:c6",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "AMBIGUOUS",
+    "parameter_count_estimate": "MULTI",
+    "task2c2_correctness": "VERIFIED_INCORRECT",
+    "task2c2_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "task2c2_mapping": "AMBIGUOUS_MAPPING"
+   },
+   {
+    "turn_id": "gemini:train:72:c4",
+    "mechanical_class": "NO_MODEL_CONTENT",
+    "mappability_estimate": "CLEARLY_UNMAPPABLE",
+    "parameter_count_estimate": null,
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   },
+   {
+    "turn_id": "gpt:5:t5",
+    "mechanical_class": "NUMERIC_DEVIATION",
+    "mappability_estimate": "AMBIGUOUS",
+    "parameter_count_estimate": "SINGLE",
+    "task2c2_correctness": "UNDETERMINED",
+    "task2c2_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "task2c2_mapping": "UNMAPPABLE_ANSWER"
+   }
+  ],
+  "mappability_vs_task2c2_eligibility": {
+   "AMBIGUOUS -> NOT_ELIGIBLE_AMBIGUOUS": 2,
+   "AMBIGUOUS -> NOT_ELIGIBLE_UNMAPPABLE": 2,
+   "CLEARLY_UNMAPPABLE -> NOT_ELIGIBLE_UNMAPPABLE": 6,
+   "NO_MECHANICAL_DEVIATION -> NOT_ELIGIBLE_CORRECT": 3,
+   "POTENTIALLY_MAPPABLE -> ELIGIBLE_OBJECTIVE_SENSE": 1,
+   "POTENTIALLY_MAPPABLE -> MULTI_PARAMETER_REQUIRES_PROTOCOL": 1,
+   "POTENTIALLY_MAPPABLE -> NOT_ELIGIBLE_AMBIGUOUS": 1
+  }
+ },
+ "indicative_projection": {
+  "pilot_potentially_mappable_candidates": 3,
+  "pilot_of_which_mappable_after_adjudication": 2,
+  "corpus_potentially_mappable_injected_candidates": 178,
+  "naive_ratio_projection": 119,
+  "caveat": "Ratio from a pilot of a handful of cases; do NOT treat as an estimate with known precision. Requires the adjudication batch in the sampling plan."
+ }
+}

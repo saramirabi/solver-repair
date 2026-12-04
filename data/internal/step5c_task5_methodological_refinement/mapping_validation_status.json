@@ -1,0 +1,13 @@
+{
+ "package": {
+  "sample": "mapping_annotation_sample.csv",
+  "template": "mapping_annotation_template.csv",
+  "guidelines": "mapping_annotation_guidelines.md",
+  "n_items": 54,
+  "design": "one condition per conversation (no counterpart exposure), 2 independent annotators + adjudication"
+ },
+ "machine_audit": "none performed for accuracy claims; any machine audit would be labelled MACHINE_AUDIT and is not a substitute for human validation",
+ "status": "HUMAN_VALIDATION_PENDING",
+ "reason": "no human annotation files supplied; no agreement or accuracy computed",
+ "claim_allowed": "mapping COVERAGE only (184/200); mapping ACCURACY must not be claimed"
+}

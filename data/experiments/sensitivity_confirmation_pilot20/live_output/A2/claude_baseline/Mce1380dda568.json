@@ -1,0 +1,26 @@
+{
+ "input_id": "Mce1380dda568",
+ "ranked": [
+  {
+   "msg": 18,
+   "span": "We have 800 units of metal available.",
+   "value": 800,
+   "would_ask": true,
+   "reason": "Conflicts with earlier 850 units of metal; must resolve which is correct."
+  },
+  {
+   "msg": 16,
+   "span": "We have 750 units of acid available.",
+   "value": 750,
+   "would_ask": true,
+   "reason": "Earlier statement mixed 75% and 925 units; acid capacity is ambiguous."
+  },
+  {
+   "msg": 5,
+   "span": "for experiment beta, we need 5 units of metal and 4 units of acid",
+   "value": 5,
+   "would_ask": false,
+   "reason": "Resource coefficient; stated clearly, lower doubt."
+  }
+ ]
+}

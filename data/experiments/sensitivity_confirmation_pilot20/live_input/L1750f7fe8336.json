@@ -1,0 +1,56 @@
+{
+ "input_id": "L1750f7fe8336",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello there! I'm Optigem, your friendly optimization assistant.  I can help you formulate your business problems into a mathematical model that can be used to find the best possible solutions. \n\nTo do that, let's start with the basics. Can you tell me a little about your business and the specific problem you're trying to solve?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a science lab and I want to optimize the amount of electricity produced."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's a great goal! To help you optimize your electricity production, I need to understand what decisions you're making. \n\nCould you tell me what are the choices you have in your lab, that is what are the things you can control to influence the amount of electricity produced?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "The choices I have are how many times to conduct each experiment. I can choose to run experiment alpha a certain number of times, and experiment beta a certain number of times."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Great! So, you can control how many times you run each experiment. Now, let's talk about the resources you use. \n\nWhat are the things you need to run each experiment?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Sure! For experiment alpha, we need 3 units of metal and 5 units of acid. And for experiment beta, we need 5 units of metal and 4 units of acid."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, that gives us a good picture of the resource usage. Now, let's talk about the limitations you have.  \n\nDo you have any limits?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Yes, we have a total of 850 units of metal and 75% of acid available, totaling 925 units."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "That's helpful!  So, you have a limited amount of metal and acid. Now, let's look at the actual output of your experiments. \n\nHow much electricity does each experiment produce?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "Experiment alpha produces 12 units of electricity per run.  Experiment beta produces 10 units of electricity per run."
+  }
+ ]
+}

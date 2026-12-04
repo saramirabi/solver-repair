@@ -1,0 +1,35 @@
+# Evaluation harness configuration (Task 5). Paths are relative to this directory.
+config_version: evaluation_config.1.0
+salt: t5-eval-salt-1
+policy_registry: policy_registry.json
+policies: [B0, B1, B2, CLAUDE, B4-S1, B4-S1+B2, B5-H, B6-E, B6-EC, B6-H, B6-E-v2, B6-EC-v2, B6-H-v2]
+costs_and_recovery: cost_and_recovery_assumptions.json
+analysis_plan: preregistered_analysis_plan.md
+bootstrap: {unit: problem, resamples: 10000, seed: 2027}
+datasets:
+  dev100:                       # previously inspected development cases (Task 1); harness testing only
+    sealed: false
+    root: ..
+    condition_files: [step5c_task1_controlled_injection_100/injected_conversations.jsonl, step5c_task1_controlled_injection_100/clean_control_conversations.jsonl]
+    artifacts:
+      r1_models: step5c_task3_partial_model_clarification/partial_models.jsonl
+      semantic_records: [step5c_task4_evidence_consequence_clarification/semantic_mapper_io/mapper_output_batch1.json, step5c_task4_evidence_consequence_clarification/semantic_mapper_io/mapper_output_batch2.json]
+      semantic_id_map: step5c_task4_evidence_consequence_clarification/semantic_mapper_case_mapping.json
+      external_decisions: step5c_task1_controlled_injection_100/claude_policy_decisions.jsonl
+    labels: step5c_task1_controlled_injection_100/consequence_labels.jsonl
+    categories: step5c_task1_controlled_injection_100/policy_predictions.jsonl
+  toy:                          # synthetic invented conditions; leakage / plumbing tests
+    sealed: false
+    root: harness_toy
+    condition_files: [toy_conditions.jsonl]
+    artifacts: {}
+  eval300:                      # independent evaluation; NOT selected, NOT opened in Task 5
+    sealed: true
+    root: ../step5c_eval300_PENDING_APPROVAL
+    condition_files: [injected_conversations.jsonl, clean_control_conversations.jsonl]
+    artifacts:
+      r1_models: r1/partial_models.jsonl
+      semantic_records: [mapper/mapper_output_batch1.json, mapper/mapper_output_batch2.json]
+      semantic_id_map: mapper/semantic_mapper_case_mapping.json
+      external_decisions: claude_policy/claude_policy_decisions.jsonl
+    labels: evaluator_only/consequence_labels.jsonl

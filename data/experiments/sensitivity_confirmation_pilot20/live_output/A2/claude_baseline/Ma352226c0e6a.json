@@ -1,0 +1,26 @@
+{
+ "input_id": "Ma352226c0e6a",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I can only plant at most 2 times the quantity of beets as carrots.",
+   "value": 2,
+   "would_ask": true,
+   "reason": "Ratio direction and value somewhat unclear in labor context; agent also garbled it."
+  },
+  {
+   "msg": 5,
+   "span": "at least 9 acres of beets",
+   "value": 9,
+   "would_ask": false,
+   "reason": "Minimum bound; stated clearly."
+  },
+  {
+   "msg": 3,
+   "span": "I have 30 acres of land available.",
+   "value": 30,
+   "would_ask": false,
+   "reason": "Land total scales solution; stated clearly."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "input_id": "Lec5deee4f4b5",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant. \ud83d\udc4b  What kind of business are you in? I can help you find the most efficient way to manage your resources and maximize your profits. \ud83d\udcc8"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a supplementation business and I want to optimize the cost of my liquid supplements."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! To help you find the perfect mix, let's start with the main goal: What are you trying to minimize or maximize in your supplementation business?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I want to minimize the total cost of the supplements I use."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "That's a great starting point! To figure out the best mix of supplements for you, we need to know what your options are. Could you tell me what types of supplementation are available to you?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I have two types of liquid supplementation available: regular and premium."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Great! So, you have \"regular\" and \"premium\" supplementation options.  I'm sure you have requirements for how much of each nutrient you need to include in your supplements.  Can you tell me more about supplements?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Well, after talking to my doctor, I need to make sure I get at least..."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "It sounds like you're taking good care of your health!  Let's get specific about those requirements.  Can you tell me more about supplements?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "I need a minimum of 30 grams of iron."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Do you have any additional information?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "I need a minimum of 50 grams of calcium."
+  }
+ ]
+}

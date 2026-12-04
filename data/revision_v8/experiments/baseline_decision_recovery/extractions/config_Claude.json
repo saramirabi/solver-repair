@@ -1,0 +1,8 @@
+{
+ "dialogue_source": "Claude_output",
+ "extractor_provider": "anthropic",
+ "extractor_model": "claude-sonnet-5-5",
+ "prompt": "frozen extraction prompt (extract_model.load_prompt)",
+ "started": "2026-11-15T15:55:13",
+ "n": 213
+}

@@ -1,0 +1,16 @@
+{
+ "frozen_at_utc": "2026-11-08T07:33:28+00:00",
+ "labels_consulted_before_freeze": false,
+ "files": {
+  "b6_policy.py": "db51d597000f35b5aba802e9f4ce0683de0de92aa675cb0839014daa4b2ea8b0",
+  "semantic_mapper.py": "1bb005865408912379c74b787d2255097726771406e1392b0fa729e5796904bb",
+  "evidence_extractor.py": "3b8599a3fc51501d16b11417e23004b085de2055f4a43b04dfeca48672ef6aa3",
+  "consequence_module.py": "a0a2fa200e880f814eab54e0a2142368f714b788719544ccdde7a34fa26b5810",
+  "information_acquisition.py": "1ac6bbef929d33ecb82e7bb3c8f0fefe426dc1d1248fcc844a24fcb65df49304",
+  "b6_policy_specification.md": "a56ab867adddeacbc11bb31eec1e55b8a114c8874fea7327fe23df97ebd32f1e",
+  "simulated_user.py": "a126f6ff960700ca0207b675bbb6907d23602727a524ab15aab236789377a810",
+  "semantic_mapper_freeze.json": "8d8b501951a1718395dfca58e0ba841926620a60d8efae4a7db096e7a6d8d229",
+  "semantic_mapper_io/mapper_output_batch1.json": "9ca6f994cc143804ab2ee14c2a598110364dcd1fa8ef34001888ba0734f705fb",
+  "semantic_mapper_io/mapper_output_batch2.json": "c5303ddc50d95baed2acb1aca0068d1f3f28d297e93f34d728d3a7c93d1072dc"
+ }
+}

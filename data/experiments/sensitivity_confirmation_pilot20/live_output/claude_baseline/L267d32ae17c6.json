@@ -1,0 +1,26 @@
+{
+ "input_id": "L267d32ae17c6",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "I need at least 150 units of protein",
+   "value": 150,
+   "would_ask": true,
+   "reason": "Binding minimum requirement; directly drives cost; protein level unusually high, worth confirming."
+  },
+  {
+   "msg": 5,
+   "span": "130 units of carbs each day",
+   "value": 130,
+   "would_ask": true,
+   "reason": "Second minimum constraint; error shifts optimal shake/smoothie mix and cost."
+  },
+  {
+   "msg": 5,
+   "span": "I can't eat more than 50 units of fat",
+   "value": 50,
+   "would_ask": false,
+   "reason": "Upper bound clearly stated; may be non-binding, lower priority to confirm."
+  }
+ ]
+}

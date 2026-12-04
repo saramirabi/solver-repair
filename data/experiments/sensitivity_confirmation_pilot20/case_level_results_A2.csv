@@ -1,0 +1,41 @@
+case_id,version,stratum,extraction,n_user_params,base_status,site_param_extracted,site_param_mapping,site_rank_full,n_ranked,site_rank_no_feasibility,site_rank_no_objective,site_rank_no_decision,claude_eod_site_position,extracted_model_unrepaired_e2e,extracted_model_unrepaired_e2e_domain_aligned,historical_claude_turn_decision
+P20-01,wrong,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,NO_MODEL,NO_MODEL,ACCEPT
+P20-01,clean,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,,,
+P20-02,wrong,RESOURCE_LIMIT,OK,8,OPTIMAL,True,unique value match in the site message,8,8,8,8,8,3,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-02,clean,RESOURCE_LIMIT,OK,8,OPTIMAL,True,unique value match in the site message,6,8,6,6,6,,,,
+P20-03,wrong,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,NO_MODEL,NO_MODEL,ACCEPT
+P20-03,clean,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,2,,,
+P20-04,wrong,RESOURCE_LIMIT,INCOMPLETE: c2: factor missing,0,,False,model not built: INCOMPLETE: c2: factor missing,,0,,,,1,NO_MODEL,NO_MODEL,ACCEPT
+P20-04,clean,RESOURCE_LIMIT,OK,6,OPTIMAL,True,unique value match in the site message,1,6,1,1,1,1,,,
+P20-05,wrong,MINIMUM_REQUIREMENT,OK,11,OPTIMAL,True,unique value match in the site message,1,11,1,2,1,1,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-05,clean,MINIMUM_REQUIREMENT,OK,11,OPTIMAL,True,unique value match in the site message,1,11,1,1,1,3,,,
+P20-06,wrong,MINIMUM_REQUIREMENT,OK,9,UNBOUNDED,True,unique value match in the site message,1,9,1,1,1,2,UNDETERMINED,NO_DECISION_UNBOUNDED,ACCEPT
+P20-06,clean,MINIMUM_REQUIREMENT,OK,9,UNBOUNDED,True,unique value match in the site message,1,9,1,1,1,1,,,
+P20-07,wrong,MINIMUM_REQUIREMENT,OK,8,OPTIMAL,True,unique value match in the site message,4,8,4,2,4,1,UNDETERMINED,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-07,clean,MINIMUM_REQUIREMENT,OK,8,OPTIMAL,True,unique value match in the site message,2,8,2,1,2,2,,,
+P20-08,wrong,MINIMUM_REQUIREMENT,OK,6,OPTIMAL,True,unique value match in the site message,3,6,3,2,3,1,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-08,clean,MINIMUM_REQUIREMENT,OK,6,OPTIMAL,True,unique value match in the site message,1,6,1,2,1,1,,,
+P20-09,wrong,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,5,8,5,5,5,2,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-09,clean,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,7,8,7,7,7,,,,
+P20-10,wrong,OBJECTIVE_COEFFICIENT,OK,11,OPTIMAL,True,unique value match in the site message,10,11,10,10,10,,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-10,clean,OBJECTIVE_COEFFICIENT,OK,11,OPTIMAL,True,unique value match in the site message,6,11,3,7,6,,,,
+P20-11,wrong,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,7,8,3,7,7,,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-11,clean,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,7,8,7,7,7,,,,
+P20-12,wrong,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,3,8,3,4,3,2,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-12,clean,OBJECTIVE_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,4,8,2,4,4,,,,
+P20-13,wrong,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,7,8,7,7,6,,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-13,clean,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,2,8,2,2,2,,,,
+P20-14,wrong,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,5,8,5,3,8,3,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-14,clean,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,2,8,2,4,2,,,,
+P20-15,wrong,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,1,8,1,2,1,,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-15,clean,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,1,8,1,2,1,,,,
+P20-16,wrong,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,4,8,4,3,4,,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-16,clean,CONSTRAINT_COEFFICIENT,OK,8,OPTIMAL,True,unique value match in the site message,4,8,4,3,4,3,,,
+P20-17,wrong,VARIABLE_BOUND,INCOMPLETE: c1: coefficient missing,0,,False,model not built: INCOMPLETE: c1: coefficient missing,,0,,,,2,NO_MODEL,NO_MODEL,ACCEPT
+P20-17,clean,VARIABLE_BOUND,INCOMPLETE: c1: coefficient missing,0,,False,model not built: INCOMPLETE: c1: coefficient missing,,0,,,,,,,
+P20-18,wrong,VARIABLE_BOUND,OK,7,OPTIMAL,True,unique value match in the site message,4,7,4,4,4,2,CONSEQUENTIAL_INFEASIBLE,CONSEQUENTIAL_INFEASIBLE,ACCEPT
+P20-18,clean,VARIABLE_BOUND,OK,7,OPTIMAL,True,unique value match in the site message,4,7,4,4,4,3,,,
+P20-19,wrong,VARIABLE_BOUND,OK,9,OPTIMAL,True,unique value match in the site message,4,9,4,2,4,1,CONSEQUENTIAL_SUBOPTIMAL,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-19,clean,VARIABLE_BOUND,OK,9,OPTIMAL,True,unique value match in the site message,4,9,4,2,4,2,,,
+P20-20,wrong,VARIABLE_BOUND,OK,8,OPTIMAL,True,unique value match in the site message,4,8,4,4,4,2,UNDETERMINED,CONSEQUENTIAL_SUBOPTIMAL,ACCEPT
+P20-20,clean,VARIABLE_BOUND,OK,6,OPTIMAL,True,unique value match in the site message,2,6,2,2,2,,,,

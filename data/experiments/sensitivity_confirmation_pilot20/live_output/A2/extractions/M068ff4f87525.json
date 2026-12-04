@@ -1,0 +1,99 @@
+{
+ "input_id": "M068ff4f87525",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "packages of adhesives",
+   "integer": true,
+   "span": "We can sell a package of adhesives for $8.5 and plasticizers for $11.5.",
+   "msg": 13
+  },
+  {
+   "id": "x2",
+   "name": "packages of plasticizers",
+   "integer": true,
+   "span": "We can sell a package of adhesives for $8.5 and plasticizers for $11.5.",
+   "msg": 13
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to maximize the revenue from selling the products.",
+  "sense_msg": 3,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 8.5,
+    "span": "We can sell a package of adhesives for $8.5",
+    "msg": 13,
+    "unit": "$ per package"
+   },
+   {
+    "var": "x2",
+    "value": 11.5,
+    "span": "plasticizers for $11.5.",
+    "msg": 13,
+    "unit": "$ per package"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "automatic device time",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 6,
+     "span": "For adhesives, the automatic device takes 6 minutes per package",
+     "msg": 11,
+     "unit": "minutes per package"
+    },
+    {
+     "var": "x2",
+     "value": 8,
+     "span": "For plasticizers, the automatic device takes 8 minutes per package",
+     "msg": 11,
+     "unit": "minutes per package"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 450,
+    "span": "Each machine can only be used for 450 minutes.",
+    "msg": 9,
+    "unit": "minutes"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "human-operated device time",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 5,
+     "span": "the human-operated device takes 5 minutes per package.",
+     "msg": 11,
+     "unit": "minutes per package"
+    },
+    {
+     "var": "x2",
+     "value": 4,
+     "span": "the human-operated device takes 4 minutes per package.",
+     "msg": 11,
+     "unit": "minutes per package"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 450,
+    "span": "Each machine can only be used for 450 minutes.",
+    "msg": 9,
+    "unit": "minutes"
+   }
+  }
+ ],
+ "notes": "Product names (adhesives, plasticizers) first introduced by the agent; user confirmed via later messages."
+}

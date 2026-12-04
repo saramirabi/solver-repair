@@ -1,0 +1,11 @@
+{
+ "note": "wall-clock seconds on this machine; not part of the reproducibility hash",
+ "n_conditions": 200,
+ "e1_total": 16.064,
+ "B5-P": 7.369,
+ "B5-R": 5.073,
+ "B5-S": 3.405,
+ "state": 0.187,
+ "e2_total": 44.226,
+ "mean_e1_per_condition_s": 0.0803
+}

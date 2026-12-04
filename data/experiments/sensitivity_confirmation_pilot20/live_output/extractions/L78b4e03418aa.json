@@ -1,0 +1,71 @@
+{
+ "input_id": "L78b4e03418aa",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "newspaper spot days",
+   "integer": true,
+   "span": "$2,500 per day to run a newspaper spot",
+   "msg": 7
+  },
+  {
+   "id": "x2",
+   "name": "radio spot days",
+   "integer": true,
+   "span": "$1,500 per day to run a radio spot",
+   "msg": 7
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "So you want to maximize the reach of your campaign, right?",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "advertising budget",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2500,
+     "span": "It costs $2,500 per day to run a newspaper spot",
+     "msg": 7,
+     "unit": "$ per day"
+    },
+    {
+     "var": "x2",
+     "value": 1500,
+     "span": "$1,500 per day to run a radio spot",
+     "msg": 7,
+     "unit": "$ per day"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 50000,
+    "span": "Our total market budget is $50,000.",
+    "msg": 5,
+    "unit": "$"
+   }
+  }
+ ],
+ "notes": "Reach per newspaper or radio spot not stated; user said 'optimize the reach', agent framed as maximize."
+}

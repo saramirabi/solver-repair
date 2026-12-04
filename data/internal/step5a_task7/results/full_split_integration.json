@@ -1,0 +1,859 @@
+{
+ "task": "Step 5A Task 7 \u2014 full-split override integration",
+ "date": "2026-11-06",
+ "provenance_gate": "PASS",
+ "gold": {
+  "dir": "external/nl4opt-competition/generation_data",
+  "source": "https://github.com/nl4opt/nl4opt-competition",
+  "commit": "49f1e0d66b7fdcd33305a7f281c2a7c13f5620ea 2025-06-10T23:29:55-07:00",
+  "sha256": {
+   "train": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+   "dev": "6538ce1fe76861f89879672a6c9a02c8f41156952256f3cfde82c2808ba320ee",
+   "test": "2a4a20a11935aacc99068ee4207d5265f15c0b387d4720c548c196d8ff2fcf5b"
+  }
+ },
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "platform": "macOS-10.16-x86_64-i386-64bit-Mach-O"
+ },
+ "code_sha256": {
+  "src/ir_to_milp.py": "91c76dda9dc8e0cd117143e96d65e36c5860fde5696902779e224a7acd576056",
+  "src/domain_overrides.py": "c1d086829d3d2b004e066a791e0153d60ec331928dc95e8a77108a96566e59aa",
+  "frozen ir_to_milp.py": "c1ac1ad6e678c7bdbc72edef3aa7e1804f15c81025d5c39415cd17314e211a4d"
+ },
+ "coverage": {
+  "train_records": 713,
+  "status_counts": {
+   "ok": 709,
+   "incomplete": 4
+  },
+  "ok_records": 709,
+  "overridden": 4,
+  "non_overridden_compared": 709,
+  "integrality_modes_with_overrides": {
+   "integer": 642,
+   "continuous": 63,
+   "override_integer": 2,
+   "override_continuous": 2
+  },
+  "integrality_modes_step4": {
+   "integer": 644,
+   "continuous": 65
+  },
+  "effective_domains_with_overrides": {
+   "integer": 644,
+   "continuous": 65
+  },
+  "dev_records_checked": 99,
+  "test_records_checked": 289,
+  "records_re_solved": 4
+ },
+ "checks": [
+  {
+   "id": "G0.1",
+   "check": "Official train.jsonl present with 713 records",
+   "result": "PASS",
+   "detail": {
+    "n_records": 713,
+    "path": "external/nl4opt-competition/generation_data/train.jsonl"
+   }
+  },
+  {
+   "id": "G0.2",
+   "check": "Per-line hash_id equals historical Step 4 index (713/713)",
+   "result": "PASS",
+   "detail": {
+    "mismatched_lines": []
+   }
+  },
+  {
+   "id": "G0.3",
+   "check": "Frozen Step 4 converter on this clone reproduces historical conversion index for every record",
+   "result": "PASS",
+   "detail": {
+    "fields": [
+     "hash_id",
+     "status",
+     "error",
+     "n_vars",
+     "sense",
+     "obj_type",
+     "integrality_mode",
+     "n_constraints",
+     "const_types",
+     "notes"
+    ],
+    "mismatched_lines": []
+   }
+  },
+  {
+   "id": "G0.4",
+   "check": "Task 6 test fixture: all 15 records exactly equal official records (byte-identical lines, all keys and values)",
+   "result": "PASS",
+   "detail": {
+    "mismatched_lines": [],
+    "n_records": 15,
+    "per_line": {
+     "5": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       4,
+       4
+      ]
+     },
+     "33": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       5,
+       5
+      ]
+     },
+     "43": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       2,
+       2
+      ]
+     },
+     "251": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       2,
+       2
+      ]
+     },
+     "313": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       5,
+       5
+      ]
+     },
+     "338": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       3,
+       3
+      ]
+     },
+     "375": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       5,
+       5
+      ]
+     },
+     "377": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       4,
+       4
+      ]
+     },
+     "391": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       2,
+       2
+      ]
+     },
+     "409": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       5,
+       5
+      ]
+     },
+     "462": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       2,
+       2
+      ]
+     },
+     "616": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       5,
+       5
+      ]
+     },
+     "654": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       4,
+       4
+      ]
+     },
+     "674": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       2,
+       2
+      ]
+     },
+     "691": {
+      "byte_identical": true,
+      "hash_equal": true,
+      "record_equal": true,
+      "key_order_equal": true,
+      "missing_keys": [],
+      "extra_keys": [],
+      "constraint_direction_keys": [
+       4,
+       4
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "G0.4c",
+   "check": "Fixture manifest checksum and source match the files on disk",
+   "result": "PASS",
+   "detail": {
+    "manifest_fixture_sha256": "00b890d505ba5f124f39a4ec4cc84d30c777ed1778cf67083afd810fcef47648",
+    "actual_fixture_sha256": "00b890d505ba5f124f39a4ec4cc84d30c777ed1778cf67083afd810fcef47648",
+    "manifest_source_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+    "actual_source_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   }
+  },
+  {
+   "id": "G0.4b",
+   "check": "Diagnostic: frozen converter output on each fixture record equals output on its official record",
+   "result": "PASS",
+   "detail": {
+    "per_line_conversion_identical": {
+     "5": true,
+     "33": true,
+     "43": true,
+     "251": true,
+     "313": true,
+     "338": true,
+     "375": true,
+     "377": true,
+     "391": true,
+     "409": true,
+     "462": true,
+     "616": true,
+     "654": true,
+     "674": true,
+     "691": true
+    },
+    "n_records_with_differences": 0
+   }
+  },
+  {
+   "id": "C1",
+   "check": "Approved override configuration loads (4 entries, schema valid)",
+   "result": "PASS",
+   "detail": {
+    "path": "internal/step4/config/domain_overrides.json",
+    "sha256": "7848cf42777d03d496cda0c19dce851eddd30c7839a0f858ce7213bdd43a7f1d",
+    "error": null
+   }
+  },
+  {
+   "id": "C2",
+   "check": "convert_split(..., domain_overrides=...) completes on full train split with no unknown override targets",
+   "result": "PASS",
+   "detail": {
+    "error": null,
+    "n": 713
+   }
+  },
+  {
+   "id": "C3",
+   "check": "Exactly the four approved problems receive overrides",
+   "result": "PASS",
+   "detail": {
+    "expected": [
+     [
+      43,
+      "1615543212"
+     ],
+     [
+      251,
+      "48357637"
+     ],
+     [
+      462,
+      "1094773395"
+     ],
+     [
+      674,
+      "-1329470525"
+     ]
+    ],
+    "overridden": [
+     [
+      43,
+      "1615543212"
+     ],
+     [
+      251,
+      "48357637"
+     ],
+     [
+      462,
+      "1094773395"
+     ],
+     [
+      674,
+      "-1329470525"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C4",
+   "check": "Each override matched by (split, stable hash): split=train, hash occurs exactly once, at the recorded line",
+   "result": "PASS",
+   "detail": {
+    "matches": [
+     {
+      "hash_id": "1615543212",
+      "split": "train",
+      "config_line": 43,
+      "lines_with_hash": [
+       43
+      ]
+     },
+     {
+      "hash_id": "1094773395",
+      "split": "train",
+      "config_line": 462,
+      "lines_with_hash": [
+       462
+      ]
+     },
+     {
+      "hash_id": "48357637",
+      "split": "train",
+      "config_line": 251,
+      "lines_with_hash": [
+       251
+      ]
+     },
+     {
+      "hash_id": "-1329470525",
+      "split": "train",
+      "config_line": 674,
+      "lines_with_hash": [
+       674
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C5",
+   "check": "No missing or duplicate override targets (config keys unique; target hashes unique in split)",
+   "result": "PASS",
+   "detail": {
+    "duplicate_hashes_anywhere_in_train": {},
+    "note": "duplicates elsewhere in the split (if any) do not affect override keys"
+   }
+  },
+  {
+   "id": "C6",
+   "check": "Approved integrality vectors applied (result and solver kwargs)",
+   "result": "PASS",
+   "detail": {
+    "applied": [
+     {
+      "line": 43,
+      "hash_id": "1615543212",
+      "approved": [
+       1,
+       1
+      ],
+      "result_integrality": [
+       1,
+       1
+      ],
+      "solver_integrality": [
+       1,
+       1
+      ],
+      "original": [
+       0,
+       0
+      ],
+      "mode": "override_integer"
+     },
+     {
+      "line": 251,
+      "hash_id": "48357637",
+      "approved": [
+       0,
+       0
+      ],
+      "result_integrality": [
+       0,
+       0
+      ],
+      "solver_integrality": [
+       0,
+       0
+      ],
+      "original": [
+       1,
+       1
+      ],
+      "mode": "override_continuous"
+     },
+     {
+      "line": 462,
+      "hash_id": "1094773395",
+      "approved": [
+       1,
+       1
+      ],
+      "result_integrality": [
+       1,
+       1
+      ],
+      "solver_integrality": [
+       1,
+       1
+      ],
+      "original": [
+       0,
+       0
+      ],
+      "mode": "override_integer"
+     },
+     {
+      "line": 674,
+      "hash_id": "-1329470525",
+      "approved": [
+       0,
+       0
+      ],
+      "result_integrality": [
+       0,
+       0
+      ],
+      "solver_integrality": [
+       0,
+       0
+      ],
+      "original": [
+       1,
+       1
+      ],
+      "mode": "override_continuous"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C7",
+   "check": "All 709 non-overridden records identical to frozen Step 4 converter (full ConversionResult)",
+   "result": "PASS",
+   "detail": {
+    "n_compared": 709,
+    "differing_lines": []
+   }
+  },
+  {
+   "id": "C8",
+   "check": "All 709 non-overridden records match historical Step 4 conversion_index_train.jsonl",
+   "result": "PASS",
+   "detail": {
+    "differing_lines": []
+   }
+  },
+  {
+   "id": "C9",
+   "check": "No objective coefficients, constraints, bounds, variable names or sense change on any of 713 records",
+   "result": "PASS",
+   "detail": {
+    "fields": [
+     "split",
+     "line",
+     "hash_id",
+     "status",
+     "error",
+     "n_vars",
+     "var_names",
+     "sense",
+     "obj_type",
+     "const_types",
+     "n_constraints",
+     "n_bound_constraints",
+     "c",
+     "A",
+     "cons_lb",
+     "cons_ub",
+     "bounds_lb",
+     "bounds_ub"
+    ],
+    "records_with_structural_change": {},
+    "overridden_non_integrality_changes": {
+     "43": [],
+     "251": [],
+     "462": [],
+     "674": []
+    },
+    "override_notes_append_only": true
+   }
+  },
+  {
+   "id": "C10",
+   "check": "Conversion status counts identical to Step 4",
+   "result": "PASS",
+   "detail": {
+    "with_overrides": {
+     "ok": 709,
+     "incomplete": 4
+    },
+    "step4": {
+     "ok": 709,
+     "incomplete": 4
+    }
+   }
+  },
+  {
+   "id": "C11",
+   "check": "Integrality-mode counts equal Step 4 counts shifted by exactly the four overrides",
+   "result": "PASS",
+   "detail": {
+    "step4": {
+     "integer": 644,
+     "continuous": 65
+    },
+    "with_overrides": {
+     "integer": 642,
+     "continuous": 63,
+     "override_integer": 2,
+     "override_continuous": 2
+    },
+    "effective_domain_counts": {
+     "integer": 644,
+     "continuous": 65
+    }
+   }
+  },
+  {
+   "id": "C12",
+   "check": "Dev and test splits unaffected (overrides keyed to split=train do not leak)",
+   "result": "PASS",
+   "detail": {
+    "dev": {
+     "n": 99,
+     "differing": [],
+     "override_modes": 0
+    },
+    "test": {
+     "n": 289,
+     "differing": [],
+     "override_modes": 0
+    }
+   }
+  },
+  {
+   "id": "C13",
+   "check": "Negative control: omitting domain_overrides reproduces Step 4 defaults (0 overrides applied)",
+   "result": "PASS",
+   "detail": {
+    "note": "overrides are opt-in; a runner that forgets the argument silently gets Step 4 domains \u2014 see runner contract"
+   }
+  },
+  {
+   "id": "C14",
+   "check": "Re-solved four overridden problems hit exact expected objectives (exact rationals + HiGHS, 3 repeats)",
+   "result": "PASS",
+   "detail": {
+    "lines": [
+     43,
+     251,
+     462,
+     674
+    ]
+   }
+  },
+  {
+   "id": "C15",
+   "check": "Historical Step 4 outputs, frozen converter and run_step4.py unchanged (sha256 before = after)",
+   "result": "PASS",
+   "detail": {
+    "files": {
+     "internal/step4/ir_to_milp.py": "c1ac1ad6e678c7bdbc72edef3aa7e1804f15c81025d5c39415cd17314e211a4d",
+     "internal/step4/src/run_step4.py": "5cbc5d6f1bc9efb386d7f5c34f26f3816412b19ace52872d6cda9d417bf64038",
+     "internal/step4/results/conversion_index_dev.jsonl": "ce24c02b42eabbb517c9ae8ca6e8e37f29865bd61dc7830ff305cd3d2944e53f",
+     "internal/step4/results/conversion_index_test.jsonl": "e926b2e4402de4adedaf253e9cb5fa4f5d7c6257cf716096c65daf7a4a6aa01f",
+     "internal/step4/results/conversion_index_train.jsonl": "ef8e1057b83de289e9b6819ea251fab1df8c61079aab9f0799d4123af2f4e045",
+     "internal/step4/results/smoke_solves.jsonl": "22e7f3258b6360e3944de1e96d153a993dab179180cd3a0ea09e8768893d7b74",
+     "internal/step4/results/step4_summary.json": "4a4c54bb29f0bb68ac711e56546b70e8453440999b67e16e7df0fefa49ed6a2e",
+     "internal/step4/reports/step4-validation-run.md": "edb1cc2e75f3c8661dae9dd3c0c2fce782ec295ac278c83bf1a71bd77147263b"
+    }
+   }
+  },
+  {
+   "id": "C16",
+   "check": "Official gold files unchanged during run (sha256 before = after)",
+   "result": "PASS",
+   "detail": {
+    "sha256": {
+     "train": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+     "dev": "6538ce1fe76861f89879672a6c9a02c8f41156952256f3cfde82c2808ba320ee",
+     "test": "2a4a20a11935aacc99068ee4207d5265f15c0b387d4720c548c196d8ff2fcf5b"
+    }
+   }
+  }
+ ],
+ "n_pass": 22,
+ "n_fail": 0,
+ "re_solves": [
+  {
+   "line": 43,
+   "hash_id": "1615543212",
+   "domain": "integer",
+   "highs_status": [
+    "success",
+    "success",
+    "success"
+   ],
+   "highs_objectives": [
+    540000.0,
+    540000.0,
+    540000.0
+   ],
+   "highs_x": [
+    [
+     0.0,
+     18.0
+    ],
+    [
+     0.0,
+     18.0
+    ],
+    [
+     0.0,
+     18.0
+    ]
+   ],
+   "x_feasible": true,
+   "exact_objective": "540000",
+   "exact_optimal_set": [
+    [
+     0,
+     18
+    ]
+   ],
+   "optimal_set_size": 1,
+   "expected_objective": "540000",
+   "exact_matches_expected": true,
+   "highs_matches_expected": true,
+   "repeat_identical": true,
+   "step4_historical_objective": 516000.0,
+   "step4_historical_domain": "continuous"
+  },
+  {
+   "line": 251,
+   "hash_id": "48357637",
+   "domain": "continuous",
+   "highs_status": [
+    "success",
+    "success",
+    "success"
+   ],
+   "highs_objectives": [
+    5.454545454545454,
+    5.454545454545454,
+    5.454545454545454
+   ],
+   "highs_x": [
+    [
+     4.090909090909091,
+     1.3636363636363635
+    ],
+    [
+     4.090909090909091,
+     1.3636363636363635
+    ],
+    [
+     4.090909090909091,
+     1.3636363636363635
+    ]
+   ],
+   "x_feasible": true,
+   "exact_objective": "60/11",
+   "exact_optimal_set": [
+    [
+     "45/11",
+     "15/11"
+    ]
+   ],
+   "optimal_set_size": 1,
+   "expected_objective": "60/11",
+   "exact_matches_expected": true,
+   "highs_matches_expected": true,
+   "repeat_identical": true,
+   "step4_historical_objective": 6.0,
+   "step4_historical_domain": "integer"
+  },
+  {
+   "line": 462,
+   "hash_id": "1094773395",
+   "domain": "integer",
+   "highs_status": [
+    "success",
+    "success",
+    "success"
+   ],
+   "highs_objectives": [
+    260000.00000000006,
+    260000.00000000006,
+    260000.00000000006
+   ],
+   "highs_x": [
+    [
+     2.0000000000000004,
+     4.000000000000001
+    ],
+    [
+     2.0000000000000004,
+     4.000000000000001
+    ],
+    [
+     2.0000000000000004,
+     4.000000000000001
+    ]
+   ],
+   "x_feasible": true,
+   "exact_objective": "260000",
+   "exact_optimal_set": [
+    [
+     2,
+     4
+    ]
+   ],
+   "optimal_set_size": 1,
+   "expected_objective": "260000",
+   "exact_matches_expected": true,
+   "highs_matches_expected": true,
+   "repeat_identical": true,
+   "step4_historical_objective": 250000.0,
+   "step4_historical_domain": "continuous"
+  },
+  {
+   "line": 674,
+   "hash_id": "-1329470525",
+   "domain": "continuous",
+   "highs_status": [
+    "success",
+    "success",
+    "success"
+   ],
+   "highs_objectives": [
+    12.413793103448276,
+    12.413793103448276,
+    12.413793103448276
+   ],
+   "highs_x": [
+    [
+     6.896551724137931,
+     5.517241379310345
+    ],
+    [
+     6.896551724137931,
+     5.517241379310345
+    ],
+    [
+     6.896551724137931,
+     5.517241379310345
+    ]
+   ],
+   "x_feasible": true,
+   "exact_objective": "360/29",
+   "exact_optimal_set": [
+    [
+     "200/29",
+     "160/29"
+    ]
+   ],
+   "optimal_set_size": 1,
+   "expected_objective": "360/29",
+   "exact_matches_expected": true,
+   "highs_matches_expected": true,
+   "repeat_identical": true,
+   "step4_historical_objective": 13.0,
+   "step4_historical_domain": "integer"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "purpose": "client answers openly after the first message; direction stated exactly as in the statement",
+ "derived_from": "prompts/p1_client_answer.txt",
+ "base_sha256": "304a53a23ccc679a2375e29161bd87e419b89b300eba8b91015a805690cc24ca",
+ "sha256": {
+  "p1_client_answer_open.txt": "ad0f590f462a9d53f13c2a20fcff313d0eaf34b8c825ae0040e2b19413db6e0a",
+  "prompt_B2_aligned_v1.txt": "ffc6af31f69d3f8e43efb1023ca04473b03727bef822b6e77763b0610dbcfbdb",
+  "extract_lp_v1.txt": "a59529affdb40833cd738a2451f1543d816218f2a66bd5f69fe2ddae5b1428eb"
+ },
+ "note_B2": "prompt_B2_aligned_v1 = cross_model Prompt B extended to the five injected error families (direction, sign, unit/scale, swap, numeric); drafted from the original Prompt B, frozen before first use"
+}

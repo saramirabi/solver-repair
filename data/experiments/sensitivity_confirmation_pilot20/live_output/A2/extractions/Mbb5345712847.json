@@ -1,0 +1,99 @@
+{
+ "input_id": "Mbb5345712847",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "Bowl 1",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "Bowl 2",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "So, you want to make the most number of bowls you can, right?",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "broth availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2,
+     "span": "Bowl 1 needs 2 units of broth",
+     "msg": 15,
+     "unit": "units of broth per bowl"
+    },
+    {
+     "var": "x2",
+     "value": 3,
+     "span": "Bowl 2 needs 3 units of broth",
+     "msg": 17,
+     "unit": "units of broth per bowl"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 300,
+    "span": "We have 300 units of broth and 250 units of toppings.",
+    "msg": 13,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "toppings availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2,
+     "span": "Bowl 1 needs 2 units of broth and 2 units of toppings.",
+     "msg": 15,
+     "unit": "units of toppings per bowl"
+    },
+    {
+     "var": "x2",
+     "value": 1,
+     "span": "Bowl 2 needs 3 units of broth and 1 unit of toppings.",
+     "msg": 17,
+     "unit": "units of toppings per bowl"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 250,
+    "span": "We have 300 units of broth and 250 units of toppings.",
+    "msg": 13,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Objective is number of bowls; user only said 'optimize', maximize sense from agent. Per-bowl objective weights not stated numerically."
+}

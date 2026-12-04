@@ -1,0 +1,146 @@
+{
+ "input_id": "M928b31447e31",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate an optimization problem you can use to make better decisions."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a vitamin supplementation business and I want to optimize my vitamin intake to minimize the cost."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "Okay, so you're trying to minimize the cost of your vitamin intake.  That's a great goal!  To help me understand how to set this up,  can you tell me what the different vitamin you can buy are?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I can buy two different types of capsules: Special Formula and One Daily."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Great!  And, how many of each capsule do you need to buy each day to meet your vitamin requirements?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Got it!  So, each capsule has a specific amount of vitamin A and vitamin B.  Can you tell me how much of each vitamin each type of capsule contains?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Each Special Formula capsule has 4 units of vitamin A and 5 units of vitamin B.  One Daily capsules have 3 units of vitamin A and 7 units of vitamin B."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, and what are the costs of each capsule?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "The Special Formula capsules cost $0.50 each and the One Daily capsules cost $0.35 each."
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "That's great! To finish gathering all the information, is there anything else we need to consider regarding your vitamin intake?  For example, are there any additional constraints you need to consider?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Well, I take about 20% of Special Formula and about 50% of One Daily, totaling 120% out of 100%."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Okay, I understand you're looking at proportions, but to set up this optimization problem, we need to figure out how many of each type of capsule you need to buy to meet your vitamin requirements. So, how many Special Formula and One Daily capsules do you usually buy in a day?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "I don't know how many I usually buy. I just want to find out the best way to minimize cost while meeting my vitamin needs."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "That's okay! We can still set up the problem.  In that case, to help me understand, could you tell me the goal of your vitamin supplementation business? What are you trying to achieve?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "I'm trying to minimize the cost of the vitamins I take. I want to get the right amount of vitamins for the lowest price."
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "That makes sense.  To formulate the optimization problem, we need to know what we're trying to optimize. You said you want to minimize the cost... what is the specific cost that we're trying to minimize?"
+  },
+  {
+   "id": 17,
+   "speaker": "user",
+   "text": "I want to minimize the total cost of buying the capsules."
+  },
+  {
+   "id": 18,
+   "speaker": "agent",
+   "text": "Excellent! Now, to help me understand what we need to optimize, can you tell me what are the different choices of capsules you have available for buying?"
+  },
+  {
+   "id": 19,
+   "speaker": "user",
+   "text": "I can buy Special Formula and One Daily capsules."
+  },
+  {
+   "id": 20,
+   "speaker": "agent",
+   "text": "Great!  And what are the limits or constraints you need to meet with these capsules in terms of your vitamin intake?"
+  },
+  {
+   "id": 21,
+   "speaker": "user",
+   "text": "I need to get at least 25 units of vitamin A and 40 units of vitamin B every day."
+  },
+  {
+   "id": 22,
+   "speaker": "agent",
+   "text": "Okay, so you need to ensure at least 25 units of vitamin A and 40 units of vitamin B.  Is there any other information that would help me understand your vitamin supplementation business?  Perhaps any other constraints you haven't mentioned yet?"
+  },
+  {
+   "id": 23,
+   "speaker": "user",
+   "text": "I don't think so. I believe I have shared all the details regarding my vitamin supplementation needs."
+  },
+  {
+   "id": 24,
+   "speaker": "agent",
+   "text": "It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 25,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, I need to know how often you need these vitamins?  Is it every day, or some other frequency?"
+  },
+  {
+   "id": 26,
+   "speaker": "user",
+   "text": "I need to get the vitamins every day."
+  },
+  {
+   "id": 27,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

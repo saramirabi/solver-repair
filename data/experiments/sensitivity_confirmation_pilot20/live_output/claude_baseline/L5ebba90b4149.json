@@ -1,0 +1,26 @@
+{
+ "input_id": "L5ebba90b4149",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "we can't make more than 200 kg of ham or 227 kg of bacon in a week",
+   "value": 227,
+   "would_ask": true,
+   "reason": "Odd non-round bound; may be a typo."
+  },
+  {
+   "msg": 9,
+   "span": "only has 2000 minutes of time available per week",
+   "value": 2000,
+   "would_ask": true,
+   "reason": "Machine capacity likely binding."
+  },
+  {
+   "msg": 9,
+   "span": "we can't make more than 200 kg of ham",
+   "value": 200,
+   "would_ask": false,
+   "reason": "Round, plausible bound."
+  }
+ ]
+}

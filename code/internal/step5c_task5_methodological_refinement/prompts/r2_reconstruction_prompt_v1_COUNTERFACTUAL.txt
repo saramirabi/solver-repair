@@ -1,0 +1,17 @@
+You formulate linear-optimization models from word problems. Read ONLY this file: <scratch>/recon/r2_input.json (100 cases; each has case_id, problem_statement, agent_question). Do not open, list or search any other file or directory; no web; do not run solvers. You may write helper files only inside <scratch>/recon/r2_work/.
+
+For each case, formulate the complete optimization model stated in problem_statement. Never invent numbers: a value is null unless explicitly stated in the statement. Every non-null value must carry "span": an exact verbatim quote (<= 120 chars) from the statement containing it. Percentages become decimal fractions (30% -> 0.3; a 5.6% return -> 0.056). Mark a variable integer=true if it counts discrete items (cars, people, bottles, ads...), false if divisible (money, acres, kg, hours), null if unclear.
+
+Also give "asked_slots": the model element(s) that agent_question asks the user for, in the order a natural answer would give them, each {"element": "objective_coefficient"|"constraint_coefficient"|"constraint_rhs"|"ratio_fraction"|"multiple_factor"|"objective_sense", "constraint_id": id or null, "var": variable id or null}.
+
+Write JSON Lines to <scratch>/recon/r2_models.jsonl, exactly one line per case, in input order, with this schema:
+{"case_id": str,
+ "variables": [{"id": "x1", "name": str, "integer": true|false|null, "span": str|null}],
+ "objective": {"sense": "maximize"|"minimize"|null, "sense_span": str|null, "coefficients": [{"var": "x1", "value": number|null, "span": str|null}]},
+ "constraints": [ one of:
+    {"id": "c1", "type": "linear", "description": str, "terms": [{"var": "x1", "value": number|null, "span": str|null}], "op": "<="|">="|"=", "rhs": {"value": number|null, "span": str|null}},
+    {"id": "c2", "type": "ratio", "description": str, "var": "x1", "op": "<="|">=", "fraction": {"value": number|null, "span": str|null}}   (meaning x1 op fraction * (sum of all variables)),
+    {"id": "c3", "type": "multiple", "description": str, "lhs_var": "x1", "op": "<="|">=", "factor": {"value": number|null, "span": str|null}, "rhs_var": "x2"}   (meaning x1 op factor * x2),
+    {"id": "c4", "type": "bound", "description": str, "var": "x1", "op": "<="|">=", "rhs": {"value": number|null, "span": str|null}} ],
+ "asked_slots": [...], "notes": str (<= 40 words)}
+A single upper/lower limit on one variable is a "bound"; a limit on the total of all variables is "linear" with coefficient 1 for each. Work through all 100 cases (you may process in chunks and append). When done reply with only: "done N" where N is the number of lines written.

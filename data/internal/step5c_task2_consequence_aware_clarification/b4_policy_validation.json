@@ -1,0 +1,52 @@
+{
+ "freeze_hashes_match": {
+  "b4_policy_specification.md": true,
+  "e1_b4.py": true,
+  "d1_models.py": true
+ },
+ "n_predictions": 200,
+ "by_track": {
+  "B4_S1": {
+   "decision_by_condition": {
+    "INJECTED": {
+     "ABSTAIN_INSUFFICIENT_INFORMATION": 77,
+     "CLARIFY": 8,
+     "ACCEPT": 15
+    },
+    "CLEAN": {
+     "ABSTAIN_INSUFFICIENT_INFORMATION": 77,
+     "ACCEPT": 16,
+     "CLARIFY": 7
+    }
+   },
+   "abstention_reasons": {
+    "model incomplete": 94,
+    "MAPPING_UNRESOLVED": 46,
+    "NO_ASKED_SLOT": 14
+   },
+   "coverage": 0.23
+  },
+  "B4_S2": {
+   "decision_by_condition": {
+    "INJECTED": {
+     "CLARIFY": 47,
+     "ACCEPT": 32,
+     "ABSTAIN_INSUFFICIENT_INFORMATION": 21
+    },
+    "CLEAN": {
+     "CLARIFY": 27,
+     "ACCEPT": 52,
+     "ABSTAIN_INSUFFICIENT_INFORMATION": 21
+    }
+   },
+   "abstention_reasons": {
+    "MAPPING_UNRESOLVED": 32,
+    "NO_ASKED_SLOT": 8,
+    "SENSE_NOT_STATED_IN_ANSWER": 2
+   },
+   "coverage": 0.79
+  }
+ },
+ "no_gold_access_in_code": true,
+ "note": "d1_models imports only ML (quantity extractor / sense detector) and LinearModel from lib_c; gold_context is never called (checked by validate_t2 V5/V6)."
+}

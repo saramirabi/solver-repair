@@ -1,0 +1,154 @@
+{
+ "input_id": "L8b47199c5416",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "investment in fast food",
+   "integer": false,
+   "span": "investing in the fast food, pharmaceutical, healthcare, and green energy industries",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "investment in pharmaceutical",
+   "integer": false,
+   "span": "investing in the fast food, pharmaceutical, healthcare, and green energy industries",
+   "msg": 5
+  },
+  {
+   "id": "x3",
+   "name": "investment in healthcare",
+   "integer": false,
+   "span": "investing in the fast food, pharmaceutical, healthcare, and green energy industries",
+   "msg": 5
+  },
+  {
+   "id": "x4",
+   "name": "investment in green energy",
+   "integer": false,
+   "span": "investing in the fast food, pharmaceutical, healthcare, and green energy industries",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "My goal is to maximize my returns.",
+  "sense_msg": 3,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x3",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x4",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "total investment budget",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 1,
+     "span": "I only have $512,005  to invest",
+     "msg": 9,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": 1,
+     "span": "I only have $512,005  to invest",
+     "msg": 9,
+     "unit": null
+    },
+    {
+     "var": "x3",
+     "value": 1,
+     "span": "I only have $512,005  to invest",
+     "msg": 9,
+     "unit": null
+    },
+    {
+     "var": "x4",
+     "value": 1,
+     "span": "I only have $512,005  to invest",
+     "msg": 9,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 512005,
+    "span": "I only have $512,005  to invest",
+    "msg": 9,
+    "unit": "$"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "multiple",
+   "description": "green energy not exceeding fast food",
+   "lhs_var": "x4",
+   "op": "<=",
+   "factor": {
+    "value": 1,
+    "span": "my investment in green energy doesn't exceed the amount I invest in fast food",
+    "msg": 9,
+    "unit": null
+   },
+   "rhs_var": "x1"
+  },
+  {
+   "id": "c3",
+   "type": "multiple",
+   "description": "pharmaceuticals below healthcare",
+   "lhs_var": "x2",
+   "op": "<=",
+   "factor": {
+    "value": 1,
+    "span": "keep my investment in pharmaceuticals below the amount invested in healthcare",
+    "msg": 9,
+    "unit": null
+   },
+   "rhs_var": "x3"
+  },
+  {
+   "id": "c4",
+   "type": "ratio",
+   "description": "green energy at most 35% of total",
+   "var": "x4",
+   "op": "<=",
+   "fraction": {
+    "value": 0.35,
+    "span": "limit my investment in green energy to a maximum of 35% of my total investment",
+    "msg": 9,
+    "unit": "%"
+   }
+  }
+ ],
+ "notes": "Return rates not stated. Factors and budget coefficients of 1 are implied by wording, not numerically stated."
+}

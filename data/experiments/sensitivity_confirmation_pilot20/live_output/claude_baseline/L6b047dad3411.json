@@ -1,0 +1,19 @@
+{
+ "input_id": "L6b047dad3411",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "Yes, I only have $500,000  to invest.",
+   "value": 500000,
+   "would_ask": true,
+   "reason": "Total budget scales every allocation."
+  },
+  {
+   "msg": 9,
+   "span": "limit my investment in green energy to a maximum of 35% of my total investment",
+   "value": 35,
+   "would_ask": true,
+   "reason": "Green energy cap likely binding if green energy has high return."
+  }
+ ]
+}

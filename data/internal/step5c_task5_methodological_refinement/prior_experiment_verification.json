@@ -1,0 +1,87 @@
+{
+ "method": "recomputed from raw frozen predictions + consequence labels with code independent of the Task 1-4 metric scripts",
+ "expected_from_brief": {
+  "task1": {
+   "distinct_problems": 100,
+   "injected": 100,
+   "clean": 100,
+   "consequential": 54,
+   "harmless": 42,
+   "tie": 2,
+   "no_decision": 2
+  },
+  "task2": {
+   "B4_S1_coverage_all200": 0.23,
+   "B2_recall_strict": 0.51,
+   "B4_S1+B2_recall_strict": 0.47,
+   "B4_S2+B2_recall_strict_counterfactual": 0.83
+  },
+  "task3": {
+   "B5H_coverage_strict": 0.38,
+   "B5H_recall_strict": 0.38,
+   "B5H_fcr_strict": 0.18,
+   "B5H_deferred_strict": 111
+  },
+  "task4": {
+   "mapping_coverage_before": 138,
+   "mapping_coverage_after": 184,
+   "B6E_recall": 0.57,
+   "B6E_fcr": 0.4,
+   "B6EC_recall": 0.55,
+   "B6EC_fcr": 0.4,
+   "B6H_recall": 0.4,
+   "B6H_fcr": 0.23,
+   "Claude_recall": 0.4,
+   "Claude_fcr": 0.04,
+   "nondiscriminating_required": 34,
+   "n_required_strict": 47
+  }
+ },
+ "recomputed": {
+  "task1": {
+   "distinct_problems": 100,
+   "injected": 100,
+   "clean": 100,
+   "consequential": 54,
+   "harmless": 42,
+   "tie": 2,
+   "no_decision": 2
+  },
+  "task2": {
+   "B4_S1_coverage_all200": 0.23,
+   "B2_recall_strict": 0.5106382978723404,
+   "B4_S1+B2_recall_strict": 0.46808510638297873,
+   "B4_S2+B2_recall_strict_counterfactual": 0.8297872340425532
+  },
+  "task3": {
+   "B5H_coverage_strict": 0.38333333333333336,
+   "B5H_recall_strict": 0.3829787234042553,
+   "B5H_fcr_strict": 0.17777777777777778,
+   "B5H_deferred_strict": 111
+  },
+  "task4": {
+   "mapping_coverage_before": 138,
+   "mapping_coverage_after": 184,
+   "B6E_recall": 0.574468085106383,
+   "B6E_fcr": 0.4,
+   "B6EC_recall": 0.5531914893617021,
+   "B6EC_fcr": 0.4,
+   "B6H_recall": 0.40425531914893614,
+   "B6H_fcr": 0.23333333333333334,
+   "Claude_recall": 0.40425531914893614,
+   "Claude_fcr": 0.044444444444444446,
+   "nondiscriminating_required": 34,
+   "n_required_strict": 47,
+   "B6H_eventual_loss": 0.09264496509483924,
+   "B6H_no_acquisition_eventual_loss": 0.08758878531955831,
+   "simulator_reference": "R2 statement-based model (simulated_user.py constructed with task_informed_reconstructed_models)"
+  }
+ },
+ "discrepancies": [],
+ "all_match": true,
+ "qualitative_checks": {
+  "B6_active_acquisition_did_not_improve_utility": true,
+  "simulator_used_reference_unavailable_to_policy": true
+ },
+ "status": "ALL RESULTS EXPLORATORY (development cases inspected repeatedly)"
+}

@@ -1,0 +1,349 @@
+{
+ "about": "Coverage and matched-coverage results.",
+ "STRICT_V12": {
+  "coverage": {
+   "B0_NEVER": 1.0,
+   "B1_ALWAYS": 1.0,
+   "B2_RULES": 1.0,
+   "B3_CONSEQ_IL": 0.18888888888888888,
+   "B3F_CONSEQ_IL_FALLBACK_B2": 1.0,
+   "B4_S1": 0.23333333333333334,
+   "B4_S1+B2": 1.0,
+   "B4_S2": 0.8,
+   "B4_S2+B2": 1.0,
+   "CLAUDE_SUBAGENT": 1.0,
+   "ORACLE_CONSEQUENCE": 1.0
+  },
+  "matched_B3_B4S1": {
+   "n_conditions": 20,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 7,
+     "FP": 7,
+     "FN": 2,
+     "TN": 4,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.7777777777777778,
+     "precision": 0.5,
+     "false_clarification_rate_clean": 0.6,
+     "clarification_rate_injected": 0.8,
+     "n_decided": 20
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 8,
+     "FP": 9,
+     "FN": 1,
+     "TN": 2,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.8888888888888888,
+     "precision": 0.47058823529411764,
+     "false_clarification_rate_clean": 0.8,
+     "clarification_rate_injected": 0.9,
+     "n_decided": 20
+    },
+    "B4_S1": {
+     "TP": 5,
+     "FP": 6,
+     "FN": 4,
+     "TN": 5,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.5555555555555556,
+     "precision": 0.45454545454545453,
+     "false_clarification_rate_clean": 0.5,
+     "clarification_rate_injected": 0.6,
+     "n_decided": 20
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 3,
+     "TN": 11,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.6666666666666666,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.6,
+     "n_decided": 20
+    }
+   }
+  },
+  "on_B4S2_supported": {
+   "n_conditions": 144,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 20,
+     "FP": 38,
+     "FN": 18,
+     "TN": 66,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.5263157894736842,
+     "precision": 0.3448275862068966,
+     "false_clarification_rate_clean": 0.375,
+     "clarification_rate_injected": 0.4583333333333333,
+     "n_decided": 144
+    },
+    "B4_S2": {
+     "TP": 35,
+     "FP": 26,
+     "FN": 3,
+     "TN": 78,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.9210526315789473,
+     "precision": 0.5737704918032787,
+     "false_clarification_rate_clean": 0.3194444444444444,
+     "clarification_rate_injected": 0.5555555555555556,
+     "n_decided": 144
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 14,
+     "FP": 7,
+     "FN": 24,
+     "TN": 97,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.3684210526315789,
+     "precision": 0.6666666666666666,
+     "false_clarification_rate_clean": 0.05555555555555555,
+     "clarification_rate_injected": 0.25,
+     "n_decided": 144
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 38,
+     "FP": 0,
+     "FN": 0,
+     "TN": 104,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.5277777777777778,
+     "n_decided": 144
+    }
+   }
+  },
+  "on_B4S1_supported": {
+   "n_conditions": 42,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 7,
+     "FP": 15,
+     "FN": 3,
+     "TN": 17,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.7,
+     "precision": 0.3181818181818182,
+     "false_clarification_rate_clean": 0.47619047619047616,
+     "clarification_rate_injected": 0.5714285714285714,
+     "n_decided": 42
+    },
+    "B4_S1": {
+     "TP": 5,
+     "FP": 6,
+     "FN": 5,
+     "TN": 26,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.5,
+     "precision": 0.45454545454545453,
+     "false_clarification_rate_clean": 0.23809523809523808,
+     "clarification_rate_injected": 0.2857142857142857,
+     "n_decided": 42
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 6,
+     "FP": 3,
+     "FN": 4,
+     "TN": 29,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.6,
+     "precision": 0.6666666666666666,
+     "false_clarification_rate_clean": 0.09523809523809523,
+     "clarification_rate_injected": 0.3333333333333333,
+     "n_decided": 42
+    }
+   }
+  }
+ },
+ "COMBINED_EXPLORATORY": {
+  "coverage": {
+   "B0_NEVER": 1.0,
+   "B1_ALWAYS": 1.0,
+   "B2_RULES": 1.0,
+   "B3_CONSEQ_IL": 0.18,
+   "B3F_CONSEQ_IL_FALLBACK_B2": 1.0,
+   "B4_S1": 0.23,
+   "B4_S1+B2": 1.0,
+   "B4_S2": 0.79,
+   "B4_S2+B2": 1.0,
+   "CLAUDE_SUBAGENT": 1.0,
+   "ORACLE_CONSEQUENCE": 1.0
+  },
+  "matched_B3_B4S1": {
+   "n_conditions": 22,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 8,
+     "FP": 8,
+     "FN": 2,
+     "TN": 4,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.8,
+     "precision": 0.5,
+     "false_clarification_rate_clean": 0.6363636363636364,
+     "clarification_rate_injected": 0.8181818181818182,
+     "n_decided": 22
+    },
+    "B3_CONSEQ_IL": {
+     "TP": 9,
+     "FP": 10,
+     "FN": 1,
+     "TN": 2,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.9,
+     "precision": 0.47368421052631576,
+     "false_clarification_rate_clean": 0.8181818181818182,
+     "clarification_rate_injected": 0.9090909090909091,
+     "n_decided": 22
+    },
+    "B4_S1": {
+     "TP": 6,
+     "FP": 7,
+     "FN": 4,
+     "TN": 5,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.6,
+     "precision": 0.46153846153846156,
+     "false_clarification_rate_clean": 0.5454545454545454,
+     "clarification_rate_injected": 0.6363636363636364,
+     "n_decided": 22
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 6,
+     "FP": 0,
+     "FN": 4,
+     "TN": 12,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.6,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.5454545454545454,
+     "n_decided": 22
+    }
+   }
+  },
+  "on_B4S2_supported": {
+   "n_conditions": 158,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 21,
+     "FP": 41,
+     "FN": 23,
+     "TN": 71,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.4772727272727273,
+     "precision": 0.3387096774193548,
+     "false_clarification_rate_clean": 0.3670886075949367,
+     "clarification_rate_injected": 0.4430379746835443,
+     "n_decided": 158
+    },
+    "B4_S2": {
+     "TP": 41,
+     "FP": 31,
+     "FN": 3,
+     "TN": 81,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.9318181818181818,
+     "precision": 0.5694444444444444,
+     "false_clarification_rate_clean": 0.34177215189873417,
+     "clarification_rate_injected": 0.5949367088607594,
+     "n_decided": 158
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 14,
+     "FP": 7,
+     "FN": 30,
+     "TN": 105,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 0.3181818181818182,
+     "precision": 0.6666666666666666,
+     "false_clarification_rate_clean": 0.05063291139240506,
+     "clarification_rate_injected": 0.22784810126582278,
+     "n_decided": 158
+    },
+    "ORACLE_CONSEQUENCE": {
+     "TP": 44,
+     "FP": 0,
+     "FN": 0,
+     "TN": 112,
+     "abstained": 0,
+     "unresolved_decided": 2,
+     "recall": 1.0,
+     "precision": 1.0,
+     "false_clarification_rate_clean": 0.0,
+     "clarification_rate_injected": 0.5569620253164557,
+     "n_decided": 158
+    }
+   }
+  },
+  "on_B4S1_supported": {
+   "n_conditions": 46,
+   "metrics_B": {
+    "B2_RULES": {
+     "TP": 8,
+     "FP": 18,
+     "FN": 3,
+     "TN": 17,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.7272727272727273,
+     "precision": 0.3076923076923077,
+     "false_clarification_rate_clean": 0.5217391304347826,
+     "clarification_rate_injected": 0.6086956521739131,
+     "n_decided": 46
+    },
+    "B4_S1": {
+     "TP": 6,
+     "FP": 9,
+     "FN": 5,
+     "TN": 26,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.5454545454545454,
+     "precision": 0.4,
+     "false_clarification_rate_clean": 0.30434782608695654,
+     "clarification_rate_injected": 0.34782608695652173,
+     "n_decided": 46
+    },
+    "CLAUDE_SUBAGENT": {
+     "TP": 6,
+     "FP": 3,
+     "FN": 5,
+     "TN": 32,
+     "abstained": 0,
+     "unresolved_decided": 0,
+     "recall": 0.5454545454545454,
+     "precision": 0.6666666666666666,
+     "false_clarification_rate_clean": 0.08695652173913043,
+     "clarification_rate_injected": 0.30434782608695654,
+     "n_decided": 46
+    }
+   }
+  }
+ }
+}

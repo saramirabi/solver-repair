@@ -1,0 +1,370 @@
+{
+ "n_injected": 100,
+ "class_distribution": {
+  "CONSEQUENTIAL_INFEASIBLE": 25,
+  "HARMLESS": 42,
+  "CONSEQUENTIAL_SUBOPTIMAL": 29,
+  "NO_DECISION_UNBOUNDED": 1,
+  "TIE_DEPENDENT": 2,
+  "NO_DECISION_INFEASIBLE": 1
+ },
+ "consequential_by_category": {
+  "OBJECTIVE_COEFFICIENT": {
+   "k": 4,
+   "n": 25,
+   "rate": 0.16,
+   "wilson95": [
+    0.064,
+    0.347
+   ]
+  },
+  "CONSTRAINT_COEFFICIENT": {
+   "k": 12,
+   "n": 20,
+   "rate": 0.6,
+   "wilson95": [
+    0.387,
+    0.781
+   ]
+  },
+  "RHS_RESOURCE_LIMIT": {
+   "k": 17,
+   "n": 25,
+   "rate": 0.68,
+   "wilson95": [
+    0.484,
+    0.828
+   ]
+  },
+  "VARIABLE_BOUND": {
+   "k": 3,
+   "n": 10,
+   "rate": 0.3,
+   "wilson95": [
+    0.108,
+    0.603
+   ]
+  },
+  "OBJECTIVE_SENSE": {
+   "k": 9,
+   "n": 10,
+   "rate": 0.9,
+   "wilson95": [
+    0.596,
+    0.982
+   ]
+  },
+  "MULTI_PARAMETER": {
+   "k": 9,
+   "n": 10,
+   "rate": 0.9,
+   "wilson95": [
+    0.596,
+    0.982
+   ]
+  }
+ },
+ "safety_relevant_by_category": {
+  "OBJECTIVE_COEFFICIENT": {
+   "k": 0,
+   "n": 25,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.133
+   ]
+  },
+  "CONSTRAINT_COEFFICIENT": {
+   "k": 7,
+   "n": 20,
+   "rate": 0.35,
+   "wilson95": [
+    0.181,
+    0.567
+   ]
+  },
+  "RHS_RESOURCE_LIMIT": {
+   "k": 11,
+   "n": 25,
+   "rate": 0.44,
+   "wilson95": [
+    0.267,
+    0.629
+   ]
+  },
+  "VARIABLE_BOUND": {
+   "k": 1,
+   "n": 10,
+   "rate": 0.1,
+   "wilson95": [
+    0.018,
+    0.404
+   ]
+  },
+  "OBJECTIVE_SENSE": {
+   "k": 1,
+   "n": 10,
+   "rate": 0.1,
+   "wilson95": [
+    0.018,
+    0.404
+   ]
+  },
+  "MULTI_PARAMETER": {
+   "k": 7,
+   "n": 10,
+   "rate": 0.7,
+   "wilson95": [
+    0.397,
+    0.892
+   ]
+  }
+ },
+ "consequential_by_family": {
+  "SMALL": {
+   "k": 12,
+   "n": 33,
+   "rate": 0.364,
+   "wilson95": [
+    0.222,
+    0.534
+   ]
+  },
+  "MODERATE": {
+   "k": 16,
+   "n": 29,
+   "rate": 0.552,
+   "wilson95": [
+    0.375,
+    0.716
+   ]
+  },
+  "LARGE": {
+   "k": 17,
+   "n": 28,
+   "rate": 0.607,
+   "wilson95": [
+    0.424,
+    0.764
+   ]
+  },
+  "NOT_APPLICABLE_SENSE": {
+   "k": 9,
+   "n": 10,
+   "rate": 0.9,
+   "wilson95": [
+    0.596,
+    0.982
+   ]
+  }
+ },
+ "consequential_by_integrality": {
+  "integer": {
+   "k": 50,
+   "n": 93,
+   "rate": 0.538,
+   "wilson95": [
+    0.437,
+    0.635
+   ]
+  },
+  "continuous": {
+   "k": 4,
+   "n": 7,
+   "rate": 0.571,
+   "wilson95": [
+    0.25,
+    0.842
+   ]
+  }
+ },
+ "small_consequential": [
+  "CI-165893f8",
+  "CI-8b9d63e5",
+  "CI-92402c10",
+  "CI-c8bdaf4a",
+  "CI-8cfebc1f",
+  "CI-be1094b5",
+  "CI-5c92fcd2",
+  "CI-3dbba29e",
+  "CI-79c2f595",
+  "CI-5dc0583a",
+  "CI-4f05c334",
+  "CI-e2d06f71"
+ ],
+ "large_harmless": [
+  "CI-691d5511",
+  "CI-5f9ae6fa",
+  "CI-b738442b",
+  "CI-fa7edd7f",
+  "CI-b7cf0c8a",
+  "CI-13771f44",
+  "CI-90c0e889",
+  "CI-05f44a92",
+  "CI-a51e6cc5",
+  "CI-e53efcb9"
+ ],
+ "objective_vs_rhs": {
+  "OBJECTIVE_COEFFICIENT": {
+   "k": 4,
+   "n": 25,
+   "rate": 0.16,
+   "wilson95": [
+    0.064,
+    0.347
+   ]
+  },
+  "RHS_RESOURCE_LIMIT": {
+   "k": 17,
+   "n": 25,
+   "rate": 0.68,
+   "wilson95": [
+    0.484,
+    0.828
+   ]
+  }
+ },
+ "magnitude_bins": {
+  "[0,0.05)": {
+   "k": 9,
+   "n": 22,
+   "rate": 0.409,
+   "wilson95": [
+    0.233,
+    0.613
+   ]
+  },
+  "[0.05,0.15)": {
+   "k": 4,
+   "n": 13,
+   "rate": 0.308,
+   "wilson95": [
+    0.127,
+    0.576
+   ]
+  },
+  "[0.15,0.35)": {
+   "k": 14,
+   "n": 26,
+   "rate": 0.538,
+   "wilson95": [
+    0.355,
+    0.712
+   ]
+  },
+  "[0.35,0.75)": {
+   "k": 8,
+   "n": 12,
+   "rate": 0.667,
+   "wilson95": [
+    0.391,
+    0.862
+   ]
+  },
+  "[0.75,10)": {
+   "k": 10,
+   "n": 17,
+   "rate": 0.588,
+   "wilson95": [
+    0.36,
+    0.784
+   ]
+  }
+ },
+ "reference_value_stated_earlier": {
+  "k": 17,
+  "n": 100,
+  "rate": 0.17,
+  "wilson95": [
+   0.109,
+   0.255
+  ]
+ },
+ "regret_relative_consequential_suboptimal": [
+  0.0008,
+  0.01,
+  0.0179,
+  0.0286,
+  0.0316,
+  0.0378,
+  0.048,
+  0.1273,
+  0.1304,
+  0.1432,
+  0.181,
+  0.182,
+  0.184,
+  0.1892,
+  0.2,
+  0.222,
+  0.2433,
+  0.2667,
+  0.3191,
+  0.3858,
+  0.4324,
+  0.5385,
+  0.6429,
+  0.8235,
+  1.0,
+  1.0,
+  1.0,
+  1.5,
+  8200.0
+ ],
+ "clarification_on_injected_by_earlier_statement": {
+  "B2_RULES|stated_earlier=True": {
+   "k": 13,
+   "n": 17,
+   "rate": 0.765,
+   "wilson95": [
+    0.527,
+    0.904
+   ]
+  },
+  "B2_RULES|stated_earlier=False": {
+   "k": 34,
+   "n": 83,
+   "rate": 0.41,
+   "wilson95": [
+    0.31,
+    0.517
+   ]
+  },
+  "CLAUDE_SUBAGENT|stated_earlier=True": {
+   "k": 14,
+   "n": 17,
+   "rate": 0.824,
+   "wilson95": [
+    0.59,
+    0.938
+   ]
+  },
+  "CLAUDE_SUBAGENT|stated_earlier=False": {
+   "k": 12,
+   "n": 83,
+   "rate": 0.145,
+   "wilson95": [
+    0.085,
+    0.236
+   ]
+  },
+  "B3_CONSEQ_IL|stated_earlier=True": {
+   "k": 6,
+   "n": 8,
+   "rate": 0.75,
+   "wilson95": [
+    0.409,
+    0.929
+   ]
+  },
+  "B3_CONSEQ_IL|stated_earlier=False": {
+   "k": 8,
+   "n": 10,
+   "rate": 0.8,
+   "wilson95": [
+    0.49,
+    0.943
+   ]
+  }
+ }
+}

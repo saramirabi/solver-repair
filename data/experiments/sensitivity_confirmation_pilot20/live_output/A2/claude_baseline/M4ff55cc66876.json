@@ -1,0 +1,26 @@
+{
+ "input_id": "M4ff55cc66876",
+ "ranked": [
+  {
+   "msg": 13,
+   "span": "We have 67 units of broth and 250 units of toppings.",
+   "value": 67,
+   "would_ask": true,
+   "reason": "Broth is likely binding; unusual odd value worth confirming."
+  },
+  {
+   "msg": 13,
+   "span": "We have 67 units of broth and 250 units of toppings.",
+   "value": 250,
+   "would_ask": false,
+   "reason": "Toppings capacity; likely slack given small per-bowl usage."
+  },
+  {
+   "msg": 17,
+   "span": "Bowl 2 needs 3 units of broth and 1 unit of toppings.",
+   "value": 3,
+   "would_ask": false,
+   "reason": "Broth coefficient on binding resource; stated clearly."
+  }
+ ]
+}

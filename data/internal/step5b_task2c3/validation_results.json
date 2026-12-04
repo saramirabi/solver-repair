@@ -1,0 +1,170 @@
+{
+ "checks": [
+  {
+   "id": "T1",
+   "check": "All seven human-review cases included (match the Task 2C-2 queue and the brief's list)",
+   "result": "PASS",
+   "detail": {
+    "cases": [
+     "gemini:train:43:c4",
+     "gemini:train:377:c3",
+     "gpt:5:t5",
+     "gemini:train:391:c4",
+     "gemini:train:462:c2",
+     "gemini:train:616:c5",
+     "gemini:train:674:c6"
+    ]
+   }
+  },
+  {
+   "id": "T2",
+   "check": "Human-decision fields remain unfilled (JSON and CSV)",
+   "result": "PASS",
+   "detail": {
+    "filled_json": [],
+    "filled_csv": [],
+    "csv_rows": 11
+   }
+  },
+  {
+   "id": "T3",
+   "check": "Candidate turn IDs are unique",
+   "result": "PASS",
+   "detail": {
+    "n": 1383
+   }
+  },
+  {
+   "id": "T4",
+   "check": "Every candidate references a real canonical dialogue turn (verbatim re-read from the archive)",
+   "result": "PASS",
+   "detail": {
+    "mismatches": [],
+    "n_bad": 0
+   }
+  },
+  {
+   "id": "T5",
+   "check": "Every Gold-IR alignment uses a valid official identifier (split, line, hash_id) and an accepted tier",
+   "result": "PASS",
+   "detail": {
+    "bad_hash": [],
+    "untiered_with_gold": []
+   }
+  },
+  {
+   "id": "T6",
+   "check": "Discovery labels never presented as verified correctness or eligibility",
+   "result": "PASS",
+   "detail": []
+  },
+  {
+   "id": "T7",
+   "check": "Ambiguous / potentially-mappable candidates are not promoted to eligible interventions",
+   "result": "PASS",
+   "detail": []
+  },
+  {
+   "id": "T8",
+   "check": "No answer duplicated as an independent observation (one record per answer turn; no decomposed children)",
+   "result": "PASS",
+   "detail": {
+    "duplicates": []
+   }
+  },
+  {
+   "id": "T9",
+   "check": "All canonical source hashes unchanged",
+   "result": "PASS",
+   "detail": {
+    "gemini_zip": {
+     "path": "downloads/Gemini_Opt_Dialogues-main.zip",
+     "sha256": "9a73e459e19458489580e368dac9ae2b182e5a96f5bd5ad61792dd802e4cd7c1",
+     "expected": "9a73e459e19458489580e368dac9ae2b182e5a96f5bd5ad61792dd802e4cd7c1",
+     "ok": true
+    },
+    "gpt_zip": {
+     "path": "downloads/GPT_Dialogues-main.zip",
+     "sha256": "b7e46b143fc8fed9c2c87aa06be961765c36e7696fc37279f391797a2f293c70",
+     "expected": "b7e46b143fc8fed9c2c87aa06be961765c36e7696fc37279f391797a2f293c70",
+     "ok": true
+    },
+    "gold_train": {
+     "path": "external/nl4opt-competition/generation_data/train.jsonl",
+     "sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+     "expected": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380",
+     "ok": true
+    },
+    "gold_dev": {
+     "path": "external/nl4opt-competition/generation_data/dev.jsonl",
+     "sha256": "6538ce1fe76861f89879672a6c9a02c8f41156952256f3cfde82c2808ba320ee",
+     "expected": "6538ce1fe76861f89879672a6c9a02c8f41156952256f3cfde82c2808ba320ee",
+     "ok": true
+    },
+    "gold_test": {
+     "path": "external/nl4opt-competition/generation_data/test.jsonl",
+     "sha256": "2a4a20a11935aacc99068ee4207d5265f15c0b387d4720c548c196d8ff2fcf5b",
+     "expected": "2a4a20a11935aacc99068ee4207d5265f15c0b387d4720c548c196d8ff2fcf5b",
+     "ok": true
+    }
+   }
+  },
+  {
+   "id": "T10",
+   "check": "All protected project files unchanged (baseline vs now)",
+   "result": "PASS",
+   "detail": {
+    "compared": 96,
+    "changed": [],
+    "added_or_missing": []
+   }
+  },
+  {
+   "id": "T11",
+   "check": "Corpus inventory reconciles with source records (dialogue files; client turns)",
+   "result": "PASS",
+   "detail": {
+    "archive_dialogue_files": 1121,
+    "inventory_dialogues": 1121,
+    "client_turns_inventory": 10490,
+    "client_turns_by_dialogue": 10490
+   }
+  },
+  {
+   "id": "T12",
+   "check": "Sampling is deterministic: independent re-implementation reproduces the selection",
+   "result": "PASS",
+   "detail": {
+    "DEVELOPMENT": 110,
+    "EVALUATION": 188
+   }
+  },
+  {
+   "id": "T13",
+   "check": "Feasibility counts reproducible from the candidate inventory",
+   "result": "PASS",
+   "detail": {
+    "recount": {
+     "AMBIGUOUS": 169,
+     "CLEARLY_UNMAPPABLE": 599,
+     "POTENTIALLY_MAPPABLE": 274,
+     "NO_MECHANICAL_DEVIATION": 291
+    }
+   }
+  },
+  {
+   "id": "T14",
+   "check": "Task 2C-2 reconciliation has no discrepancy",
+   "result": "PASS",
+   "detail": {}
+  },
+  {
+   "id": "T15",
+   "check": "Provisional judgments labelled as AI-analyst, not human-verified; zero human-confirmed errors claimed",
+   "result": "PASS",
+   "detail": null
+  }
+ ],
+ "n_pass": 15,
+ "n_fail": 0
+}

@@ -1,0 +1,94 @@
+{
+ "conv_id": "G57a0923a59b4",
+ "validation_status": "VALID_PAIR",
+ "checks": [
+  {
+   "check": "same conversation and problem id",
+   "result": "PASS",
+   "detail": "G57a0923a59b4/train#316"
+  },
+  {
+   "check": "same GPT model as the erroneous baseline",
+   "result": "PASS",
+   "detail": "gpt-4.1-mini vs gpt-4.1-mini"
+  },
+  {
+   "check": "original baseline prompts (frozen hashes)",
+   "result": "PASS",
+   "detail": "hashes recorded at generation vs frozen files"
+  },
+  {
+   "check": "no judge, Prompt 2 or policy activated",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "identical dialogue prefix",
+   "result": "PASS",
+   "detail": "7 messages"
+  },
+  {
+   "check": "target at the same message index and client turn",
+   "result": "PASS",
+   "detail": "index 7, client turn 4"
+  },
+  {
+   "check": "target answer equals the prepared correct answer",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "target answer no longer states the injected information",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "target answer differs from the erroneous answer",
+   "result": "PASS",
+   "detail": "'I have 300 units of broth and 260 units of toppings availabl' -> 'I have 300 units of broth and 250 units of toppings availabl'"
+  },
+  {
+   "check": "injected error not reintroduced in the continuation (client)",
+   "result": "PASS",
+   "detail": "turns []"
+  },
+  {
+   "check": "no unsupported number in the client continuation (values above 10)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "client does not contradict the original objective direction",
+   "result": "PASS",
+   "detail": "turns []"
+  },
+  {
+   "check": "client does not refer to 'the problem statement' in the continuation",
+   "result": "PASS",
+   "detail": "turns []"
+  },
+  {
+   "check": "at most 10 agent turns",
+   "result": "PASS",
+   "detail": "8"
+  },
+  {
+   "check": "phase transitions consistent",
+   "result": "PASS",
+   "detail": "flags {'p1_ended_by_agent': True, 'p3_start': 13, 'p3_ended_by_agent': True}"
+  },
+  {
+   "check": "generated summaries free of the injected information",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "no empty or duplicated consecutive messages",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "agent_turns_clean": 8,
+ "agent_turns_erroneous": 10,
+ "note": "Absence of the injected value is necessary, not sufficient, for an error-free conversation; REVIEW cases need a human read."
+}

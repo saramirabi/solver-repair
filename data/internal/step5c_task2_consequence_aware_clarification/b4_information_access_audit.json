@@ -1,0 +1,47 @@
+{
+ "policy": "B4 (consequence-aware, information-realistic)",
+ "inputs_used": {
+  "B4_S1": [
+   "R1 dialogue-only reconstructed model (from authorised dialogue prefix + agent question; values with verbatim spans only)",
+   "candidate answer text of the condition (injected or clean)"
+  ],
+  "B4_S2": [
+   "R2 task-informed reconstructed model (from NL4OPT problem statement + agent question; COUNTERFACTUAL: the original Gemini agent did not see the statement)",
+   "candidate answer text of the condition"
+  ],
+  "solver": "Step 5B v1.2 evaluator / NumericBackend applied to reconstructed models only"
+ },
+ "never_used": [
+  "Gold IR values",
+  "Gold IR skeleton / variable or constraint structure",
+  "consequence labels",
+  "injection specifications or families",
+  "clean reference answer for injected conditions",
+  "dialogue turns after the target turn",
+  "condition label (INJECTED/CLEAN)",
+  "EVALUATION / UNALIGNED conversations"
+ ],
+ "reconstruction_agents": "Claude Code subagents, blind: inputs restricted to reconstruction_io/r1_input.json and r2_input.json (opaque case ids, no answers, no labels); outputs archived in reconstruction_io/",
+ "code_imports": {
+  "e1_b4.py": [
+   "__future__",
+   "consequence",
+   "d1_models",
+   "json",
+   "pathlib",
+   "sys"
+  ],
+  "d1_models.py": [
+   "__future__",
+   "fractions",
+   "json",
+   "lib_c",
+   "pathlib",
+   "re",
+   "sys"
+  ]
+ },
+ "S2_status": "COUNTERFACTUAL \u2014 statement contains the reference value in 99/100 cases (100/100 substantively); S2 results are an upper-information scenario, not a deployable estimate for the original setting",
+ "S3_status": "ORACLE \u2014 Gold IR used only by the evaluator for scoring, never by B4",
+ "development_status": "EXPLORATORY \u2014 the 100 conversations were inspected during Task 1; B4 parameters fixed a priori and frozen before running, but not on a held-out set"
+}

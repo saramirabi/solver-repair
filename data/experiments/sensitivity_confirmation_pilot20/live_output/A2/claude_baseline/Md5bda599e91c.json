@@ -1,0 +1,26 @@
+{
+ "input_id": "Md5bda599e91c",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "Also, I can use at most 12 of snack mix A.",
+   "value": 12,
+   "would_ask": true,
+   "reason": "Upper bound on cheaper mix A likely binding and determines cost."
+  },
+  {
+   "msg": 9,
+   "span": "The special mix needs at least 72 cashews and at least 80 peanuts.",
+   "value": 72,
+   "would_ask": false,
+   "reason": "Requirement likely binding; stated clearly."
+  },
+  {
+   "msg": 11,
+   "span": "snack mix B costs $1.20 per unit",
+   "value": 1.2,
+   "would_ask": false,
+   "reason": "Objective coefficient; stated clearly."
+  }
+ ]
+}

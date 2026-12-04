@@ -1,0 +1,8 @@
+{
+ "approval_id": "A-RUN300",
+ "granted_by": "user (chat message: \"Run the policies\")",
+ "granted_on": "2026-11-09",
+ "scope": ["run the 13 registered deployable policies (evaluation_config.yaml 'policies') on the 600 frozen conditions with the frozen upstream artifacts",
+           "unseal eval300 for the runner IN MEMORY only (the frozen evaluation_config.yaml file is not modified)"],
+ "not_in_scope": ["consequence labelling of the 300 perturbations", "evaluator / any outcome analysis", "any policy, prompt, threshold or protocol change"]
+}

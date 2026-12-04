@@ -1,0 +1,164 @@
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:432", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:dev:33", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 P1 eligibility E-g (site check)", "utc": "2026-11-12T00:35:24+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 P0 audit: later-turn restatement counts (no text output)", "utc": "2026-11-12T00:35:34+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 live input A1 P20-01", "utc": "2026-11-12T00:41:29+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 live input A1 P20-02", "utc": "2026-11-12T00:41:29+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 live input A1 P20-03", "utc": "2026-11-12T00:41:29+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 live input A1 P20-04", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 live input A1 P20-05", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 live input A1 P20-06", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 live input A1 P20-07", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 live input A1 P20-08", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 live input A1 P20-09", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 live input A1 P20-10", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 live input A1 P20-11", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 live input A1 P20-12", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 live input A1 P20-13", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 live input A1 P20-14", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 live input A1 P20-15", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 live input A1 P20-16", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 live input A1 P20-17", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 live input A1 P20-18", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 live input A1 P20-19", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 live input A1 P20-20", "utc": "2026-11-12T00:41:30+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:06+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 A2 design: inspect later restatements", "utc": "2026-11-12T00:57:07+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 A2 design: message role keys (no text)", "utc": "2026-11-12T00:57:18+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 loader-bug audit (role keys only)", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:dev:33", "purpose": "pilot20 loader-bug audit: rejected E-g recheck", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:432", "purpose": "pilot20 loader-bug audit: rejected E-g recheck", "utc": "2026-11-12T00:57:39+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 A2 input build P20-01", "utc": "2026-11-12T00:59:03+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 A2 input build P20-02", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 A2 input build P20-03", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 A2 input build P20-04", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 A2 input build P20-05", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 A2 input build P20-06", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 A2 input build P20-07", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 A2 input build P20-08", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 A2 input build P20-09", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 A2 input build P20-10", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 A2 input build P20-11", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 A2 input build P20-12", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 A2 input build P20-13", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 A2 input build P20-14", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 A2 input build P20-15", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 A2 input build P20-16", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 A2 input build P20-17", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 A2 input build P20-18", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 A2 input build P20-19", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 A2 input build P20-20", "utc": "2026-11-12T00:59:04+00:00"}
+{"conversation_id": "gemini:train:316", "purpose": "pilot20 A2 input build P20-01", "utc": "2026-11-12T00:59:20+00:00"}
+{"conversation_id": "gemini:train:675", "purpose": "pilot20 A2 input build P20-02", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:333", "purpose": "pilot20 A2 input build P20-03", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:424", "purpose": "pilot20 A2 input build P20-04", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:100", "purpose": "pilot20 A2 input build P20-05", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:518", "purpose": "pilot20 A2 input build P20-06", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:197", "purpose": "pilot20 A2 input build P20-07", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:dev:44", "purpose": "pilot20 A2 input build P20-08", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:708", "purpose": "pilot20 A2 input build P20-09", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:360", "purpose": "pilot20 A2 input build P20-10", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:test:85", "purpose": "pilot20 A2 input build P20-11", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:498", "purpose": "pilot20 A2 input build P20-12", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:283", "purpose": "pilot20 A2 input build P20-13", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:514", "purpose": "pilot20 A2 input build P20-14", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:150", "purpose": "pilot20 A2 input build P20-15", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:419", "purpose": "pilot20 A2 input build P20-16", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:dev:20", "purpose": "pilot20 A2 input build P20-17", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:318", "purpose": "pilot20 A2 input build P20-18", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:301", "purpose": "pilot20 A2 input build P20-19", "utc": "2026-11-12T00:59:21+00:00"}
+{"conversation_id": "gemini:train:40", "purpose": "pilot20 A2 input build P20-20", "utc": "2026-11-12T00:59:21+00:00"}

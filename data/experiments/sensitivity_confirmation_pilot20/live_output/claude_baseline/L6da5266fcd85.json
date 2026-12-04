@@ -1,0 +1,19 @@
+{
+ "input_id": "L6da5266fcd85",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "We only have 750 hours available for crafting and 500 hours available for installation.",
+   "value": 750,
+   "would_ask": true,
+   "reason": "Crafting hours capacity; key resource limit."
+  },
+  {
+   "msg": 5,
+   "span": "We only have 750 hours available for crafting and 500 hours available for installation.",
+   "value": 500,
+   "would_ask": true,
+   "reason": "Installation hours capacity; key resource limit."
+  }
+ ]
+}

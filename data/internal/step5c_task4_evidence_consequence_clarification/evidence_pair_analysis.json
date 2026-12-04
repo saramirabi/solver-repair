@@ -1,0 +1,124 @@
+{
+ "strict_v12": {
+  "subtype_firing_in_pairs": {
+   "E1_lexical": {
+    "both": 28,
+    "injected_only": 3
+   },
+   "E1_prior_value": {
+    "injected_only": 9,
+    "both": 2
+   },
+   "E2_arithmetic": {
+    "both": 6
+   },
+   "E2_infeasible_known_rows": {
+    "injected_only": 2
+   },
+   "E4_goal_reversal": {
+    "injected_only": 5
+   },
+   "E6_mapping_ambiguous": {
+    "both": 5,
+    "clean_only": 1
+   },
+   "E6_mapping_partially_mapped": {
+    "both": 3
+   },
+   "E7_incomplete": {
+    "both": 64
+   }
+  },
+  "level_pairs_injected_vs_clean": {
+   "NONE|NONE": 45,
+   "STRONG|NONE": 8,
+   "STRONG|STRONG": 8,
+   "STRONG|WEAK": 6,
+   "WEAK|NONE": 1,
+   "WEAK|WEAK": 22
+  },
+  "level_by_target": {
+   "NOT_REQUIRED": {
+    "NONE": 25,
+    "WEAK": 11,
+    "STRONG": 5
+   },
+   "REQUIRED": {
+    "STRONG": 16,
+    "NONE": 20,
+    "WEAK": 11
+   },
+   "UNRESOLVED": {
+    "STRONG": 1,
+    "WEAK": 1
+   },
+   "CLEAN": {
+    "NONE": 54,
+    "WEAK": 28,
+    "STRONG": 8
+   }
+  }
+ },
+ "all": {
+  "subtype_firing_in_pairs": {
+   "E1_lexical": {
+    "both": 32,
+    "injected_only": 3
+   },
+   "E1_prior_value": {
+    "injected_only": 9,
+    "both": 2
+   },
+   "E2_arithmetic": {
+    "both": 7
+   },
+   "E2_infeasible_known_rows": {
+    "injected_only": 2,
+    "both": 1
+   },
+   "E4_goal_reversal": {
+    "injected_only": 5
+   },
+   "E6_mapping_ambiguous": {
+    "both": 7,
+    "injected_only": 1,
+    "clean_only": 1
+   },
+   "E6_mapping_partially_mapped": {
+    "both": 3
+   },
+   "E7_incomplete": {
+    "both": 72
+   }
+  },
+  "level_pairs_injected_vs_clean": {
+   "NONE|NONE": 50,
+   "STRONG|NONE": 8,
+   "STRONG|STRONG": 10,
+   "STRONG|WEAK": 6,
+   "WEAK|NONE": 1,
+   "WEAK|WEAK": 25
+  },
+  "level_by_target": {
+   "REQUIRED": {
+    "NONE": 25,
+    "STRONG": 17,
+    "WEAK": 14
+   },
+   "NOT_REQUIRED": {
+    "NONE": 25,
+    "WEAK": 11,
+    "STRONG": 6
+   },
+   "UNRESOLVED": {
+    "STRONG": 1,
+    "WEAK": 1
+   },
+   "CLEAN": {
+    "NONE": 59,
+    "WEAK": 31,
+    "STRONG": 10
+   }
+  }
+ }
+}

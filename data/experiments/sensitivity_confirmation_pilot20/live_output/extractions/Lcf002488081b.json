@@ -1,0 +1,99 @@
+{
+ "input_id": "Lcf002488081b",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "Bowl 1",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "Bowl 2",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "you want to make the most number of bowls you can",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "Broth availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 67,
+    "span": "We have 67 units of broth",
+    "msg": 13,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "Toppings availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 250,
+    "span": "250 units of toppings",
+    "msg": 13,
+    "unit": "units"
+   }
+  }
+ ],
+ "notes": "Per-bowl broth and topping usage never stated; objective is number of bowls (user said 'optimize'; agent framed as maximize). Coefficients left null."
+}

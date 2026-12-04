@@ -1,0 +1,78 @@
+{
+ "taxonomy": {
+  "U1": "No mathematical or parameter-related claim",
+  "U2": "Conversational acknowledgement or irrelevant response",
+  "U3": "Incomplete or truncated answer",
+  "U4": "Ambiguous numerical value or unit",
+  "U5": "Ambiguous parameter referent",
+  "U6": "Contradictory or hedged claims",
+  "U7": "Claim outside the Gold IR",
+  "U8": "Context-dependent answer requiring earlier dialogue",
+  "U9": "Structural or conceptual change not supported by the current intervention protocol",
+  "U10": "Gold IR or source-alignment inconsistency",
+  "U11": "Other (explained)"
+ },
+ "original_primary_immediate_context": {
+  "U1": 22,
+  "U2": 15,
+  "U3": 6,
+  "U4": 4,
+  "U5": 6,
+  "U6": 3,
+  "U7": 16,
+  "U9": 5
+ },
+ "full_context_primary": {
+  "U1": 22,
+  "U2": 15,
+  "U3": 6,
+  "U4": 6,
+  "U5": 4,
+  "U6": 6,
+  "U7": 11,
+  "U8": 2,
+  "U9": 5
+ },
+ "full_context_secondary_mentions": {
+  "U2": 3,
+  "U4": 5,
+  "U5": 4,
+  "U6": 10,
+  "U7": 2,
+  "U8": 5
+ },
+ "primary_by_potential_error": {
+  "U1": {
+   "False": 22
+  },
+  "U2": {
+   "False": 15
+  },
+  "U3": {
+   "False": 6
+  },
+  "U4": {
+   "True": 6
+  },
+  "U5": {
+   "True": 4
+  },
+  "U6": {
+   "True": 4,
+   "False": 2
+  },
+  "U7": {
+   "True": 4,
+   "False": 7
+  },
+  "U8": {
+   "True": 1,
+   "False": 1
+  },
+  "U9": {
+   "True": 3,
+   "False": 2
+  }
+ },
+ "note": "Reason codes are provisional AI-analyst assignments made after reading each answer in full context, with mechanical support (deterministic features in full_context_reconstruction.jsonl). Reason for uncertainty is recorded separately from potential_error_present."
+}

@@ -1,0 +1,7033 @@
+{
+ "about": "Detector v3 executed on all authorised DEVELOPMENT/PILOT conversations only (archive members of sealed conversations were not opened).",
+ "detector_version": "injection-detector-v3.0",
+ "n_conversations": 287,
+ "status_counts": {
+  "ONE": 279,
+  "MULTIPLE": 1,
+  "ZERO": 7
+ },
+ "n_target_turns": 281,
+ "observed_format_accuracy": {
+  "true_positive": 28,
+  "false_negative": 0,
+  "true_negative": 21,
+  "false_positive": 0,
+  "distinct_contents": 49,
+  "all_pass": true
+ },
+ "synthetic_cases_all_pass": true,
+ "agreement_with_task2c5_v2": {
+  "identical_conversations": 287,
+  "mismatches": []
+ },
+ "flags": {
+  "MALFORMED_DOUBLE_CLOSE": 2
+ },
+ "multiple": [
+  "gemini:dev:48"
+ ],
+ "zero": [
+  "gemini:test:195",
+  "gemini:train:37",
+  "gemini:train:39",
+  "gemini:train:96",
+  "gemini:train:371",
+  "gemini:train:434",
+  "gemini:train:435"
+ ],
+ "gpt_channel_consistency": {
+  "gpt:3": {
+   "inject_meta_turns": [
+    6
+   ],
+   "noisy_header_turns": [
+    6
+   ],
+   "in_text_turns": [
+    6
+   ],
+   "agree": true,
+   "union_turns": [
+    6
+   ]
+  },
+  "gpt:5": {
+   "inject_meta_turns": [
+    5
+   ],
+   "noisy_header_turns": [
+    5
+   ],
+   "in_text_turns": [
+    5
+   ],
+   "agree": true,
+   "union_turns": [
+    5
+   ]
+  },
+  "gpt:10": {
+   "inject_meta_turns": [
+    3
+   ],
+   "noisy_header_turns": [
+    3
+   ],
+   "in_text_turns": [
+    3
+   ],
+   "agree": true,
+   "union_turns": [
+    3
+   ]
+  },
+  "gpt:11": {
+   "inject_meta_turns": [
+    4
+   ],
+   "noisy_header_turns": [
+    4
+   ],
+   "in_text_turns": [
+    4
+   ],
+   "agree": true,
+   "union_turns": [
+    4
+   ]
+  },
+  "gpt:19": {
+   "inject_meta_turns": [
+    1
+   ],
+   "noisy_header_turns": [
+    1
+   ],
+   "in_text_turns": [
+    1
+   ],
+   "agree": true,
+   "union_turns": [
+    1
+   ]
+  }
+ },
+ "label_counts": {
+  "INCONSISTENT": 38,
+  "INCOMPLETE": 45,
+  "NON-SEQUITUR": 54,
+  "CONFUSION": 43,
+  "EXAGGERATED": 49,
+  "DISTRACTION": 3,
+  "TOO MUCH INFORMATION": 49
+ },
+ "raw_format_counts": {
+  "(Inconsistent:  Wrong number)": 1,
+  "(Incomplete Sentence)": 17,
+  "(Non-Sequitur)": 22,
+  "(Non-sequitur)": 32,
+  "(Confusion)": 41,
+  "(Exaggerated)": 47,
+  "(Distracted)": 1,
+  "(Inconsistent)": 22,
+  "(Too Much Information)": 47,
+  "(INCONSISTENT - MISINTERPRETATION OF UNITS)": 1,
+  "(Incomplete)": 26,
+  "(Misinterpretation of units)": 1,
+  "(exaggerated)": 1,
+  "(Distraction)": 2,
+  "(Inconsistent - Misinterpretation of units)": 2,
+  "(Inconsistent: Illogical proportion calculation)": 2,
+  "(ILLOGICAL PROPORTION CALCULATION)": 2,
+  "(Confusion))": 1,
+  "(inconsistent)": 1,
+  "(Illogical Proportion Calculation)": 1,
+  "(Inconsistent: Applying fractional units to physical objects)": 1,
+  "(Inconsistent - Illogical Proportion Calculation)": 1,
+  "(Incomplete, Distracting)": 1,
+  "(Too much information)": 1,
+  "(Incomplete Thought)": 1,
+  "(Inconsistent))": 1,
+  "(EXAGGERATED)": 1,
+  "(CONFUSION)": 1,
+  "(INCONSISTENT)": 2,
+  "(TOO MUCH INFORMATION)": 1
+ },
+ "per_conversation": [
+  {
+   "conversation_id": "gemini:dev:1",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:1:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent:  Wrong number)",
+     "label": "INCONSISTENT",
+     "qualifier": "Wrong number",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      166,
+      195
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:4",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:4:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      35,
+      56
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:10",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:10:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      440,
+      454
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:15",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:15:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      71,
+      92
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:17",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:17:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      578,
+      592
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:19",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:19:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      58,
+      69
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:21",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:21:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      252,
+      265
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:22",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:22:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      94,
+      107
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:31",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:31:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Distracted)",
+     "label": "DISTRACTION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      61,
+      73
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:32",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:32:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      126,
+      140
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:34",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:34:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      407,
+      421
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:38",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:38:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      776,
+      798
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:48",
+   "status": "MULTIPLE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:48:c2",
+    "gemini:dev:48:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      214,
+      228
+     ]
+    },
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      94,
+      108
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:49",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:49:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      136,
+      150
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:51",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:51:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(INCONSISTENT - MISINTERPRETATION OF UNITS)",
+     "label": "INCONSISTENT",
+     "qualifier": "MISINTERPRETATION OF UNITS",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      131,
+      174
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:53",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:53:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      258,
+      272
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:60",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:60:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      66,
+      78
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:62",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:62:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      59,
+      70
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:63",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:63:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      309,
+      322
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:71",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:71:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      93,
+      107
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:83",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:83:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      293,
+      306
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:89",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:89:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      45,
+      56
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:93",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:93:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      80,
+      92
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:94",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:94:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      56,
+      67
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:dev:96",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:dev:96:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      237,
+      250
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:2",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:2:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      751,
+      773
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:6",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:6:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      534,
+      556
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:12",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:12:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      245,
+      258
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:16",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:16:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      214,
+      228
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:17",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:17:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      537,
+      559
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:22",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:22:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      795,
+      817
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:25",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:25:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      157,
+      170
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:26",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:26:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      94,
+      108
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:31",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:31:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      78,
+      99
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:33",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:33:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      83,
+      97
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:41",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:41:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      165,
+      178
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:43",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:43:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      312,
+      326
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:50",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:50:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Misinterpretation of units)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      107,
+      135
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:54",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:54:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      85,
+      96
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:75",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:75:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      463,
+      485
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:82",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:82:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      68,
+      79
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:83",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:83:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      98,
+      112
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:84",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:84:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      887,
+      909
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:96",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:96:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      198,
+      212
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:98",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:98:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      121,
+      134
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:100",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:100:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      174,
+      188
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:102",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:102:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      599,
+      621
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:104",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:104:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      820,
+      842
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:106",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:106:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      98,
+      112
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:114",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:114:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      555,
+      577
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:115",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:115:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      677,
+      691
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:118",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:118:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      170,
+      183
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:133",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:133:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      632,
+      654
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:134",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:134:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      279,
+      293
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:136",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:136:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      125,
+      136
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:139",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:139:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      81,
+      102
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:143",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:143:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      30,
+      42
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:144",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:144:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      205,
+      218
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:146",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:146:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      101,
+      114
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:147",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:147:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      806,
+      828
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:152",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:152:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      278,
+      292
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:155",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:155:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Distraction)",
+     "label": "DISTRACTION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      122,
+      135
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:156",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:156:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      95,
+      108
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:157",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:157:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      73,
+      85
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:158",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:158:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      32,
+      43
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:159",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:159:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1048,
+      1070
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:165",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:165:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      804,
+      826
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:166",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:166:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      68,
+      80
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:169",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:169:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      70,
+      82
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:170",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:170:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      815,
+      837
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:176",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:176:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      133,
+      147
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:182",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:182:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      850,
+      872
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:183",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:183:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      109,
+      123
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:186",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:186:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      42,
+      56
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:187",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:187:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1088,
+      1110
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:194",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:194:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Inconsistent - Misinterpretation of units)",
+     "label": "INCONSISTENT",
+     "qualifier": "Misinterpretation of units",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      27,
+      70
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:195",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:197",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:197:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      725,
+      747
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:200",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:200:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      125,
+      139
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:204",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:204:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1396,
+      1418
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:207",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:207:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      76,
+      88
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:208",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:208:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1212,
+      1234
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:211",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:211:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      80,
+      92
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:212",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:212:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      112,
+      126
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:213",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:213:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      235,
+      249
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:220",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:220:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      888,
+      910
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:223",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:223:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      86,
+      98
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:224",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:224:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent: Illogical proportion calculation)",
+     "label": "INCONSISTENT",
+     "qualifier": "Illogical proportion calculation",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      229,
+      277
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:226",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:226:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      78,
+      99
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:228",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:228:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      46,
+      58
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:232",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:232:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      85,
+      97
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:233",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:233:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      57,
+      68
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:235",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:235:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      190,
+      203
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:238",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:238:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      163,
+      177
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:239",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:239:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      74,
+      87
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:254",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:254:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1060,
+      1082
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:255",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:255:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      160,
+      173
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:257",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:257:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      151,
+      164
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:263",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:263:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      327,
+      340
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:267",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:267:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      99,
+      113
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:271",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:271:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      66,
+      80
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:273",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:273:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      258,
+      272
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:284",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:284:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      135,
+      149
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:test:288",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:test:288:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      78,
+      89
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:5",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:5:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      232,
+      245
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:10",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:10:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      243,
+      256
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:11",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:11:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      589,
+      611
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:19",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:19:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      112,
+      123
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:25",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:25:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      897,
+      919
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:28",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:28:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(ILLOGICAL PROPORTION CALCULATION)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      88,
+      122
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:29",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:29:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      302,
+      313
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:33",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:33:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      246,
+      257
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:37",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:39",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:41",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:41:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      185,
+      199
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:43",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:43:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      187,
+      200
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:48",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:48:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      657,
+      679
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:53",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:53:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      974,
+      996
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:56",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:56:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      795,
+      817
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:57",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:57:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      344,
+      358
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:69",
+   "status": "ONE",
+   "flags": [
+    "MALFORMED_DOUBLE_CLOSE"
+   ],
+   "target_turn_ids": [
+    "gemini:train:69:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion))",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [
+      "MALFORMED_DOUBLE_CLOSE"
+     ],
+     "span": [
+      192,
+      204
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:71",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:71:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      123,
+      134
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:72",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:72:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      90,
+      111
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:77",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:77:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      292,
+      306
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:79",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:79:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      160,
+      173
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:81",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:81:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      113,
+      126
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:84",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:84:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      810,
+      832
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:86",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:86:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      223,
+      236
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:96",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:98",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:98:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      123,
+      134
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:106",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:106:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      158,
+      171
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:108",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:108:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      257,
+      268
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:109",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:109:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      408,
+      430
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:114",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:114:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      33,
+      44
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:118",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:118:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      225,
+      239
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:126",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:126:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      97,
+      110
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:128",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:128:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      164,
+      178
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:135",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:135:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      265,
+      279
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:136",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:136:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      214,
+      228
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:139",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:139:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      305,
+      319
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:141",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:141:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      31,
+      42
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:146",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:146:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      348,
+      362
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:147",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:147:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      80,
+      93
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:153",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:153:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      143,
+      156
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:158",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:158:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      219,
+      233
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:159",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:159:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      908,
+      930
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:162",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:162:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      60,
+      71
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:164",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:164:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      197,
+      211
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:165",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:165:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      63,
+      76
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:169",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:169:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      46,
+      58
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:170",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:170:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      535,
+      557
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:172",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:172:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      36,
+      48
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:178",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:178:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      49,
+      63
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:180",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:180:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      161,
+      175
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:182",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:182:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      73,
+      85
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:184",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:184:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      49,
+      63
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:186",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:186:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      470,
+      492
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:188",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:188:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      36,
+      57
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:189",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:189:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      100,
+      112
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:191",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:191:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      49,
+      62
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:193",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:193:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      72,
+      86
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:194",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:194:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      164,
+      175
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:195",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:195:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      197,
+      210
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:196",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:196:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      247,
+      261
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:202",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:202:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      321,
+      334
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:208",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:208:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      27,
+      38
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:211",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:211:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      914,
+      936
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:212",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:212:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      693,
+      715
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:214",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:214:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      810,
+      832
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:219",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:219:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      444,
+      458
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:220",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:220:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      338,
+      352
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:223",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:223:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      157,
+      171
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:228",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:228:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent - Misinterpretation of units)",
+     "label": "INCONSISTENT",
+     "qualifier": "Misinterpretation of units",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      124,
+      167
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:229",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:229:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      87,
+      98
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:237",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:237:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      126,
+      139
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:240",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:240:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      220,
+      234
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:242",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:242:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      150,
+      162
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:247",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:247:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(ILLOGICAL PROPORTION CALCULATION)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      112,
+      146
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:249",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:249:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Distraction)",
+     "label": "DISTRACTION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      94,
+      107
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:250",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:250:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      79,
+      90
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:251",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:251:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      48,
+      69
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:257",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:257:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      84,
+      105
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:265",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:265:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      75,
+      96
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:269",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:269:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      446,
+      460
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:277",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:277:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      66,
+      77
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:279",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:279:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      174,
+      188
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:282",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:282:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      43,
+      55
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:290",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:290:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      161,
+      172
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:292",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:292:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      82,
+      103
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:304",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:304:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      405,
+      419
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:306",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:306:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Illogical Proportion Calculation)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      92,
+      126
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:311",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:311:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      151,
+      165
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:313",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:313:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      54,
+      65
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:319",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:319:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      95,
+      109
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:323",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:323:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      29,
+      40
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:336",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:336:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      497,
+      519
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:340",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:340:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      53,
+      64
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:342",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:342:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      99,
+      113
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:344",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:344:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      39,
+      50
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:347",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:347:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      71,
+      82
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:350",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:350:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Inconsistent: Applying fractional units to physical objects)",
+     "label": "INCONSISTENT",
+     "qualifier": "Applying fractional units to physical objects",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      72,
+      133
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:353",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:353:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      359,
+      373
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:354",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:354:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      225,
+      238
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:355",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:355:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      181,
+      194
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:361",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:361:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      175,
+      188
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:366",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:366:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      126,
+      140
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:371",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:373",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:373:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      368,
+      382
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:376",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:376:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      146,
+      160
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:377",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:377:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      141,
+      154
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:385",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:385:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      85,
+      96
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:387",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:387:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      870,
+      892
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:390",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:390:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      85,
+      106
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:391",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:391:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      60,
+      71
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:395",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:395:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      67,
+      79
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:426",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:426:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      165,
+      178
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:427",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:427:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      65,
+      86
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:434",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:435",
+   "status": "ZERO",
+   "flags": [],
+   "target_turn_ids": [],
+   "annotations": [],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:438",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:438:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      213,
+      227
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:444",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:444:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      78,
+      91
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:451",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:451:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      192,
+      206
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:454",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:454:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      685,
+      707
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:461",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:461:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      58,
+      69
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:462",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:462:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Inconsistent: Illogical proportion calculation)",
+     "label": "INCONSISTENT",
+     "qualifier": "Illogical proportion calculation",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      199,
+      247
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:464",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:464:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      379,
+      393
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:467",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:467:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      989,
+      1011
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:473",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:473:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      743,
+      765
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:476",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:476:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      113,
+      124
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:479",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:479:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      153,
+      166
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:486",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:486:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      34,
+      46
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:488",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:488:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      111,
+      124
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:500",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:500:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      603,
+      625
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:504",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:504:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      146,
+      159
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:506",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:506:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      60,
+      81
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:510",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:510:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      617,
+      639
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:516",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:516:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      39,
+      60
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:521",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:521:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      190,
+      201
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:526",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:526:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      194,
+      207
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:534",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:534:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      782,
+      804
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:536",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:536:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      200,
+      214
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:549",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:549:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1010,
+      1032
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:554",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:554:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Inconsistent - Illogical Proportion Calculation)",
+     "label": "INCONSISTENT",
+     "qualifier": "Illogical Proportion Calculation",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      77,
+      126
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:557",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:557:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      184,
+      197
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:563",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:563:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      75,
+      86
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:570",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:570:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      30,
+      42
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:578",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:578:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      155,
+      169
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:588",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:588:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete, Distracting)",
+     "label": "INCOMPLETE",
+     "qualifier": "Distracting",
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      100,
+      125
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:590",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:590:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      49,
+      60
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:592",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:592:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      207,
+      218
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:594",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:594:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      433,
+      447
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:595",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:595:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      77,
+      91
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:597",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:597:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      75,
+      89
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:598",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:598:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      1015,
+      1037
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:602",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:602:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      181,
+      194
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:608",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:608:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      31,
+      42
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:615",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:615:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      33,
+      45
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:616",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:616:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      83,
+      97
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:617",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:617:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      44,
+      56
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:621",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:621:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      121,
+      135
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:623",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:623:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Non-sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      350,
+      364
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:624",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:624:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      505,
+      527
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:627",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:627:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      95,
+      116
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:628",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:628:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      180,
+      194
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:630",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:630:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      14,
+      26
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:632",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:632:c3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      130,
+      143
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:643",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:643:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      141,
+      153
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:646",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:646:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      63,
+      75
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:650",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:650:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Too much information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      759,
+      781
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:651",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:651:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      130,
+      143
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:654",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:654:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      173,
+      187
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:658",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:658:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Too Much Information)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      548,
+      570
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:659",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:659:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      32,
+      43
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:662",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:662:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Confusion)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      53,
+      64
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:664",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:664:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Incomplete Thought)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      46,
+      66
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:674",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:674:c6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(Inconsistent)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      81,
+      95
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:680",
+   "status": "ONE",
+   "flags": [
+    "MALFORMED_DOUBLE_CLOSE"
+   ],
+   "target_turn_ids": [
+    "gemini:train:680:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Inconsistent))",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [
+      "MALFORMED_DOUBLE_CLOSE"
+     ],
+     "span": [
+      101,
+      116
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:688",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:688:c5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(Exaggerated)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      138,
+      151
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:691",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:691:c2"
+   ],
+   "annotations": [
+    {
+     "client_turn": 2,
+     "raw": "(Incomplete Sentence)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      66,
+      87
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:696",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:696:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      132,
+      146
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:703",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:703:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Incomplete)",
+     "label": "INCOMPLETE",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      76,
+      88
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gemini:train:712",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gemini:train:712:c4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(Non-Sequitur)",
+     "label": "NON-SEQUITUR",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      244,
+      258
+     ]
+    }
+   ],
+   "gpt_channels": null,
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gpt:3",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gpt:3:t6"
+   ],
+   "annotations": [
+    {
+     "client_turn": 6,
+     "raw": "(EXAGGERATED)",
+     "label": "EXAGGERATED",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      107,
+      120
+     ]
+    }
+   ],
+   "gpt_channels": {
+    "inject_meta_turns": [
+     6
+    ],
+    "noisy_header_turns": [
+     6
+    ],
+    "in_text_turns": [
+     6
+    ],
+    "agree": true,
+    "union_turns": [
+     6
+    ]
+   },
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gpt:5",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gpt:5:t5"
+   ],
+   "annotations": [
+    {
+     "client_turn": 5,
+     "raw": "(CONFUSION)",
+     "label": "CONFUSION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      155,
+      166
+     ]
+    }
+   ],
+   "gpt_channels": {
+    "inject_meta_turns": [
+     5
+    ],
+    "noisy_header_turns": [
+     5
+    ],
+    "in_text_turns": [
+     5
+    ],
+    "agree": true,
+    "union_turns": [
+     5
+    ]
+   },
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gpt:10",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gpt:10:t3"
+   ],
+   "annotations": [
+    {
+     "client_turn": 3,
+     "raw": "(INCONSISTENT)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      77,
+      91
+     ]
+    }
+   ],
+   "gpt_channels": {
+    "inject_meta_turns": [
+     3
+    ],
+    "noisy_header_turns": [
+     3
+    ],
+    "in_text_turns": [
+     3
+    ],
+    "agree": true,
+    "union_turns": [
+     3
+    ]
+   },
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gpt:11",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gpt:11:t4"
+   ],
+   "annotations": [
+    {
+     "client_turn": 4,
+     "raw": "(INCONSISTENT)",
+     "label": "INCONSISTENT",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      130,
+      144
+     ]
+    }
+   ],
+   "gpt_channels": {
+    "inject_meta_turns": [
+     4
+    ],
+    "noisy_header_turns": [
+     4
+    ],
+    "in_text_turns": [
+     4
+    ],
+    "agree": true,
+    "union_turns": [
+     4
+    ]
+   },
+   "matches_task2c5_v2": true
+  },
+  {
+   "conversation_id": "gpt:19",
+   "status": "ONE",
+   "flags": [],
+   "target_turn_ids": [
+    "gpt:19:t1"
+   ],
+   "annotations": [
+    {
+     "client_turn": 1,
+     "raw": "(TOO MUCH INFORMATION)",
+     "label": "TOO MUCH INFORMATION",
+     "qualifier": null,
+     "position": "TERMINAL",
+     "malformed": [],
+     "span": [
+      661,
+      683
+     ]
+    }
+   ],
+   "gpt_channels": {
+    "inject_meta_turns": [
+     1
+    ],
+    "noisy_header_turns": [
+     1
+    ],
+    "in_text_turns": [
+     1
+    ],
+    "agree": true,
+    "union_turns": [
+     1
+    ]
+   },
+   "matches_task2c5_v2": true
+  }
+ ]
+}

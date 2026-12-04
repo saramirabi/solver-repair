@@ -1,0 +1,99 @@
+{
+ "input_id": "Lec5deee4f4b5",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "regular liquid supplementation",
+   "integer": false,
+   "span": "two types of liquid supplementation available: regular and premium",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "premium liquid supplementation",
+   "integer": false,
+   "span": "two types of liquid supplementation available: regular and premium",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "I want to minimize the total cost of the supplements I use.",
+  "sense_msg": 3,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum iron",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 30,
+    "span": "I need a minimum of 30 grams of iron.",
+    "msg": 9,
+    "unit": "grams"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum calcium",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 50,
+    "span": "I need a minimum of 50 grams of calcium.",
+    "msg": 11,
+    "unit": "grams"
+   }
+  }
+ ],
+ "notes": "Costs and nutrient contents per supplement type not stated."
+}

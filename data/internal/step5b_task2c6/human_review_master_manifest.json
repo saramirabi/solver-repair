@@ -1,0 +1,1483 @@
+{
+ "about": "Master manifest of all human-review items prepared in Tasks 2C-3, 2C-4, 2C-4A and 2C-5, deduplicated by turn. The consolidated templates in this directory replace per-package review to avoid duplicate work. No human decision exists.",
+ "n_package_items": {
+  "task2c3_pilot_cases": 7,
+  "task2c4_package": 46,
+  "task2c4a_addendum": 29,
+  "task2c5_package": 100
+ },
+ "n_unique_items": 126,
+ "n_duplicates_removed": 56,
+ "priority_counts": {
+  "P1_INJECTION_TARGET": 116,
+  "P2_SCREEN_AUDIT_NON_TARGET": 10
+ },
+ "task2c5_readiness_audit": {
+  "every_math_candidate_included": true,
+  "every_ambiguous_mapping_included": true,
+  "annotations_hidden_task2c5_templates": true,
+  "annotation_hits_task2c5": [],
+  "validator_predictions_hidden": true,
+  "ai_labels_hidden": true,
+  "prior_dialogue_present": true,
+  "statement_present": true,
+  "gold_ir_labelled_reference_only": false,
+  "reviewer_forms_independent": true,
+  "adjudication_form_exists": false,
+  "cross_referenced_with_task2c4_and_2c4a": true,
+  "cross_referenced_with_task2c3_pilot": false
+ },
+ "consolidated_templates_check": {
+  "annotations_hidden": true,
+  "annotation_hits": [],
+  "no_ai_labels_or_validator": true,
+  "decision_cells_blank": true,
+  "independent_orders": true
+ },
+ "items": [
+  {
+   "review_item_id": "RV6-2fdc01f8",
+   "turn_id": "gemini:dev:19:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-96b35727"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-d8c27209",
+   "turn_id": "gemini:dev:1:c4",
+   "in_packages": {
+    "task2c4_package": "RV-021646a7",
+    "task2c5_package": "RI5-ca1e9ec0"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-99ce5a68",
+   "turn_id": "gemini:dev:48:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-526fd0d9"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-176cdaae",
+   "turn_id": "gemini:dev:62:c4",
+   "in_packages": {
+    "task2c4_package": "RV-79a17a6e",
+    "task2c5_package": "RI5-71d54ad4"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-a122635d",
+   "turn_id": "gemini:dev:83:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-fa89ca08"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-6957fedf",
+   "turn_id": "gemini:dev:89:c3",
+   "in_packages": {
+    "task2c4_package": "RV-d7e8bbb3",
+    "task2c5_package": "RI5-75262f5b"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-af51957f",
+   "turn_id": "gemini:dev:96:c4",
+   "in_packages": {
+    "task2c4_package": "RV-91f0da49",
+    "task2c4a_addendum": "RC-ea4c1bf4",
+    "task2c5_package": "RI5-aee9b336"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-95252611",
+   "turn_id": "gemini:test:106:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-8c77e05b"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-93eaadd5",
+   "turn_id": "gemini:test:115:c5",
+   "in_packages": {
+    "task2c4a_addendum": "RC-68f7a347",
+    "task2c5_package": "RI5-392e353c"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-fc2d8ee0",
+   "turn_id": "gemini:test:133:c4",
+   "in_packages": {
+    "task2c4a_addendum": "RC-c207d3db"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-0adeb40b",
+   "turn_id": "gemini:test:134:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-633abd44"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-8b16e913",
+   "turn_id": "gemini:test:146:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-c678234f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-eceb94fd",
+   "turn_id": "gemini:test:176:c5",
+   "in_packages": {
+    "task2c4a_addendum": "RC-05bf3784"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-b1e97262",
+   "turn_id": "gemini:test:183:c6",
+   "in_packages": {
+    "task2c4_package": "RV-21f72eb2",
+    "task2c5_package": "RI5-6e825ff2"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-7fae19d5",
+   "turn_id": "gemini:test:186:c1",
+   "in_packages": {
+    "task2c4a_addendum": "RC-a57ffea7"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-a6437d85",
+   "turn_id": "gemini:test:186:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-a220f36d"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-8200314e",
+   "turn_id": "gemini:test:194:c2",
+   "in_packages": {
+    "task2c4_package": "RV-19e229c4",
+    "task2c4a_addendum": "RC-8fbf57fe",
+    "task2c5_package": "RI5-e0ecaf83"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-8e5022c3",
+   "turn_id": "gemini:test:200:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-b2e17c8a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-71819aed",
+   "turn_id": "gemini:test:211:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-2c0b3ce5"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-a0af2fe0",
+   "turn_id": "gemini:test:220:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-621cf5fc"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-e248308c",
+   "turn_id": "gemini:test:223:c3",
+   "in_packages": {
+    "task2c4_package": "RV-1315ee6c"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-c82248d6",
+   "turn_id": "gemini:test:224:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-0cb7cd67"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-a638b3fb",
+   "turn_id": "gemini:test:22:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-b701e1c2"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-3a9d6be4",
+   "turn_id": "gemini:test:232:c3",
+   "in_packages": {
+    "task2c4a_addendum": "RC-3f238ea4"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-2c71aa3e",
+   "turn_id": "gemini:test:233:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-28251833"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-e0ad3b6f",
+   "turn_id": "gemini:test:235:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-9582e531"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-d541313b",
+   "turn_id": "gemini:test:238:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-d49b5b2a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-0f547cf7",
+   "turn_id": "gemini:test:255:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-50a463d8"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-a34c0bab",
+   "turn_id": "gemini:test:25:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-bb69f096"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-9b9294f9",
+   "turn_id": "gemini:test:271:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-833bbf2f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-dead9c01",
+   "turn_id": "gemini:test:284:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-5568811e"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-a575160d",
+   "turn_id": "gemini:test:288:c2",
+   "in_packages": {
+    "task2c4_package": "RV-dbb472f8",
+    "task2c4a_addendum": "RC-87ee6e08"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-52d8fd19",
+   "turn_id": "gemini:test:33:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-0121c38e"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-93051224",
+   "turn_id": "gemini:test:33:c8",
+   "in_packages": {
+    "task2c4a_addendum": "RC-aaffe38d"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ccea67a5",
+   "turn_id": "gemini:test:41:c6",
+   "in_packages": {
+    "task2c4_package": "RV-a622a8ab",
+    "task2c5_package": "RI5-0fe5f65c"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-475a30d1",
+   "turn_id": "gemini:test:50:c5",
+   "in_packages": {
+    "task2c4_package": "RV-4e1a5ac9",
+    "task2c4a_addendum": "RC-2b1e295b",
+    "task2c5_package": "RI5-c268cf77"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-543ad138",
+   "turn_id": "gemini:test:75:c4",
+   "in_packages": {
+    "task2c4_package": "RV-09fdbabd"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-9ca3a05b",
+   "turn_id": "gemini:test:82:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-8f6bba00"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-297e209b",
+   "turn_id": "gemini:test:84:c5",
+   "in_packages": {
+    "task2c4_package": "RV-36971397",
+    "task2c4a_addendum": "RC-fa4441c8"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-03520ab5",
+   "turn_id": "gemini:train:106:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-74638c6d"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-9059eb8b",
+   "turn_id": "gemini:train:10:c6",
+   "in_packages": {
+    "task2c4_package": "RV-5325a3f9"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-957116bd",
+   "turn_id": "gemini:train:114:c3",
+   "in_packages": {
+    "task2c4a_addendum": "RC-87a8b815"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ce83c548",
+   "turn_id": "gemini:train:126:c5",
+   "in_packages": {
+    "task2c4_package": "RV-dd3d923f",
+    "task2c5_package": "RI5-6c2f2cff"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-328f2bb8",
+   "turn_id": "gemini:train:141:c4",
+   "in_packages": {
+    "task2c4_package": "RV-c917a701",
+    "task2c4a_addendum": "RC-d7c86002",
+    "task2c5_package": "RI5-1cc0ea99"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-8692f4fc",
+   "turn_id": "gemini:train:147:c5",
+   "in_packages": {
+    "task2c4_package": "RV-7a2ee5cd",
+    "task2c5_package": "RI5-6f37ffa3"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-894977f0",
+   "turn_id": "gemini:train:153:c4",
+   "in_packages": {
+    "task2c4_package": "RV-fcc87b7f",
+    "task2c5_package": "RI5-ed5377ad"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-b009b209",
+   "turn_id": "gemini:train:158:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-1b0af719"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-42a2c7d0",
+   "turn_id": "gemini:train:162:c3",
+   "in_packages": {
+    "task2c4_package": "RV-da2bc691",
+    "task2c5_package": "RI5-fbd4516d"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-320a6be3",
+   "turn_id": "gemini:train:178:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-e80769a9"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "INJECTION_NOT_REALIZED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ed7ee85a",
+   "turn_id": "gemini:train:191:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-affa61d7"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-dee64e92",
+   "turn_id": "gemini:train:193:c6",
+   "in_packages": {
+    "task2c4a_addendum": "RC-c4428310",
+    "task2c5_package": "RI5-c9b583b2"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-e8fb2fd9",
+   "turn_id": "gemini:train:194:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-2643c977"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-828dc1d2",
+   "turn_id": "gemini:train:195:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-b53c6947"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ad94e7d7",
+   "turn_id": "gemini:train:19:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-4a95ac22"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-dedb4a28",
+   "turn_id": "gemini:train:202:c3",
+   "in_packages": {
+    "task2c4_package": "RV-0bc6a34b",
+    "task2c5_package": "RI5-254ab8db"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-2f7c1822",
+   "turn_id": "gemini:train:208:c6",
+   "in_packages": {
+    "task2c4_package": "RV-46733f45",
+    "task2c4a_addendum": "RC-58ac177b",
+    "task2c5_package": "RI5-e5107cf6"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-47ec0931",
+   "turn_id": "gemini:train:228:c4",
+   "in_packages": {
+    "task2c4a_addendum": "RC-8dedb7c1",
+    "task2c5_package": "RI5-315d805e"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-5dde334c",
+   "turn_id": "gemini:train:229:c4",
+   "in_packages": {
+    "task2c4_package": "RV-2bd3b128",
+    "task2c5_package": "RI5-7743db2b"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-954c1ed9",
+   "turn_id": "gemini:train:237:c5",
+   "in_packages": {
+    "task2c4_package": "RV-7be5314c",
+    "task2c5_package": "RI5-57ed711a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-f2ee41bb",
+   "turn_id": "gemini:train:240:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-205c58ec"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-eac07be5",
+   "turn_id": "gemini:train:242:c2",
+   "in_packages": {
+    "task2c4_package": "RV-4b6405e1"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-aacca085",
+   "turn_id": "gemini:train:247:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-1dda03c1"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-212f24ab",
+   "turn_id": "gemini:train:250:c2",
+   "in_packages": {
+    "task2c4_package": "RV-ca1b509e",
+    "task2c5_package": "RI5-17f1ee64"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-f04b3381",
+   "turn_id": "gemini:train:269:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-d05426c2"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-82be7cd0",
+   "turn_id": "gemini:train:277:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-f520310a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-0383c6bb",
+   "turn_id": "gemini:train:279:c3",
+   "in_packages": {
+    "task2c4a_addendum": "RC-3c518965"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-4fdde031",
+   "turn_id": "gemini:train:28:c3",
+   "in_packages": {
+    "task2c4_package": "RV-4f7c7543",
+    "task2c4a_addendum": "RC-3300f321",
+    "task2c5_package": "RI5-96ffe7e0"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-3cc36f49",
+   "turn_id": "gemini:train:306:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-05af68f9"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ed3a322b",
+   "turn_id": "gemini:train:313:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-e22a9a73"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-f0848e99",
+   "turn_id": "gemini:train:319:c6",
+   "in_packages": {
+    "task2c4_package": "RV-29e67d3f",
+    "task2c4a_addendum": "RC-186ab67d",
+    "task2c5_package": "RI5-8bc1562b"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "PARTIALLY_INCORRECT",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-bf45059c",
+   "turn_id": "gemini:train:323:c6",
+   "in_packages": {
+    "task2c4a_addendum": "RC-ca9744f4",
+    "task2c5_package": "RI5-0deb6294"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-0f1f33a7",
+   "turn_id": "gemini:train:336:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-3621db5a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-299a9484",
+   "turn_id": "gemini:train:340:c3",
+   "in_packages": {
+    "task2c4_package": "RV-a0359eb3",
+    "task2c5_package": "RI5-e9199582"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-bda8c734",
+   "turn_id": "gemini:train:342:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-a7c070ba"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-2d23c085",
+   "turn_id": "gemini:train:344:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-a5bc8473"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-0acdee56",
+   "turn_id": "gemini:train:347:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-7f7b13d1"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-62da21ba",
+   "turn_id": "gemini:train:350:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-1c15305a"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-8ba99aab",
+   "turn_id": "gemini:train:354:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-6c1f35d6"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-7453dc6b",
+   "turn_id": "gemini:train:355:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-2a9a71e1"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-d5aa35da",
+   "turn_id": "gemini:train:361:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-55919475"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-67ceba92",
+   "turn_id": "gemini:train:376:c2",
+   "in_packages": {
+    "task2c4a_addendum": "RC-06612d31"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-2696d40a",
+   "turn_id": "gemini:train:377:c3",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-02",
+    "task2c4_package": "RV-13ff9b41",
+    "task2c5_package": "RI5-534de326"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-ee432aa6",
+   "turn_id": "gemini:train:391:c4",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-04",
+    "task2c4_package": "RV-fd820551",
+    "task2c5_package": "RI5-c43c30f7"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-959a5cb3",
+   "turn_id": "gemini:train:426:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-8c92d87f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-9e46fd14",
+   "turn_id": "gemini:train:427:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-1e0994d8"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-8e96aee9",
+   "turn_id": "gemini:train:434:c6",
+   "in_packages": {
+    "task2c4_package": "RV-c8b4a933"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-6fadfce0",
+   "turn_id": "gemini:train:43:c4",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-01",
+    "task2c4_package": "RV-3401458d",
+    "task2c5_package": "RI5-e202a4fe"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-8601d3ed",
+   "turn_id": "gemini:train:444:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-5181dfd2"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-12fcbceb",
+   "turn_id": "gemini:train:461:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-c43c8180"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-3fe4ab89",
+   "turn_id": "gemini:train:462:c2",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-05",
+    "task2c4_package": "RV-185d129f",
+    "task2c5_package": "RI5-509d6863"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-26bf7a95",
+   "turn_id": "gemini:train:476:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-7cc04c3f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-5046f29d",
+   "turn_id": "gemini:train:479:c8",
+   "in_packages": {
+    "task2c4a_addendum": "RC-4d59e929"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-06f5d9ee",
+   "turn_id": "gemini:train:504:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-cba47abb"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-7c704b76",
+   "turn_id": "gemini:train:506:c4",
+   "in_packages": {
+    "task2c4_package": "RV-e48fcf43"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-2aac1208",
+   "turn_id": "gemini:train:526:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-1b56e2a0"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-0e9a3a60",
+   "turn_id": "gemini:train:53:c3",
+   "in_packages": {
+    "task2c4_package": "RV-c6aa87d4",
+    "task2c4a_addendum": "RC-23a2fc26"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-98fbdc41",
+   "turn_id": "gemini:train:557:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-f755e5df"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-1d260fc1",
+   "turn_id": "gemini:train:563:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-164c21b6"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-5a49f771",
+   "turn_id": "gemini:train:578:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-88bb9fb3"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-72bd1b20",
+   "turn_id": "gemini:train:588:c11",
+   "in_packages": {
+    "task2c4_package": "RV-dfdf8081"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-89e3f050",
+   "turn_id": "gemini:train:590:c4",
+   "in_packages": {
+    "task2c4_package": "RV-3d51dcdb",
+    "task2c5_package": "RI5-bee9dafe"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-3a2b331f",
+   "turn_id": "gemini:train:595:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-b5fb1d80"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-b3698594",
+   "turn_id": "gemini:train:598:c6",
+   "in_packages": {
+    "task2c4a_addendum": "RC-38ed0e5b"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-deaf4a59",
+   "turn_id": "gemini:train:602:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-8a1e9f11"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-75c7c2c0",
+   "turn_id": "gemini:train:608:c2",
+   "in_packages": {
+    "task2c5_package": "RI5-afa0a86d"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-69003cef",
+   "turn_id": "gemini:train:608:c4",
+   "in_packages": {
+    "task2c4a_addendum": "RC-69d21537"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-6d33ea8a",
+   "turn_id": "gemini:train:616:c5",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-06",
+    "task2c4_package": "RV-4ebbf4b9"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-32ec0028",
+   "turn_id": "gemini:train:621:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-8f4f2a40"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-ba55d79a",
+   "turn_id": "gemini:train:632:c3",
+   "in_packages": {
+    "task2c4_package": "RV-81385953"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-47c0c169",
+   "turn_id": "gemini:train:646:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-a27d65eb"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-4e32c7d3",
+   "turn_id": "gemini:train:651:c4",
+   "in_packages": {
+    "task2c4_package": "RV-3bd58bce",
+    "task2c4a_addendum": "RC-309e0b35",
+    "task2c5_package": "RI5-5442e461"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-7c43f8c3",
+   "turn_id": "gemini:train:662:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-442a7811"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-71a73be8",
+   "turn_id": "gemini:train:674:c6",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-07",
+    "task2c4_package": "RV-f704ec5e",
+    "task2c5_package": "RI5-eddf4ddc"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-f443bde4",
+   "turn_id": "gemini:train:680:c4",
+   "in_packages": {
+    "task2c4_package": "RV-7752f858",
+    "task2c4a_addendum": "RC-e1d82fcc",
+    "task2c5_package": "RI5-b42c7953"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-bf2a8d26",
+   "turn_id": "gemini:train:688:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-a4991501"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-1327b962",
+   "turn_id": "gemini:train:69:c11",
+   "in_packages": {
+    "task2c4_package": "RV-fed9f542"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-de2fa424",
+   "turn_id": "gemini:train:69:c3",
+   "in_packages": {
+    "task2c5_package": "RI5-68925b32"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-6c25e2b9",
+   "turn_id": "gemini:train:79:c5",
+   "in_packages": {
+    "task2c5_package": "RI5-60eee48f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-cc73cdcc",
+   "turn_id": "gemini:train:81:c3",
+   "in_packages": {
+    "task2c4_package": "RV-730f8237"
+   },
+   "is_injection_target": false,
+   "priority": "P2_SCREEN_AUDIT_NON_TARGET",
+   "task2c5_category": null,
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-2977cce5",
+   "turn_id": "gemini:train:81:c4",
+   "in_packages": {
+    "task2c5_package": "RI5-4328b7cf"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-db3e2994",
+   "turn_id": "gemini:train:86:c6",
+   "in_packages": {
+    "task2c4_package": "RV-06d15167",
+    "task2c4a_addendum": "RC-d2dd4f25",
+    "task2c5_package": "RI5-2e9e6d49"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-36133077",
+   "turn_id": "gemini:train:98:c6",
+   "in_packages": {
+    "task2c5_package": "RI5-d3dc678f"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-7d467ce0",
+   "turn_id": "gpt:10:t3",
+   "in_packages": {
+    "task2c5_package": "RI5-7edf23a1"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-72770f23",
+   "turn_id": "gpt:11:t4",
+   "in_packages": {
+    "task2c4_package": "RV-7bac1039",
+    "task2c5_package": "RI5-b5df9ad0"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_MATHEMATICAL_ERROR",
+   "duplicate_across_packages": true
+  },
+  {
+   "review_item_id": "RV6-af77bf14",
+   "turn_id": "gpt:3:t6",
+   "in_packages": {
+    "task2c4a_addendum": "RC-52081dfa"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "VERIFIED_NONMATHEMATICAL_ERROR",
+   "duplicate_across_packages": false
+  },
+  {
+   "review_item_id": "RV6-d80d2c28",
+   "turn_id": "gpt:5:t5",
+   "in_packages": {
+    "task2c3_pilot_cases": "HR-03",
+    "task2c4_package": "RV-371ecc0e",
+    "task2c5_package": "RI5-c05a60a3"
+   },
+   "is_injection_target": true,
+   "priority": "P1_INJECTION_TARGET",
+   "task2c5_category": "UNDETERMINED",
+   "duplicate_across_packages": true
+  }
+ ],
+ "human_decisions": null,
+ "agreement_statistics": null
+}

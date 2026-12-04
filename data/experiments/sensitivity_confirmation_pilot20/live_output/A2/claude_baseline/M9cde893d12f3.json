@@ -1,0 +1,26 @@
+{
+ "input_id": "M9cde893d12f3",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "I take about 20% of Special Formula and about 50% of One Daily, totaling 120% out of 100%.",
+   "value": 20,
+   "would_ask": true,
+   "reason": "Incoherent percentages; unclear whether an extra constraint is intended."
+  },
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday.",
+   "value": 25,
+   "would_ask": false,
+   "reason": "Repeated consistently twice."
+  },
+  {
+   "msg": 9,
+   "span": "The Special Formula capsules cost $0.50 each and the One Daily capsules cost $0.20 each.",
+   "value": 0.5,
+   "would_ask": false,
+   "reason": "Cost coefficient clearly stated."
+  }
+ ]
+}

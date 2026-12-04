@@ -1,0 +1,146 @@
+{
+ "n_checks": 20,
+ "n_pass": 20,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "Cohort = exactly the 77 Task 2C-4 UNDETERMINED answers",
+   "result": "PASS",
+   "detail": "77"
+  },
+  {
+   "id": "V2",
+   "name": "No duplicate candidates",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "name": "No EVALUATION leakage; all within the 110 DEVELOPMENT answers",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "name": "Every conversation prefix ends exactly at the target answer (no later turns used)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "name": "Every cited earlier turn exists, precedes the target and contains the span verbatim",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V6",
+   "name": "Every Gold-IR parameter reference exists in the occurrence index",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V7",
+   "name": "Every numeric normalisation carries explicit evidence/trace",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V8",
+   "name": "Reported counts reconcile with the 77-item cohort",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V9",
+   "name": "Every proposed intervention is traceable to an incorrect value/sense claim",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "name": "Original Task 2C-4 labels preserved verbatim in cohort and re-adjudications",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V11",
+   "name": "Protected files unchanged vs recorded baseline",
+   "result": "PASS",
+   "detail": "n=138 changed=[]"
+  },
+  {
+   "id": "V12",
+   "name": "No solver / LLM / classifier code; no consequence fields; no model files",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V13",
+   "name": "No fabricated human judgments (templates blank; no decisions/agreement; all NOT_REVIEWED)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V14",
+   "name": "Reviewer templates blind and complete (same items, different order, full prior context)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V15",
+   "name": "Every judgment carries the provisional AI-analyst provenance",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V16",
+   "name": "Review addendum covers all changed / incorrect / eligible / unresolved items plus 5 controls; overlaps flagged",
+   "result": "PASS",
+   "detail": "{'CONTROL_NON_PARAMETRIC': 5, 'NEW_INCORRECT_OR_PARTIAL': 6, 'CLASSIFICATION_CHANGED': 9, 'UNRESOLVED_RECOVERABLE_MATH': 9}"
+  },
+  {
+   "id": "V17",
+   "name": "Change attribution: EARLIER_CONTEXT only with decisive cited turns; unchanged iff cause NONE",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V18",
+   "name": "Vocabulary: reason codes, correctness, eligibility, change causes",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V19",
+   "name": "Every newly incorrect, non-eligible answer has an explicit non-eligibility category",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "V20",
+   "name": "No intervention from hedged, unrepresentable or contradictory claims",
+   "result": "PASS",
+   "detail": "[]"
+  }
+ ],
+ "determinism_rerun": {
+  "exit_code": 0,
+  "byte_identical": true,
+  "changed": [],
+  "output_sha256": {
+   "undetermined_cohort_manifest.json": "987c1359a33ca5bef401c9f79944b434faa2e128885b2a4395f0213737d4f7f0",
+   "full_context_reconstruction.jsonl": "412acda683c07cd928a0baabc20076e0960f78ae4270c2ee1b22cebe329619a6",
+   "uncertainty_reason_analysis.json": "1daef2ce3544804ca40d6b567d370d11152710d8452f5ee0ac9816ba9912a583",
+   "contextual_readjudications.jsonl": "436534b4629402bd2ad3d82451fe9f1fee7d9c83ad49b5a51b1cb42c3b5893c6",
+   "contextual_readjudication_summary.json": "98a36b32a0b273f38a99e47c4aecba6466a30137f4fbc29b168c246edcd03a95",
+   "context_effect_comparison.json": "7b406e78adafd939454c02fe3dd785ed6e58a382133ee780faa4e1d45125460b",
+   "sampling_diagnostics.json": "6590b0f5d0280b4ed2c9d246d81061a8563849f6a47ed33adee0840d9ec7ffe6",
+   "new_intervention_candidates.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "noneligible_error_analysis.json": "bbf0db168baa8d0097ba4f2d06c3c4bfaed32fa3871ac9d87ee16cff0e379166",
+   "human_review_addendum.json": "91c9d12e302ba5df48bd8f4e93c0e7b93cdd2495b84d80e9f2cf6225857cceae",
+   "reviewer_A_context_template.csv": "89361c461d3d31ac740db29644d580be2a29e5044e6953aed9bb73040a38e9da",
+   "reviewer_B_context_template.csv": "78fa5a03870e454d6ee1f049c23ce622e83f96374f18053893119af8224fdb73"
+  }
+ }
+}

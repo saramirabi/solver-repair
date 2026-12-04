@@ -1,0 +1,26 @@
+{
+ "input_id": "M928b31447e31",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "Well, I take about 20% of Special Formula and about 50% of One Daily, totaling 120% out of 100%.",
+   "value": 20,
+   "would_ask": true,
+   "reason": "Incoherent percentages; unclear whether a proportion constraint is intended."
+  },
+  {
+   "msg": 9,
+   "span": "the One Daily capsules cost $0.35 each",
+   "value": 0.35,
+   "would_ask": false,
+   "reason": "Objective coefficient; stated clearly."
+  },
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday.",
+   "value": 25,
+   "would_ask": false,
+   "reason": "Requirement repeated consistently."
+  }
+ ]
+}

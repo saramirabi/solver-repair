@@ -1,0 +1,40 @@
+{
+ "created": "2026-11-14T22:43:20",
+ "design": "Claude Prompt B matched clean control; frozen Prompt B2; validation v2.1 + policy checks",
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20271113,
+  "unit": "problem cluster"
+ },
+ "counts": {
+  "policy_arm_dialogues_available": 213,
+  "problems": 214,
+  "eligible": 151,
+  "generated": 151,
+  "valid_pairs": 27,
+  "needs_review": 123,
+  "failed_or_invalid": 1,
+  "excluded_at_matching": 63
+ },
+ "code_sha256": {
+  "src/policy_clean_pipeline.py": "07ebc2aab52e98814d04f2891baec55d7bfc44df57e9e34ca4deb1943ddfbfda",
+  "src/policy_pair_stats.py": "02b78efac50ca101bf9c5d4369fa1b47b2fad13a5cdecebc1b3bdbcf0bf74171",
+  "src/clean_pipeline.py": "2a6a9e7acb64c5a5a38b2a8a775d5555cf513c97af57807ad4385da4e294f087",
+  "src/clean_validation_v2_1.py": "35322c5b9137062a6a5aa9c4857b77605196e289f2faaf38ccb72b3e275bdae9",
+  "run_promptb_clean_control_claude.sh": "e76de69ce61fd2f5f631a139dd6873a3ad496d3f1c1912ebbae8a7aa2d187178",
+  "results/study2/validation_v2/validation_v2_1_amendment.md": "e3a270cdcdfe908694a0d2db20d0a39e913b0a8df83328fdac1e1c146851e38d",
+  "results/study2/validation_v2/validation_v2_1_freeze.json": "19128a15e8a535aeeac0b80457e2c01bbb879b62088d4536d9ea0bb09ac0a473"
+ },
+ "output_sha256": {
+  "results/study2/claude_promptb_clean/matched_policy_pairs.jsonl": "98027a65ed5c4a93aadbece1c73d6ad1ffdd190383e23cfa0cfabd352a7b041b",
+  "results/study2/claude_promptb_clean/pair_validation_results.csv": "ce5dc620480dbe1c57925ef384573065204d27b26a8c6ac82722694e3b7def04",
+  "results/study2/claude_promptb_clean/prompt_b_decisions.csv": "f05a58b4d69bb4e66835578bfebbc91e724ad33ce44a431cf0cce2d42375260e",
+  "results/study2/claude_promptb_clean/agent_confirmation_results.csv": "3b0b6ca913d2459b3a5bb2e94bb30efec6736cb93f54e6ba4812e6e965667a1c",
+  "results/study2/claude_promptb_clean/statistical_results.json": "44995ae40800a77b6aecc462d5ce5d8e9802ad5dbda72df7cb1a7e14095ccb1c",
+  "results/study2/claude_promptb_clean/results_summary.md": "8c527b71133a0d483f30963f695e4e8cfc3e8856475ddbbcf53ba6a23f4db550",
+  "results/study2/claude_promptb_clean/generation_config.json": "d20ddd2c6b8bd9ec10910094d6229dee147fdc9741c7b26fab5ad4dff044cf38",
+  "results/study2/claude_promptb_clean/pairing_manifest.jsonl": "193afe2d16c141da4870d4a82dfb47e23eaaed7556ce692cc8f889a229884e23",
+  "results/study2/claude_promptb_clean/pilot_gate_deviation.md": "81769096649e1b9e971dcb0eee772a0f9dcb3b6d160a3cae84e7348574fd7dfa"
+ },
+ "secrets": "keys from environment only; not stored"
+}

@@ -1,0 +1,110 @@
+{
+ "input_id": "Mfedb6c11c7cc",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "newspaper spots",
+   "integer": true,
+   "span": "It costs $2,562 per day to run a newspaper ad.",
+   "msg": 20
+  },
+  {
+   "id": "x2",
+   "name": "radio spots",
+   "integer": true,
+   "span": "It costs $1,500 per day to run a radio ad spot.",
+   "msg": 22
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "we want to maximize the reach of the campaign",
+  "sense_msg": 15,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": 10000,
+    "span": "we expect to reach 10,000 readers for each newspaper spot",
+    "msg": 13,
+    "unit": "readers per spot"
+   },
+   {
+    "var": "x2",
+    "value": 20000,
+    "span": "20,000 users for a radio station spot",
+    "msg": 13,
+    "unit": "users per spot"
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "advertising budget",
+   "terms": [
+    {
+     "var": "x1",
+     "value": 2562,
+     "span": "It costs $2,562 per day to run a newspaper ad.",
+     "msg": 20,
+     "unit": "$ per day"
+    },
+    {
+     "var": "x2",
+     "value": 1500,
+     "span": "It costs $1,500 per day to run a radio ad spot.",
+     "msg": 22,
+     "unit": "$ per day"
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 50000,
+    "span": "Our total market budget is $50,000.",
+    "msg": 5,
+    "unit": "$"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "bound",
+   "description": "minimum newspaper spots",
+   "var": "x1",
+   "op": ">=",
+   "rhs": {
+    "value": 5,
+    "span": "we want to plan at least 5 but no more than 10 newspaper spots",
+    "msg": 11,
+    "unit": "spots"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "maximum newspaper spots",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 10,
+    "span": "we want to plan at least 5 but no more than 10 newspaper spots",
+    "msg": 11,
+    "unit": "spots"
+   }
+  },
+  {
+   "id": "c4",
+   "type": "bound",
+   "description": "minimum radio spots",
+   "var": "x2",
+   "op": ">=",
+   "rhs": {
+    "value": 20,
+    "span": "For radio spots, it needs to be at least 20 due to the pricing policy.",
+    "msg": 11,
+    "unit": "spots"
+   }
+  }
+ ],
+ "notes": "Costs stated per day per spot; treated as per-spot cost in budget."
+}

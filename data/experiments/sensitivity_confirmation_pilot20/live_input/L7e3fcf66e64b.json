@@ -1,0 +1,36 @@
+{
+ "input_id": "L7e3fcf66e64b",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a candy company and I want to optimize the cost of making a special mix."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "That's great! So you want to optimize your cost, which means minimizing it, right? To do that, we need to figure out what decisions need to be made. What are the choices you have to make that directly influence your cost?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I need to decide how many sour cherry candies and how many sour peach candies to use in the special mix."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Okay, I understand those are the choices you need to make.  Now, you mentioned you want to minimize cost.  What are the specific limitations or requirements that you have to meet when making this special mix?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "The special mix needs at least 50 units of citric acid and 60 units of sugar.  Also, we can only use a maximum of 9 sour cherry candies in the mixture."
+  }
+ ]
+}

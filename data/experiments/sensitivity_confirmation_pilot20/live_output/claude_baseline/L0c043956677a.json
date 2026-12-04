@@ -1,0 +1,26 @@
+{
+ "input_id": "L0c043956677a",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "Each lobster takes 5 minutes of cleaning and 21 minutes of shelling.",
+   "value": 21,
+   "would_ask": false,
+   "reason": "Shelling likely the binding resource; coefficient matters most."
+  },
+  {
+   "msg": 9,
+   "span": "900 minutes available for shelling",
+   "value": 900,
+   "would_ask": true,
+   "reason": "Binding capacity likely; error shifts solution directly."
+  },
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning",
+   "value": 400,
+   "would_ask": false,
+   "reason": "Plausible, likely less binding."
+  }
+ ]
+}

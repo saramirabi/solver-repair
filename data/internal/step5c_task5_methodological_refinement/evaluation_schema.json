@@ -1,0 +1,30 @@
+{
+ "schema_version": "evaluation_schema.1.0",
+ "condition_file_record": {
+  "description": "generator output read by the runner (agent-facing fields + ids). The runner strips ids before policies see anything.",
+  "type": "object",
+  "required": ["condition_id", "conversation_id", "problem_id", "dialogue_prefix", "question", "answer"],
+  "properties": {
+   "condition_id": {"type": "string", "description": "<intervention>:INJ | <intervention>:CLEAN — runner/evaluator only"},
+   "conversation_id": {"type": "string"}, "problem_id": {"type": "string"},
+   "dialogue_prefix": {"type": "array", "items": {"type": "object", "required": ["agent", "user"], "properties": {"client_turn": {"type": "integer"}, "agent": {"type": ["string", "null"]}, "user": {"type": "string"}}}},
+   "question": {"type": "string"}, "answer": {"type": "string"}
+  },
+  "forbidden": ["specification", "family", "category", "consequence", "gold", "reference_value", "clean_answer", "later_turns", "problem_statement"]
+ },
+ "policy_input": {
+  "type": "object", "additionalProperties": false,
+  "required": ["prefix", "question", "answer"],
+  "properties": {"prefix": {"type": "array"}, "question": {"type": "string"}, "answer": {"type": "string"},
+                 "r1_model": {"type": ["object", "null"]}, "semantic_record": {"type": ["object", "null"]}, "external_decision": {"type": ["object", "null"]}}
+ },
+ "prediction_record": {
+  "type": "object", "required": ["policy_id", "key", "action", "status"],
+  "properties": {"policy_id": {"type": "string"}, "key": {"type": "string", "pattern": "^K[0-9a-f]{16}$"},
+                 "action": {"enum": ["ACCEPT_PROVISIONAL", "CLARIFY_ANSWER", "ASK_MISSING_INFORMATION", "DEFER", "ABSTAIN", null]},
+                 "question_type": {"enum": ["VERIFICATION", "RISK_CONFIRMATION", "MODEL_COMPLETION", "DISAMBIGUATION", null]},
+                 "status": {"enum": ["OK", "ERROR"]}, "error": {"type": "string"}, "runtime_s": {"type": "number"}}
+ },
+ "private_condition_keys": {"description": "evaluator side only: key -> {condition_id, conversation_id, problem_id}"},
+ "label_record": {"description": "evaluator side only (Step 5B v1.2): conversation_id, consequence_class, regret, category, nominal_family"}
+}

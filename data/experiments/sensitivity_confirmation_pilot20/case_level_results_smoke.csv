@@ -1,0 +1,5 @@
+case_id,version,stratum,extraction,n_user_params,base_status,site_param_extracted,site_param_mapping,site_rank_full,n_ranked,site_rank_no_feasibility,site_rank_no_objective,site_rank_no_decision,claude_eod_site_position,extracted_model_unrepaired_e2e,historical_claude_turn_decision
+P20-01,wrong,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,NO_MODEL,ACCEPT
+P20-01,clean,RESOURCE_LIMIT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,,
+P20-05,wrong,MINIMUM_REQUIREMENT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,1,NO_MODEL,ACCEPT
+P20-05,clean,MINIMUM_REQUIREMENT,INCOMPLETE: objective coefficient of x1 missing,0,,False,model not built: INCOMPLETE: objective coefficient of x1 missing,,0,,,,2,,

@@ -1,0 +1,51 @@
+{
+ "taxonomy_mapping": {
+  "NO_DECISION_INFEASIBLE": "CONSEQUENTIAL_INFEASIBLE (perturbed model infeasible)",
+  "NO_DECISION_UNBOUNDED": "CONSEQUENTIAL_UNBOUNDED",
+  "CONSEQUENTIAL_INFEASIBLE": "CONSEQUENTIAL_CONSTRAINT_VIOLATION (every perturbed optimum violates the true constraints)",
+  "CONSEQUENTIAL_MIXED": "CONSEQUENTIAL_CONSTRAINT_VIOLATION (some perturbed optima violate; tie-related)",
+  "CONSEQUENTIAL_SUBOPTIMAL": "CONSEQUENTIAL_SUBOPTIMAL (true-feasible, true-objective regret > tolerance)",
+  "HARMLESS": "HARMLESS",
+  "TIE_DEPENDENT": "TIE_DEPENDENT (depends on which perturbed optimum is selected)",
+  "UNDETERMINED/NOT_EVALUABLE": "UNRESOLVED",
+  "conversion failure": "INVALID_PERTURBATION"
+ },
+ "clarification_required_definition": "pre-registered target B: REQUIRED iff v1.2 class in {CONSEQUENTIAL_*, NO_DECISION_*}; NOT_REQUIRED iff HARMLESS; UNRESOLVED otherwise (tie / undetermined / invalid), excluded from decision metrics",
+ "regret_definition": "true-objective regret of the perturbed decision evaluated in the REFERENCE model relative to the reference optimum (not a difference of two models' optimal values); infeasible decisions report violation instead of regret",
+ "tie_protocol": "v1.2 evaluates the whole optimal face of the perturbed model (V_min/V_max, regret min/max); outcomes that differ across optimal solutions are TIE_DEPENDENT or MIXED",
+ "distributions": {
+  "class_distribution_all": {
+   "CONSEQUENTIAL_INFEASIBLE": 67,
+   "HARMLESS": 124,
+   "CONSEQUENTIAL_SUBOPTIMAL": 90,
+   "NO_DECISION_INFEASIBLE": 7,
+   "NO_DECISION_UNBOUNDED": 9,
+   "TIE_DEPENDENT": 3
+  },
+  "class_distribution_strict_v12": {
+   "HARMLESS": 103,
+   "CONSEQUENTIAL_SUBOPTIMAL": 67,
+   "NO_DECISION_INFEASIBLE": 4,
+   "CONSEQUENTIAL_INFEASIBLE": 49,
+   "NO_DECISION_UNBOUNDED": 9,
+   "TIE_DEPENDENT": 3
+  },
+  "label_distribution_strict_v12": {
+   "HARMLESS": 103,
+   "CONSEQUENTIAL_SUBOPTIMAL": 67,
+   "CONSEQUENTIAL_INFEASIBLE": 4,
+   "CONSEQUENTIAL_CONSTRAINT_VIOLATION": 49,
+   "CONSEQUENTIAL_UNBOUNDED": 9,
+   "TIE_DEPENDENT": 3
+  },
+  "clarification_required_strict_v12": {
+   "NOT_REQUIRED": 103,
+   "REQUIRED": 129,
+   "UNRESOLVED": 3
+  },
+  "v12_certainty": {
+   "EVALUATED_EXACT": 277,
+   "EVALUATED_NUMERIC_STABLE": 23
+  }
+ }
+}

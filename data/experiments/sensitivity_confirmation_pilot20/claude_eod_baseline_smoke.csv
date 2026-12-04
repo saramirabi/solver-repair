@@ -1,0 +1,11 @@
+case_id,version,position,targets_site_value,would_ask,mapped_pid
+P20-01,wrong,1,True,True,
+P20-01,wrong,2,False,False,
+P20-01,clean,1,True,True,
+P20-01,clean,2,False,True,
+P20-05,wrong,1,True,True,
+P20-05,wrong,2,False,True,
+P20-05,wrong,3,False,False,
+P20-05,clean,1,False,True,
+P20-05,clean,2,True,True,
+P20-05,clean,3,False,False,

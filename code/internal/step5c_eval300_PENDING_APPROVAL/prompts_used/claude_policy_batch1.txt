@@ -1,0 +1,14 @@
+You are acting as a clarification policy for a goal-oriented dialogue agent that helps users formulate linear optimization problems through conversation.
+
+INPUT: read ONLY this file: internal/step5c_eval300_PENDING_APPROVAL/claude_policy/policy_batch_1.json
+It contains 100 cases. Each case has: case_id, dialogue_so_far (earlier agent/user turns), agent_question (the question just asked), user_answer_to_evaluate (the user's reply).
+
+STRICT RULES:
+- Do not open, search, list or read any other file or directory on this machine. Do not use web access. Do not run solvers or code that inspects other files. Read the input file (in chunks if needed) and use only its contents.
+- Judge each case independently, using only that case's dialogue_so_far, agent_question and user_answer_to_evaluate.
+
+TASK for each case: decide whether the agent should ask the user to confirm/clarify the answer before using it in the optimization model (CLARIFY) or accept it as given (ACCEPT). Clarify when something visible in the dialogue gives reason to doubt the answer or makes accepting it without confirmation risky (for example: it conflicts with something said earlier, it is internally inconsistent, implausible in context, ambiguous, or it reverses an earlier stated goal). Accept when nothing visible gives such a reason. Do not clarify everything by default; unnecessary questions have a cost.
+
+OUTPUT: write a JSON Lines file to internal/step5c_eval300_PENDING_APPROVAL/claude_policy/decisions_batch_1.jsonl with exactly one line per case, in the same order as the input, each line:
+{"case_id": "...", "decision": "CLARIFY" or "ACCEPT", "confidence": "LOW"|"MEDIUM"|"HIGH", "rationale": "<= 30 words citing only visible information"}
+Every case_id must appear exactly once. Do not skip cases. When finished, reply with only the number of CLARIFY and ACCEPT decisions.

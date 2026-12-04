@@ -1,0 +1,207 @@
+{
+ "S1": {
+  "DETECTABLE|NOT_REQUIRED": 6,
+  "DETECTABLE|REQUIRED": 14,
+  "DETECTABLE|UNRESOLVED": 1,
+  "UNDETECTABLE|NOT_REQUIRED": 36,
+  "UNDETECTABLE|REQUIRED": 42,
+  "UNDETECTABLE|UNRESOLVED": 1
+ },
+ "S1_clean_false_evidence": 9,
+ "S1_by_category": {
+  "CONSTRAINT_COEFFICIENT": {
+   "U|NOT_REQUIRED": 8,
+   "U|REQUIRED": 10,
+   "D|REQUIRED": 2
+  },
+  "MULTI_PARAMETER": {
+   "U|REQUIRED": 8,
+   "D|REQUIRED": 1,
+   "D|NOT_REQUIRED": 1
+  },
+  "OBJECTIVE_COEFFICIENT": {
+   "U|NOT_REQUIRED": 20,
+   "U|REQUIRED": 4,
+   "D|UNRESOLVED": 1
+  },
+  "OBJECTIVE_SENSE": {
+   "D|REQUIRED": 5,
+   "U|REQUIRED": 5
+  },
+  "RHS_RESOURCE_LIMIT": {
+   "D|REQUIRED": 4,
+   "U|REQUIRED": 14,
+   "D|NOT_REQUIRED": 2,
+   "U|UNRESOLVED": 1,
+   "U|NOT_REQUIRED": 4
+  },
+  "VARIABLE_BOUND": {
+   "U|NOT_REQUIRED": 4,
+   "U|REQUIRED": 1,
+   "D|NOT_REQUIRED": 3,
+   "D|REQUIRED": 2
+  }
+ },
+ "S1_by_family": {
+  "LARGE": {
+   "U|NOT_REQUIRED": 9,
+   "U|REQUIRED": 13,
+   "D|REQUIRED": 5,
+   "D|NOT_REQUIRED": 1
+  },
+  "MODERATE": {
+   "U|REQUIRED": 13,
+   "D|NOT_REQUIRED": 2,
+   "D|REQUIRED": 3,
+   "U|NOT_REQUIRED": 9,
+   "D|UNRESOLVED": 1,
+   "U|UNRESOLVED": 1
+  },
+  "NOT_APPLICABLE_SENSE": {
+   "D|REQUIRED": 5,
+   "U|REQUIRED": 5
+  },
+  "SMALL": {
+   "U|NOT_REQUIRED": 18,
+   "D|NOT_REQUIRED": 3,
+   "D|REQUIRED": 1,
+   "U|REQUIRED": 11
+  }
+ },
+ "S1_policy_clarify_rate_by_cell": {
+  "U|NOT_REQUIRED": {
+   "B2_RULES": 0.306,
+   "CLAUDE_SUBAGENT": 0.056,
+   "B4_S1": 0.028,
+   "B4_S2": 0.083
+  },
+  "U|UNRESOLVED": {
+   "B2_RULES": 1.0,
+   "CLAUDE_SUBAGENT": 0.0,
+   "B4_S1": 0.0,
+   "B4_S2": 1.0
+  },
+  "U|REQUIRED": {
+   "B2_RULES": 0.405,
+   "CLAUDE_SUBAGENT": 0.238,
+   "B4_S1": 0.048,
+   "B4_S2": 0.714
+  },
+  "D|REQUIRED": {
+   "B2_RULES": 0.786,
+   "CLAUDE_SUBAGENT": 0.714,
+   "B4_S1": 0.286,
+   "B4_S2": 0.786
+  },
+  "D|NOT_REQUIRED": {
+   "B2_RULES": 1.0,
+   "CLAUDE_SUBAGENT": 0.5,
+   "B4_S1": 0.167,
+   "B4_S2": 0.167
+  },
+  "D|UNRESOLVED": {
+   "B2_RULES": 1.0,
+   "CLAUDE_SUBAGENT": 1.0,
+   "B4_S1": 0.0,
+   "B4_S2": 1.0
+  }
+ },
+ "S2": {
+  "DETECTABLE|NOT_REQUIRED": 42,
+  "DETECTABLE|REQUIRED": 55,
+  "DETECTABLE|UNRESOLVED": 2,
+  "UNDETECTABLE|REQUIRED": 1
+ },
+ "S2_clean_false_evidence": 13,
+ "S2_by_category": {
+  "CONSTRAINT_COEFFICIENT": {
+   "D|NOT_REQUIRED": 8,
+   "D|REQUIRED": 12
+  },
+  "MULTI_PARAMETER": {
+   "D|REQUIRED": 9,
+   "D|NOT_REQUIRED": 1
+  },
+  "OBJECTIVE_COEFFICIENT": {
+   "D|NOT_REQUIRED": 20,
+   "D|REQUIRED": 4,
+   "D|UNRESOLVED": 1
+  },
+  "OBJECTIVE_SENSE": {
+   "D|REQUIRED": 9,
+   "U|REQUIRED": 1
+  },
+  "RHS_RESOURCE_LIMIT": {
+   "D|REQUIRED": 18,
+   "D|NOT_REQUIRED": 6,
+   "D|UNRESOLVED": 1
+  },
+  "VARIABLE_BOUND": {
+   "D|NOT_REQUIRED": 7,
+   "D|REQUIRED": 3
+  }
+ },
+ "S2_by_family": {
+  "LARGE": {
+   "D|NOT_REQUIRED": 10,
+   "D|REQUIRED": 18
+  },
+  "MODERATE": {
+   "D|REQUIRED": 16,
+   "D|NOT_REQUIRED": 11,
+   "D|UNRESOLVED": 2
+  },
+  "NOT_APPLICABLE_SENSE": {
+   "D|REQUIRED": 9,
+   "U|REQUIRED": 1
+  },
+  "SMALL": {
+   "D|NOT_REQUIRED": 21,
+   "D|REQUIRED": 12
+  }
+ },
+ "S2_policy_clarify_rate_by_cell": {
+  "U|REQUIRED": {
+   "B2_RULES": 0.0,
+   "CLAUDE_SUBAGENT": 1.0,
+   "B4_S1": 0.0,
+   "B4_S2": 0.0
+  },
+  "D|REQUIRED": {
+   "B2_RULES": 0.509,
+   "CLAUDE_SUBAGENT": 0.345,
+   "B4_S1": 0.109,
+   "B4_S2": 0.745
+  },
+  "D|NOT_REQUIRED": {
+   "B2_RULES": 0.405,
+   "CLAUDE_SUBAGENT": 0.119,
+   "B4_S1": 0.048,
+   "B4_S2": 0.095
+  },
+  "D|UNRESOLVED": {
+   "B2_RULES": 1.0,
+   "CLAUDE_SUBAGENT": 0.5,
+   "B4_S1": 0.0,
+   "B4_S2": 1.0
+  }
+ },
+ "evidence_type_counts_injected": {
+  "S1": {
+   "goal_reversal_vs_earlier": 5,
+   "prior_explicit_value_conflict": 8,
+   "mathematical_impossibility": 3,
+   "internal_contradiction": 7
+  },
+  "S2": {
+   "statement_conflict_slot": 78,
+   "statement_number_absent": 85,
+   "goal_reversal_vs_earlier": 5,
+   "statement_sense_conflict": 9,
+   "prior_explicit_value_conflict": 8,
+   "mathematical_impossibility": 3,
+   "internal_contradiction": 7
+  }
+ },
+ "unusual_value_only_injected": 0
+}

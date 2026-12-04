@@ -1,0 +1,447 @@
+{
+ "provider": "anthropic",
+ "attrition": {
+  "baseline": {
+   "strict": 35,
+   "excluded_at_matching: injected value is not stated by the client in the existing b": 68,
+   "wording_only": 93,
+   "excluded_at_matching: earlier message(s) [3] already state the injected informatio": 1,
+   "other_check_failed": 11,
+   "excluded_at_matching: statements differ by more than the documented injection; inj": 2,
+   "excluded_at_matching: NO_BASELINE: no erroneous baseline conversation exists for t": 1,
+   "excluded_at_matching: earlier message(s) [6] already state the injected informatio": 1,
+   "excluded_at_matching: earlier message(s) [2] already state the injected informatio": 2
+  },
+  "policy": {
+   "excluded_at_matching: injected value is not stated by the client in the existing b": 51,
+   "wording_only": 111,
+   "other_check_failed": 13,
+   "strict": 27,
+   "excluded_at_matching: target turn does not state the injected information under th": 1,
+   "excluded_at_matching: statements differ by more than the documented injection; tar": 2,
+   "excluded_at_matching: Prompt B already clarified or erred before the target (['CLA": 6,
+   "excluded_at_matching: NO_BASELINE: no erroneous policy-arm conversation exists for": 1,
+   "excluded_at_matching: Prompt B already clarified or erred before the target (['PAR": 2
+  }
+ },
+ "strict": {
+  "baseline_agent": {
+   "n": 35,
+   "e": 20,
+   "c": 13,
+   "e_rate": [
+    0.5714285714285714,
+    0.4,
+    0.7428571428571429
+   ],
+   "c_rate": [
+    0.37142857142857144,
+    0.22857142857142856,
+    0.5428571428571428
+   ],
+   "net": [
+    0.2,
+    -0.02857142857142857,
+    0.42857142857142855
+   ],
+   "cells": {
+    "both": 8,
+    "erroneous_only": 12,
+    "clean_only": 5,
+    "neither": 10
+   },
+   "mcnemar_p": 0.143463134765625,
+   "qe": 1.9142857142857144,
+   "qc": 1.5142857142857142,
+   "te": 9.971428571428572,
+   "tc": 10.0
+  },
+  "policy_prompt_b": {
+   "n": 27,
+   "e": 18,
+   "c": 2,
+   "e_rate": [
+    0.6666666666666666,
+    0.48148148148148145,
+    0.8148148148148148
+   ],
+   "c_rate": [
+    0.07407407407407407,
+    0.0,
+    0.18518518518518517
+   ],
+   "net": [
+    0.5925925925925926,
+    0.37037037037037035,
+    0.7777777777777778
+   ],
+   "cells": {
+    "both": 1,
+    "erroneous_only": 17,
+    "clean_only": 1,
+    "neither": 8
+   },
+   "mcnemar_p": 0.00014495849609375,
+   "qe": 1.8888888888888888,
+   "qc": 0.9629629629629629,
+   "te": 10.0,
+   "tc": 9.962962962962964
+  },
+  "policy_agent": {
+   "n": 27,
+   "e": 20,
+   "c": 7,
+   "e_rate": [
+    0.7407407407407407,
+    0.5555555555555556,
+    0.8888888888888888
+   ],
+   "c_rate": [
+    0.25925925925925924,
+    0.1111111111111111,
+    0.4444444444444444
+   ],
+   "net": [
+    0.48148148148148145,
+    0.25833333333333414,
+    0.7037037037037037
+   ],
+   "cells": {
+    "both": 5,
+    "erroneous_only": 15,
+    "clean_only": 2,
+    "neither": 5
+   },
+   "mcnemar_p": 0.002349853515625,
+   "qe": 1.8888888888888888,
+   "qc": 0.9629629629629629,
+   "te": 10.0,
+   "tc": 9.962962962962964
+  },
+  "n_common": 4,
+  "common_policy_agent": {
+   "n": 4,
+   "e": 2,
+   "c": 1,
+   "e_rate": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "c_rate": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "net": [
+    0.25,
+    -0.5,
+    1.0
+   ],
+   "cells": {
+    "both": 0,
+    "erroneous_only": 2,
+    "clean_only": 1,
+    "neither": 1
+   },
+   "mcnemar_p": 1.0,
+   "qe": 1.25,
+   "qc": 1.25,
+   "te": 10.0,
+   "tc": 10.0
+  },
+  "common_baseline_agent": {
+   "n": 4,
+   "e": 2,
+   "c": 0,
+   "e_rate": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "c_rate": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "net": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "cells": {
+    "both": 0,
+    "erroneous_only": 2,
+    "clean_only": 0,
+    "neither": 2
+   },
+   "mcnemar_p": 0.5,
+   "qe": 2.5,
+   "qc": 1.5,
+   "te": 10.0,
+   "tc": 10.0
+  },
+  "common_prompt_b": {
+   "n": 4,
+   "e": 2,
+   "c": 0,
+   "e_rate": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "c_rate": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "net": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "cells": {
+    "both": 0,
+    "erroneous_only": 2,
+    "clean_only": 0,
+    "neither": 2
+   },
+   "mcnemar_p": 0.5,
+   "qe": 1.25,
+   "qc": 1.25,
+   "te": 10.0,
+   "tc": 10.0
+  },
+  "delta_D_agent": {
+   "ci": [
+    -0.25,
+    -1.5,
+    0.75
+   ],
+   "sign_p": 1.0,
+   "policy_larger": 1,
+   "baseline_larger": 1,
+   "tied": 2
+  },
+  "delta_clean_asking": [
+   0.25,
+   0.0,
+   0.75
+  ],
+  "delta_erroneous_asking": [
+   0.0,
+   -0.75,
+   0.75
+  ]
+ },
+ "wording_relaxed": {
+  "baseline_agent": {
+   "n": 128,
+   "e": 86,
+   "c": 65,
+   "e_rate": [
+    0.671875,
+    0.59375,
+    0.75
+   ],
+   "c_rate": [
+    0.5078125,
+    0.421875,
+    0.59375
+   ],
+   "net": [
+    0.1640625,
+    0.0546875,
+    0.2734375
+   ],
+   "cells": {
+    "both": 47,
+    "erroneous_only": 39,
+    "clean_only": 18,
+    "neither": 24
+   },
+   "mcnemar_p": 0.007508175534150202,
+   "qe": 2.0703125,
+   "qc": 1.65625,
+   "te": 9.9296875,
+   "tc": 9.9609375
+  },
+  "policy_prompt_b": {
+   "n": 138,
+   "e": 95,
+   "c": 23,
+   "e_rate": [
+    0.6884057971014492,
+    0.6086956521739131,
+    0.7681159420289855
+   ],
+   "c_rate": [
+    0.16666666666666666,
+    0.10869565217391304,
+    0.2318840579710145
+   ],
+   "net": [
+    0.5217391304347826,
+    0.42028985507246375,
+    0.6231884057971014
+   ],
+   "cells": {
+    "both": 16,
+    "erroneous_only": 79,
+    "clean_only": 7,
+    "neither": 36
+   },
+   "mcnemar_p": 1.5200508481866846e-16,
+   "qe": 1.565217391304348,
+   "qc": 1.0579710144927537,
+   "te": 10.0,
+   "tc": 9.978260869565217
+  },
+  "policy_agent": {
+   "n": 138,
+   "e": 108,
+   "c": 61,
+   "e_rate": [
+    0.782608695652174,
+    0.7101449275362319,
+    0.8478260869565217
+   ],
+   "c_rate": [
+    0.4420289855072464,
+    0.36231884057971014,
+    0.5217391304347826
+   ],
+   "net": [
+    0.34057971014492755,
+    0.2318840579710145,
+    0.4420289855072464
+   ],
+   "cells": {
+    "both": 49,
+    "erroneous_only": 59,
+    "clean_only": 12,
+    "neither": 18
+   },
+   "mcnemar_p": 1.3477668518977772e-08,
+   "qe": 1.565217391304348,
+   "qc": 1.0579710144927537,
+   "te": 10.0,
+   "tc": 9.978260869565217
+  },
+  "n_common": 108,
+  "common_policy_agent": {
+   "n": 108,
+   "e": 84,
+   "c": 48,
+   "e_rate": [
+    0.7777777777777778,
+    0.6944444444444444,
+    0.8518518518518519
+   ],
+   "c_rate": [
+    0.4444444444444444,
+    0.35185185185185186,
+    0.5370370370370371
+   ],
+   "net": [
+    0.3333333333333333,
+    0.21296296296296297,
+    0.4537037037037037
+   ],
+   "cells": {
+    "both": 39,
+    "erroneous_only": 45,
+    "clean_only": 9,
+    "neither": 15
+   },
+   "mcnemar_p": 7.288430776686283e-07,
+   "qe": 1.5092592592592593,
+   "qc": 1.1111111111111112,
+   "te": 10.0,
+   "tc": 9.972222222222221
+  },
+  "common_baseline_agent": {
+   "n": 108,
+   "e": 74,
+   "c": 52,
+   "e_rate": [
+    0.6851851851851852,
+    0.5925925925925926,
+    0.7685185185185185
+   ],
+   "c_rate": [
+    0.48148148148148145,
+    0.3888888888888889,
+    0.5740740740740741
+   ],
+   "net": [
+    0.2037037037037037,
+    0.07407407407407407,
+    0.3333333333333333
+   ],
+   "cells": {
+    "both": 37,
+    "erroneous_only": 37,
+    "clean_only": 15,
+    "neither": 19
+   },
+   "mcnemar_p": 0.003185253447776759,
+   "qe": 2.1296296296296298,
+   "qc": 1.6111111111111112,
+   "te": 9.925925925925926,
+   "tc": 9.953703703703704
+  },
+  "common_prompt_b": {
+   "n": 108,
+   "e": 73,
+   "c": 19,
+   "e_rate": [
+    0.6759259259259259,
+    0.5925925925925926,
+    0.7592592592592593
+   ],
+   "c_rate": [
+    0.17592592592592593,
+    0.1111111111111111,
+    0.25
+   ],
+   "net": [
+    0.5,
+    0.3888888888888889,
+    0.6018518518518519
+   ],
+   "cells": {
+    "both": 15,
+    "erroneous_only": 58,
+    "clean_only": 4,
+    "neither": 31
+   },
+   "mcnemar_p": 2.5917592724744587e-13,
+   "qe": 1.5092592592592593,
+   "qc": 1.1111111111111112,
+   "te": 10.0,
+   "tc": 9.972222222222221
+  },
+  "delta_D_agent": {
+   "ci": [
+    0.12962962962962962,
+    -0.027777777777777776,
+    0.28703703703703703
+   ],
+   "sign_p": 0.07039422106706228,
+   "policy_larger": 33,
+   "baseline_larger": 19,
+   "tied": 56
+  },
+  "delta_clean_asking": [
+   -0.037037037037037035,
+   -0.1574074074074074,
+   0.08333333333333333
+  ],
+  "delta_erroneous_asking": [
+   0.09259259259259259,
+   -0.009259259259259259,
+   0.19444444444444445
+  ]
+ }
+}

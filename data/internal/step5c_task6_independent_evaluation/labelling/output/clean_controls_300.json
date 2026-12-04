@@ -1,0 +1,1502 @@
+[
+ {
+  "intervention_id": "CE-2ebc2136",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9500d46c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d4131d12",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4fc0fcc8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-04fd0cdf",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8899dd77",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-55503c49",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ee704fe6",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-28f01364",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4ed63f73",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-250dd089",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a673cb85",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ea182037",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-aca173d2",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4e6da78a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ed397614",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a354c6c1",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-27833160",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3b72d59b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bb89e0f8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-99f3bfd0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0725948f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7b6c3ed1",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1ea99ede",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-72c4e30e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ae89e193",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f896678c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-75ea5d93",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1457f447",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-59b4570d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ae08a848",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3d5caeca",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-111a847f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f9a5e9ac",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-47b61aa8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-da330a29",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b8554cef",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c829adbe",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6f64dd36",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b527109c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d4f9fa79",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8e1e7de9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e932d97e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4ed74902",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2431c2f5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3d958e84",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-aa4e7f7d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-675f66a3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-361e8233",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ded292a8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-66cb3df7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-466f68ab",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1fafc75b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b32bb1b8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0cbde04d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ea1daf8e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-79afaa95",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-908b9bdb",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ea46f081",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-facd6433",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0de80579",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-235787dd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3bd58341",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c39ff7bb",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4b296b9c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-92fc2e37",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6674fe99",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f0794ee0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4b8c60ef",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-26c4a0fb",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3f29cd2e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b57901d5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0c79d8f5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4e6c7654",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3b1aca47",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-682be297",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bf90bac0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-218aea7e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-18b54805",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-763d76d9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-5956f149",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8db4ce2f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-121c8df5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-13383bb4",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9d339691",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0e32e77c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-808d9628",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-70b38838",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d0faf303",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ce3a968c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9a27bd93",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-25c87974",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f93af7e8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1e3bbd29",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2373b0cd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-53dc9121",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6cef6b35",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7f3c0c9f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-075b9b84",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-21ffc4b7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7ac22423",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ab9600ba",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3ac1e89f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1c356c39",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bd38b0a7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d818cf28",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bab5da07",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-03e152bd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a14b4631",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-25a58298",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f7ccefdb",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-67f60601",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-aa3ba0b5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a4c086ab",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6a4d4635",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ba09dfa4",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-640ccc19",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-42a3a9ae",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-795993b8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-dd95e650",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f2fcb1ac",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a41a2ec6",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e1da93b6",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-64db409a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d174e6e7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8b5c1b4d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-40d3301b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e086b64b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-00d10fb1",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-fd668834",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a5f7b57d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4ca94a5f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-464aca46",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-25dfb01a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9232ba8c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-938b5a10",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7ae86b82",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1035dfde",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ddffc11e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0a04a683",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-96856844",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bbab6b25",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1a28b294",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-69a27043",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f9e8702f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-25bfc502",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6c45ddaa",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-22aa075c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f34b9c65",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d9e19e38",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c0ad8bce",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8b04703f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-abf80905",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-45e3f0b0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-aee7b765",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-67c23da4",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-fbf953fa",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-83ff5d3b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-dfb11fec",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-fe562ed8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7dfa227b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-68279f6f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2b59d4f9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b3afc77b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a2e77434",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9925a887",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e3e55c97",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d7e9f2b5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0bda59ba",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-bf90072b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9194fcbd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-41688156",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c2257407",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c74b7bb6",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-480d0505",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-cb8a9a29",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6c081748",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d512683e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c11d29db",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-257a55b3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f976e1d7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ae25a787",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-94ea5e62",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-74e09d8b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b5f02a73",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f8f67320",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-86527f62",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-deb3ca99",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-86b86e21",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6702050d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-56e513ac",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2a11da2c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e6b0939a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b9117086",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2d042cd9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0c103d8c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0a6b082e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6ff662d5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-faa5a955",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e65aba7b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-5172bf14",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-625601fe",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-819966af",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-388ab9cd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-02dea1e0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ec48edfd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c1795d8c",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-779737ee",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d3cb5f32",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-79d3a62b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a082b55f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7d870633",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-223d95e2",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1553415d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c4630f97",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a68f5ffa",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9e4dc2ab",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-82c7fb74",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8d6a723b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-ed891103",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a1335ae3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2586592d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7bde5bf2",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d37bde13",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-97494026",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-10e42786",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0e68061b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-9017fa5b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-79a57959",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-db2b5fb0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-5b1def95",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-02090f18",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b424f0ce",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d2c652e6",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d94d0290",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-059e681d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1c89fbca",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f6315d17",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-80f33eb1",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-3fff3346",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-c01742a8",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-537435da",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-02e02fc2",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-630c73af",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d2fcedab",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-67c75481",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-8ba9ad2a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a00e31a9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-99ba2aec",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-69645213",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-17c75548",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-302c2504",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e070c374",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-da07f775",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0486839a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-5978b0ce",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-5d22fd1d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2eca8517",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f5653eb3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-aa05e7b3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-fba1bdc0",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1d428420",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-44bd68d7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b7a8f5ae",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a7203f89",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d0a53d33",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-23c5da80",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-1ae39d1b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2b2694eb",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-517e2c5b",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4da8c1a3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b8c90d97",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6f133147",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d5022664",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b20791fd",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-fd51546a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-60259992",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-75f02f1a",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-abf16683",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-4235b362",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-d2177986",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6361c2e5",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2956bb33",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-dc33af77",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a8654929",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-2cac1c41",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-295229ed",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-a2cdd3ba",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-16386d9e",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-42b0d445",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-7c1bd2d3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-f3a5e6db",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-dd94903f",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-6af2ef5d",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-db09ee01",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-0e692ad3",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-832bd3ee",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-023858c7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-e20e4cf9",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ },
+ {
+  "intervention_id": "CE-b2d5a0c7",
+  "clean_answer_values_equal_reference": true,
+  "identity_class": "HARMLESS"
+ }
+]

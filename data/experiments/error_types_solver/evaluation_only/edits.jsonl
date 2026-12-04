@@ -1,0 +1,299 @@
+{"problem_id": "test#217", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "200", "new_raw": "350", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "350", "new_raw": "200", "family": "SWAP"}]}
+{"problem_id": "test#216", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "30", "new_raw": "20", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "30", "family": "SWAP"}]}
+{"problem_id": "train#85", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "67", "new_raw": "52", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "52", "new_raw": "67", "family": "SWAP"}]}
+{"problem_id": "test#231", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "6", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "6", "new_raw": "5", "family": "SWAP"}]}
+{"problem_id": "test#250", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "80", "new_raw": "200", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "200", "new_raw": "80", "family": "SWAP"}]}
+{"problem_id": "train#359", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "3000", "new_raw": "3500", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "3500", "new_raw": "3000", "family": "SWAP"}]}
+{"problem_id": "train#420", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "6", "new_raw": "3", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "3", "new_raw": "6", "family": "SWAP"}]}
+{"problem_id": "train#388", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "0.30", "new_raw": "0.25", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "0.25", "new_raw": "0.30", "family": "SWAP"}]}
+{"problem_id": "train#314", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "12", "new_raw": "20", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "20", "new_raw": "12", "family": "SWAP"}]}
+{"problem_id": "dev#45", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "50", "new_raw": "12", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "12", "new_raw": "50", "family": "SWAP"}]}
+{"problem_id": "train#568", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "3", "new_raw": "3.50", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "3.50", "new_raw": "3", "family": "SWAP"}]}
+{"problem_id": "train#550", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "100", "new_raw": "30", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "30", "new_raw": "100", "family": "SWAP"}]}
+{"problem_id": "train#431", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "900", "new_raw": "1100", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "1100", "new_raw": "900", "family": "SWAP"}]}
+{"problem_id": "test#270", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#209", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "3", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "3", "new_raw": "5", "family": "SWAP"}]}
+{"problem_id": "train#127", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "50", "new_raw": "90", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "90", "new_raw": "50", "family": "SWAP"}]}
+{"problem_id": "train#572", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "4%", "new_raw": "6%", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "6%", "new_raw": "4%", "family": "SWAP"}]}
+{"problem_id": "test#37", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "346", "new_raw": "1643", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "1643", "new_raw": "346", "family": "SWAP"}]}
+{"problem_id": "train#300", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "25", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "25", "new_raw": "20", "family": "SWAP"}]}
+{"problem_id": "train#221", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#558", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "150", "new_raw": "80", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "80", "new_raw": "150", "family": "SWAP"}]}
+{"problem_id": "dev#74", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "0.2", "new_raw": "0.15", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "0.15", "new_raw": "0.2", "family": "SWAP"}]}
+{"problem_id": "test#9", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "7%", "new_raw": "10%", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "10%", "new_raw": "7%", "family": "SWAP"}]}
+{"problem_id": "train#198", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "3000", "new_raw": "2000", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "2000", "new_raw": "3000", "family": "SWAP"}]}
+{"problem_id": "train#171", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "2231", "new_raw": "3434", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "3434", "new_raw": "2231", "family": "SWAP"}]}
+{"problem_id": "test#90", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "1500", "new_raw": "2000", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "2000", "new_raw": "1500", "family": "SWAP"}]}
+{"problem_id": "train#65", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "50", "new_raw": "75", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "75", "new_raw": "50", "family": "SWAP"}]}
+{"problem_id": "train#430", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "4", "new_raw": "4.50", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "4.50", "new_raw": "4", "family": "SWAP"}]}
+{"problem_id": "train#606", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "1.50", "new_raw": "1", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "1", "new_raw": "1.50", "family": "SWAP"}]}
+{"problem_id": "train#679", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "12", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "12", "new_raw": "15", "family": "SWAP"}]}
+{"problem_id": "train#640", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "1000", "new_raw": "1200", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "1200", "new_raw": "1000", "family": "SWAP"}]}
+{"problem_id": "train#20", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "30", "new_raw": "60", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "60", "new_raw": "30", "family": "SWAP"}]}
+{"problem_id": "train#68", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "150", "new_raw": "250", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "250", "new_raw": "150", "family": "SWAP"}]}
+{"problem_id": "train#213", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "300", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "300", "new_raw": "200", "family": "SWAP"}]}
+{"problem_id": "test#237", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "230", "new_raw": "320", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "320", "new_raw": "230", "family": "SWAP"}]}
+{"problem_id": "train#512", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "15", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "20", "family": "SWAP"}]}
+{"problem_id": "train#644", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "80", "new_raw": "50", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "50", "new_raw": "80", "family": "SWAP"}]}
+{"problem_id": "train#416", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "5000", "new_raw": "3000", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "3000", "new_raw": "5000", "family": "SWAP"}]}
+{"problem_id": "test#253", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#605", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "2000", "new_raw": "4500", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "4500", "new_raw": "2000", "family": "SWAP"}]}
+{"problem_id": "dev#17", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "100", "new_raw": "230", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "230", "new_raw": "100", "family": "SWAP"}]}
+{"problem_id": "dev#38", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "180", "new_raw": "30", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "30", "new_raw": "180", "family": "SWAP"}]}
+{"problem_id": "train#349", "family": "SWAP", "edits": [{"kind": "constraint_coefficient", "old_raw": "2", "new_raw": "0.75", "family": "SWAP"}, {"kind": "constraint_coefficient", "old_raw": "0.75", "new_raw": "2", "family": "SWAP"}]}
+{"problem_id": "test#105", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "10", "new_raw": "12", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "12", "new_raw": "10", "family": "SWAP"}]}
+{"problem_id": "train#40", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "500", "new_raw": "400", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "400", "new_raw": "500", "family": "SWAP"}]}
+{"problem_id": "train#412", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "75", "new_raw": "90", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "90", "new_raw": "75", "family": "SWAP"}]}
+{"problem_id": "train#607", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "0.15", "new_raw": "0.14", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "0.14", "new_raw": "0.15", "family": "SWAP"}]}
+{"problem_id": "train#197", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "0.08", "new_raw": "0.04", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "0.04", "new_raw": "0.08", "family": "SWAP"}]}
+{"problem_id": "train#576", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#280", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "50", "new_raw": "60", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "60", "new_raw": "50", "family": "SWAP"}]}
+{"problem_id": "train#46", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "3000", "new_raw": "4500", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "4500", "new_raw": "3000", "family": "SWAP"}]}
+{"problem_id": "dev#25", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "2", "new_raw": "3", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "3", "new_raw": "2", "family": "SWAP"}]}
+{"problem_id": "train#125", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "8", "new_raw": "5", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "5", "new_raw": "8", "family": "SWAP"}]}
+{"problem_id": "dev#24", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "12", "new_raw": "7", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "7", "new_raw": "12", "family": "SWAP"}]}
+{"problem_id": "train#523", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "6%", "new_raw": "5%", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "5%", "new_raw": "6%", "family": "SWAP"}]}
+{"problem_id": "train#669", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "7.5%", "new_raw": "12%", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "12%", "new_raw": "7.5%", "family": "SWAP"}]}
+{"problem_id": "dev#80", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "12", "new_raw": "24", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "24", "new_raw": "12", "family": "SWAP"}]}
+{"problem_id": "train#663", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "500", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "500", "new_raw": "200", "family": "SWAP"}]}
+{"problem_id": "train#185", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "200", "new_raw": "300", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "300", "new_raw": "200", "family": "SWAP"}]}
+{"problem_id": "train#690", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "150", "new_raw": "125", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "125", "new_raw": "150", "family": "SWAP"}]}
+{"problem_id": "train#697", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "32%", "new_raw": "20%", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "20%", "new_raw": "32%", "family": "SWAP"}]}
+{"problem_id": "test#11", "family": "SWAP", "edits": [{"kind": "constraint_rhs", "old_raw": "160", "new_raw": "350", "family": "SWAP"}, {"kind": "constraint_rhs", "old_raw": "350", "new_raw": "160", "family": "SWAP"}]}
+{"problem_id": "train#672", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "0.80", "new_raw": "1.2", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "1.2", "new_raw": "0.80", "family": "SWAP"}]}
+{"problem_id": "train#295", "family": "SWAP", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "175", "family": "SWAP"}, {"kind": "objective_coefficient", "old_raw": "175", "new_raw": "200", "family": "SWAP"}]}
+{"problem_id": "train#49", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#32", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#13", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#345", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#128", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#704", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#312", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#407", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "4", "new_raw": "0.004", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#708", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#609", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#144", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#317", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#107", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#320", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#505", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#511", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#541", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#692", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "80", "new_raw": "800", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#656", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#639", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#89", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#483", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "5", "new_raw": "5000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#163", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "200", "new_raw": "20000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#130", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#303", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "40", "new_raw": "40000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#173", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "0.03", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#507", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#252", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#418", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#502", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#44", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#258", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#452", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#28", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "dev#26", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#240", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#183", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#481", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "dev#42", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#70", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#275", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#281", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#60", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#225", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#684", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#443", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#101", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "dev#21", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#661", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#531", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "dev#71", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#633", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "dev#47", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#508", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#50", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#432", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#110", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "train#666", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#205", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "dev#83", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "minimize", "new_raw": "maximize", "family": "DIRECTION"}]}
+{"problem_id": "test#48", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "70", "new_raw": "0.07", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#287", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "train#564", "family": "DIRECTION", "edits": [{"kind": "objective_sense", "old_raw": "maximize", "new_raw": "minimize", "family": "DIRECTION"}]}
+{"problem_id": "test#222", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "2000", "new_raw": "20000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#535", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "5.5%", "new_raw": "0.00055", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#459", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "4.1", "new_raw": "0.068333", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#498", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "6", "new_raw": "360", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#201", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "300", "new_raw": "30000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#45", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "23", "new_raw": "230", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#383", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "700", "new_raw": "70", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#283", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "2000", "new_raw": "20", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#109", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "3000", "new_raw": "3000000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#73", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "100", "new_raw": "0.1", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#97", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "20000", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#53", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "35", "new_raw": "3.5", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#419", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "1,500", "new_raw": "15000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#637", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "6.5", "new_raw": "6500", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#192", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "0.14", "new_raw": "140", "family": "UNIT_SCALE"}]}
+{"problem_id": "dev#76", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "55", "new_raw": "550", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#256", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "50", "new_raw": "0.5", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#248", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "8%", "new_raw": "8", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#561", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "120", "new_raw": "7200", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#262", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "120", "new_raw": "2", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#514", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "900", "new_raw": "15", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#168", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "2000", "new_raw": "200000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#571", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "9.5%", "new_raw": "9.5", "family": "UNIT_SCALE"}]}
+{"problem_id": "dev#7", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "0.05", "family": "UNIT_SCALE"}]}
+{"problem_id": "dev#15", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "300", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#242", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "4000", "new_raw": "4000000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#100", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "150", "new_raw": "15000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#400", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "90", "new_raw": "0.9", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#515", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "124", "new_raw": "1240", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#66", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "10%", "new_raw": "0.001", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#155", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "25", "new_raw": "0.25", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#634", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "10", "new_raw": "0.166667", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#705", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "30", "new_raw": "300", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#260", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "15", "new_raw": "0.015", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#328", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "30", "new_raw": "0.3", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#519", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "20", "new_raw": "2000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#150", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "3", "new_raw": "0.05", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#19", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "30", "new_raw": "0.3", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#148", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "4", "new_raw": "240", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#259", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "50", "new_raw": "0.833333", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#698", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "7.6%", "new_raw": "4.56", "family": "UNIT_SCALE"}]}
+{"problem_id": "dev#8", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "60", "new_raw": "1", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#308", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "100", "new_raw": "1", "family": "UNIT_SCALE"}]}
+{"problem_id": "dev#36", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "435", "new_raw": "26100", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#266", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "1", "new_raw": "1000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#59", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "120", "new_raw": "12", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#392", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "180", "new_raw": "0.18", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#188", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_rhs", "old_raw": "500", "new_raw": "5000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#460", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "150", "family": "UNIT_SCALE"}]}
+{"problem_id": "test#122", "family": "UNIT_SCALE", "edits": [{"kind": "constraint_coefficient", "old_raw": "300", "new_raw": "3000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#2", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "0.30", "new_raw": "18", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#210", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "500", "new_raw": "5000", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#403", "family": "UNIT_SCALE", "edits": [{"kind": "objective_coefficient", "old_raw": "3.5", "new_raw": "35", "family": "UNIT_SCALE"}]}
+{"problem_id": "train#369", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "150", "new_raw": "-150", "family": "SIGN"}]}
+{"problem_id": "train#253", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "20000", "new_raw": "-20000", "family": "SIGN"}]}
+{"problem_id": "train#556", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "400", "new_raw": "-400", "family": "SIGN"}]}
+{"problem_id": "train#47", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "-3", "family": "SIGN"}]}
+{"problem_id": "test#61", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "300", "new_raw": "-300", "family": "SIGN"}]}
+{"problem_id": "train#562", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "350", "new_raw": "-350", "family": "SIGN"}]}
+{"problem_id": "train#297", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "8", "new_raw": "-8", "family": "SIGN"}]}
+{"problem_id": "train#671", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "25", "new_raw": "-25", "family": "SIGN"}]}
+{"problem_id": "test#279", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "250", "new_raw": "-250", "family": "SIGN"}]}
+{"problem_id": "dev#75", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "7", "new_raw": "-7", "family": "SIGN"}]}
+{"problem_id": "train#657", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "-20", "family": "SIGN"}]}
+{"problem_id": "dev#37", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "3200", "new_raw": "-3200", "family": "SIGN"}]}
+{"problem_id": "train#42", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "6", "new_raw": "-6", "family": "SIGN"}]}
+{"problem_id": "train#490", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#307", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "12", "new_raw": "-12", "family": "SIGN"}]}
+{"problem_id": "test#52", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "800", "new_raw": "-800", "family": "SIGN"}]}
+{"problem_id": "test#241", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "-15", "family": "SIGN"}]}
+{"problem_id": "train#143", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "-200", "family": "SIGN"}]}
+{"problem_id": "test#29", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "100", "new_raw": "-100", "family": "SIGN"}]}
+{"problem_id": "train#27", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "3%", "new_raw": "-3%", "family": "SIGN"}]}
+{"problem_id": "test#55", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "1500", "new_raw": "-1500", "family": "SIGN"}]}
+{"problem_id": "train#619", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "7.5%", "new_raw": "-7.5%", "family": "SIGN"}]}
+{"problem_id": "test#5", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#675", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#75", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "3000", "new_raw": "-3000", "family": "SIGN"}]}
+{"problem_id": "train#537", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "1500", "new_raw": "-1500", "family": "SIGN"}]}
+{"problem_id": "train#596", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "2", "new_raw": "-2", "family": "SIGN"}]}
+{"problem_id": "test#3", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "150000", "new_raw": "-150000", "family": "SIGN"}]}
+{"problem_id": "dev#10", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "10", "new_raw": "-10", "family": "SIGN"}]}
+{"problem_id": "dev#34", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#604", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "75", "new_raw": "-75", "family": "SIGN"}]}
+{"problem_id": "train#513", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "120", "new_raw": "-120", "family": "SIGN"}]}
+{"problem_id": "test#123", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "2", "new_raw": "-2", "family": "SIGN"}]}
+{"problem_id": "train#293", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "8", "new_raw": "-8", "family": "SIGN"}]}
+{"problem_id": "train#449", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "1.5", "new_raw": "-1.5", "family": "SIGN"}]}
+{"problem_id": "test#148", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "50", "new_raw": "-50", "family": "SIGN"}]}
+{"problem_id": "test#64", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "80", "new_raw": "-80", "family": "SIGN"}]}
+{"problem_id": "train#326", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#463", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#115", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "25", "new_raw": "-25", "family": "SIGN"}]}
+{"problem_id": "test#193", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "120", "new_raw": "-120", "family": "SIGN"}]}
+{"problem_id": "train#368", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "1250", "new_raw": "-1250", "family": "SIGN"}]}
+{"problem_id": "train#333", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "0.75", "new_raw": "-0.75", "family": "SIGN"}]}
+{"problem_id": "test#153", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "40", "new_raw": "-40", "family": "SIGN"}]}
+{"problem_id": "test#103", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "100", "new_raw": "-100", "family": "SIGN"}]}
+{"problem_id": "train#477", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "4", "new_raw": "-4", "family": "SIGN"}]}
+{"problem_id": "dev#4", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "7000", "new_raw": "-7000", "family": "SIGN"}]}
+{"problem_id": "test#287", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "7000", "new_raw": "-7000", "family": "SIGN"}]}
+{"problem_id": "train#695", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "25", "new_raw": "-25", "family": "SIGN"}]}
+{"problem_id": "test#269", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "2", "new_raw": "-2", "family": "SIGN"}]}
+{"problem_id": "train#289", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "350", "new_raw": "-350", "family": "SIGN"}]}
+{"problem_id": "train#224", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "10000", "new_raw": "-10000", "family": "SIGN"}]}
+{"problem_id": "train#231", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "7", "new_raw": "-7", "family": "SIGN"}]}
+{"problem_id": "train#255", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "500", "new_raw": "-500", "family": "SIGN"}]}
+{"problem_id": "train#569", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "4", "new_raw": "-4", "family": "SIGN"}]}
+{"problem_id": "test#99", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "750", "new_raw": "-750", "family": "SIGN"}]}
+{"problem_id": "test#285", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "12", "new_raw": "-12", "family": "SIGN"}]}
+{"problem_id": "test#85", "family": "SIGN", "edits": [{"kind": "constraint_rhs", "old_raw": "800", "new_raw": "-800", "family": "SIGN"}]}
+{"problem_id": "test#184", "family": "SIGN", "edits": [{"kind": "constraint_coefficient", "old_raw": "4", "new_raw": "-4", "family": "SIGN"}]}
+{"problem_id": "test#125", "family": "SIGN", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "-5", "family": "SIGN"}]}
+{"problem_id": "train#335", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "2.6", "family": "NUMERIC"}]}
+{"problem_id": "train#649", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "180", "new_raw": "150", "family": "NUMERIC"}]}
+{"problem_id": "train#573", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "4500", "new_raw": "7163", "family": "NUMERIC"}]}
+{"problem_id": "dev#99", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "18", "new_raw": "18.2", "family": "NUMERIC"}]}
+{"problem_id": "train#89", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "100", "new_raw": "97", "family": "NUMERIC"}]}
+{"problem_id": "train#112", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "300", "new_raw": "485", "family": "NUMERIC"}]}
+{"problem_id": "train#424", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "3.2%", "new_raw": "6.3%", "family": "NUMERIC"}]}
+{"problem_id": "train#316", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "250", "new_raw": "260", "family": "NUMERIC"}]}
+{"problem_id": "train#492", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "8", "new_raw": "7.8", "family": "NUMERIC"}]}
+{"problem_id": "train#472", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "3%", "new_raw": "3.4%", "family": "NUMERIC"}]}
+{"problem_id": "train#415", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "36", "new_raw": "44", "family": "NUMERIC"}]}
+{"problem_id": "train#667", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "16.5", "new_raw": "18.7", "family": "NUMERIC"}]}
+{"problem_id": "train#87", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "1000", "new_raw": "815", "family": "NUMERIC"}]}
+{"problem_id": "train#553", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "25", "new_raw": "38", "family": "NUMERIC"}]}
+{"problem_id": "train#34", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "10", "new_raw": "18", "family": "NUMERIC"}]}
+{"problem_id": "test#261", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "1400", "new_raw": "1385", "family": "NUMERIC"}]}
+{"problem_id": "test#113", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "3.4", "family": "NUMERIC"}]}
+{"problem_id": "dev#29", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "130", "new_raw": "28", "family": "NUMERIC"}]}
+{"problem_id": "train#51", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "40000", "new_raw": "39206", "family": "NUMERIC"}]}
+{"problem_id": "train#236", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "5.2", "family": "NUMERIC"}]}
+{"problem_id": "test#236", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "18", "family": "NUMERIC"}]}
+{"problem_id": "train#103", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "2.9", "family": "NUMERIC"}]}
+{"problem_id": "dev#87", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "2000", "new_raw": "2331", "family": "NUMERIC"}]}
+{"problem_id": "train#15", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "17,600", "new_raw": "13642", "family": "NUMERIC"}]}
+{"problem_id": "train#261", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "45", "new_raw": "11", "family": "NUMERIC"}]}
+{"problem_id": "train#410", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "5%", "new_raw": "4.9%", "family": "NUMERIC"}]}
+{"problem_id": "test#192", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "50", "new_raw": "5", "family": "NUMERIC"}]}
+{"problem_id": "test#227", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "6", "family": "NUMERIC"}]}
+{"problem_id": "train#436", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "7%", "new_raw": "8%", "family": "NUMERIC"}]}
+{"problem_id": "train#433", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "700", "new_raw": "873", "family": "NUMERIC"}]}
+{"problem_id": "train#272", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "15", "new_raw": "16", "family": "NUMERIC"}]}
+{"problem_id": "train#305", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "30", "new_raw": "53", "family": "NUMERIC"}]}
+{"problem_id": "test#163", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "21", "family": "NUMERIC"}]}
+{"problem_id": "train#102", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "200", "new_raw": "206", "family": "NUMERIC"}]}
+{"problem_id": "train#484", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "6000", "new_raw": "6188", "family": "NUMERIC"}]}
+{"problem_id": "train#273", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "0.30", "new_raw": "0.48", "family": "NUMERIC"}]}
+{"problem_id": "test#30", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "10", "family": "NUMERIC"}]}
+{"problem_id": "test#244", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "24", "family": "NUMERIC"}]}
+{"problem_id": "dev#31", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "5", "new_raw": "1", "family": "NUMERIC"}]}
+{"problem_id": "test#286", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "50", "new_raw": "14", "family": "NUMERIC"}]}
+{"problem_id": "train#274", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "20", "new_raw": "21", "family": "NUMERIC"}]}
+{"problem_id": "test#202", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "400", "new_raw": "350", "family": "NUMERIC"}]}
+{"problem_id": "test#18", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "2", "new_raw": "2.4", "family": "NUMERIC"}]}
+{"problem_id": "dev#81", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "900", "new_raw": "334", "family": "NUMERIC"}]}
+{"problem_id": "test#179", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "3", "new_raw": "4", "family": "NUMERIC"}]}
+{"problem_id": "train#134", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "1000", "new_raw": "313", "family": "NUMERIC"}]}
+{"problem_id": "train#270", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "4", "new_raw": "6", "family": "NUMERIC"}]}
+{"problem_id": "train#318", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "5", "new_raw": "4.9", "family": "NUMERIC"}]}
+{"problem_id": "test#78", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "15", "new_raw": "15.3", "family": "NUMERIC"}]}
+{"problem_id": "test#97", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "2000", "new_raw": "3554", "family": "NUMERIC"}]}
+{"problem_id": "train#518", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "10", "new_raw": "10.3", "family": "NUMERIC"}]}
+{"problem_id": "train#329", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "25", "new_raw": "24.6", "family": "NUMERIC"}]}
+{"problem_id": "test#174", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "7", "new_raw": "13", "family": "NUMERIC"}]}
+{"problem_id": "train#301", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "60", "new_raw": "13", "family": "NUMERIC"}]}
+{"problem_id": "test#10", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "0.80", "new_raw": "0.1", "family": "NUMERIC"}]}
+{"problem_id": "train#175", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "60%", "new_raw": "59%", "family": "NUMERIC"}]}
+{"problem_id": "train#360", "family": "NUMERIC", "edits": [{"kind": "objective_coefficient", "old_raw": "7", "new_raw": "3", "family": "NUMERIC"}]}
+{"problem_id": "train#399", "family": "NUMERIC", "edits": [{"kind": "constraint_rhs", "old_raw": "90", "new_raw": "107", "family": "NUMERIC"}]}
+{"problem_id": "train#713", "family": "NUMERIC", "edits": [{"kind": "constraint_coefficient", "old_raw": "250", "new_raw": "238", "family": "NUMERIC"}]}

@@ -1,0 +1,3006 @@
+{
+ "note": "EVALUATOR SIDE ONLY",
+ "salt_id": "t5-eval-salt-1",
+ "keys": {
+  "Keef3589444a54e76": {
+   "condition_id": "CE-2ebc2136:INJ",
+   "conversation_id": "gemini:test:30",
+   "problem_id": "test#30"
+  },
+  "K5af2a348a8f2c037": {
+   "condition_id": "CE-9500d46c:INJ",
+   "conversation_id": "gemini:train:259",
+   "problem_id": "train#259"
+  },
+  "K94cf76b74b2d8d2d": {
+   "condition_id": "CE-d4131d12:INJ",
+   "conversation_id": "gemini:dev:37",
+   "problem_id": "dev#38"
+  },
+  "K962a3d61d47758a3": {
+   "condition_id": "CE-4fc0fcc8:INJ",
+   "conversation_id": "gemini:train:102",
+   "problem_id": "train#102"
+  },
+  "K50a1315107589843": {
+   "condition_id": "CE-04fd0cdf:INJ",
+   "conversation_id": "gemini:train:305",
+   "problem_id": "train#305"
+  },
+  "K911d7b0b79d8b419": {
+   "condition_id": "CE-8899dd77:INJ",
+   "conversation_id": "gemini:train:523",
+   "problem_id": "train#523"
+  },
+  "Ka682bd3870789612": {
+   "condition_id": "CE-55503c49:INJ",
+   "conversation_id": "gemini:dev:14",
+   "problem_id": "dev#15"
+  },
+  "K1b91c88bc6c46096": {
+   "condition_id": "CE-ee704fe6:INJ",
+   "conversation_id": "gemini:test:10",
+   "problem_id": "test#10"
+  },
+  "Kde1c04c356a86321": {
+   "condition_id": "CE-28f01364:INJ",
+   "conversation_id": "gemini:test:285",
+   "problem_id": "test#285"
+  },
+  "Kcf206c2415bf8e46": {
+   "condition_id": "CE-4ed63f73:INJ",
+   "conversation_id": "gemini:train:550",
+   "problem_id": "train#550"
+  },
+  "K9f7f41566ea1a81c": {
+   "condition_id": "CE-250dd089:INJ",
+   "conversation_id": "gemini:train:127",
+   "problem_id": "train#127"
+  },
+  "K3e2576140060305d": {
+   "condition_id": "CE-a673cb85:INJ",
+   "conversation_id": "gemini:test:64",
+   "problem_id": "test#64"
+  },
+  "K81b8c1a7b94337ac": {
+   "condition_id": "CE-ea182037:INJ",
+   "conversation_id": "gemini:train:433",
+   "problem_id": "train#433"
+  },
+  "K1cca795427f20bcc": {
+   "condition_id": "CE-aca173d2:INJ",
+   "conversation_id": "gemini:train:301",
+   "problem_id": "train#301"
+  },
+  "K653cb28e565a34ea": {
+   "condition_id": "CE-4e6da78a:INJ",
+   "conversation_id": "gemini:train:27",
+   "problem_id": "train#27"
+  },
+  "Ka4da2f710ca0999a": {
+   "condition_id": "CE-ed397614:INJ",
+   "conversation_id": "gemini:train:248",
+   "problem_id": "train#248"
+  },
+  "Ke3df4e4b62a3b2b2": {
+   "condition_id": "CE-a354c6c1:INJ",
+   "conversation_id": "gemini:train:392",
+   "problem_id": "train#392"
+  },
+  "Kd4f4dbd9468a7a96": {
+   "condition_id": "CE-27833160:INJ",
+   "conversation_id": "gemini:test:148",
+   "problem_id": "test#148"
+  },
+  "K1203b31f32d2ce6a": {
+   "condition_id": "CE-3b72d59b:INJ",
+   "conversation_id": "gemini:train:320",
+   "problem_id": "train#320"
+  },
+  "Ka38e2a8507d58231": {
+   "condition_id": "CE-bb89e0f8:INJ",
+   "conversation_id": "gemini:train:596",
+   "problem_id": "train#596"
+  },
+  "K8a6ec07ffd9eb9da": {
+   "condition_id": "CE-99f3bfd0:INJ",
+   "conversation_id": "gemini:train:667",
+   "problem_id": "train#667"
+  },
+  "K02b6c64933f71dae": {
+   "condition_id": "CE-0725948f:INJ",
+   "conversation_id": "gemini:train:103",
+   "problem_id": "train#103"
+  },
+  "K09a63fdde6e7bc1c": {
+   "condition_id": "CE-7b6c3ed1:INJ",
+   "conversation_id": "gemini:train:260",
+   "problem_id": "train#260"
+  },
+  "Kb9461101acd42161": {
+   "condition_id": "CE-1ea99ede:INJ",
+   "conversation_id": "gemini:test:201",
+   "problem_id": "test#201"
+  },
+  "K8165c923a8cc4a1e": {
+   "condition_id": "CE-72c4e30e:INJ",
+   "conversation_id": "gemini:train:418",
+   "problem_id": "train#418"
+  },
+  "Kbaf6a6f3d1e6a6d5": {
+   "condition_id": "CE-ae89e193:INJ",
+   "conversation_id": "gemini:dev:98",
+   "problem_id": "dev#99"
+  },
+  "Ka899277f4c7df38c": {
+   "condition_id": "CE-f896678c:INJ",
+   "conversation_id": "gemini:train:675",
+   "problem_id": "train#675"
+  },
+  "K128ac54d2a6fa50d": {
+   "condition_id": "CE-75ea5d93:INJ",
+   "conversation_id": "gemini:train:576",
+   "problem_id": "train#576"
+  },
+  "K62370406d560c35c": {
+   "condition_id": "CE-1457f447:INJ",
+   "conversation_id": "gemini:train:171",
+   "problem_id": "train#171"
+  },
+  "K00f05ffa66162119": {
+   "condition_id": "CE-59b4570d:INJ",
+   "conversation_id": "gemini:train:192",
+   "problem_id": "train#192"
+  },
+  "K10ce43b85575aafb": {
+   "condition_id": "CE-ae08a848:INJ",
+   "conversation_id": "gemini:train:45",
+   "problem_id": "train#45"
+  },
+  "K69c459ab6c7ba8d5": {
+   "condition_id": "CE-3d5caeca:INJ",
+   "conversation_id": "gemini:train:46",
+   "problem_id": "train#46"
+  },
+  "K40036205ce050ec1": {
+   "condition_id": "CE-111a847f:INJ",
+   "conversation_id": "gemini:dev:36",
+   "problem_id": "dev#37"
+  },
+  "K7bb1422478febbd9": {
+   "condition_id": "CE-f9a5e9ac:INJ",
+   "conversation_id": "gemini:train:692",
+   "problem_id": "train#692"
+  },
+  "K57679d620350c747": {
+   "condition_id": "CE-47b61aa8:INJ",
+   "conversation_id": "gemini:train:663",
+   "problem_id": "train#663"
+  },
+  "Kc7ef5fef6fb06d58": {
+   "condition_id": "CE-da330a29:INJ",
+   "conversation_id": "gemini:train:481",
+   "problem_id": "train#481"
+  },
+  "K3207671d8e40d419": {
+   "condition_id": "CE-b8554cef:INJ",
+   "conversation_id": "gemini:test:244",
+   "problem_id": "test#244"
+  },
+  "K2dba2238a86d7e8f": {
+   "condition_id": "CE-c829adbe:INJ",
+   "conversation_id": "gemini:train:460",
+   "problem_id": "train#460"
+  },
+  "Ka4af5e76369346c1": {
+   "condition_id": "CE-6f64dd36:INJ",
+   "conversation_id": "gemini:dev:82",
+   "problem_id": "dev#83"
+  },
+  "K157d404b3c01dc10": {
+   "condition_id": "CE-b527109c:INJ",
+   "conversation_id": "gemini:train:295",
+   "problem_id": "train#295"
+  },
+  "Kc075870494358adb": {
+   "condition_id": "CE-d4f9fa79:INJ",
+   "conversation_id": "gemini:train:449",
+   "problem_id": "train#449"
+  },
+  "Ka5c3f0d5c55683f2": {
+   "condition_id": "CE-8e1e7de9:INJ",
+   "conversation_id": "gemini:train:59",
+   "problem_id": "train#59"
+  },
+  "K5409210cc7e62462": {
+   "condition_id": "CE-e932d97e:INJ",
+   "conversation_id": "gemini:train:115",
+   "problem_id": "train#115"
+  },
+  "K748db36c8a669cea": {
+   "condition_id": "CE-4ed74902:INJ",
+   "conversation_id": "gemini:test:252",
+   "problem_id": "test#252"
+  },
+  "Kf09770df6060ff54": {
+   "condition_id": "CE-2431c2f5:INJ",
+   "conversation_id": "gemini:test:240",
+   "problem_id": "test#240"
+  },
+  "Kfbaa5e6966fc53e1": {
+   "condition_id": "CE-3d958e84:INJ",
+   "conversation_id": "gemini:train:512",
+   "problem_id": "train#512"
+  },
+  "Kd9c6038745182cae": {
+   "condition_id": "CE-aa4e7f7d:INJ",
+   "conversation_id": "gemini:test:237",
+   "problem_id": "test#237"
+  },
+  "K423fb2e30f035f1c": {
+   "condition_id": "CE-675f66a3:INJ",
+   "conversation_id": "gemini:train:424",
+   "problem_id": "train#424"
+  },
+  "K4f6916e0d6487896": {
+   "condition_id": "CE-361e8233:INJ",
+   "conversation_id": "gemini:train:253",
+   "problem_id": "train#253"
+  },
+  "Keabfc405f83d90fd": {
+   "condition_id": "CE-ded292a8:INJ",
+   "conversation_id": "gemini:train:483",
+   "problem_id": "train#483"
+  },
+  "K21fef3d34b332a28": {
+   "condition_id": "CE-66cb3df7:INJ",
+   "conversation_id": "gemini:test:174",
+   "problem_id": "test#174"
+  },
+  "Kb2ca2cecb2acbbfe": {
+   "condition_id": "CE-466f68ab:INJ",
+   "conversation_id": "gemini:train:255",
+   "problem_id": "train#255"
+  },
+  "Kdf8f8854bb325d65": {
+   "condition_id": "CE-1fafc75b:INJ",
+   "conversation_id": "gemini:train:604",
+   "problem_id": "train#604"
+  },
+  "K13ca6984aa7a737c": {
+   "condition_id": "CE-b32bb1b8:INJ",
+   "conversation_id": "gemini:train:75",
+   "problem_id": "train#75"
+  },
+  "K974040846193a54c": {
+   "condition_id": "CE-0cbde04d:INJ",
+   "conversation_id": "gemini:test:193",
+   "problem_id": "test#193"
+  },
+  "K594e0cd234aa5fbe": {
+   "condition_id": "CE-ea1daf8e:INJ",
+   "conversation_id": "gemini:train:383",
+   "problem_id": "train#383"
+  },
+  "Kcae5de407673dc95": {
+   "condition_id": "CE-79afaa95:INJ",
+   "conversation_id": "gemini:train:505",
+   "problem_id": "train#505"
+  },
+  "Kd0bc37122138bf78": {
+   "condition_id": "CE-908b9bdb:INJ",
+   "conversation_id": "gemini:test:216",
+   "problem_id": "test#216"
+  },
+  "K90efabd975050a38": {
+   "condition_id": "CE-ea46f081:INJ",
+   "conversation_id": "gemini:test:99",
+   "problem_id": "test#99"
+  },
+  "K2001b89a84f8edbf": {
+   "condition_id": "CE-facd6433:INJ",
+   "conversation_id": "gemini:train:419",
+   "problem_id": "train#419"
+  },
+  "Kd888767d85dea8d4": {
+   "condition_id": "CE-0de80579:INJ",
+   "conversation_id": "gemini:train:452",
+   "problem_id": "train#452"
+  },
+  "Kdf7c6e50dc156fff": {
+   "condition_id": "CE-235787dd:INJ",
+   "conversation_id": "gemini:test:61",
+   "problem_id": "test#61"
+  },
+  "Kbc47564e0d05915f": {
+   "condition_id": "CE-3bd58341:INJ",
+   "conversation_id": "gemini:train:657",
+   "problem_id": "train#657"
+  },
+  "K1e15f5ad2b56a887": {
+   "condition_id": "CE-c39ff7bb:INJ",
+   "conversation_id": "gemini:train:672",
+   "problem_id": "train#672"
+  },
+  "Ke4d5ef663be467b5": {
+   "condition_id": "CE-4b296b9c:INJ",
+   "conversation_id": "gemini:train:65",
+   "problem_id": "train#65"
+  },
+  "Ke277cbf79a5c391e": {
+   "condition_id": "CE-92fc2e37:INJ",
+   "conversation_id": "gemini:train:280",
+   "problem_id": "train#280"
+  },
+  "K7b046c0b528fe41c": {
+   "condition_id": "CE-6674fe99:INJ",
+   "conversation_id": "gemini:train:236",
+   "problem_id": "train#236"
+  },
+  "Kfb0b2e975d922e89": {
+   "condition_id": "CE-f0794ee0:INJ",
+   "conversation_id": "gemini:test:44",
+   "problem_id": "test#44"
+  },
+  "K2311766c2b03df4d": {
+   "condition_id": "CE-4b8c60ef:INJ",
+   "conversation_id": "gemini:train:73",
+   "problem_id": "train#73"
+  },
+  "K498c1eca6a349a00": {
+   "condition_id": "CE-26c4a0fb:INJ",
+   "conversation_id": "gemini:train:150",
+   "problem_id": "train#150"
+  },
+  "K23115abddca0afdd": {
+   "condition_id": "CE-3f29cd2e:INJ",
+   "conversation_id": "gemini:test:217",
+   "problem_id": "test#217"
+  },
+  "K80d8a01946ac59d6": {
+   "condition_id": "CE-b57901d5:INJ",
+   "conversation_id": "gemini:train:420",
+   "problem_id": "train#420"
+  },
+  "Kd7888394ddd22c54": {
+   "condition_id": "CE-0c79d8f5:INJ",
+   "conversation_id": "gemini:train:705",
+   "problem_id": "train#705"
+  },
+  "K1f836648557b1acb": {
+   "condition_id": "CE-4e6c7654:INJ",
+   "conversation_id": "gemini:dev:23",
+   "problem_id": "dev#24"
+  },
+  "Kab430edad10f5ef2": {
+   "condition_id": "CE-3b1aca47:INJ",
+   "conversation_id": "gemini:train:634",
+   "problem_id": "train#634"
+  },
+  "K4e06d5c67cd1774e": {
+   "condition_id": "CE-682be297:INJ",
+   "conversation_id": "gpt:15",
+   "problem_id": "train#15"
+  },
+  "Kb434bc694dba733f": {
+   "condition_id": "CE-bf90bac0:INJ",
+   "conversation_id": "gemini:dev:46",
+   "problem_id": "dev#47"
+  },
+  "K8965c918419cc4ee": {
+   "condition_id": "CE-218aea7e:INJ",
+   "conversation_id": "gemini:train:431",
+   "problem_id": "train#431"
+  },
+  "K5453dca13c5dc293": {
+   "condition_id": "CE-18b54805:INJ",
+   "conversation_id": "gemini:train:2",
+   "problem_id": "train#2"
+  },
+  "Kcbe30b8f38034ab1": {
+   "condition_id": "CE-763d76d9:INJ",
+   "conversation_id": "gemini:dev:30",
+   "problem_id": "dev#31"
+  },
+  "K3ae36a3ce14d341a": {
+   "condition_id": "CE-5956f149:INJ",
+   "conversation_id": "gemini:train:459",
+   "problem_id": "train#459"
+  },
+  "K5eed2d67e02e2ea0": {
+   "condition_id": "CE-8db4ce2f:INJ",
+   "conversation_id": "gemini:train:34",
+   "problem_id": "train#34"
+  },
+  "Kccc5697404b7afaa": {
+   "condition_id": "CE-121c8df5:INJ",
+   "conversation_id": "gemini:train:345",
+   "problem_id": "train#345"
+  },
+  "Kf31ffbfff34b06ef": {
+   "condition_id": "CE-13383bb4:INJ",
+   "conversation_id": "gemini:test:168",
+   "problem_id": "test#168"
+  },
+  "Ka216a1cc87b8f7ea": {
+   "condition_id": "CE-9d339691:INJ",
+   "conversation_id": "gemini:train:605",
+   "problem_id": "train#605"
+  },
+  "K71754a6b671cc151": {
+   "condition_id": "CE-0e32e77c:INJ",
+   "conversation_id": "gemini:dev:35",
+   "problem_id": "dev#36"
+  },
+  "Kf01f14542d5b7150": {
+   "condition_id": "CE-808d9628:INJ",
+   "conversation_id": "gemini:train:558",
+   "problem_id": "train#558"
+  },
+  "Kbe17d571d9f4db6b": {
+   "condition_id": "CE-70b38838:INJ",
+   "conversation_id": "gemini:train:134",
+   "problem_id": "train#134"
+  },
+  "Kf80a32ebd45a6b84": {
+   "condition_id": "CE-d0faf303:INJ",
+   "conversation_id": "gemini:train:316",
+   "problem_id": "train#316"
+  },
+  "K7b1af410451c734d": {
+   "condition_id": "CE-ce3a968c:INJ",
+   "conversation_id": "gemini:train:369",
+   "problem_id": "train#369"
+  },
+  "K83315d0af6c8238a": {
+   "condition_id": "CE-9a27bd93:INJ",
+   "conversation_id": "gemini:test:52",
+   "problem_id": "test#52"
+  },
+  "K00bb4a834f52a3a8": {
+   "condition_id": "CE-25c87974:INJ",
+   "conversation_id": "gemini:train:572",
+   "problem_id": "train#572"
+  },
+  "K82a31f8113522e21": {
+   "condition_id": "CE-f93af7e8:INJ",
+   "conversation_id": "gemini:dev:33",
+   "problem_id": "dev#34"
+  },
+  "K9f5ce76b7d8b399d": {
+   "condition_id": "CE-1e3bbd29:INJ",
+   "conversation_id": "gemini:train:416",
+   "problem_id": "train#416"
+  },
+  "K1309595539045d0a": {
+   "condition_id": "CE-2373b0cd:INJ",
+   "conversation_id": "gemini:test:60",
+   "problem_id": "test#60"
+  },
+  "K292f6fe898f0e4bb": {
+   "condition_id": "CE-53dc9121:INJ",
+   "conversation_id": "gemini:dev:24",
+   "problem_id": "dev#25"
+  },
+  "K7ebdfcf9bd7e4300": {
+   "condition_id": "CE-6cef6b35:INJ",
+   "conversation_id": "gemini:test:163",
+   "problem_id": "test#163"
+  },
+  "K805a29f6421f4572": {
+   "condition_id": "CE-7f3c0c9f:INJ",
+   "conversation_id": "gemini:train:472",
+   "problem_id": "train#472"
+  },
+  "K0d64e65168ed69b5": {
+   "condition_id": "CE-075b9b84:INJ",
+   "conversation_id": "gemini:test:241",
+   "problem_id": "test#241"
+  },
+  "Ke1c2743261e604b8": {
+   "condition_id": "CE-21ffc4b7:INJ",
+   "conversation_id": "gemini:train:349",
+   "problem_id": "train#349"
+  },
+  "Kb08c4160497c3551": {
+   "condition_id": "CE-7ac22423:INJ",
+   "conversation_id": "gemini:train:66",
+   "problem_id": "train#66"
+  },
+  "Ka2ffcdd14e92a8fa": {
+   "condition_id": "CE-ab9600ba:INJ",
+   "conversation_id": "gemini:test:192",
+   "problem_id": "test#192"
+  },
+  "K24b091e7d17a60f3": {
+   "condition_id": "CE-3ac1e89f:INJ",
+   "conversation_id": "gemini:train:317",
+   "problem_id": "train#317"
+  },
+  "Kd55dcaff5aed9b9a": {
+   "condition_id": "CE-1c356c39:INJ",
+   "conversation_id": "gemini:test:28",
+   "problem_id": "test#28"
+  },
+  "Kc14475bae22dadbe": {
+   "condition_id": "CE-bd38b0a7:INJ",
+   "conversation_id": "gemini:train:175",
+   "problem_id": "train#175"
+  },
+  "K09bf3e0a70e9bb37": {
+   "condition_id": "CE-d818cf28:INJ",
+   "conversation_id": "gemini:train:326",
+   "problem_id": "train#326"
+  },
+  "K67fdb0f434042e3b": {
+   "condition_id": "CE-bab5da07:INJ",
+   "conversation_id": "gemini:train:649",
+   "problem_id": "train#649"
+  },
+  "K5b05121049ca482d": {
+   "condition_id": "CE-03e152bd:INJ",
+   "conversation_id": "gemini:test:287",
+   "problem_id": "test#287"
+  },
+  "K454e4ff8ff65441b": {
+   "condition_id": "CE-a14b4631:INJ",
+   "conversation_id": "gemini:train:183",
+   "problem_id": "train#183"
+  },
+  "Kbf179f3606e3547a": {
+   "condition_id": "CE-25a58298:INJ",
+   "conversation_id": "gemini:test:286",
+   "problem_id": "test#286"
+  },
+  "K0888dab32a8e81c3": {
+   "condition_id": "CE-f7ccefdb:INJ",
+   "conversation_id": "gemini:train:273",
+   "problem_id": "train#273"
+  },
+  "K0c0120eeaab7d001": {
+   "condition_id": "CE-67f60601:INJ",
+   "conversation_id": "gemini:train:130",
+   "problem_id": "train#130"
+  },
+  "Ke060651899260e07": {
+   "condition_id": "CE-aa3ba0b5:INJ",
+   "conversation_id": "gemini:train:144",
+   "problem_id": "train#144"
+  },
+  "K66f12fc639849bc8": {
+   "condition_id": "CE-a4c086ab:INJ",
+   "conversation_id": "gemini:train:101",
+   "problem_id": "train#101"
+  },
+  "K43ad2d7b8fb360e7": {
+   "condition_id": "CE-6a4d4635:INJ",
+   "conversation_id": "gemini:train:293",
+   "problem_id": "train#293"
+  },
+  "K3ef959a4898e9f26": {
+   "condition_id": "CE-ba09dfa4:INJ",
+   "conversation_id": "gemini:test:242",
+   "problem_id": "test#242"
+  },
+  "K74033f88693a97ed": {
+   "condition_id": "CE-640ccc19:INJ",
+   "conversation_id": "gemini:train:107",
+   "problem_id": "train#107"
+  },
+  "Kef502cf4282a4f7a": {
+   "condition_id": "CE-42a3a9ae:INJ",
+   "conversation_id": "gemini:train:568",
+   "problem_id": "train#568"
+  },
+  "K532c12c38736a183": {
+   "condition_id": "CE-795993b8:INJ",
+   "conversation_id": "gemini:test:270",
+   "problem_id": "test#270"
+  },
+  "K64231c413ecf14ca": {
+   "condition_id": "CE-dd95e650:INJ",
+   "conversation_id": "gemini:train:360",
+   "problem_id": "train#360"
+  },
+  "Kf2eff8ee1429c44a": {
+   "condition_id": "CE-f2fcb1ac:INJ",
+   "conversation_id": "gemini:dev:86",
+   "problem_id": "dev#87"
+  },
+  "K2c56bb757089576a": {
+   "condition_id": "CE-a41a2ec6:INJ",
+   "conversation_id": "gemini:train:669",
+   "problem_id": "train#669"
+  },
+  "Ke0197375ccb3b799": {
+   "condition_id": "CE-e1da93b6:INJ",
+   "conversation_id": "gemini:train:484",
+   "problem_id": "train#484"
+  },
+  "K9ec28bfd3a974c10": {
+   "condition_id": "CE-64db409a:INJ",
+   "conversation_id": "gemini:test:250",
+   "problem_id": "test#250"
+  },
+  "K4c2c7b27628b2e27": {
+   "condition_id": "CE-d174e6e7:INJ",
+   "conversation_id": "gemini:train:89",
+   "problem_id": "train#89"
+  },
+  "Kc137417de021bc8c": {
+   "condition_id": "CE-8b5c1b4d:INJ",
+   "conversation_id": "gemini:test:89",
+   "problem_id": "test#89"
+  },
+  "K60a7020b3fcb5e9f": {
+   "condition_id": "CE-40d3301b:INJ",
+   "conversation_id": "gemini:dev:73",
+   "problem_id": "dev#74"
+  },
+  "K85e71816fe192ce2": {
+   "condition_id": "CE-e086b64b:INJ",
+   "conversation_id": "gemini:train:477",
+   "problem_id": "train#477"
+  },
+  "Kf1f0fc421cfcf887": {
+   "condition_id": "CE-00d10fb1:INJ",
+   "conversation_id": "gemini:dev:70",
+   "problem_id": "dev#71"
+  },
+  "K7a58b3ba8e92528f": {
+   "condition_id": "CE-fd668834:INJ",
+   "conversation_id": "gemini:test:222",
+   "problem_id": "test#222"
+  },
+  "K9e3bb8c2fadd78a0": {
+   "condition_id": "CE-a5f7b57d:INJ",
+   "conversation_id": "gemini:train:157",
+   "problem_id": "train#157"
+  },
+  "K365c807e5c632094": {
+   "condition_id": "CE-4ca94a5f:INJ",
+   "conversation_id": "gemini:test:202",
+   "problem_id": "test#202"
+  },
+  "Kc761b8ad5240db42": {
+   "condition_id": "CE-464aca46:INJ",
+   "conversation_id": "gemini:dev:75",
+   "problem_id": "dev#76"
+  },
+  "K2fc2b21b41c6400c": {
+   "condition_id": "CE-25dfb01a:INJ",
+   "conversation_id": "gemini:train:443",
+   "problem_id": "train#443"
+  },
+  "Kd79db8452c0373a8": {
+   "condition_id": "CE-9232ba8c:INJ",
+   "conversation_id": "gemini:train:639",
+   "problem_id": "train#639"
+  },
+  "K681478b9962cdc58": {
+   "condition_id": "CE-938b5a10:INJ",
+   "conversation_id": "gemini:test:253",
+   "problem_id": "test#253"
+  },
+  "K836a9c6c0da6852b": {
+   "condition_id": "CE-7ae86b82:INJ",
+   "conversation_id": "gemini:train:661",
+   "problem_id": "train#661"
+  },
+  "Kc122058c9f09236a": {
+   "condition_id": "CE-1035dfde:INJ",
+   "conversation_id": "gemini:train:515",
+   "problem_id": "train#515"
+  },
+  "K707acbd27c07db18": {
+   "condition_id": "CE-ddffc11e:INJ",
+   "conversation_id": "gemini:train:100",
+   "problem_id": "train#100"
+  },
+  "K37ce8f08e62f6b60": {
+   "condition_id": "CE-0a04a683:INJ",
+   "conversation_id": "gemini:test:256",
+   "problem_id": "test#256"
+  },
+  "Kdd8af680d687acbd": {
+   "condition_id": "CE-96856844:INJ",
+   "conversation_id": "gemini:train:68",
+   "problem_id": "train#68"
+  },
+  "Kb5e90152a16e4556": {
+   "condition_id": "CE-bbab6b25:INJ",
+   "conversation_id": "gemini:train:508",
+   "problem_id": "train#508"
+  },
+  "Kb490cdb24f2df85a": {
+   "condition_id": "CE-1a28b294:INJ",
+   "conversation_id": "gemini:train:708",
+   "problem_id": "train#708"
+  },
+  "Kf9f2bf27b25e0a0c": {
+   "condition_id": "CE-69a27043:INJ",
+   "conversation_id": "gemini:test:122",
+   "problem_id": "test#122"
+  },
+  "K4bbfa5463bfafcf1": {
+   "condition_id": "CE-f9e8702f:INJ",
+   "conversation_id": "gemini:dev:41",
+   "problem_id": "dev#42"
+  },
+  "K44ba0a4650becbe1": {
+   "condition_id": "CE-25bfc502:INJ",
+   "conversation_id": "gemini:train:609",
+   "problem_id": "train#609"
+  },
+  "K3d7fc29f6ff3aa1c": {
+   "condition_id": "CE-6c45ddaa:INJ",
+   "conversation_id": "gemini:train:47",
+   "problem_id": "train#47"
+  },
+  "K8111774a9cca9d6c": {
+   "condition_id": "CE-22aa075c:INJ",
+   "conversation_id": "gemini:dev:16",
+   "problem_id": "dev#17"
+  },
+  "Kd64489b67e5a69b0": {
+   "condition_id": "CE-f34b9c65:INJ",
+   "conversation_id": "gemini:train:42",
+   "problem_id": "train#42"
+  },
+  "Kc84a5ad4bc080e8b": {
+   "condition_id": "CE-d9e19e38:INJ",
+   "conversation_id": "gemini:test:3",
+   "problem_id": "test#3"
+  },
+  "Kc9b47f7a4bd09aaa": {
+   "condition_id": "CE-c0ad8bce:INJ",
+   "conversation_id": "gemini:dev:80",
+   "problem_id": "dev#81"
+  },
+  "Kf44b55bd7863d2aa": {
+   "condition_id": "CE-8b04703f:INJ",
+   "conversation_id": "gemini:test:261",
+   "problem_id": "test#261"
+  },
+  "K01b841b9af71575d": {
+   "condition_id": "CE-abf80905:INJ",
+   "conversation_id": "gemini:dev:25",
+   "problem_id": "dev#26"
+  },
+  "Kefedee03661f6956": {
+   "condition_id": "CE-45e3f0b0:INJ",
+   "conversation_id": "gemini:train:679",
+   "problem_id": "train#679"
+  },
+  "K66692bb2e3848618": {
+   "condition_id": "CE-aee7b765:INJ",
+   "conversation_id": "gemini:train:690",
+   "problem_id": "train#690"
+  },
+  "K9956f498256b230b": {
+   "condition_id": "CE-67c23da4:INJ",
+   "conversation_id": "gemini:dev:28",
+   "problem_id": "dev#29"
+  },
+  "Ka1790d91690f7c32": {
+   "condition_id": "CE-fbf953fa:INJ",
+   "conversation_id": "gemini:train:607",
+   "problem_id": "train#607"
+  },
+  "Kbf0182ba9535aa28": {
+   "condition_id": "CE-83ff5d3b:INJ",
+   "conversation_id": "gemini:dev:74",
+   "problem_id": "dev#75"
+  },
+  "Kacc1d99eec917fe2": {
+   "condition_id": "CE-dfb11fec:INJ",
+   "conversation_id": "gemini:train:205",
+   "problem_id": "train#205"
+  },
+  "K89ed0c6f011141c5": {
+   "condition_id": "CE-fe562ed8:INJ",
+   "conversation_id": "gemini:train:498",
+   "problem_id": "train#498"
+  },
+  "Ka3977d41df3d7838": {
+   "condition_id": "CE-7dfa227b:INJ",
+   "conversation_id": "gemini:test:97",
+   "problem_id": "test#97"
+  },
+  "K94e4eef06a038cb2": {
+   "condition_id": "CE-68279f6f:INJ",
+   "conversation_id": "gemini:train:213",
+   "problem_id": "train#213"
+  },
+  "K82f80d35e96a6f88": {
+   "condition_id": "CE-2b59d4f9:INJ",
+   "conversation_id": "gemini:train:656",
+   "problem_id": "train#656"
+  },
+  "K7546b5cf79bfbb4f": {
+   "condition_id": "CE-b3afc77b:INJ",
+   "conversation_id": "gemini:train:531",
+   "problem_id": "train#531"
+  },
+  "Kc4d26f8acd244623": {
+   "condition_id": "CE-a2e77434:INJ",
+   "conversation_id": "gemini:dev:6",
+   "problem_id": "dev#7"
+  },
+  "Ka805000fa074123f": {
+   "condition_id": "CE-9925a887:INJ",
+   "conversation_id": "gemini:test:281",
+   "problem_id": "test#281"
+  },
+  "Kda4c1850247b4d09": {
+   "condition_id": "CE-e3e55c97:INJ",
+   "conversation_id": "gemini:test:227",
+   "problem_id": "test#227"
+  },
+  "Ke679723b5b4402ae": {
+   "condition_id": "CE-d7e9f2b5:INJ",
+   "conversation_id": "gemini:test:231",
+   "problem_id": "test#231"
+  },
+  "Kd4b40f9097b2f143": {
+   "condition_id": "CE-0bda59ba:INJ",
+   "conversation_id": "gemini:train:463",
+   "problem_id": "train#463"
+  },
+  "K38907dc035c6f612": {
+   "condition_id": "CE-bf90072b:INJ",
+   "conversation_id": "gemini:train:262",
+   "problem_id": "train#262"
+  },
+  "K9b5ef56541ae3c01": {
+   "condition_id": "CE-9194fcbd:INJ",
+   "conversation_id": "gemini:train:148",
+   "problem_id": "train#148"
+  },
+  "Kf3484ca436200e10": {
+   "condition_id": "CE-41688156:INJ",
+   "conversation_id": "gemini:train:553",
+   "problem_id": "train#553"
+  },
+  "K66a5430365ad140f": {
+   "condition_id": "CE-c2257407:INJ",
+   "conversation_id": "gemini:train:644",
+   "problem_id": "train#644"
+  },
+  "K811fe356cde2dc35": {
+   "condition_id": "CE-c74b7bb6:INJ",
+   "conversation_id": "gemini:train:388",
+   "problem_id": "train#388"
+  },
+  "K8dcfc0bd406a9bbd": {
+   "condition_id": "CE-480d0505:INJ",
+   "conversation_id": "gemini:test:90",
+   "problem_id": "test#90"
+  },
+  "Ke5e970fea6f1fc90": {
+   "condition_id": "CE-cb8a9a29:INJ",
+   "conversation_id": "gemini:test:11",
+   "problem_id": "test#11"
+  },
+  "K0d82962b01985588": {
+   "condition_id": "CE-6c081748:INJ",
+   "conversation_id": "gemini:train:197",
+   "problem_id": "train#197"
+  },
+  "Kf79cae77ea959283": {
+   "condition_id": "CE-d512683e:INJ",
+   "conversation_id": "gemini:train:490",
+   "problem_id": "train#490"
+  },
+  "K87a0c4643989dc20": {
+   "condition_id": "CE-c11d29db:INJ",
+   "conversation_id": "gemini:train:561",
+   "problem_id": "train#561"
+  },
+  "Kec28da9bce22966f": {
+   "condition_id": "CE-257a55b3:INJ",
+   "conversation_id": "gemini:test:29",
+   "problem_id": "test#29"
+  },
+  "K521379c213345ecc": {
+   "condition_id": "CE-f976e1d7:INJ",
+   "conversation_id": "gemini:test:53",
+   "problem_id": "test#53"
+  },
+  "K5ebd11b7ac1736bd": {
+   "condition_id": "CE-ae25a787:INJ",
+   "conversation_id": "gemini:train:85",
+   "problem_id": "train#85"
+  },
+  "Kc33e840389ddbe44": {
+   "condition_id": "CE-94ea5e62:INJ",
+   "conversation_id": "gemini:train:571",
+   "problem_id": "train#571"
+  },
+  "Kce261f15b84db4db": {
+   "condition_id": "CE-74e09d8b:INJ",
+   "conversation_id": "gemini:test:18",
+   "problem_id": "test#18"
+  },
+  "K04d73d842a31390a": {
+   "condition_id": "CE-b5f02a73:INJ",
+   "conversation_id": "gemini:train:502",
+   "problem_id": "train#502"
+  },
+  "Kbd75b5e7285fbfa2": {
+   "condition_id": "CE-f8f67320:INJ",
+   "conversation_id": "gemini:train:329",
+   "problem_id": "train#329"
+  },
+  "K3e499c14e3b65216": {
+   "condition_id": "CE-86527f62:INJ",
+   "conversation_id": "gemini:train:314",
+   "problem_id": "train#314"
+  },
+  "K569ba1795906f478": {
+   "condition_id": "CE-deb3ca99:INJ",
+   "conversation_id": "gemini:train:403",
+   "problem_id": "train#403"
+  },
+  "K8182c0a366cc9bc2": {
+   "condition_id": "CE-86b86e21:INJ",
+   "conversation_id": "gemini:test:32",
+   "problem_id": "test#32"
+  },
+  "K3fc3c6b9382e14e7": {
+   "condition_id": "CE-6702050d:INJ",
+   "conversation_id": "gemini:dev:20",
+   "problem_id": "dev#21"
+  },
+  "K246777dc0b208e6f": {
+   "condition_id": "CE-56e513ac:INJ",
+   "conversation_id": "gemini:train:684",
+   "problem_id": "train#684"
+  },
+  "Kfa63ba5c135b6605": {
+   "condition_id": "CE-2a11da2c:INJ",
+   "conversation_id": "gemini:train:407",
+   "problem_id": "train#407"
+  },
+  "Ke6b90c00830fd2e4": {
+   "condition_id": "CE-e6b0939a:INJ",
+   "conversation_id": "gemini:train:637",
+   "problem_id": "train#637"
+  },
+  "K93afb651b72427f3": {
+   "condition_id": "CE-b9117086:INJ",
+   "conversation_id": "gemini:train:312",
+   "problem_id": "train#312"
+  },
+  "Kd1aa1d58ca6e22c3": {
+   "condition_id": "CE-2d042cd9:INJ",
+   "conversation_id": "gemini:train:143",
+   "problem_id": "train#143"
+  },
+  "K0cec4ce0790e72b7": {
+   "condition_id": "CE-0c103d8c:INJ",
+   "conversation_id": "gemini:train:300",
+   "problem_id": "train#300"
+  },
+  "Kc746c391aacc5691": {
+   "condition_id": "CE-0a6b082e:INJ",
+   "conversation_id": "gemini:test:225",
+   "problem_id": "test#225"
+  },
+  "Kea9d97a025307d35": {
+   "condition_id": "CE-6ff662d5:INJ",
+   "conversation_id": "gemini:train:492",
+   "problem_id": "train#492"
+  },
+  "K9cb1511c69ea7e96": {
+   "condition_id": "CE-faa5a955:INJ",
+   "conversation_id": "gemini:test:85",
+   "problem_id": "test#85"
+  },
+  "Kc0b0f77cbdb5ef52": {
+   "condition_id": "CE-e65aba7b:INJ",
+   "conversation_id": "gemini:train:51",
+   "problem_id": "train#51"
+  },
+  "K5b07722110dbfc22": {
+   "condition_id": "CE-5172bf14:INJ",
+   "conversation_id": "gemini:train:633",
+   "problem_id": "train#633"
+  },
+  "K85c86f61b5e6902d": {
+   "condition_id": "CE-625601fe:INJ",
+   "conversation_id": "gemini:test:105",
+   "problem_id": "test#105"
+  },
+  "K38bb9de124e7ebe5": {
+   "condition_id": "CE-819966af:INJ",
+   "conversation_id": "gemini:dev:3",
+   "problem_id": "dev#4"
+  },
+  "K33ef6076bfa458bd": {
+   "condition_id": "CE-388ab9cd:INJ",
+   "conversation_id": "gemini:train:125",
+   "problem_id": "train#125"
+  },
+  "K03fb150d33eee679": {
+   "condition_id": "CE-02dea1e0:INJ",
+   "conversation_id": "gemini:train:507",
+   "problem_id": "train#507"
+  },
+  "K7481f1890469e900": {
+   "condition_id": "CE-ec48edfd:INJ",
+   "conversation_id": "gemini:train:399",
+   "problem_id": "train#399"
+  },
+  "K4273db9557240964": {
+   "condition_id": "CE-c1795d8c:INJ",
+   "conversation_id": "gemini:train:640",
+   "problem_id": "train#640"
+  },
+  "K89b88e7745124e42": {
+   "condition_id": "CE-779737ee:INJ",
+   "conversation_id": "gemini:test:48",
+   "problem_id": "test#48"
+  },
+  "Kb8f184e3eb458731": {
+   "condition_id": "CE-d3cb5f32:INJ",
+   "conversation_id": "gemini:test:266",
+   "problem_id": "test#266"
+  },
+  "Kb6599615bab0fb38": {
+   "condition_id": "CE-79d3a62b:INJ",
+   "conversation_id": "gemini:test:109",
+   "problem_id": "test#109"
+  },
+  "Kbab8432e55c7186e": {
+   "condition_id": "CE-a082b55f:INJ",
+   "conversation_id": "gemini:train:666",
+   "problem_id": "train#666"
+  },
+  "Kbaa2ffdc1bcb2187": {
+   "condition_id": "CE-7d870633:INJ",
+   "conversation_id": "gemini:train:231",
+   "problem_id": "train#231"
+  },
+  "K1fd44a3e03939bec": {
+   "condition_id": "CE-223d95e2:INJ",
+   "conversation_id": "gemini:train:698",
+   "problem_id": "train#698"
+  },
+  "Kcf2496c7e6216fcd": {
+   "condition_id": "CE-1553415d:INJ",
+   "conversation_id": "gemini:dev:44",
+   "problem_id": "dev#45"
+  },
+  "Kbfe4b38aeb9aa7b4": {
+   "condition_id": "CE-c4630f97:INJ",
+   "conversation_id": "gemini:train:537",
+   "problem_id": "train#537"
+  },
+  "K94978b6f086a07d6": {
+   "condition_id": "CE-a68f5ffa:INJ",
+   "conversation_id": "gemini:train:173",
+   "problem_id": "train#173"
+  },
+  "K3c1ccc7754b5aace": {
+   "condition_id": "CE-9e4dc2ab:INJ",
+   "conversation_id": "gemini:train:328",
+   "problem_id": "train#328"
+  },
+  "Kc0348da4aacf6558": {
+   "condition_id": "CE-82c7fb74:INJ",
+   "conversation_id": "gemini:train:535",
+   "problem_id": "train#535"
+  },
+  "K984be21e9732e2b3": {
+   "condition_id": "CE-8d6a723b:INJ",
+   "conversation_id": "gemini:train:270",
+   "problem_id": "train#270"
+  },
+  "K4bfb4cd43d86e79c": {
+   "condition_id": "CE-ed891103:INJ",
+   "conversation_id": "gemini:train:20",
+   "problem_id": "train#20"
+  },
+  "K4f95d29ba9eb56ba": {
+   "condition_id": "CE-a1335ae3:INJ",
+   "conversation_id": "gemini:train:432",
+   "problem_id": "train#432"
+  },
+  "Kdba97729b5deb78d": {
+   "condition_id": "CE-2586592d:INJ",
+   "conversation_id": "gemini:train:185",
+   "problem_id": "train#185"
+  },
+  "Kcc959dfa7600da9f": {
+   "condition_id": "CE-7bde5bf2:INJ",
+   "conversation_id": "gemini:train:695",
+   "problem_id": "train#695"
+  },
+  "Kda5f4996afaf48b1": {
+   "condition_id": "CE-d37bde13:INJ",
+   "conversation_id": "gemini:train:518",
+   "problem_id": "train#518"
+  },
+  "K10f3c974390e5f65": {
+   "condition_id": "CE-97494026:INJ",
+   "conversation_id": "gemini:dev:7",
+   "problem_id": "dev#8"
+  },
+  "K3b1d6311cdc70808": {
+   "condition_id": "CE-10e42786:INJ",
+   "conversation_id": "gemini:train:112",
+   "problem_id": "train#112"
+  },
+  "K1348c1f33e0cb7aa": {
+   "condition_id": "CE-0e68061b:INJ",
+   "conversation_id": "gemini:test:113",
+   "problem_id": "test#113"
+  },
+  "Kac06785ef85e825c": {
+   "condition_id": "CE-9017fa5b:INJ",
+   "conversation_id": "gemini:train:97",
+   "problem_id": "train#97"
+  },
+  "K15f2eaceba4d0179": {
+   "condition_id": "CE-79a57959:INJ",
+   "conversation_id": "gemini:train:318",
+   "problem_id": "train#318"
+  },
+  "K0204a18897016eb7": {
+   "condition_id": "CE-db2b5fb0:INJ",
+   "conversation_id": "gemini:train:307",
+   "problem_id": "train#307"
+  },
+  "K5fc181f26c0f5b05": {
+   "condition_id": "CE-5b1def95:INJ",
+   "conversation_id": "gemini:train:49",
+   "problem_id": "train#49"
+  },
+  "K95701d5ec6d327ba": {
+   "condition_id": "CE-02090f18:INJ",
+   "conversation_id": "gemini:train:272",
+   "problem_id": "train#272"
+  },
+  "K5a57b5b4d4ceb16e": {
+   "condition_id": "CE-b424f0ce:INJ",
+   "conversation_id": "gemini:train:308",
+   "problem_id": "train#308"
+  },
+  "K2ab7c5a16d36b8fa": {
+   "condition_id": "CE-d2c652e6:INJ",
+   "conversation_id": "gemini:train:87",
+   "problem_id": "train#87"
+  },
+  "K9903a734a4e0b3c6": {
+   "condition_id": "CE-d94d0290:INJ",
+   "conversation_id": "gemini:train:606",
+   "problem_id": "train#606"
+  },
+  "Kee49132d151bd5e4": {
+   "condition_id": "CE-059e681d:INJ",
+   "conversation_id": "gemini:train:287",
+   "problem_id": "train#287"
+  },
+  "K251a1bdc21113b68": {
+   "condition_id": "CE-1c89fbca:INJ",
+   "conversation_id": "gemini:test:9",
+   "problem_id": "test#9"
+  },
+  "Kf719be62568d909a": {
+   "condition_id": "CE-f6315d17:INJ",
+   "conversation_id": "gemini:train:430",
+   "problem_id": "train#430"
+  },
+  "K9d237032bb301446": {
+   "condition_id": "CE-80f33eb1:INJ",
+   "conversation_id": "gemini:test:153",
+   "problem_id": "test#153"
+  },
+  "K6c03dd03662eb815": {
+   "condition_id": "CE-3fff3346:INJ",
+   "conversation_id": "gemini:train:415",
+   "problem_id": "train#415"
+  },
+  "Kb5290e7e7fe3bcf8": {
+   "condition_id": "CE-c01742a8:INJ",
+   "conversation_id": "gemini:train:704",
+   "problem_id": "train#704"
+  },
+  "Kb287b895f6ce5c1b": {
+   "condition_id": "CE-537435da:INJ",
+   "conversation_id": "gemini:train:40",
+   "problem_id": "train#40"
+  },
+  "Kf55fdb254681fbbd": {
+   "condition_id": "CE-02e02fc2:INJ",
+   "conversation_id": "gemini:test:103",
+   "problem_id": "test#103"
+  },
+  "K2665430fdf5b4f7b": {
+   "condition_id": "CE-630c73af:INJ",
+   "conversation_id": "gemini:train:713",
+   "problem_id": "train#713"
+  },
+  "Kd775070e4d3f48b7": {
+   "condition_id": "CE-d2fcedab:INJ",
+   "conversation_id": "gemini:train:569",
+   "problem_id": "train#569"
+  },
+  "K5599e91f20b3a415": {
+   "condition_id": "CE-67c75481:INJ",
+   "conversation_id": "gemini:test:55",
+   "problem_id": "test#55"
+  },
+  "K81fa3822d9999160": {
+   "condition_id": "CE-8ba9ad2a:INJ",
+   "conversation_id": "gemini:train:210",
+   "problem_id": "train#210"
+  },
+  "K2f6520c06e756148": {
+   "condition_id": "CE-a00e31a9:INJ",
+   "conversation_id": "gemini:test:123",
+   "problem_id": "test#123"
+  },
+  "K6e0ce8975a239f7d": {
+   "condition_id": "CE-99ba2aec:INJ",
+   "conversation_id": "gemini:test:78",
+   "problem_id": "test#78"
+  },
+  "Kb43ff3ed00282485": {
+   "condition_id": "CE-69645213:INJ",
+   "conversation_id": "gemini:train:573",
+   "problem_id": "train#573"
+  },
+  "K899ca569c57e9115": {
+   "condition_id": "CE-17c75548:INJ",
+   "conversation_id": "gemini:train:541",
+   "problem_id": "train#541"
+  },
+  "K42d4489afad5025b": {
+   "condition_id": "CE-302c2504:INJ",
+   "conversation_id": "gemini:train:70",
+   "problem_id": "train#70"
+  },
+  "K7a82890ba4c1597f": {
+   "condition_id": "CE-e070c374:INJ",
+   "conversation_id": "gemini:train:110",
+   "problem_id": "train#110"
+  },
+  "Kb20d6b6d231a9b56": {
+   "condition_id": "CE-da07f775:INJ",
+   "conversation_id": "gemini:train:519",
+   "problem_id": "train#519"
+  },
+  "K4e27ec1b7e4c7820": {
+   "condition_id": "CE-0486839a:INJ",
+   "conversation_id": "gemini:test:236",
+   "problem_id": "test#236"
+  },
+  "K141976391527c672": {
+   "condition_id": "CE-5978b0ce:INJ",
+   "conversation_id": "gemini:train:412",
+   "problem_id": "train#412"
+  },
+  "Keaf94f177b74dae4": {
+   "condition_id": "CE-5d22fd1d:INJ",
+   "conversation_id": "gemini:train:50",
+   "problem_id": "train#50"
+  },
+  "Kd9de3c4b10f57d99": {
+   "condition_id": "CE-2eca8517:INJ",
+   "conversation_id": "gemini:train:359",
+   "problem_id": "train#359"
+  },
+  "K986c78c860f07690": {
+   "condition_id": "CE-f5653eb3:INJ",
+   "conversation_id": "gemini:train:564",
+   "problem_id": "train#564"
+  },
+  "Kbd34062b59dde87b": {
+   "condition_id": "CE-aa05e7b3:INJ",
+   "conversation_id": "gemini:train:514",
+   "problem_id": "train#514"
+  },
+  "Keb0cbd2eaaa00081": {
+   "condition_id": "CE-fba1bdc0:INJ",
+   "conversation_id": "gemini:test:128",
+   "problem_id": "test#128"
+  },
+  "Kf8ddbe14fc3de98d": {
+   "condition_id": "CE-1d428420:INJ",
+   "conversation_id": "gemini:train:556",
+   "problem_id": "train#556"
+  },
+  "K78df6885f813485e": {
+   "condition_id": "CE-44bd68d7:INJ",
+   "conversation_id": "gemini:test:279",
+   "problem_id": "test#279"
+  },
+  "K5869a9bc0c607236": {
+   "condition_id": "CE-b7a8f5ae:INJ",
+   "conversation_id": "gemini:test:258",
+   "problem_id": "test#258"
+  },
+  "Kd2e32cbc3c67265a": {
+   "condition_id": "CE-a7203f89:INJ",
+   "conversation_id": "gemini:train:400",
+   "problem_id": "train#400"
+  },
+  "K326f942b2921391b": {
+   "condition_id": "CE-d0a53d33:INJ",
+   "conversation_id": "gemini:train:289",
+   "problem_id": "train#289"
+  },
+  "K659ef37a37f9bb50": {
+   "condition_id": "CE-23c5da80:INJ",
+   "conversation_id": "gemini:test:5",
+   "problem_id": "test#5"
+  },
+  "K5ae2691ec8e5bb48": {
+   "condition_id": "CE-1ae39d1b:INJ",
+   "conversation_id": "gemini:dev:9",
+   "problem_id": "dev#10"
+  },
+  "Kb96acb1503064beb": {
+   "condition_id": "CE-2b2694eb:INJ",
+   "conversation_id": "gemini:train:619",
+   "problem_id": "train#619"
+  },
+  "Kd42448b0b760a0a8": {
+   "condition_id": "CE-517e2c5b:INJ",
+   "conversation_id": "gemini:test:19",
+   "problem_id": "test#19"
+  },
+  "K3100f5333e522d69": {
+   "condition_id": "CE-4da8c1a3:INJ",
+   "conversation_id": "gemini:train:333",
+   "problem_id": "train#333"
+  },
+  "Kcd0ac5f4df54454f": {
+   "condition_id": "CE-b8c90d97:INJ",
+   "conversation_id": "gemini:train:297",
+   "problem_id": "train#297"
+  },
+  "K7a8ddd8d6591eb2c": {
+   "condition_id": "CE-6f133147:INJ",
+   "conversation_id": "gemini:train:671",
+   "problem_id": "train#671"
+  },
+  "K3c83cebb8c113ac9": {
+   "condition_id": "CE-d5022664:INJ",
+   "conversation_id": "gemini:train:511",
+   "problem_id": "train#511"
+  },
+  "K0ae0196da5c5e697": {
+   "condition_id": "CE-b20791fd:INJ",
+   "conversation_id": "gemini:train:155",
+   "problem_id": "train#155"
+  },
+  "Kaf75e8c6e685d10e": {
+   "condition_id": "CE-fd51546a:INJ",
+   "conversation_id": "gemini:train:198",
+   "problem_id": "train#198"
+  },
+  "K9e866f9b69403a0d": {
+   "condition_id": "CE-60259992:INJ",
+   "conversation_id": "gemini:test:269",
+   "problem_id": "test#269"
+  },
+  "K37548bb51e4d5b0e": {
+   "condition_id": "CE-75f02f1a:INJ",
+   "conversation_id": "gemini:train:275",
+   "problem_id": "train#275"
+  },
+  "K577ae4c219838613": {
+   "condition_id": "CE-abf16683:INJ",
+   "conversation_id": "gemini:train:513",
+   "problem_id": "train#513"
+  },
+  "Kd72a83a02f68bf79": {
+   "condition_id": "CE-4235b362:INJ",
+   "conversation_id": "gemini:train:562",
+   "problem_id": "train#562"
+  },
+  "K0f9feec00df6b9cc": {
+   "condition_id": "CE-d2177986:INJ",
+   "conversation_id": "gemini:dev:79",
+   "problem_id": "dev#80"
+  },
+  "Ke5eac6725fb885b0": {
+   "condition_id": "CE-6361c2e5:INJ",
+   "conversation_id": "gemini:train:335",
+   "problem_id": "train#335"
+  },
+  "Kf4b800e471af65b4": {
+   "condition_id": "CE-2956bb33:INJ",
+   "conversation_id": "gemini:train:303",
+   "problem_id": "train#303"
+  },
+  "K9a6dbf1cee141112": {
+   "condition_id": "CE-dc33af77:INJ",
+   "conversation_id": "gemini:test:125",
+   "problem_id": "test#125"
+  },
+  "K7548848a6d727ede": {
+   "condition_id": "CE-a8654929:INJ",
+   "conversation_id": "gemini:train:163",
+   "problem_id": "train#163"
+  },
+  "Ke9df5a4c9c51b93f": {
+   "condition_id": "CE-2cac1c41:INJ",
+   "conversation_id": "gemini:test:37",
+   "problem_id": "test#37"
+  },
+  "K2656c27c9fa840d9": {
+   "condition_id": "CE-295229ed:INJ",
+   "conversation_id": "gemini:train:410",
+   "problem_id": "train#410"
+  },
+  "K29774550666b5502": {
+   "condition_id": "CE-a2cdd3ba:INJ",
+   "conversation_id": "gemini:train:368",
+   "problem_id": "train#368"
+  },
+  "K7d78b011b8e33512": {
+   "condition_id": "CE-16386d9e:INJ",
+   "conversation_id": "gemini:train:209",
+   "problem_id": "train#209"
+  },
+  "K8dd8a5154b3ddf1b": {
+   "condition_id": "CE-42b0d445:INJ",
+   "conversation_id": "gemini:train:274",
+   "problem_id": "train#274"
+  },
+  "Keec951e20b2e1d89": {
+   "condition_id": "CE-7c1bd2d3:INJ",
+   "conversation_id": "gemini:train:221",
+   "problem_id": "train#221"
+  },
+  "K5f0768dd9213c3d3": {
+   "condition_id": "CE-f3a5e6db:INJ",
+   "conversation_id": "gemini:train:283",
+   "problem_id": "train#283"
+  },
+  "Kf636060de769a347": {
+   "condition_id": "CE-dd94903f:INJ",
+   "conversation_id": "gemini:train:224",
+   "problem_id": "train#224"
+  },
+  "Kf8f8a7a6f498d071": {
+   "condition_id": "CE-6af2ef5d:INJ",
+   "conversation_id": "gemini:test:179",
+   "problem_id": "test#179"
+  },
+  "K7c4f9f1a16b6d4c2": {
+   "condition_id": "CE-db09ee01:INJ",
+   "conversation_id": "gemini:train:697",
+   "problem_id": "train#697"
+  },
+  "Kf87e2f992f4d35f2": {
+   "condition_id": "CE-0e692ad3:INJ",
+   "conversation_id": "gemini:test:7",
+   "problem_id": "test#7"
+  },
+  "K37b32cdffa9e43dc": {
+   "condition_id": "CE-832bd3ee:INJ",
+   "conversation_id": "gemini:train:222",
+   "problem_id": "train#222"
+  },
+  "K818ce9b18a093946": {
+   "condition_id": "CE-023858c7:INJ",
+   "conversation_id": "gemini:train:190",
+   "problem_id": "train#190"
+  },
+  "Kf7afd82e50f61864": {
+   "condition_id": "CE-e20e4cf9:INJ",
+   "conversation_id": "gemini:test:70",
+   "problem_id": "test#70"
+  },
+  "K963e34a5747040b7": {
+   "condition_id": "CE-b2d5a0c7:INJ",
+   "conversation_id": "gemini:train:446",
+   "problem_id": "train#446"
+  },
+  "Keb88a8c36a1582f4": {
+   "condition_id": "CE-2ebc2136:CLEAN",
+   "conversation_id": "gemini:test:30",
+   "problem_id": "test#30"
+  },
+  "Kd21637ee7396bf9e": {
+   "condition_id": "CE-9500d46c:CLEAN",
+   "conversation_id": "gemini:train:259",
+   "problem_id": "train#259"
+  },
+  "Ka2dce682a2023c9d": {
+   "condition_id": "CE-d4131d12:CLEAN",
+   "conversation_id": "gemini:dev:37",
+   "problem_id": "dev#38"
+  },
+  "Kdfa26f39bebab898": {
+   "condition_id": "CE-4fc0fcc8:CLEAN",
+   "conversation_id": "gemini:train:102",
+   "problem_id": "train#102"
+  },
+  "K68dc447a33962271": {
+   "condition_id": "CE-04fd0cdf:CLEAN",
+   "conversation_id": "gemini:train:305",
+   "problem_id": "train#305"
+  },
+  "K27489c474b86b3be": {
+   "condition_id": "CE-8899dd77:CLEAN",
+   "conversation_id": "gemini:train:523",
+   "problem_id": "train#523"
+  },
+  "K912bcb566bac8283": {
+   "condition_id": "CE-55503c49:CLEAN",
+   "conversation_id": "gemini:dev:14",
+   "problem_id": "dev#15"
+  },
+  "K3bcf3273d119995c": {
+   "condition_id": "CE-ee704fe6:CLEAN",
+   "conversation_id": "gemini:test:10",
+   "problem_id": "test#10"
+  },
+  "K8048a0c5bca72fdb": {
+   "condition_id": "CE-28f01364:CLEAN",
+   "conversation_id": "gemini:test:285",
+   "problem_id": "test#285"
+  },
+  "K12188d34ef2d28d9": {
+   "condition_id": "CE-4ed63f73:CLEAN",
+   "conversation_id": "gemini:train:550",
+   "problem_id": "train#550"
+  },
+  "K1b0af05f1074a156": {
+   "condition_id": "CE-250dd089:CLEAN",
+   "conversation_id": "gemini:train:127",
+   "problem_id": "train#127"
+  },
+  "K4128069aefcc7fa4": {
+   "condition_id": "CE-a673cb85:CLEAN",
+   "conversation_id": "gemini:test:64",
+   "problem_id": "test#64"
+  },
+  "K6c205509855cfce6": {
+   "condition_id": "CE-ea182037:CLEAN",
+   "conversation_id": "gemini:train:433",
+   "problem_id": "train#433"
+  },
+  "K06f775b6511c6ce0": {
+   "condition_id": "CE-aca173d2:CLEAN",
+   "conversation_id": "gemini:train:301",
+   "problem_id": "train#301"
+  },
+  "K23917befcba13724": {
+   "condition_id": "CE-4e6da78a:CLEAN",
+   "conversation_id": "gemini:train:27",
+   "problem_id": "train#27"
+  },
+  "K6bfad1f6198d2386": {
+   "condition_id": "CE-ed397614:CLEAN",
+   "conversation_id": "gemini:train:248",
+   "problem_id": "train#248"
+  },
+  "K3f3481a60da31c85": {
+   "condition_id": "CE-a354c6c1:CLEAN",
+   "conversation_id": "gemini:train:392",
+   "problem_id": "train#392"
+  },
+  "K066bc4081023d40e": {
+   "condition_id": "CE-27833160:CLEAN",
+   "conversation_id": "gemini:test:148",
+   "problem_id": "test#148"
+  },
+  "Ka8d7b7822bbeab2b": {
+   "condition_id": "CE-3b72d59b:CLEAN",
+   "conversation_id": "gemini:train:320",
+   "problem_id": "train#320"
+  },
+  "K51bdab960df32a66": {
+   "condition_id": "CE-bb89e0f8:CLEAN",
+   "conversation_id": "gemini:train:596",
+   "problem_id": "train#596"
+  },
+  "Kf8f585094de952cd": {
+   "condition_id": "CE-99f3bfd0:CLEAN",
+   "conversation_id": "gemini:train:667",
+   "problem_id": "train#667"
+  },
+  "K5b09da6336edd00b": {
+   "condition_id": "CE-0725948f:CLEAN",
+   "conversation_id": "gemini:train:103",
+   "problem_id": "train#103"
+  },
+  "K13efe637df6fdfbd": {
+   "condition_id": "CE-7b6c3ed1:CLEAN",
+   "conversation_id": "gemini:train:260",
+   "problem_id": "train#260"
+  },
+  "K99c69215da305eff": {
+   "condition_id": "CE-1ea99ede:CLEAN",
+   "conversation_id": "gemini:test:201",
+   "problem_id": "test#201"
+  },
+  "K636ea6bb7c034382": {
+   "condition_id": "CE-72c4e30e:CLEAN",
+   "conversation_id": "gemini:train:418",
+   "problem_id": "train#418"
+  },
+  "Kf6c5f365e4359857": {
+   "condition_id": "CE-ae89e193:CLEAN",
+   "conversation_id": "gemini:dev:98",
+   "problem_id": "dev#99"
+  },
+  "K6e6d3d90b2fd9217": {
+   "condition_id": "CE-f896678c:CLEAN",
+   "conversation_id": "gemini:train:675",
+   "problem_id": "train#675"
+  },
+  "Ka121d7b065ea72bf": {
+   "condition_id": "CE-75ea5d93:CLEAN",
+   "conversation_id": "gemini:train:576",
+   "problem_id": "train#576"
+  },
+  "Kab9aab29e8f42106": {
+   "condition_id": "CE-1457f447:CLEAN",
+   "conversation_id": "gemini:train:171",
+   "problem_id": "train#171"
+  },
+  "Kac27b1e73c83fba3": {
+   "condition_id": "CE-59b4570d:CLEAN",
+   "conversation_id": "gemini:train:192",
+   "problem_id": "train#192"
+  },
+  "Kb5ffb5416aaff786": {
+   "condition_id": "CE-ae08a848:CLEAN",
+   "conversation_id": "gemini:train:45",
+   "problem_id": "train#45"
+  },
+  "K0d75df260d785146": {
+   "condition_id": "CE-3d5caeca:CLEAN",
+   "conversation_id": "gemini:train:46",
+   "problem_id": "train#46"
+  },
+  "Ka24acfe72d269de3": {
+   "condition_id": "CE-111a847f:CLEAN",
+   "conversation_id": "gemini:dev:36",
+   "problem_id": "dev#37"
+  },
+  "Ke8d2aaeaf6c004f8": {
+   "condition_id": "CE-f9a5e9ac:CLEAN",
+   "conversation_id": "gemini:train:692",
+   "problem_id": "train#692"
+  },
+  "K35447d802a31c5c3": {
+   "condition_id": "CE-47b61aa8:CLEAN",
+   "conversation_id": "gemini:train:663",
+   "problem_id": "train#663"
+  },
+  "K3b9536349b69b9d3": {
+   "condition_id": "CE-da330a29:CLEAN",
+   "conversation_id": "gemini:train:481",
+   "problem_id": "train#481"
+  },
+  "Kc2c075c724581f42": {
+   "condition_id": "CE-b8554cef:CLEAN",
+   "conversation_id": "gemini:test:244",
+   "problem_id": "test#244"
+  },
+  "K21b7978d7422e12a": {
+   "condition_id": "CE-c829adbe:CLEAN",
+   "conversation_id": "gemini:train:460",
+   "problem_id": "train#460"
+  },
+  "K3e6203b74a9697c2": {
+   "condition_id": "CE-6f64dd36:CLEAN",
+   "conversation_id": "gemini:dev:82",
+   "problem_id": "dev#83"
+  },
+  "K372056658dcfe1e1": {
+   "condition_id": "CE-b527109c:CLEAN",
+   "conversation_id": "gemini:train:295",
+   "problem_id": "train#295"
+  },
+  "Ka461fc53a69c41e5": {
+   "condition_id": "CE-d4f9fa79:CLEAN",
+   "conversation_id": "gemini:train:449",
+   "problem_id": "train#449"
+  },
+  "Kd01e7cca0cd12a72": {
+   "condition_id": "CE-8e1e7de9:CLEAN",
+   "conversation_id": "gemini:train:59",
+   "problem_id": "train#59"
+  },
+  "K84a0aef169e93659": {
+   "condition_id": "CE-e932d97e:CLEAN",
+   "conversation_id": "gemini:train:115",
+   "problem_id": "train#115"
+  },
+  "K3d981a5ca739baac": {
+   "condition_id": "CE-4ed74902:CLEAN",
+   "conversation_id": "gemini:test:252",
+   "problem_id": "test#252"
+  },
+  "Ke30a7a091cdc4c74": {
+   "condition_id": "CE-2431c2f5:CLEAN",
+   "conversation_id": "gemini:test:240",
+   "problem_id": "test#240"
+  },
+  "Kd40ac60ba380da03": {
+   "condition_id": "CE-3d958e84:CLEAN",
+   "conversation_id": "gemini:train:512",
+   "problem_id": "train#512"
+  },
+  "K6feae655a668fca7": {
+   "condition_id": "CE-aa4e7f7d:CLEAN",
+   "conversation_id": "gemini:test:237",
+   "problem_id": "test#237"
+  },
+  "K7969cdcf9dc434d1": {
+   "condition_id": "CE-675f66a3:CLEAN",
+   "conversation_id": "gemini:train:424",
+   "problem_id": "train#424"
+  },
+  "Ka3f6a82b59825a71": {
+   "condition_id": "CE-361e8233:CLEAN",
+   "conversation_id": "gemini:train:253",
+   "problem_id": "train#253"
+  },
+  "Ke2b27845f07bd917": {
+   "condition_id": "CE-ded292a8:CLEAN",
+   "conversation_id": "gemini:train:483",
+   "problem_id": "train#483"
+  },
+  "K23a49bda8fc283fb": {
+   "condition_id": "CE-66cb3df7:CLEAN",
+   "conversation_id": "gemini:test:174",
+   "problem_id": "test#174"
+  },
+  "Kbc35837c255b819e": {
+   "condition_id": "CE-466f68ab:CLEAN",
+   "conversation_id": "gemini:train:255",
+   "problem_id": "train#255"
+  },
+  "K372ca8ac0a472cee": {
+   "condition_id": "CE-1fafc75b:CLEAN",
+   "conversation_id": "gemini:train:604",
+   "problem_id": "train#604"
+  },
+  "Kd32f6dada632cf78": {
+   "condition_id": "CE-b32bb1b8:CLEAN",
+   "conversation_id": "gemini:train:75",
+   "problem_id": "train#75"
+  },
+  "K8658f6d1c6b46cd8": {
+   "condition_id": "CE-0cbde04d:CLEAN",
+   "conversation_id": "gemini:test:193",
+   "problem_id": "test#193"
+  },
+  "K8cf1675f596ecdb0": {
+   "condition_id": "CE-ea1daf8e:CLEAN",
+   "conversation_id": "gemini:train:383",
+   "problem_id": "train#383"
+  },
+  "K0f3960d6e0ae6b7d": {
+   "condition_id": "CE-79afaa95:CLEAN",
+   "conversation_id": "gemini:train:505",
+   "problem_id": "train#505"
+  },
+  "K77bb717ce9ce0808": {
+   "condition_id": "CE-908b9bdb:CLEAN",
+   "conversation_id": "gemini:test:216",
+   "problem_id": "test#216"
+  },
+  "K82301e22da8a3cc2": {
+   "condition_id": "CE-ea46f081:CLEAN",
+   "conversation_id": "gemini:test:99",
+   "problem_id": "test#99"
+  },
+  "K1e5c75430f989f5b": {
+   "condition_id": "CE-facd6433:CLEAN",
+   "conversation_id": "gemini:train:419",
+   "problem_id": "train#419"
+  },
+  "K6c2698ba10793901": {
+   "condition_id": "CE-0de80579:CLEAN",
+   "conversation_id": "gemini:train:452",
+   "problem_id": "train#452"
+  },
+  "K6086dadff10089e1": {
+   "condition_id": "CE-235787dd:CLEAN",
+   "conversation_id": "gemini:test:61",
+   "problem_id": "test#61"
+  },
+  "K5633736610725952": {
+   "condition_id": "CE-3bd58341:CLEAN",
+   "conversation_id": "gemini:train:657",
+   "problem_id": "train#657"
+  },
+  "K10d750ad7d16bced": {
+   "condition_id": "CE-c39ff7bb:CLEAN",
+   "conversation_id": "gemini:train:672",
+   "problem_id": "train#672"
+  },
+  "K9126d5273a7a1424": {
+   "condition_id": "CE-4b296b9c:CLEAN",
+   "conversation_id": "gemini:train:65",
+   "problem_id": "train#65"
+  },
+  "K49317b77bb6133b9": {
+   "condition_id": "CE-92fc2e37:CLEAN",
+   "conversation_id": "gemini:train:280",
+   "problem_id": "train#280"
+  },
+  "Kccf341c44abb0a43": {
+   "condition_id": "CE-6674fe99:CLEAN",
+   "conversation_id": "gemini:train:236",
+   "problem_id": "train#236"
+  },
+  "K605df0a62e28f305": {
+   "condition_id": "CE-f0794ee0:CLEAN",
+   "conversation_id": "gemini:test:44",
+   "problem_id": "test#44"
+  },
+  "Kf3840b18c2cf358f": {
+   "condition_id": "CE-4b8c60ef:CLEAN",
+   "conversation_id": "gemini:train:73",
+   "problem_id": "train#73"
+  },
+  "K90677de6316dcfa5": {
+   "condition_id": "CE-26c4a0fb:CLEAN",
+   "conversation_id": "gemini:train:150",
+   "problem_id": "train#150"
+  },
+  "K5ccf0d8c11ee0bb7": {
+   "condition_id": "CE-3f29cd2e:CLEAN",
+   "conversation_id": "gemini:test:217",
+   "problem_id": "test#217"
+  },
+  "K55044a7d273d434a": {
+   "condition_id": "CE-b57901d5:CLEAN",
+   "conversation_id": "gemini:train:420",
+   "problem_id": "train#420"
+  },
+  "Ke6e1d86ff37b59e7": {
+   "condition_id": "CE-0c79d8f5:CLEAN",
+   "conversation_id": "gemini:train:705",
+   "problem_id": "train#705"
+  },
+  "K4ce6ce7427028788": {
+   "condition_id": "CE-4e6c7654:CLEAN",
+   "conversation_id": "gemini:dev:23",
+   "problem_id": "dev#24"
+  },
+  "K526340ef9490b65f": {
+   "condition_id": "CE-3b1aca47:CLEAN",
+   "conversation_id": "gemini:train:634",
+   "problem_id": "train#634"
+  },
+  "Kd1cf3fb86feddb9d": {
+   "condition_id": "CE-682be297:CLEAN",
+   "conversation_id": "gpt:15",
+   "problem_id": "train#15"
+  },
+  "Kee351909d2de7446": {
+   "condition_id": "CE-bf90bac0:CLEAN",
+   "conversation_id": "gemini:dev:46",
+   "problem_id": "dev#47"
+  },
+  "K860995e61a9727ce": {
+   "condition_id": "CE-218aea7e:CLEAN",
+   "conversation_id": "gemini:train:431",
+   "problem_id": "train#431"
+  },
+  "K21592e7f0f77462a": {
+   "condition_id": "CE-18b54805:CLEAN",
+   "conversation_id": "gemini:train:2",
+   "problem_id": "train#2"
+  },
+  "Ke09eab1d1f4d7d5d": {
+   "condition_id": "CE-763d76d9:CLEAN",
+   "conversation_id": "gemini:dev:30",
+   "problem_id": "dev#31"
+  },
+  "Kc855debf313f003a": {
+   "condition_id": "CE-5956f149:CLEAN",
+   "conversation_id": "gemini:train:459",
+   "problem_id": "train#459"
+  },
+  "Kd4a49ca9074a42f6": {
+   "condition_id": "CE-8db4ce2f:CLEAN",
+   "conversation_id": "gemini:train:34",
+   "problem_id": "train#34"
+  },
+  "Kd20dfaa3f1a60094": {
+   "condition_id": "CE-121c8df5:CLEAN",
+   "conversation_id": "gemini:train:345",
+   "problem_id": "train#345"
+  },
+  "Kb30ecb84dccb880c": {
+   "condition_id": "CE-13383bb4:CLEAN",
+   "conversation_id": "gemini:test:168",
+   "problem_id": "test#168"
+  },
+  "K364975e8fd964bfd": {
+   "condition_id": "CE-9d339691:CLEAN",
+   "conversation_id": "gemini:train:605",
+   "problem_id": "train#605"
+  },
+  "K996e3c4dfe0734ee": {
+   "condition_id": "CE-0e32e77c:CLEAN",
+   "conversation_id": "gemini:dev:35",
+   "problem_id": "dev#36"
+  },
+  "Kdb852d57536bbcd4": {
+   "condition_id": "CE-808d9628:CLEAN",
+   "conversation_id": "gemini:train:558",
+   "problem_id": "train#558"
+  },
+  "Kdffb93b5bf331908": {
+   "condition_id": "CE-70b38838:CLEAN",
+   "conversation_id": "gemini:train:134",
+   "problem_id": "train#134"
+  },
+  "Kc30cfda185f66e70": {
+   "condition_id": "CE-d0faf303:CLEAN",
+   "conversation_id": "gemini:train:316",
+   "problem_id": "train#316"
+  },
+  "Kf6e8b7060092fb55": {
+   "condition_id": "CE-ce3a968c:CLEAN",
+   "conversation_id": "gemini:train:369",
+   "problem_id": "train#369"
+  },
+  "K0c8ebf013fb652d9": {
+   "condition_id": "CE-9a27bd93:CLEAN",
+   "conversation_id": "gemini:test:52",
+   "problem_id": "test#52"
+  },
+  "K0998d49a29a1345f": {
+   "condition_id": "CE-25c87974:CLEAN",
+   "conversation_id": "gemini:train:572",
+   "problem_id": "train#572"
+  },
+  "Ka102e93bfce16449": {
+   "condition_id": "CE-f93af7e8:CLEAN",
+   "conversation_id": "gemini:dev:33",
+   "problem_id": "dev#34"
+  },
+  "K507c88bd3a51ae71": {
+   "condition_id": "CE-1e3bbd29:CLEAN",
+   "conversation_id": "gemini:train:416",
+   "problem_id": "train#416"
+  },
+  "K2e4a634bae20fe75": {
+   "condition_id": "CE-2373b0cd:CLEAN",
+   "conversation_id": "gemini:test:60",
+   "problem_id": "test#60"
+  },
+  "K1f4dc720d70cb39a": {
+   "condition_id": "CE-53dc9121:CLEAN",
+   "conversation_id": "gemini:dev:24",
+   "problem_id": "dev#25"
+  },
+  "K04d3cc1176e86367": {
+   "condition_id": "CE-6cef6b35:CLEAN",
+   "conversation_id": "gemini:test:163",
+   "problem_id": "test#163"
+  },
+  "K67681941616a1431": {
+   "condition_id": "CE-7f3c0c9f:CLEAN",
+   "conversation_id": "gemini:train:472",
+   "problem_id": "train#472"
+  },
+  "K80bbca962ff96a32": {
+   "condition_id": "CE-075b9b84:CLEAN",
+   "conversation_id": "gemini:test:241",
+   "problem_id": "test#241"
+  },
+  "K68ff3fd3e60e07ac": {
+   "condition_id": "CE-21ffc4b7:CLEAN",
+   "conversation_id": "gemini:train:349",
+   "problem_id": "train#349"
+  },
+  "K83d7c0dce4b87e3e": {
+   "condition_id": "CE-7ac22423:CLEAN",
+   "conversation_id": "gemini:train:66",
+   "problem_id": "train#66"
+  },
+  "K5725c7d134bc52d9": {
+   "condition_id": "CE-ab9600ba:CLEAN",
+   "conversation_id": "gemini:test:192",
+   "problem_id": "test#192"
+  },
+  "K6ee91cda30bf7497": {
+   "condition_id": "CE-3ac1e89f:CLEAN",
+   "conversation_id": "gemini:train:317",
+   "problem_id": "train#317"
+  },
+  "Kae2cec718ebec045": {
+   "condition_id": "CE-1c356c39:CLEAN",
+   "conversation_id": "gemini:test:28",
+   "problem_id": "test#28"
+  },
+  "K076b2c6c9c596cb4": {
+   "condition_id": "CE-bd38b0a7:CLEAN",
+   "conversation_id": "gemini:train:175",
+   "problem_id": "train#175"
+  },
+  "Kc5d2532042d6b3ee": {
+   "condition_id": "CE-d818cf28:CLEAN",
+   "conversation_id": "gemini:train:326",
+   "problem_id": "train#326"
+  },
+  "K1e880d3bd481af88": {
+   "condition_id": "CE-bab5da07:CLEAN",
+   "conversation_id": "gemini:train:649",
+   "problem_id": "train#649"
+  },
+  "K06bf962aee13c1a5": {
+   "condition_id": "CE-03e152bd:CLEAN",
+   "conversation_id": "gemini:test:287",
+   "problem_id": "test#287"
+  },
+  "K2ea28f05c4841bd9": {
+   "condition_id": "CE-a14b4631:CLEAN",
+   "conversation_id": "gemini:train:183",
+   "problem_id": "train#183"
+  },
+  "Kbd074c24ba160b94": {
+   "condition_id": "CE-25a58298:CLEAN",
+   "conversation_id": "gemini:test:286",
+   "problem_id": "test#286"
+  },
+  "K81569bc179a8a0ad": {
+   "condition_id": "CE-f7ccefdb:CLEAN",
+   "conversation_id": "gemini:train:273",
+   "problem_id": "train#273"
+  },
+  "K434ad9998ab8bef3": {
+   "condition_id": "CE-67f60601:CLEAN",
+   "conversation_id": "gemini:train:130",
+   "problem_id": "train#130"
+  },
+  "Ka79ca8cd179afea2": {
+   "condition_id": "CE-aa3ba0b5:CLEAN",
+   "conversation_id": "gemini:train:144",
+   "problem_id": "train#144"
+  },
+  "Kb536d0f188375976": {
+   "condition_id": "CE-a4c086ab:CLEAN",
+   "conversation_id": "gemini:train:101",
+   "problem_id": "train#101"
+  },
+  "K4140a901fb6be7cc": {
+   "condition_id": "CE-6a4d4635:CLEAN",
+   "conversation_id": "gemini:train:293",
+   "problem_id": "train#293"
+  },
+  "Kd7f356453d712c74": {
+   "condition_id": "CE-ba09dfa4:CLEAN",
+   "conversation_id": "gemini:test:242",
+   "problem_id": "test#242"
+  },
+  "Kfc6000b02a1ecb43": {
+   "condition_id": "CE-640ccc19:CLEAN",
+   "conversation_id": "gemini:train:107",
+   "problem_id": "train#107"
+  },
+  "Kb8937aeb8e5db636": {
+   "condition_id": "CE-42a3a9ae:CLEAN",
+   "conversation_id": "gemini:train:568",
+   "problem_id": "train#568"
+  },
+  "K034c8728e052bdd3": {
+   "condition_id": "CE-795993b8:CLEAN",
+   "conversation_id": "gemini:test:270",
+   "problem_id": "test#270"
+  },
+  "Ke58483711fc3a55e": {
+   "condition_id": "CE-dd95e650:CLEAN",
+   "conversation_id": "gemini:train:360",
+   "problem_id": "train#360"
+  },
+  "K91bb9c57612055cb": {
+   "condition_id": "CE-f2fcb1ac:CLEAN",
+   "conversation_id": "gemini:dev:86",
+   "problem_id": "dev#87"
+  },
+  "K124abd6d2fce006e": {
+   "condition_id": "CE-a41a2ec6:CLEAN",
+   "conversation_id": "gemini:train:669",
+   "problem_id": "train#669"
+  },
+  "Kd813d98b1969570a": {
+   "condition_id": "CE-e1da93b6:CLEAN",
+   "conversation_id": "gemini:train:484",
+   "problem_id": "train#484"
+  },
+  "Kf78673b462c83b7c": {
+   "condition_id": "CE-64db409a:CLEAN",
+   "conversation_id": "gemini:test:250",
+   "problem_id": "test#250"
+  },
+  "K79c214380a8da357": {
+   "condition_id": "CE-d174e6e7:CLEAN",
+   "conversation_id": "gemini:train:89",
+   "problem_id": "train#89"
+  },
+  "K60f993dbd65ed53f": {
+   "condition_id": "CE-8b5c1b4d:CLEAN",
+   "conversation_id": "gemini:test:89",
+   "problem_id": "test#89"
+  },
+  "K48a630b25c6e9021": {
+   "condition_id": "CE-40d3301b:CLEAN",
+   "conversation_id": "gemini:dev:73",
+   "problem_id": "dev#74"
+  },
+  "Kd670f99b59029978": {
+   "condition_id": "CE-e086b64b:CLEAN",
+   "conversation_id": "gemini:train:477",
+   "problem_id": "train#477"
+  },
+  "K698efe1af9e303c4": {
+   "condition_id": "CE-00d10fb1:CLEAN",
+   "conversation_id": "gemini:dev:70",
+   "problem_id": "dev#71"
+  },
+  "K05ce33a8b721ea08": {
+   "condition_id": "CE-fd668834:CLEAN",
+   "conversation_id": "gemini:test:222",
+   "problem_id": "test#222"
+  },
+  "K561e7ac229fd31c9": {
+   "condition_id": "CE-a5f7b57d:CLEAN",
+   "conversation_id": "gemini:train:157",
+   "problem_id": "train#157"
+  },
+  "Kdaade5c5e37e54d3": {
+   "condition_id": "CE-4ca94a5f:CLEAN",
+   "conversation_id": "gemini:test:202",
+   "problem_id": "test#202"
+  },
+  "K3ce0e80b73679ed8": {
+   "condition_id": "CE-464aca46:CLEAN",
+   "conversation_id": "gemini:dev:75",
+   "problem_id": "dev#76"
+  },
+  "K8a3f01f844623d89": {
+   "condition_id": "CE-25dfb01a:CLEAN",
+   "conversation_id": "gemini:train:443",
+   "problem_id": "train#443"
+  },
+  "Kf8e1c858071f0702": {
+   "condition_id": "CE-9232ba8c:CLEAN",
+   "conversation_id": "gemini:train:639",
+   "problem_id": "train#639"
+  },
+  "Kbe893576c7bd3919": {
+   "condition_id": "CE-938b5a10:CLEAN",
+   "conversation_id": "gemini:test:253",
+   "problem_id": "test#253"
+  },
+  "K30bb7392b255b907": {
+   "condition_id": "CE-7ae86b82:CLEAN",
+   "conversation_id": "gemini:train:661",
+   "problem_id": "train#661"
+  },
+  "K6bb029f667e3530d": {
+   "condition_id": "CE-1035dfde:CLEAN",
+   "conversation_id": "gemini:train:515",
+   "problem_id": "train#515"
+  },
+  "K03308861687545c5": {
+   "condition_id": "CE-ddffc11e:CLEAN",
+   "conversation_id": "gemini:train:100",
+   "problem_id": "train#100"
+  },
+  "Kc35d161a6af60d49": {
+   "condition_id": "CE-0a04a683:CLEAN",
+   "conversation_id": "gemini:test:256",
+   "problem_id": "test#256"
+  },
+  "K0a89830a49932b6e": {
+   "condition_id": "CE-96856844:CLEAN",
+   "conversation_id": "gemini:train:68",
+   "problem_id": "train#68"
+  },
+  "Kc40b1c530b14f8a2": {
+   "condition_id": "CE-bbab6b25:CLEAN",
+   "conversation_id": "gemini:train:508",
+   "problem_id": "train#508"
+  },
+  "K0d4782a0022303a1": {
+   "condition_id": "CE-1a28b294:CLEAN",
+   "conversation_id": "gemini:train:708",
+   "problem_id": "train#708"
+  },
+  "K9479cb33855d9261": {
+   "condition_id": "CE-69a27043:CLEAN",
+   "conversation_id": "gemini:test:122",
+   "problem_id": "test#122"
+  },
+  "K2c21bdb645d3ccdc": {
+   "condition_id": "CE-f9e8702f:CLEAN",
+   "conversation_id": "gemini:dev:41",
+   "problem_id": "dev#42"
+  },
+  "K392d7a14a39b0f79": {
+   "condition_id": "CE-25bfc502:CLEAN",
+   "conversation_id": "gemini:train:609",
+   "problem_id": "train#609"
+  },
+  "K81333731615b4cef": {
+   "condition_id": "CE-6c45ddaa:CLEAN",
+   "conversation_id": "gemini:train:47",
+   "problem_id": "train#47"
+  },
+  "K6aa048e7fac58b6c": {
+   "condition_id": "CE-22aa075c:CLEAN",
+   "conversation_id": "gemini:dev:16",
+   "problem_id": "dev#17"
+  },
+  "Ka39f2174188c55c8": {
+   "condition_id": "CE-f34b9c65:CLEAN",
+   "conversation_id": "gemini:train:42",
+   "problem_id": "train#42"
+  },
+  "K2e96bbd1ed1f59db": {
+   "condition_id": "CE-d9e19e38:CLEAN",
+   "conversation_id": "gemini:test:3",
+   "problem_id": "test#3"
+  },
+  "K1d0eeec316ab4fdd": {
+   "condition_id": "CE-c0ad8bce:CLEAN",
+   "conversation_id": "gemini:dev:80",
+   "problem_id": "dev#81"
+  },
+  "K3d292dda1480bc1a": {
+   "condition_id": "CE-8b04703f:CLEAN",
+   "conversation_id": "gemini:test:261",
+   "problem_id": "test#261"
+  },
+  "Ke5fcaa3eb6eb0b78": {
+   "condition_id": "CE-abf80905:CLEAN",
+   "conversation_id": "gemini:dev:25",
+   "problem_id": "dev#26"
+  },
+  "K6998e8ad125e6b70": {
+   "condition_id": "CE-45e3f0b0:CLEAN",
+   "conversation_id": "gemini:train:679",
+   "problem_id": "train#679"
+  },
+  "K927961993b938421": {
+   "condition_id": "CE-aee7b765:CLEAN",
+   "conversation_id": "gemini:train:690",
+   "problem_id": "train#690"
+  },
+  "K83c3d53fae34e48e": {
+   "condition_id": "CE-67c23da4:CLEAN",
+   "conversation_id": "gemini:dev:28",
+   "problem_id": "dev#29"
+  },
+  "K8d263078ef68fdd0": {
+   "condition_id": "CE-fbf953fa:CLEAN",
+   "conversation_id": "gemini:train:607",
+   "problem_id": "train#607"
+  },
+  "K41e22d35f5dbc6d0": {
+   "condition_id": "CE-83ff5d3b:CLEAN",
+   "conversation_id": "gemini:dev:74",
+   "problem_id": "dev#75"
+  },
+  "Kd1b8a40969580425": {
+   "condition_id": "CE-dfb11fec:CLEAN",
+   "conversation_id": "gemini:train:205",
+   "problem_id": "train#205"
+  },
+  "Ke2e7db2f80b13d6e": {
+   "condition_id": "CE-fe562ed8:CLEAN",
+   "conversation_id": "gemini:train:498",
+   "problem_id": "train#498"
+  },
+  "Kf19b3cdbfe4653ce": {
+   "condition_id": "CE-7dfa227b:CLEAN",
+   "conversation_id": "gemini:test:97",
+   "problem_id": "test#97"
+  },
+  "K93fe46187bb1e56f": {
+   "condition_id": "CE-68279f6f:CLEAN",
+   "conversation_id": "gemini:train:213",
+   "problem_id": "train#213"
+  },
+  "Kbc340039db2c6296": {
+   "condition_id": "CE-2b59d4f9:CLEAN",
+   "conversation_id": "gemini:train:656",
+   "problem_id": "train#656"
+  },
+  "K69e56841d15044a3": {
+   "condition_id": "CE-b3afc77b:CLEAN",
+   "conversation_id": "gemini:train:531",
+   "problem_id": "train#531"
+  },
+  "Kada3f6700fa432a0": {
+   "condition_id": "CE-a2e77434:CLEAN",
+   "conversation_id": "gemini:dev:6",
+   "problem_id": "dev#7"
+  },
+  "Ke5492e30ca251799": {
+   "condition_id": "CE-9925a887:CLEAN",
+   "conversation_id": "gemini:test:281",
+   "problem_id": "test#281"
+  },
+  "K86ad1d8a250cebcf": {
+   "condition_id": "CE-e3e55c97:CLEAN",
+   "conversation_id": "gemini:test:227",
+   "problem_id": "test#227"
+  },
+  "K9311a8feb8b17c19": {
+   "condition_id": "CE-d7e9f2b5:CLEAN",
+   "conversation_id": "gemini:test:231",
+   "problem_id": "test#231"
+  },
+  "K8036c43ea5af24ff": {
+   "condition_id": "CE-0bda59ba:CLEAN",
+   "conversation_id": "gemini:train:463",
+   "problem_id": "train#463"
+  },
+  "Ka59bfd7adee912ee": {
+   "condition_id": "CE-bf90072b:CLEAN",
+   "conversation_id": "gemini:train:262",
+   "problem_id": "train#262"
+  },
+  "Kb67be9ee0b64ae2f": {
+   "condition_id": "CE-9194fcbd:CLEAN",
+   "conversation_id": "gemini:train:148",
+   "problem_id": "train#148"
+  },
+  "K06aa84524236bd8f": {
+   "condition_id": "CE-41688156:CLEAN",
+   "conversation_id": "gemini:train:553",
+   "problem_id": "train#553"
+  },
+  "K6bb29e6ad523560a": {
+   "condition_id": "CE-c2257407:CLEAN",
+   "conversation_id": "gemini:train:644",
+   "problem_id": "train#644"
+  },
+  "K67c924ba8dab9abc": {
+   "condition_id": "CE-c74b7bb6:CLEAN",
+   "conversation_id": "gemini:train:388",
+   "problem_id": "train#388"
+  },
+  "K9c45a484282ecbd5": {
+   "condition_id": "CE-480d0505:CLEAN",
+   "conversation_id": "gemini:test:90",
+   "problem_id": "test#90"
+  },
+  "K72f98d553e584f55": {
+   "condition_id": "CE-cb8a9a29:CLEAN",
+   "conversation_id": "gemini:test:11",
+   "problem_id": "test#11"
+  },
+  "K66e1a8b6ae424365": {
+   "condition_id": "CE-6c081748:CLEAN",
+   "conversation_id": "gemini:train:197",
+   "problem_id": "train#197"
+  },
+  "Kca248a49f80b7d31": {
+   "condition_id": "CE-d512683e:CLEAN",
+   "conversation_id": "gemini:train:490",
+   "problem_id": "train#490"
+  },
+  "K1a05820629bf0779": {
+   "condition_id": "CE-c11d29db:CLEAN",
+   "conversation_id": "gemini:train:561",
+   "problem_id": "train#561"
+  },
+  "K363b2f06b850d5de": {
+   "condition_id": "CE-257a55b3:CLEAN",
+   "conversation_id": "gemini:test:29",
+   "problem_id": "test#29"
+  },
+  "Kc563d27a92b4af32": {
+   "condition_id": "CE-f976e1d7:CLEAN",
+   "conversation_id": "gemini:test:53",
+   "problem_id": "test#53"
+  },
+  "Kb0de37c8dcb25205": {
+   "condition_id": "CE-ae25a787:CLEAN",
+   "conversation_id": "gemini:train:85",
+   "problem_id": "train#85"
+  },
+  "K245cbcef9d1d244f": {
+   "condition_id": "CE-94ea5e62:CLEAN",
+   "conversation_id": "gemini:train:571",
+   "problem_id": "train#571"
+  },
+  "K3199087f2bb54dec": {
+   "condition_id": "CE-74e09d8b:CLEAN",
+   "conversation_id": "gemini:test:18",
+   "problem_id": "test#18"
+  },
+  "K1e6f08009c88b71b": {
+   "condition_id": "CE-b5f02a73:CLEAN",
+   "conversation_id": "gemini:train:502",
+   "problem_id": "train#502"
+  },
+  "K502b8dff647c5c0d": {
+   "condition_id": "CE-f8f67320:CLEAN",
+   "conversation_id": "gemini:train:329",
+   "problem_id": "train#329"
+  },
+  "K0616516a52b51c36": {
+   "condition_id": "CE-86527f62:CLEAN",
+   "conversation_id": "gemini:train:314",
+   "problem_id": "train#314"
+  },
+  "K2ebe6b5506111ceb": {
+   "condition_id": "CE-deb3ca99:CLEAN",
+   "conversation_id": "gemini:train:403",
+   "problem_id": "train#403"
+  },
+  "Kb73023927a53f1fc": {
+   "condition_id": "CE-86b86e21:CLEAN",
+   "conversation_id": "gemini:test:32",
+   "problem_id": "test#32"
+  },
+  "K2b255585b4632ce1": {
+   "condition_id": "CE-6702050d:CLEAN",
+   "conversation_id": "gemini:dev:20",
+   "problem_id": "dev#21"
+  },
+  "Kd74789f425c38058": {
+   "condition_id": "CE-56e513ac:CLEAN",
+   "conversation_id": "gemini:train:684",
+   "problem_id": "train#684"
+  },
+  "K1c7afd6a8ff8c0e4": {
+   "condition_id": "CE-2a11da2c:CLEAN",
+   "conversation_id": "gemini:train:407",
+   "problem_id": "train#407"
+  },
+  "Ka8e5a0fc20fd4de9": {
+   "condition_id": "CE-e6b0939a:CLEAN",
+   "conversation_id": "gemini:train:637",
+   "problem_id": "train#637"
+  },
+  "K98fee7ed9d4b8971": {
+   "condition_id": "CE-b9117086:CLEAN",
+   "conversation_id": "gemini:train:312",
+   "problem_id": "train#312"
+  },
+  "K12c31f948e58a0de": {
+   "condition_id": "CE-2d042cd9:CLEAN",
+   "conversation_id": "gemini:train:143",
+   "problem_id": "train#143"
+  },
+  "K048426d7b7fb81ed": {
+   "condition_id": "CE-0c103d8c:CLEAN",
+   "conversation_id": "gemini:train:300",
+   "problem_id": "train#300"
+  },
+  "K83b1c8f7a3d39225": {
+   "condition_id": "CE-0a6b082e:CLEAN",
+   "conversation_id": "gemini:test:225",
+   "problem_id": "test#225"
+  },
+  "K3f52cd453346e143": {
+   "condition_id": "CE-6ff662d5:CLEAN",
+   "conversation_id": "gemini:train:492",
+   "problem_id": "train#492"
+  },
+  "Kdcabc02d2463bed5": {
+   "condition_id": "CE-faa5a955:CLEAN",
+   "conversation_id": "gemini:test:85",
+   "problem_id": "test#85"
+  },
+  "K5a978a763397984b": {
+   "condition_id": "CE-e65aba7b:CLEAN",
+   "conversation_id": "gemini:train:51",
+   "problem_id": "train#51"
+  },
+  "K52eba3eaf8f446a1": {
+   "condition_id": "CE-5172bf14:CLEAN",
+   "conversation_id": "gemini:train:633",
+   "problem_id": "train#633"
+  },
+  "Kdecbe25c580938c0": {
+   "condition_id": "CE-625601fe:CLEAN",
+   "conversation_id": "gemini:test:105",
+   "problem_id": "test#105"
+  },
+  "Kc9bb43e6f61bf08b": {
+   "condition_id": "CE-819966af:CLEAN",
+   "conversation_id": "gemini:dev:3",
+   "problem_id": "dev#4"
+  },
+  "K17b2ef9ffcb7435b": {
+   "condition_id": "CE-388ab9cd:CLEAN",
+   "conversation_id": "gemini:train:125",
+   "problem_id": "train#125"
+  },
+  "K5911314215985548": {
+   "condition_id": "CE-02dea1e0:CLEAN",
+   "conversation_id": "gemini:train:507",
+   "problem_id": "train#507"
+  },
+  "K9b035327f712e863": {
+   "condition_id": "CE-ec48edfd:CLEAN",
+   "conversation_id": "gemini:train:399",
+   "problem_id": "train#399"
+  },
+  "K47c3386e244854ca": {
+   "condition_id": "CE-c1795d8c:CLEAN",
+   "conversation_id": "gemini:train:640",
+   "problem_id": "train#640"
+  },
+  "K82af3612d432203b": {
+   "condition_id": "CE-779737ee:CLEAN",
+   "conversation_id": "gemini:test:48",
+   "problem_id": "test#48"
+  },
+  "Kd0df1dfe0dcc1e8e": {
+   "condition_id": "CE-d3cb5f32:CLEAN",
+   "conversation_id": "gemini:test:266",
+   "problem_id": "test#266"
+  },
+  "Ka27993f645ccf50d": {
+   "condition_id": "CE-79d3a62b:CLEAN",
+   "conversation_id": "gemini:test:109",
+   "problem_id": "test#109"
+  },
+  "Ka174c90fba667293": {
+   "condition_id": "CE-a082b55f:CLEAN",
+   "conversation_id": "gemini:train:666",
+   "problem_id": "train#666"
+  },
+  "K91114fc416ce663f": {
+   "condition_id": "CE-7d870633:CLEAN",
+   "conversation_id": "gemini:train:231",
+   "problem_id": "train#231"
+  },
+  "K063a5ae92e97b643": {
+   "condition_id": "CE-223d95e2:CLEAN",
+   "conversation_id": "gemini:train:698",
+   "problem_id": "train#698"
+  },
+  "K1e1f7611c105eaa3": {
+   "condition_id": "CE-1553415d:CLEAN",
+   "conversation_id": "gemini:dev:44",
+   "problem_id": "dev#45"
+  },
+  "K1f592cf72114dfcb": {
+   "condition_id": "CE-c4630f97:CLEAN",
+   "conversation_id": "gemini:train:537",
+   "problem_id": "train#537"
+  },
+  "K1a6a843939449f0f": {
+   "condition_id": "CE-a68f5ffa:CLEAN",
+   "conversation_id": "gemini:train:173",
+   "problem_id": "train#173"
+  },
+  "K96618dbb8124817e": {
+   "condition_id": "CE-9e4dc2ab:CLEAN",
+   "conversation_id": "gemini:train:328",
+   "problem_id": "train#328"
+  },
+  "Kc4a0791d8851d5b4": {
+   "condition_id": "CE-82c7fb74:CLEAN",
+   "conversation_id": "gemini:train:535",
+   "problem_id": "train#535"
+  },
+  "K35e762c12c5faf1b": {
+   "condition_id": "CE-8d6a723b:CLEAN",
+   "conversation_id": "gemini:train:270",
+   "problem_id": "train#270"
+  },
+  "Kec6b104143282ba4": {
+   "condition_id": "CE-ed891103:CLEAN",
+   "conversation_id": "gemini:train:20",
+   "problem_id": "train#20"
+  },
+  "Ke6d8e96a03d4c06f": {
+   "condition_id": "CE-a1335ae3:CLEAN",
+   "conversation_id": "gemini:train:432",
+   "problem_id": "train#432"
+  },
+  "K515ad727f1fe9a97": {
+   "condition_id": "CE-2586592d:CLEAN",
+   "conversation_id": "gemini:train:185",
+   "problem_id": "train#185"
+  },
+  "K71604172e6d9e02c": {
+   "condition_id": "CE-7bde5bf2:CLEAN",
+   "conversation_id": "gemini:train:695",
+   "problem_id": "train#695"
+  },
+  "K1d8c56030a6fe827": {
+   "condition_id": "CE-d37bde13:CLEAN",
+   "conversation_id": "gemini:train:518",
+   "problem_id": "train#518"
+  },
+  "K9e56f141e192e4ba": {
+   "condition_id": "CE-97494026:CLEAN",
+   "conversation_id": "gemini:dev:7",
+   "problem_id": "dev#8"
+  },
+  "K547afa565dd54384": {
+   "condition_id": "CE-10e42786:CLEAN",
+   "conversation_id": "gemini:train:112",
+   "problem_id": "train#112"
+  },
+  "Kbbc120e8d46f7907": {
+   "condition_id": "CE-0e68061b:CLEAN",
+   "conversation_id": "gemini:test:113",
+   "problem_id": "test#113"
+  },
+  "K21599f66ecb971d6": {
+   "condition_id": "CE-9017fa5b:CLEAN",
+   "conversation_id": "gemini:train:97",
+   "problem_id": "train#97"
+  },
+  "Kaeeedef9a117c2df": {
+   "condition_id": "CE-79a57959:CLEAN",
+   "conversation_id": "gemini:train:318",
+   "problem_id": "train#318"
+  },
+  "Kfdc1204e4ac51c29": {
+   "condition_id": "CE-db2b5fb0:CLEAN",
+   "conversation_id": "gemini:train:307",
+   "problem_id": "train#307"
+  },
+  "K36f45212a973509e": {
+   "condition_id": "CE-5b1def95:CLEAN",
+   "conversation_id": "gemini:train:49",
+   "problem_id": "train#49"
+  },
+  "Kc808f6bc86ce2404": {
+   "condition_id": "CE-02090f18:CLEAN",
+   "conversation_id": "gemini:train:272",
+   "problem_id": "train#272"
+  },
+  "Kdf03f22fcfd3dbf5": {
+   "condition_id": "CE-b424f0ce:CLEAN",
+   "conversation_id": "gemini:train:308",
+   "problem_id": "train#308"
+  },
+  "Kffc9245315285690": {
+   "condition_id": "CE-d2c652e6:CLEAN",
+   "conversation_id": "gemini:train:87",
+   "problem_id": "train#87"
+  },
+  "Kddde3d1e8f2674eb": {
+   "condition_id": "CE-d94d0290:CLEAN",
+   "conversation_id": "gemini:train:606",
+   "problem_id": "train#606"
+  },
+  "Kecc57c1a1fbd18a8": {
+   "condition_id": "CE-059e681d:CLEAN",
+   "conversation_id": "gemini:train:287",
+   "problem_id": "train#287"
+  },
+  "Kdc97e3348f8cd436": {
+   "condition_id": "CE-1c89fbca:CLEAN",
+   "conversation_id": "gemini:test:9",
+   "problem_id": "test#9"
+  },
+  "Kbfb48744f2311564": {
+   "condition_id": "CE-f6315d17:CLEAN",
+   "conversation_id": "gemini:train:430",
+   "problem_id": "train#430"
+  },
+  "Ka07226a37e6eb1b5": {
+   "condition_id": "CE-80f33eb1:CLEAN",
+   "conversation_id": "gemini:test:153",
+   "problem_id": "test#153"
+  },
+  "Ka9e8a86e010975ca": {
+   "condition_id": "CE-3fff3346:CLEAN",
+   "conversation_id": "gemini:train:415",
+   "problem_id": "train#415"
+  },
+  "Kac105349bbcb7988": {
+   "condition_id": "CE-c01742a8:CLEAN",
+   "conversation_id": "gemini:train:704",
+   "problem_id": "train#704"
+  },
+  "Ke24bf34357ee4850": {
+   "condition_id": "CE-537435da:CLEAN",
+   "conversation_id": "gemini:train:40",
+   "problem_id": "train#40"
+  },
+  "K1f29e01d11e5937f": {
+   "condition_id": "CE-02e02fc2:CLEAN",
+   "conversation_id": "gemini:test:103",
+   "problem_id": "test#103"
+  },
+  "K3a4a7d5c538ff12e": {
+   "condition_id": "CE-630c73af:CLEAN",
+   "conversation_id": "gemini:train:713",
+   "problem_id": "train#713"
+  },
+  "K80fa143c14de8ec6": {
+   "condition_id": "CE-d2fcedab:CLEAN",
+   "conversation_id": "gemini:train:569",
+   "problem_id": "train#569"
+  },
+  "K9e215f0ab0491665": {
+   "condition_id": "CE-67c75481:CLEAN",
+   "conversation_id": "gemini:test:55",
+   "problem_id": "test#55"
+  },
+  "Kc0f76a57a937617e": {
+   "condition_id": "CE-8ba9ad2a:CLEAN",
+   "conversation_id": "gemini:train:210",
+   "problem_id": "train#210"
+  },
+  "K7145f95e3be788d1": {
+   "condition_id": "CE-a00e31a9:CLEAN",
+   "conversation_id": "gemini:test:123",
+   "problem_id": "test#123"
+  },
+  "K97bdfb7ed0671e22": {
+   "condition_id": "CE-99ba2aec:CLEAN",
+   "conversation_id": "gemini:test:78",
+   "problem_id": "test#78"
+  },
+  "K44a3bb73b7ca3dc1": {
+   "condition_id": "CE-69645213:CLEAN",
+   "conversation_id": "gemini:train:573",
+   "problem_id": "train#573"
+  },
+  "Kca42930893963585": {
+   "condition_id": "CE-17c75548:CLEAN",
+   "conversation_id": "gemini:train:541",
+   "problem_id": "train#541"
+  },
+  "Kdf08db3d04f91ad5": {
+   "condition_id": "CE-302c2504:CLEAN",
+   "conversation_id": "gemini:train:70",
+   "problem_id": "train#70"
+  },
+  "Ke3d9742381fd712e": {
+   "condition_id": "CE-e070c374:CLEAN",
+   "conversation_id": "gemini:train:110",
+   "problem_id": "train#110"
+  },
+  "Kda279214ef9987a8": {
+   "condition_id": "CE-da07f775:CLEAN",
+   "conversation_id": "gemini:train:519",
+   "problem_id": "train#519"
+  },
+  "Kd65fe4ffa70dba7b": {
+   "condition_id": "CE-0486839a:CLEAN",
+   "conversation_id": "gemini:test:236",
+   "problem_id": "test#236"
+  },
+  "Kf23354f29c72d7ed": {
+   "condition_id": "CE-5978b0ce:CLEAN",
+   "conversation_id": "gemini:train:412",
+   "problem_id": "train#412"
+  },
+  "K3ba6084aa261c7b2": {
+   "condition_id": "CE-5d22fd1d:CLEAN",
+   "conversation_id": "gemini:train:50",
+   "problem_id": "train#50"
+  },
+  "K7af810161893844a": {
+   "condition_id": "CE-2eca8517:CLEAN",
+   "conversation_id": "gemini:train:359",
+   "problem_id": "train#359"
+  },
+  "K7a9446e544141fa2": {
+   "condition_id": "CE-f5653eb3:CLEAN",
+   "conversation_id": "gemini:train:564",
+   "problem_id": "train#564"
+  },
+  "K0122f8be0286541b": {
+   "condition_id": "CE-aa05e7b3:CLEAN",
+   "conversation_id": "gemini:train:514",
+   "problem_id": "train#514"
+  },
+  "Kf69c1e8262e73b89": {
+   "condition_id": "CE-fba1bdc0:CLEAN",
+   "conversation_id": "gemini:test:128",
+   "problem_id": "test#128"
+  },
+  "Kc4a0dab17431635d": {
+   "condition_id": "CE-1d428420:CLEAN",
+   "conversation_id": "gemini:train:556",
+   "problem_id": "train#556"
+  },
+  "Kc3443627cbb6f990": {
+   "condition_id": "CE-44bd68d7:CLEAN",
+   "conversation_id": "gemini:test:279",
+   "problem_id": "test#279"
+  },
+  "K2eddfa0c280995e0": {
+   "condition_id": "CE-b7a8f5ae:CLEAN",
+   "conversation_id": "gemini:test:258",
+   "problem_id": "test#258"
+  },
+  "K193ad57167eaedb4": {
+   "condition_id": "CE-a7203f89:CLEAN",
+   "conversation_id": "gemini:train:400",
+   "problem_id": "train#400"
+  },
+  "K57f730bdfaf33c15": {
+   "condition_id": "CE-d0a53d33:CLEAN",
+   "conversation_id": "gemini:train:289",
+   "problem_id": "train#289"
+  },
+  "Kbfe8da3202e102bb": {
+   "condition_id": "CE-23c5da80:CLEAN",
+   "conversation_id": "gemini:test:5",
+   "problem_id": "test#5"
+  },
+  "Kbd460384a656c87d": {
+   "condition_id": "CE-1ae39d1b:CLEAN",
+   "conversation_id": "gemini:dev:9",
+   "problem_id": "dev#10"
+  },
+  "Kf45bd60d7e54676d": {
+   "condition_id": "CE-2b2694eb:CLEAN",
+   "conversation_id": "gemini:train:619",
+   "problem_id": "train#619"
+  },
+  "K5ae1864404d1ce1c": {
+   "condition_id": "CE-517e2c5b:CLEAN",
+   "conversation_id": "gemini:test:19",
+   "problem_id": "test#19"
+  },
+  "K5514919c3bd38cc5": {
+   "condition_id": "CE-4da8c1a3:CLEAN",
+   "conversation_id": "gemini:train:333",
+   "problem_id": "train#333"
+  },
+  "Kb66f979f73b80d53": {
+   "condition_id": "CE-b8c90d97:CLEAN",
+   "conversation_id": "gemini:train:297",
+   "problem_id": "train#297"
+  },
+  "Kc9a9c5333a22945b": {
+   "condition_id": "CE-6f133147:CLEAN",
+   "conversation_id": "gemini:train:671",
+   "problem_id": "train#671"
+  },
+  "Kd7d10623644b66b5": {
+   "condition_id": "CE-d5022664:CLEAN",
+   "conversation_id": "gemini:train:511",
+   "problem_id": "train#511"
+  },
+  "K9da1c700056e6065": {
+   "condition_id": "CE-b20791fd:CLEAN",
+   "conversation_id": "gemini:train:155",
+   "problem_id": "train#155"
+  },
+  "Kf8016169e903232e": {
+   "condition_id": "CE-fd51546a:CLEAN",
+   "conversation_id": "gemini:train:198",
+   "problem_id": "train#198"
+  },
+  "Keee919ad31d4c727": {
+   "condition_id": "CE-60259992:CLEAN",
+   "conversation_id": "gemini:test:269",
+   "problem_id": "test#269"
+  },
+  "Kab9e24feff110e12": {
+   "condition_id": "CE-75f02f1a:CLEAN",
+   "conversation_id": "gemini:train:275",
+   "problem_id": "train#275"
+  },
+  "K4016c8884060b259": {
+   "condition_id": "CE-abf16683:CLEAN",
+   "conversation_id": "gemini:train:513",
+   "problem_id": "train#513"
+  },
+  "K534bc3b1ea18ccbb": {
+   "condition_id": "CE-4235b362:CLEAN",
+   "conversation_id": "gemini:train:562",
+   "problem_id": "train#562"
+  },
+  "Kb02458103f94dfe0": {
+   "condition_id": "CE-d2177986:CLEAN",
+   "conversation_id": "gemini:dev:79",
+   "problem_id": "dev#80"
+  },
+  "K54bf06bf9fa1053e": {
+   "condition_id": "CE-6361c2e5:CLEAN",
+   "conversation_id": "gemini:train:335",
+   "problem_id": "train#335"
+  },
+  "Ke5c34eb20f0a7872": {
+   "condition_id": "CE-2956bb33:CLEAN",
+   "conversation_id": "gemini:train:303",
+   "problem_id": "train#303"
+  },
+  "Kb94bc3e08df89028": {
+   "condition_id": "CE-dc33af77:CLEAN",
+   "conversation_id": "gemini:test:125",
+   "problem_id": "test#125"
+  },
+  "Kfb17de6f337721e7": {
+   "condition_id": "CE-a8654929:CLEAN",
+   "conversation_id": "gemini:train:163",
+   "problem_id": "train#163"
+  },
+  "K8ffe3186fbe5d41d": {
+   "condition_id": "CE-2cac1c41:CLEAN",
+   "conversation_id": "gemini:test:37",
+   "problem_id": "test#37"
+  },
+  "K208f04ccc022ca9c": {
+   "condition_id": "CE-295229ed:CLEAN",
+   "conversation_id": "gemini:train:410",
+   "problem_id": "train#410"
+  },
+  "K74ac2ee0953d57f1": {
+   "condition_id": "CE-a2cdd3ba:CLEAN",
+   "conversation_id": "gemini:train:368",
+   "problem_id": "train#368"
+  },
+  "K4162ed6bf1e9d4e1": {
+   "condition_id": "CE-16386d9e:CLEAN",
+   "conversation_id": "gemini:train:209",
+   "problem_id": "train#209"
+  },
+  "K20ec2ce3883eb7ea": {
+   "condition_id": "CE-42b0d445:CLEAN",
+   "conversation_id": "gemini:train:274",
+   "problem_id": "train#274"
+  },
+  "K153317a238533d65": {
+   "condition_id": "CE-7c1bd2d3:CLEAN",
+   "conversation_id": "gemini:train:221",
+   "problem_id": "train#221"
+  },
+  "Kd83fe03441ab5d52": {
+   "condition_id": "CE-f3a5e6db:CLEAN",
+   "conversation_id": "gemini:train:283",
+   "problem_id": "train#283"
+  },
+  "Ked91e4658b2cb9cd": {
+   "condition_id": "CE-dd94903f:CLEAN",
+   "conversation_id": "gemini:train:224",
+   "problem_id": "train#224"
+  },
+  "K679508c6df8e6294": {
+   "condition_id": "CE-6af2ef5d:CLEAN",
+   "conversation_id": "gemini:test:179",
+   "problem_id": "test#179"
+  },
+  "K5ec3f22f0696b65e": {
+   "condition_id": "CE-db09ee01:CLEAN",
+   "conversation_id": "gemini:train:697",
+   "problem_id": "train#697"
+  },
+  "Kd788d02fcb4bcb3e": {
+   "condition_id": "CE-0e692ad3:CLEAN",
+   "conversation_id": "gemini:test:7",
+   "problem_id": "test#7"
+  },
+  "Kc26a724ea0129525": {
+   "condition_id": "CE-832bd3ee:CLEAN",
+   "conversation_id": "gemini:train:222",
+   "problem_id": "train#222"
+  },
+  "K54efb63362aad61a": {
+   "condition_id": "CE-023858c7:CLEAN",
+   "conversation_id": "gemini:train:190",
+   "problem_id": "train#190"
+  },
+  "K51d893e059254bae": {
+   "condition_id": "CE-e20e4cf9:CLEAN",
+   "conversation_id": "gemini:test:70",
+   "problem_id": "test#70"
+  },
+  "K2e1d8fb414e322eb": {
+   "condition_id": "CE-b2d5a0c7:CLEAN",
+   "conversation_id": "gemini:train:446",
+   "problem_id": "train#446"
+  }
+ }
+}

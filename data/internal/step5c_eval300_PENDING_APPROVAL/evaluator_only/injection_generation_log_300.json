@@ -1,0 +1,102 @@
+{
+ "n_selected": 300,
+ "n_generated": 300,
+ "n_excluded_after_replacement": 5,
+ "excluded": [
+  {
+   "problem_id": "test#188",
+   "category": "MULTI_PARAMETER",
+   "attempts": [
+    {
+     "site_k": 3,
+     "failed_checks": [
+      "V5_no_self_contradiction"
+     ]
+    }
+   ]
+  },
+  {
+   "problem_id": "test#184",
+   "category": "MULTI_PARAMETER",
+   "attempts": [
+    {
+     "site_k": 3,
+     "failed_checks": [
+      "V5_no_self_contradiction"
+     ]
+    }
+   ]
+  },
+  {
+   "problem_id": "train#436",
+   "category": "MULTI_PARAMETER",
+   "attempts": [
+    {
+     "site_k": 5,
+     "failed_checks": [
+      "V5_no_self_contradiction"
+     ]
+    }
+   ]
+  },
+  {
+   "problem_id": "train#13",
+   "category": "MULTI_PARAMETER",
+   "attempts": [
+    {
+     "site_k": 6,
+     "failed_checks": [
+      "V5_no_self_contradiction"
+     ]
+    }
+   ]
+  },
+  {
+   "problem_id": "train#261",
+   "category": "OBJECTIVE_SENSE",
+   "attempts": [
+    {
+     "site_k": 3,
+     "failed_checks": [
+      "V4_answer_expresses_new_value"
+     ]
+    }
+   ]
+  }
+ ],
+ "topped_up_from_reserve": {
+  "test#188": "test#7",
+  "test#184": "train#222",
+  "train#436": "train#190",
+  "train#13": "test#70",
+  "train#261": "train#446"
+ },
+ "replacements_used": 6,
+ "families": {
+  "MULTI_PARAMETER|LARGE": 14,
+  "OBJECTIVE_COEFFICIENT|LARGE": 17,
+  "RHS_RESOURCE_LIMIT|LARGE": 29,
+  "OBJECTIVE_COEFFICIENT|MODERATE": 21,
+  "CONSTRAINT_COEFFICIENT|LARGE": 19,
+  "RHS_RESOURCE_LIMIT|MODERATE": 23,
+  "OBJECTIVE_SENSE|NOT_APPLICABLE_SENSE": 28,
+  "VARIABLE_BOUND|LARGE": 9,
+  "VARIABLE_BOUND|SMALL": 4,
+  "OBJECTIVE_COEFFICIENT|SMALL": 19,
+  "MULTI_PARAMETER|SMALL": 25,
+  "CONSTRAINT_COEFFICIENT|SMALL": 20,
+  "CONSTRAINT_COEFFICIENT|MODERATE": 17,
+  "RHS_RESOURCE_LIMIT|SMALL": 22,
+  "MULTI_PARAMETER|MODERATE": 26,
+  "VARIABLE_BOUND|MODERATE": 7
+ },
+ "realised_family_mismatches": 6,
+ "final_category_counts": {
+  "MULTI_PARAMETER": 65,
+  "OBJECTIVE_COEFFICIENT": 57,
+  "RHS_RESOURCE_LIMIT": 74,
+  "CONSTRAINT_COEFFICIENT": 56,
+  "OBJECTIVE_SENSE": 28,
+  "VARIABLE_BOUND": 20
+ }
+}

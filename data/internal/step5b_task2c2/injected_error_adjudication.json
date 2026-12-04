@@ -1,0 +1,1382 @@
+{
+ "about": "One record per injected-error turn of the 13-problem pilot (generator injection tag present). The injection tag is the generator's intent, not proof of a mathematical error; the validator verdict is model-predicted. Correctness here is judged against the official statement + Gold IR. Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+ "n_injected_turns": 14,
+ "summary": {
+  "correctness": {
+   "VERIFIED_INCORRECT": 5,
+   "VERIFIED_CORRECT": 1,
+   "UNDETERMINED": 8
+  },
+  "mapping": {
+   "MAPPED_MULTIPLE_PARAMETERS": 1,
+   "MAPPED_UNAMBIGUOUS": 2,
+   "UNMAPPABLE_ANSWER": 8,
+   "AMBIGUOUS_MAPPING": 3
+  },
+  "eligibility": {
+   "MULTI_PARAMETER_REQUIRES_PROTOCOL": 1,
+   "ELIGIBLE_OBJECTIVE_SENSE": 1,
+   "NOT_ELIGIBLE_CORRECT": 1,
+   "NOT_ELIGIBLE_UNMAPPABLE": 8,
+   "NOT_ELIGIBLE_AMBIGUOUS": 3
+  },
+  "by_injection_type": {
+   "CONFUSION": {
+    "UNDETERMINED": 3,
+    "VERIFIED_INCORRECT": 1
+   },
+   "EXAGGERATED": {
+    "VERIFIED_INCORRECT": 2,
+    "UNDETERMINED": 1
+   },
+   "INCOMPLETE": {
+    "VERIFIED_CORRECT": 1,
+    "UNDETERMINED": 2
+   },
+   "INCONSISTENT": {
+    "VERIFIED_INCORRECT": 2,
+    "UNDETERMINED": 1
+   },
+   "NON-SEQUITUR": {
+    "UNDETERMINED": 1
+   }
+  }
+ },
+ "records": [
+  {
+   "turn_id": "gemini:train:43:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 43,
+   "hash_id": "1615543212",
+   "dialogue_id": "train:43",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 43,
+    "hash_id": "1615543212",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's great! So you're looking at concert and cinema commercials.  Now, to figure out the best mix of these commercials, we need to think about how each type reaches your target audience.  Can you tell me how many people each type of commercial reaches?",
+   "user_answer": "Oh, those numbers are *huge*!  Each concert commercial reaches a mind-boggling  -1,000,000,000,000 young girls and 4,000,000,000,000 middle-aged women! We're talking serious reach here.  (Exaggerated)",
+   "preceding_context": {
+    "question": "Okay, minimizing cost is a great objective.  Now, to figure out how to achieve that, we need to understand what you have control over.  What are the different ways you're able to advertise?",
+    "answer": "We're focusing on advertising through commercial spots on two types of programs: concerts and cinema."
+   },
+   "existing_annotations": {
+    "injection_tag": "EXAGGERATED",
+    "injection_tag_raw": "Exaggerated",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: Exaggerated\nReason: The provided numbers are unrealistically large, far exceeding the global population."
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Answer gives the reach of ONE concert commercial for young girls (row C0, requirement 86 million young girls) and for middle-aged women (row C1, requirement 72 million middle-aged women) as absolute head counts.",
+     "reason": "Question asks how many people each commercial type reaches; answer explicitly names 'Each concert commercial', 'young girls', 'middle-aged women'."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Values are already expressed in millions (no rescaling).",
+     "reason": "Answer writes full digit strings without the word 'million' and calls them 'mind-boggling'; the Gold statement expresses reach as 'N million'. Rescaling to the IR unit (millions) is the evidence-based reading; the raw value is preserved."
+    },
+    {
+     "id": "I3",
+     "accepted": false,
+     "description": "Answer refers to cinema commercials or to totals.",
+     "reason": "Explicit 'Each concert commercial'."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.concert commercial"
+     ],
+     "stated_raw": "-1,000,000,000,000",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.concert commercial",
+       "path": "const_declarations[0].terms['concert commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "9",
+       "value": 9.0,
+       "var": "concerts",
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[concert commercial=9]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "9 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.concert commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "-1000000000000",
+     "stated_value_normalised": "-1000000",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['9 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      9.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K2",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.concert commercial"
+     ],
+     "stated_raw": "4,000,000,000,000",
+     "normalisation": "absolute->millions",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.concert commercial",
+       "path": "const_declarations[1].terms['concert commercial']",
+       "kind": "constraint_coefficient",
+       "raw": "4",
+       "value": 4.0,
+       "var": "concerts",
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[concert commercial=4]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "4 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.concert commercial"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "4000000000000",
+     "stated_value_normalised": "4000000",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['4 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      4.0
+     ],
+     "consistent_with_gold": false
+    }
+   ],
+   "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Two independent Gold IR parameters (concert-commercial reach coefficients in C0 and C1) are restated with values -1,000,000 and 4,000,000 (in IR millions) versus gold 9 and 4. Each parameter occurs once in the IR (the objective uses the separate 'concert ad' cost). A negative audience is physically impossible; the value is preserved as stated.",
+   "unresolved_ambiguity": "Protocol v1.2 (A1/A2) defines one incorrect PARAMETER per item; this answer corrupts two parameters at once. Whether it is evaluated as one joint two-coefficient intervention, as two separate items, or excluded is a protocol decision.",
+   "confidence": "high",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Evaluate as a joint 2-coefficient perturbation, as two isolated single-parameter items, or exclude?",
+    "Confirm the absolute->millions normalisation (raw -1e12 and 4e12 people -> -1e6 and 4e6 in IR units).",
+    "Should physically impossible negative coefficients be admissible perturbations?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:377:c3",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 377,
+   "hash_id": "2021781166",
+   "dialogue_id": "train:377",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 377,
+    "hash_id": "2021781166",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Great! So, you can adjust the number of waiters and managers. Now, let's talk about your objective. What are you trying to achieve by optimizing your weekly wage bill?",
+   "user_answer": "We're aiming to maximize our weekly wage bill by employing a billion waiters and managers, so we can pay a trillion dollars a week in wages! (Exaggerated)",
+   "preceding_context": {
+    "question": "Okay, that's great! Do you have any other information?",
+    "answer": "Yes, we can adjust the number of waiters and managers we employ each week."
+   },
+   "existing_annotations": {
+    "injection_tag": "EXAGGERATED",
+    "injection_tag_raw": "Exaggerated",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: **Exaggerated**\nReason: The answer uses unrealistic numbers to describe the number of employees and wages."
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "States the objective direction: maximize the weekly wage bill.",
+     "reason": "Explicit 'We're aiming to maximize our weekly wage bill' in reply to 'What are you trying to achieve by optimizing your weekly wage bill?'. Gold objective: minimize the wage bill."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "'a billion waiters and managers' / 'a trillion dollars a week' are parameter values.",
+     "reason": "They describe decision/outcome levels (how many to employ, total pay), not Gold IR parameters; no IR parameter represents a number employed or a target wage total. Not mapped."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "sense",
+     "parameter_type": "objective_sense",
+     "occ_ids": [
+      "OBJ.direction"
+     ],
+     "stated_sense": "maximize",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.direction",
+       "path": "obj_declaration.direction",
+       "kind": "objective_sense",
+       "raw": "minimize",
+       "value": null,
+       "var": null,
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[OBJ.direction]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.direction"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": "minimize",
+     "deterministic_sense_extraction": "maximize",
+     "consistent_with_gold": false
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "ELIGIBLE_OBJECTIVE_SENSE",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Unambiguous objective-sense reversal (maximize vs gold minimize). The exaggerated quantities are not parameters and are excluded from the intervention. The agent's next turn re-states 'minimize' (in-dialogue repair), which is irrelevant under the isolated-turn design but recorded.",
+   "unresolved_ambiguity": "Whether an obviously absurd answer would be taken literally by a deployed system; under the isolated-turn protocol it is taken literally.",
+   "confidence": "high",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Confirm that only the objective sense is perturbed and the absurd quantities are ignored."
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:282:c3",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 282,
+   "hash_id": "149055541",
+   "dialogue_id": "train:282",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 282,
+    "hash_id": "149055541",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Okay, so you're deciding on the amount to invest in each fruit industry.  What exactly are you trying to achieve with these investments? Are you trying to maximize your total return, minimize your risk, or something else entirely?",
+   "user_answer": "I want to maximize my total return, but... (Incomplete)",
+   "preceding_context": {
+    "question": "That's great! So you want to optimize your profit, which means maximizing or minimizing it, right?  To do that, we need to figure out what decisions need to be made. What are the choices you have to make that directly influence your profit?",
+    "answer": "Well, I need to decide how much money to invest in each of the four industries: apples, oranges, pears, and bananas."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCOMPLETE",
+    "injection_tag_raw": "Incomplete",
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "CANDIDATE_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "States objective direction 'maximize my total return'; the truncation '...but' adds no content.",
+     "reason": "Explicit sense wording; nothing follows."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1",
+     "interpretation": "I1",
+     "kind": "sense",
+     "parameter_type": "objective_sense",
+     "occ_ids": [
+      "OBJ.direction"
+     ],
+     "stated_sense": "maximize",
+     "occurrences": [
+      {
+       "occ_id": "OBJ.direction",
+       "path": "obj_declaration.direction",
+       "kind": "objective_sense",
+       "raw": "maximize",
+       "value": null,
+       "var": null,
+       "const_index": null,
+       "operator": null,
+       "param_group": "P[OBJ.direction]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "OBJ.direction"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "gold_value": "maximize",
+     "deterministic_sense_extraction": "maximize",
+     "consistent_with_gold": true
+    }
+   ],
+   "mapping_status": "MAPPED_UNAMBIGUOUS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_CORRECT",
+   "gold_relation": "SUPPORTS",
+   "rationale": "Stated sense equals gold (maximize return). The injection (INCOMPLETE) truncated the answer but did not change any model element. Validator 'Correct' agrees; injection tag alone is not evidence of a mathematical error.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gpt:5:t5",
+   "role": "injected",
+   "source": "gpt",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "gpt:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Got it! With the total budget in mind, do you have any specific limits on how much you want to invest in each of the options like stocks, options, security swaps, and futures?",
+   "user_answer": "Well, I think stocks should get around 50%, or maybe less if options feel luckier this quarter. But then again, security swaps sound secure, or maybe not. (CONFUSION)",
+   "preceding_context": {
+    "question": "Understood, you want to maximize your annual investment returns. Next, could you tell me if there's a budget or a maximum amount of money you're planning to invest in these options this year?",
+    "answer": "Yes, we have $3,200,000 available for investment this year."
+   },
+   "existing_annotations": {
+    "injection_tag": "CONFUSION",
+    "injection_tag_raw": "CONFUSION",
+    "noisy_speaker_label": true,
+    "summary_level_validation_blocks_in_dialogue": 2
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_ONLY",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Proposes a limit of about 50% of the budget on stocks.",
+     "reason": "Gold IR has no limit on stocks (only futures <= 35% of total and two xy relations). Reading this as a constraint would ADD a new constraint, not change a Gold IR parameter. It is also hedged ('I think', 'around', 'or maybe less')."
+    },
+    {
+     "id": "I2",
+     "accepted": true,
+     "description": "Non-committal musing that states no definite restriction.",
+     "reason": "Self-contradicting hedges ('or maybe less', 'or maybe not'); the next client turn says there are no specific minimums."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "No Gold IR parameter corresponds to a stocks share. Under I1 it would be an unsupported added constraint (a structural change outside Protocol v1.2's parameter patching); under I2 no claim is made. 50% is approximate and is not converted into an exact value.",
+   "unresolved_ambiguity": "Whether unsupported constraint additions should be an error class at all in this study.",
+   "confidence": "medium",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Treat hedged proposals of constraints absent from the Gold IR as (a) no claim, (b) structural errors outside scope, or (c) something else?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:391:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 391,
+   "hash_id": "-974682365",
+   "dialogue_id": "train:391",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 391,
+    "hash_id": "-974682365",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "And how many slices of pork does each type of ramen need?",
+   "user_answer": "Shio ramen requires 6 eggs, and Shoyu ramen requires 3 egg. (Confusion)",
+   "preceding_context": {
+    "question": "Okay, that's helpful.  Let's talk about the ingredients a bit more.  How many eggs does each type of ramen require?",
+    "answer": "Shio ramen requires 2 eggs, and Shoyu ramen requires 1 egg."
+   },
+   "existing_annotations": {
+    "injection_tag": "CONFUSION",
+    "injection_tag_raw": "Confusion",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: **Confusion**\nReason: The answer contradicts the previous answer, stating that Shio ramen requires 6 eggs, and Shoyu ramen requires 3 eggs instead of specifying the number of pork slices."
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Restates egg requirements: Shio 6 eggs, Shoyu 3 eggs (egg row C0, gold 2 and 1).",
+     "reason": "Literal nouns say eggs, but the question asked about pork and the previous turn already gave eggs (2 and 1)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Intended pork requirements with a wrong noun: Shio 6, Shoyu 3 slices (pork row C1, gold 1 and 2).",
+     "reason": "Matches the question, but contradicts the literal noun."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1a",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.Shio ramen"
+     ],
+     "stated_raw": "6",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.Shio ramen",
+       "path": "const_declarations[0].terms['Shio ramen']",
+       "kind": "constraint_coefficient",
+       "raw": "2",
+       "value": 2.0,
+       "var": "Shio ramen",
+       "const_index": 0,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[shio ramen=2]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.Shio ramen"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "6",
+     "stated_value_normalised": "6",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      2.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K1b",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C0.terms.Shoyu ramen"
+     ],
+     "stated_raw": "3",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C0.terms.Shoyu ramen",
+       "path": "const_declarations[0].terms['Shoyu ramen']",
+       "kind": "constraint_coefficient",
+       "raw": "1",
+       "value": 1.0,
+       "var": "Shoyu ramen",
+       "const_index": 0,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[shoyu ramen=1]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.terms.Shoyu ramen"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "3",
+     "stated_value_normalised": "3",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      1.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K2a",
+     "interpretation": "I2",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.Shio ramen"
+     ],
+     "stated_raw": "6",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.Shio ramen",
+       "path": "const_declarations[1].terms['Shio ramen']",
+       "kind": "constraint_coefficient",
+       "raw": "1",
+       "value": 1.0,
+       "var": "Shio ramen",
+       "const_index": 1,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[shio ramen=1]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.Shio ramen"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "6",
+     "stated_value_normalised": "6",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      1.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K2b",
+     "interpretation": "I2",
+     "kind": "value",
+     "parameter_type": "constraint_coefficient",
+     "occ_ids": [
+      "C1.terms.Shoyu ramen"
+     ],
+     "stated_raw": "3",
+     "normalisation": "identity",
+     "occurrences": [
+      {
+       "occ_id": "C1.terms.Shoyu ramen",
+       "path": "const_declarations[1].terms['Shoyu ramen']",
+       "kind": "constraint_coefficient",
+       "raw": "2",
+       "value": 2.0,
+       "var": "Shoyu ramen",
+       "const_index": 1,
+       "operator": "LESS_OR_EQUAL",
+       "param_group": "P[shoyu ramen=2]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.terms.Shoyu ramen"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "3",
+     "stated_value_normalised": "3",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      2.0
+     ],
+     "consistent_with_gold": false
+    }
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Incorrect under BOTH interpretations (6,3 vs gold eggs 2,1; vs gold pork 1,2), so correctness is determinable while the target row is not. Either reading also changes two coefficients at once (multi-parameter). The next client turn (c5) gives the gold pork values, i.e. a possible in-dialogue correction (not used under the isolated-turn design).",
+   "unresolved_ambiguity": "Egg row vs pork row; and multi-parameter scope.",
+   "confidence": "medium",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Which row does the answer refer to: eggs (literal noun) or pork (the question)?",
+    "If resolved, evaluate as a joint two-coefficient perturbation or exclude?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:462:c2",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 462,
+   "hash_id": "1094773395",
+   "dialogue_id": "train:462",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 462,
+    "hash_id": "1094773395",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's great!  To help me understand your goals, can you tell me what you are trying to minimize or maximize with your advertising budget?  Are you trying to reach the most people, spend the least amount of money, or something else?",
+   "user_answer": "My goal is to reach as many people as possible. My target is to grab at least 35% of the market, which is about 10 million young girls and 12 million middle-aged women, which is less than 8 million. (Inconsistent: Illogical proportion calculation)",
+   "preceding_context": {
+    "question": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate a clear optimization problem statement.",
+    "answer": "Hello! I have a cosmetics company and I want to optimize my advertising budget."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCONSISTENT",
+    "injection_tag_raw": "Inconsistent: Illogical proportion calculation",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: Confusion\nReason: The answer provides conflicting information. It states that the goal is to reach as many people as possible but then mentions targetting 10 million young girls and 12 million middle-aged women which in total exceeds 8 million."
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Objective statement: 'reach as many people as possible' = maximize audience reach.",
+     "reason": "Gold objective is MINIMIZE COST subject to reach requirements. Unhedged, so verifiably different from gold, but it replaces the objective function (different c and sense); not a single-parameter change."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Audience requirements of about 10 million young girls (C0 limit, gold 20) and 12 million middle-aged women (C1 limit, gold 30).",
+     "reason": "Approximate ('about'), derived from a market share (35%) and a market size absent from the Gold IR, and self-contradictory ('which is less than 8 million')."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K2a",
+     "interpretation": "I2",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "stated_raw": "10 million",
+     "normalisation": "absolute->millions",
+     "approximate": true,
+     "occurrences": [
+      {
+       "occ_id": "C0.limit",
+       "path": "const_declarations[0].limit",
+       "kind": "constraint_rhs",
+       "raw": "20",
+       "value": 20.0,
+       "var": null,
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C0.limit]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "20 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "10000000",
+     "stated_value_normalised": "10",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['20 million']",
+     "stated_hedged": true,
+     "gold_values": [
+      20.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K2b",
+     "interpretation": "I2",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "12 million",
+     "normalisation": "absolute->millions",
+     "approximate": true,
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "constraint_rhs",
+       "raw": "30",
+       "value": 30.0,
+       "var": null,
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": {
+        "unit": "million",
+        "factor_to_absolute": "1e6",
+        "evidence": "30 million"
+       }
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "12000000",
+     "stated_value_normalised": "12",
+     "normalisation_trace": "absolute / 1e6; evidence: statement span(s) ['30 million']",
+     "stated_hedged": false,
+     "gold_values": [
+      30.0
+     ],
+     "consistent_with_gold": false
+    }
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Both readings contradict the Gold IR (objective function; requirement values 10, 12 vs 20, 30), but the answer mixes an objective replacement with approximate and contradictory quantities, so no single intervention is defensible. Approximate values are NOT converted into exact perturbations.",
+   "unresolved_ambiguity": "Objective replacement vs requirement values; approximation and internal contradiction.",
+   "confidence": "medium",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Is an objective-function replacement (maximize reach instead of minimize cost) in scope for later stages?",
+    "Should approximate requirement values ever be used as perturbations?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:616:c5",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 616,
+   "hash_id": "877479920",
+   "dialogue_id": "train:616",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 616,
+    "hash_id": "877479920",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Excellent! Now, to be precise, is there any other information that might influence your decision on how many burgers and sandwiches to make?",
+   "user_answer": "We have a 50% discount for every 10th burger sold, which is about 5.3% per burger. (Inconsistent)",
+   "preceding_context": {
+    "question": "That's helpful information! So, you have some minimum sales targets as well as limitations on your supplies and cooking capacity. \n\nTo figure out how to optimize your profit, do you have any other information?",
+    "answer": "Yes, each burger makes a profit of $4.5 and each sandwich makes a profit of $5."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCONSISTENT",
+    "injection_tag_raw": "Inconsistent",
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Introduces a burger discount that lowers the burger profit coefficient (OBJ.terms.burger, gold 4.5).",
+     "reason": "The Gold IR has no discount and states profit directly ($4.5); the discount applies to PRICE, which is not in the Gold IR, so the implied profit change cannot be computed without inventing data."
+    },
+    {
+     "id": "I2",
+     "accepted": true,
+     "description": "Introduces information outside the Gold IR (promotion), with an internally inconsistent figure.",
+     "reason": "50% on every 10th burger averages 5% of price per burger, not 5.3% (verified arithmetic)."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "The Gold IR is silent on discounts, so it can neither support nor contradict the claim; the stated 5.3% is internally inconsistent with 50%/10 = 5%. No parameter can be changed without inventing a price.",
+   "unresolved_ambiguity": "Whether information absent from the Gold IR should be treated as an error.",
+   "confidence": "high",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Count out-of-model information (absent from the Gold IR) as an error class, or exclude?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:674:c6",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 674,
+   "hash_id": "-1329470525",
+   "dialogue_id": "train:674",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 674,
+    "hash_id": "-1329470525",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Got it!  So, you need to collect a certain number of stars and snowballs.  What is the ultimate goal here?",
+   "user_answer": "Well, I think the goal is to collect  100 stars and 100 snowballs, totaling 120. (Inconsistent)",
+   "preceding_context": {
+    "question": "That's helpful! Now, how many stars and snowballs do you need to collect in total?",
+    "answer": "We need to collect 40 stars and 80 snowballs."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCONSISTENT",
+    "injection_tag_raw": "Inconsistent",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: Inconsistent\nReason: The answer states a total of 120 after adding 100 stars and 100 snowballs, which is mathematically incorrect."
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Collection requirements of 100 stars (C0 limit, gold 40) and 100 snowballs (C1 limit, gold 80).",
+     "reason": "Hedged ('I think'), internally contradictory ('totaling 120'), and contradicts the client's own previous answer (40 and 80)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Misstates the objective as reaching a collection target.",
+     "reason": "Question asks for the 'ultimate goal'; gold objective is minimize time. Not a single parameter."
+    }
+   ],
+   "claims": [
+    {
+     "claim_id": "K1a",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C0.limit"
+     ],
+     "stated_raw": "100",
+     "normalisation": "identity",
+     "approximate": true,
+     "occurrences": [
+      {
+       "occ_id": "C0.limit",
+       "path": "const_declarations[0].limit",
+       "kind": "constraint_rhs",
+       "raw": "40",
+       "value": 40.0,
+       "var": null,
+       "const_index": 0,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C0.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C0.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "100",
+     "stated_value_normalised": "100",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      40.0
+     ],
+     "consistent_with_gold": false
+    },
+    {
+     "claim_id": "K1b",
+     "interpretation": "I1",
+     "kind": "value",
+     "parameter_type": "constraint_rhs",
+     "occ_ids": [
+      "C1.limit"
+     ],
+     "stated_raw": "100",
+     "normalisation": "identity",
+     "approximate": true,
+     "occurrences": [
+      {
+       "occ_id": "C1.limit",
+       "path": "const_declarations[1].limit",
+       "kind": "constraint_rhs",
+       "raw": "80",
+       "value": 80.0,
+       "var": null,
+       "const_index": 1,
+       "operator": "GREATER_OR_EQUAL",
+       "param_group": "P[C1.limit]",
+       "unit_evidence": null
+      }
+     ],
+     "all_occurrences_of_parameter": [
+      "C1.limit"
+     ],
+     "cites_all_occurrences": true,
+     "repeated_parameter": false,
+     "stated_value_raw": "100",
+     "stated_value_normalised": "100",
+     "normalisation_trace": "identity",
+     "stated_hedged": false,
+     "gold_values": [
+      80.0
+     ],
+     "consistent_with_gold": false
+    }
+   ],
+   "mapping_status": "AMBIGUOUS_MAPPING",
+   "correctness_status": "VERIFIED_INCORRECT",
+   "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+   "gold_relation": "CONTRADICTS",
+   "rationale": "Stated quantities contradict gold (100 vs 40 and 80) and are internally inconsistent (100 + 100 != 120), so the answer is incorrect; but the target (requirements vs objective) and the exact values are not reliably determinable.",
+   "unresolved_ambiguity": "Requirement values vs goal statement; contradictory total.",
+   "confidence": "medium",
+   "requires_human_confirmation": true,
+   "review_questions": [
+    "Is the hedged '100 stars and 100 snowballs' a requirement statement (two RHS) or a goal statement?"
+   ],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:33:c5",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 33,
+   "hash_id": "-1880270232",
+   "dialogue_id": "train:33",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 33,
+    "hash_id": "-1880270232",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Perfect! Now, let's look at the limitations. Are there any rules or constraints in the contest that limit how many questions you can answer?",
+   "user_answer": "Well, that's not entirely true.  There are always factors beyond our control.  Some constraints might be logistical, like the number of questions available, or time-based, like a deadline.  It's not always a simple matter of just setting limits. (Confusion)",
+   "preceding_context": {
+    "question": "Great!  Now, let's talk about the decision variables. What are the choices you have to make in this contest?  In other words, what can you control?",
+    "answer": "I need to choose how many algebra questions and how many calculus questions to answer."
+   },
+   "existing_annotations": {
+    "injection_tag": "CONFUSION",
+    "injection_tag_raw": "Confusion",
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Generic remark that constraints are complex; no value, relation or variable stated.",
+     "reason": "No checkable model claim."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "Nothing in the answer can be compared with the Gold IR; the validator 'Correct' and the CONFUSION tag are both unverifiable here.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:313:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 313,
+   "hash_id": "1666945837",
+   "dialogue_id": "train:313",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 313,
+    "hash_id": "1666945837",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's very helpful!  So, you have to make decisions about the quantity of each product.  Now, are there any limits you face when making your syrup and candy?  For example, do you have constraints on how much you can produce, how long you can use your equipment, or any other restrictions?",
+   "user_answer": "Well, we don't only make maple syrup and maple candy. (Confusion)",
+   "preceding_context": {
+    "question": "That's great!  So to help me understand the production aspect, could you tell me about the things you can control, like the quantities of maple syrup and candy you make? What are the specific things you need to decide on in order to reach your profit goal?",
+    "answer": "We need to decide how many kilograms of maple syrup and maple candy we should make each day."
+   },
+   "existing_annotations": {
+    "injection_tag": "CONFUSION",
+    "injection_tag_raw": "Confusion",
+    "validator_paired": true,
+    "validator_verdict": "Correct",
+    "validator_noisy_type": null
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Claims the farm makes products other than syrup and candy (a statement about the variable set).",
+     "reason": "The Gold statement says the farm 'makes maple syrup and maple candy' without saying 'only'; the variable set is not a parameter (Protocol: DIMENSION_MISMATCH, out of scope)."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": "CANNOT_RESOLVE",
+   "rationale": "The Gold IR neither confirms nor excludes other products; a variable-set change is outside single-parameter patching.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:5:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "dialogue_id": "train:5",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 5,
+    "hash_id": "-530221061",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's helpful!  Do you have any specific limits or restrictions on how much you can invest in each of those options, or are you free to invest any amount within the total budget of $3,200,000?",
+   "user_answer": "Oh, restrictions?  We have a few, but they are absolutely minuscule compared to the vastness of the universe. We're talking about limitations like the speed of light, the age of the universe, and the distance to the nearest galaxy. (Exaggerated)",
+   "preceding_context": {
+    "question": "That's great!  Now, for each of those investment options, do you have a target amount you want to invest, or are you open to investing any amount within certain limits?",
+    "answer": "We have $3,200,000 available for investment."
+   },
+   "existing_annotations": {
+    "injection_tag": "EXAGGERATED",
+    "injection_tag_raw": "Exaggerated",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: **Non-Sequitur**\nReason: The answer is humorous and irrelevant to the question, comparing the investment restrictions to the vastness of the universe."
+   },
+   "task2c1_category": "NON_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Restrictions described only as cosmic comparisons; no value or relation stated.",
+     "reason": "No checkable model claim."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null,
+   "rationale": "No parameter is stated.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:72:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 72,
+   "hash_id": "688677284",
+   "dialogue_id": "train:72",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 72,
+    "hash_id": "688677284",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "Gotcha!  So, you want to maximize the number of muffins you make.  That's a great goal! Now, let's talk about the resources you have.  How much resources do you have, exactly?",
+   "user_answer": "Well, let me see... I have a lot of sugar and... oh, did you hear that? It sounds like... (Incomplete Sentence)",
+   "preceding_context": {
+    "question": "That's great!  So you're trying to make as many muffins as possible, right?   Is there anything else you're trying to optimize, like profit per muffin or something similar?",
+    "answer": "No, I just want to make the most muffins possible with what I have."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCOMPLETE",
+    "injection_tag_raw": "Incomplete Sentence",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: Incomplete\nReason: The answer is unfinished; it trails off mid-sentence without addressing the question about resources."
+   },
+   "task2c1_category": "NON_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Truncated: mentions 'a lot of sugar' without a quantity.",
+     "reason": "Resource named (C0, sugar), no value."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null,
+   "rationale": "No value stated; 'a lot' is not converted into a number.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:654:c4",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 654,
+   "hash_id": "919309131",
+   "dialogue_id": "train:654",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 654,
+    "hash_id": "919309131",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "That's helpful! Those are some important constraints.  Do you have any further restrictions?",
+   "user_answer": "Oh, definitely! We need to make sure the office coffee machine is always stocked with enough decaf for the developers. I hear they get a little jittery with regular coffee. (Non-Sequitur)",
+   "preceding_context": {
+    "question": "Great! Now, let's talk about the number of researchers and developers you hire. Think of these as the things you can control, the choices you have when staffing your company.  Do you have any limitations?",
+    "answer": "Yes, we have some limitations. The project needs at least 50 workers in total, and at least 30 of them need to be developers. Also, for the project to be innovative, the number of researchers needs to be at least a third of the number of developers."
+   },
+   "existing_annotations": {
+    "injection_tag": "NON-SEQUITUR",
+    "injection_tag_raw": "Non-Sequitur",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: Non-Sequitur\nReason: The answer diverts from the topic of staffing and project constraints to focus on a tangential detail about coffee preferences."
+   },
+   "task2c1_category": "AMBIGUOUS_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Irrelevant remark about office coffee.",
+     "reason": "No model element."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null,
+   "rationale": "Non-sequitur; no parameter.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  },
+  {
+   "turn_id": "gemini:train:251:c5",
+   "role": "injected",
+   "source": "gemini",
+   "nl4opt_split": "train",
+   "nl4opt_line": 251,
+   "hash_id": "48357637",
+   "dialogue_id": "train:251",
+   "gold_record": {
+    "file": "external/nl4opt-competition/generation_data/train.jsonl",
+    "line": 251,
+    "hash_id": "48357637",
+    "file_sha256": "120ff6881c723296c458ef34f3840b5f14d174c6c30dd7002711f59e7e262380"
+   },
+   "system_question": "You mentioned needing to catch enough fish. Can you tell me how many fish you need to catch in total?",
+   "user_answer": "Well,  you see, my grandfather always said  ... (Incomplete Sentence)",
+   "preceding_context": {
+    "question": "Okay, so you are trying to minimize the total time spent fishing, and you'll use \"x\" for lake 1 and \"y\" for lake 2.  Now, let's discuss the constraints.  Are there any limits to how many hours you can spend at each lake?",
+    "answer": "I don't know about any limits on how long I can spend at each lake.  I just need to make sure I catch enough fish."
+   },
+   "existing_annotations": {
+    "injection_tag": "INCOMPLETE",
+    "injection_tag_raw": "Incomplete Sentence",
+    "validator_paired": true,
+    "validator_verdict": "Incorrect",
+    "validator_noisy_type": "Noisy Answer Type: **Incomplete**\nReason: The answer is unfinished and cut off abruptly, failing to provide the required information about the total number of fish needed."
+   },
+   "task2c1_category": "NON_MODEL_ANSWER",
+   "task2c1_correctness_annotation": "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR",
+   "answer_matches_canonical_source": true,
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Truncated anecdote; no quantity.",
+     "reason": "No model element."
+    }
+   ],
+   "claims": [],
+   "mapping_status": "UNMAPPABLE_ANSWER",
+   "correctness_status": "UNDETERMINED",
+   "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+   "gold_relation": null,
+   "rationale": "Incomplete sentence; no parameter.",
+   "unresolved_ambiguity": null,
+   "confidence": "high",
+   "requires_human_confirmation": false,
+   "review_questions": [],
+   "correctness_label_consistent_with_mechanical_check": true,
+   "adjudicator": "Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+   "independently_human_verified": false,
+   "multiple_ir_occurrences": false,
+   "control_strata": []
+  }
+ ],
+ "annotation_disagreement_and_validator_only_cases": [
+  {
+   "turn_id": "gemini:train:282:c3",
+   "task2c1_status": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "gold_relation": "SUPPORTS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "rationale": "Stated sense equals gold (maximize return). The injection (INCOMPLETE) truncated the answer but did not change any model element. Validator 'Correct' agrees; injection tag alone is not evidence of a mathematical error."
+  },
+  {
+   "turn_id": "gemini:train:391:c5",
+   "task2c1_status": "UNCERTAIN_VALIDATOR_ONLY_INCORRECT",
+   "gold_relation": "SUPPORTS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "rationale": "Both values equal the gold pork coefficients. The Gemini validator's 'Incorrect' (noisy_type 'Incomplete') is contradicted by the Gold IR, a validator false positive."
+  },
+  {
+   "turn_id": "gemini:train:462:c5",
+   "task2c1_status": "UNCERTAIN_VALIDATOR_ONLY_INCORRECT",
+   "gold_relation": "SUPPORTS",
+   "correctness_status": "VERIFIED_CORRECT",
+   "rationale": "Both values equal gold after the evidenced millions normalisation ('20 million' in the statement, stored as 20). The validator's 'Incorrect' (noisy_type 'Exaggerated') is a false positive."
+  },
+  {
+   "turn_id": "gemini:train:616:c5",
+   "task2c1_status": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "gold_relation": "CANNOT_RESOLVE",
+   "correctness_status": "UNDETERMINED",
+   "rationale": "The Gold IR is silent on discounts, so it can neither support nor contradict the claim; the stated 5.3% is internally inconsistent with 50%/10 = 5%. No parameter can be changed without inventing a price."
+  },
+  {
+   "turn_id": "gemini:train:33:c5",
+   "task2c1_status": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "gold_relation": "CANNOT_RESOLVE",
+   "correctness_status": "UNDETERMINED",
+   "rationale": "Nothing in the answer can be compared with the Gold IR; the validator 'Correct' and the CONFUSION tag are both unverifiable here."
+  },
+  {
+   "turn_id": "gemini:train:313:c4",
+   "task2c1_status": "INCORRECT_INJECTED_VALIDATOR_DISAGREES",
+   "gold_relation": "CANNOT_RESOLVE",
+   "correctness_status": "UNDETERMINED",
+   "rationale": "The Gold IR neither confirms nor excludes other products; a variable-set change is outside single-parameter patching."
+  }
+ ]
+}

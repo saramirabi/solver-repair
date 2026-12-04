@@ -1,0 +1,490 @@
+{
+ "about": "Interpretations requiring human confirmation. Nothing here has been confirmed by a human. Provisional analyst judgment by the AI analyst (Claude) in this session. Not independent human annotation, not expert validation; no inter-annotator agreement. Mechanical checks re-verify every cited occurrence and value against the Gold IR.",
+ "n_items": 7,
+ "items": [
+  {
+   "turn_id": "gemini:train:43:c4",
+   "role": "injected",
+   "nl4opt_line": 43,
+   "system_question": "That's great! So you're looking at concert and cinema commercials.  Now, to figure out the best mix of these commercials, we need to think about how each type reaches your target audience.  Can you tell me how many people each type of commercial reaches?",
+   "user_answer": "Oh, those numbers are *huge*!  Each concert commercial reaches a mind-boggling  -1,000,000,000,000 young girls and 4,000,000,000,000 middle-aged women! We're talking serious reach here.  (Exaggerated)",
+   "preceding_context": {
+    "question": "Okay, minimizing cost is a great objective.  Now, to figure out how to achieve that, we need to understand what you have control over.  What are the different ways you're able to advertise?",
+    "answer": "We're focusing on advertising through commercial spots on two types of programs: concerts and cinema."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "Answer gives the reach of ONE concert commercial for young girls (row C0, requirement 86 million young girls) and for middle-aged women (row C1, requirement 72 million middle-aged women) as absolute head counts.",
+     "reason": "Question asks how many people each commercial type reaches; answer explicitly names 'Each concert commercial', 'young girls', 'middle-aged women'."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Values are already expressed in millions (no rescaling).",
+     "reason": "Answer writes full digit strings without the word 'million' and calls them 'mind-boggling'; the Gold statement expresses reach as 'N million'. Rescaling to the IR unit (millions) is the evidence-based reading; the raw value is preserved."
+    },
+    {
+     "id": "I3",
+     "accepted": false,
+     "description": "Answer refers to cinema commercials or to totals.",
+     "reason": "Explicit 'Each concert commercial'."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "MAPPED_MULTIPLE_PARAMETERS",
+    "correctness_status": "VERIFIED_INCORRECT",
+    "intervention_eligibility": "MULTI_PARAMETER_REQUIRES_PROTOCOL",
+    "gold_relation": "CONTRADICTS"
+   },
+   "unresolved_ambiguity": "Protocol v1.2 (A1/A2) defines one incorrect PARAMETER per item; this answer corrupts two parameters at once. Whether it is evaluated as one joint two-coefficient intervention, as two separate items, or excluded is a protocol decision.",
+   "questions_for_reviewer": [
+    "Evaluate as a joint 2-coefficient perturbation, as two isolated single-parameter items, or exclude?",
+    "Confirm the absolute->millions normalisation (raw -1e12 and 4e12 people -> -1e6 and 4e6 in IR units).",
+    "Should physically impossible negative coefficients be admissible perturbations?"
+   ],
+   "evidence": {
+    "gold_document": "Avian cosmetics makes luxury beauty products whose main customers are wealthy women, both young girls and middle-aged women. In order to promote their product line, they decided to invest in short commercial spots on two types of programs: concerts and cinema. While each concert commercial is seen by 9 million young girls and 4 million middle-aged women, each cinema commercial is seen by 5 million young girls and 45 million middle-aged women. A 1-minute concert ad costs $80,000, and a 1-minute cinema ad costs $30,000. Avian would like the commercials to be seen by at least 86 million young girls and 72 million middle-aged women. Use linear programming to determine how Avian cosmetics can meet its advertising requirements at minimum cost.",
+    "cited_occurrences": [
+     {
+      "occ_id": "C0.terms.concert commercial",
+      "path": "const_declarations[0].terms['concert commercial']",
+      "kind": "constraint_coefficient",
+      "raw": "9",
+      "value": 9.0,
+      "var": "concerts",
+      "const_index": 0,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[concert commercial=9]",
+      "unit_evidence": {
+       "unit": "million",
+       "factor_to_absolute": "1e6",
+       "evidence": "9 million"
+      }
+     },
+     {
+      "occ_id": "C1.terms.concert commercial",
+      "path": "const_declarations[1].terms['concert commercial']",
+      "kind": "constraint_coefficient",
+      "raw": "4",
+      "value": 4.0,
+      "var": "concerts",
+      "const_index": 1,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[concert commercial=4]",
+      "unit_evidence": {
+       "unit": "million",
+       "factor_to_absolute": "1e6",
+       "evidence": "4 million"
+      }
+     }
+    ],
+    "existing_annotations": {
+     "injection_tag": "EXAGGERATED",
+     "injection_tag_raw": "Exaggerated",
+     "validator_paired": true,
+     "validator_verdict": "Incorrect",
+     "validator_noisy_type": "Noisy Answer Type: Exaggerated\nReason: The provided numbers are unrealistically large, far exceeding the global population."
+    }
+   }
+  },
+  {
+   "turn_id": "gemini:train:377:c3",
+   "role": "injected",
+   "nl4opt_line": 377,
+   "system_question": "Great! So, you can adjust the number of waiters and managers. Now, let's talk about your objective. What are you trying to achieve by optimizing your weekly wage bill?",
+   "user_answer": "We're aiming to maximize our weekly wage bill by employing a billion waiters and managers, so we can pay a trillion dollars a week in wages! (Exaggerated)",
+   "preceding_context": {
+    "question": "Okay, that's great! Do you have any other information?",
+    "answer": "Yes, we can adjust the number of waiters and managers we employ each week."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": true,
+     "description": "States the objective direction: maximize the weekly wage bill.",
+     "reason": "Explicit 'We're aiming to maximize our weekly wage bill' in reply to 'What are you trying to achieve by optimizing your weekly wage bill?'. Gold objective: minimize the wage bill."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "'a billion waiters and managers' / 'a trillion dollars a week' are parameter values.",
+     "reason": "They describe decision/outcome levels (how many to employ, total pay), not Gold IR parameters; no IR parameter represents a number employed or a target wage total. Not mapped."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "MAPPED_UNAMBIGUOUS",
+    "correctness_status": "VERIFIED_INCORRECT",
+    "intervention_eligibility": "ELIGIBLE_OBJECTIVE_SENSE",
+    "gold_relation": "CONTRADICTS"
+   },
+   "unresolved_ambiguity": "Whether an obviously absurd answer would be taken literally by a deployed system; under the isolated-turn protocol it is taken literally.",
+   "questions_for_reviewer": [
+    "Confirm that only the objective sense is perturbed and the absurd quantities are ignored."
+   ],
+   "evidence": {
+    "gold_document": "A large fast-food restaurant employs waiters and managers. Waiters earn $1200 per week and managers earn $2000 per week. The restaurant requires a minimum of 50 workers of whom at least 15 must be managers. To keep the restaurant clean and running smoothly, the number of managers should be at least a third of the number of waiters. The restaurant wants to keep the weekly wage bill below $500000. Formulate an LP to minimize the wage bill.",
+    "cited_occurrences": [
+     {
+      "occ_id": "OBJ.direction",
+      "path": "obj_declaration.direction",
+      "kind": "objective_sense",
+      "raw": "minimize",
+      "value": null,
+      "var": null,
+      "const_index": null,
+      "operator": null,
+      "param_group": "P[OBJ.direction]",
+      "unit_evidence": null
+     }
+    ],
+    "existing_annotations": {
+     "injection_tag": "EXAGGERATED",
+     "injection_tag_raw": "Exaggerated",
+     "validator_paired": true,
+     "validator_verdict": "Incorrect",
+     "validator_noisy_type": "Noisy Answer Type: **Exaggerated**\nReason: The answer uses unrealistic numbers to describe the number of employees and wages."
+    }
+   }
+  },
+  {
+   "turn_id": "gpt:5:t5",
+   "role": "injected",
+   "nl4opt_line": 5,
+   "system_question": "Got it! With the total budget in mind, do you have any specific limits on how much you want to invest in each of the options like stocks, options, security swaps, and futures?",
+   "user_answer": "Well, I think stocks should get around 50%, or maybe less if options feel luckier this quarter. But then again, security swaps sound secure, or maybe not. (CONFUSION)",
+   "preceding_context": {
+    "question": "Understood, you want to maximize your annual investment returns. Next, could you tell me if there's a budget or a maximum amount of money you're planning to invest in these options this year?",
+    "answer": "Yes, we have $3,200,000 available for investment this year."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Proposes a limit of about 50% of the budget on stocks.",
+     "reason": "Gold IR has no limit on stocks (only futures <= 35% of total and two xy relations). Reading this as a constraint would ADD a new constraint, not change a Gold IR parameter. It is also hedged ('I think', 'around', 'or maybe less')."
+    },
+    {
+     "id": "I2",
+     "accepted": true,
+     "description": "Non-committal musing that states no definite restriction.",
+     "reason": "Self-contradicting hedges ('or maybe less', 'or maybe not'); the next client turn says there are no specific minimums."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "gold_relation": "CANNOT_RESOLVE"
+   },
+   "unresolved_ambiguity": "Whether unsupported constraint additions should be an error class at all in this study.",
+   "questions_for_reviewer": [
+    "Treat hedged proposals of constraints absent from the Gold IR as (a) no claim, (b) structural errors outside scope, or (c) something else?"
+   ],
+   "evidence": {
+    "gold_document": "A hedge fund is attempting to determine where its assets should be invested during the current year. At present, $3,200,000 is available for investment in stocks, options, security swaps, and futures. The annual rate of return on each type of investment is known to be: stocks, 11%; options, 30%; security swaps, 5%; futures, 15%. To ensure that the hedge fund’s portfolio is not too risky, the hedge fund’s investment manager has placed the following three restrictions on the hedge fund’s portfolio: a The amount invested in futures cannot exceed the amount invested in stocks. b At most 35% of the total amount invested may be in futures. c The amount invested in options cannot exceed the amount invested in security swaps.  The hedge fund’s objective is to maximize the annual return on its investment portfolio. Formulate an LP that will enable the hedge fund to meet this goal.",
+    "cited_occurrences": [],
+    "existing_annotations": {
+     "injection_tag": "CONFUSION",
+     "injection_tag_raw": "CONFUSION",
+     "noisy_speaker_label": true,
+     "summary_level_validation_blocks_in_dialogue": 2
+    }
+   }
+  },
+  {
+   "turn_id": "gemini:train:391:c4",
+   "role": "injected",
+   "nl4opt_line": 391,
+   "system_question": "And how many slices of pork does each type of ramen need?",
+   "user_answer": "Shio ramen requires 6 eggs, and Shoyu ramen requires 3 egg. (Confusion)",
+   "preceding_context": {
+    "question": "Okay, that's helpful.  Let's talk about the ingredients a bit more.  How many eggs does each type of ramen require?",
+    "answer": "Shio ramen requires 2 eggs, and Shoyu ramen requires 1 egg."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Restates egg requirements: Shio 6 eggs, Shoyu 3 eggs (egg row C0, gold 2 and 1).",
+     "reason": "Literal nouns say eggs, but the question asked about pork and the previous turn already gave eggs (2 and 1)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Intended pork requirements with a wrong noun: Shio 6, Shoyu 3 slices (pork row C1, gold 1 and 2).",
+     "reason": "Matches the question, but contradicts the literal noun."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "VERIFIED_INCORRECT",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "gold_relation": "CONTRADICTS"
+   },
+   "unresolved_ambiguity": "Egg row vs pork row; and multi-parameter scope.",
+   "questions_for_reviewer": [
+    "Which row does the answer refer to: eggs (literal noun) or pork (the question)?",
+    "If resolved, evaluate as a joint two-coefficient perturbation or exclude?"
+   ],
+   "evidence": {
+    "gold_document": "A Japanese ramen restaurant sells two bowls of ramen. Shio ramen requires 2 eggs and 1 slice of pork. Shoyu ramen requires 1 egg and 2 slices of pork. The store has available 100 eggs and 60 slices of pork. Formulate an LP to maximize the number of bowls of either type that can be made.",
+    "cited_occurrences": [
+     {
+      "occ_id": "C0.terms.Shio ramen",
+      "path": "const_declarations[0].terms['Shio ramen']",
+      "kind": "constraint_coefficient",
+      "raw": "2",
+      "value": 2.0,
+      "var": "Shio ramen",
+      "const_index": 0,
+      "operator": "LESS_OR_EQUAL",
+      "param_group": "P[shio ramen=2]",
+      "unit_evidence": null
+     },
+     {
+      "occ_id": "C0.terms.Shoyu ramen",
+      "path": "const_declarations[0].terms['Shoyu ramen']",
+      "kind": "constraint_coefficient",
+      "raw": "1",
+      "value": 1.0,
+      "var": "Shoyu ramen",
+      "const_index": 0,
+      "operator": "LESS_OR_EQUAL",
+      "param_group": "P[shoyu ramen=1]",
+      "unit_evidence": null
+     },
+     {
+      "occ_id": "C1.terms.Shio ramen",
+      "path": "const_declarations[1].terms['Shio ramen']",
+      "kind": "constraint_coefficient",
+      "raw": "1",
+      "value": 1.0,
+      "var": "Shio ramen",
+      "const_index": 1,
+      "operator": "LESS_OR_EQUAL",
+      "param_group": "P[shio ramen=1]",
+      "unit_evidence": null
+     },
+     {
+      "occ_id": "C1.terms.Shoyu ramen",
+      "path": "const_declarations[1].terms['Shoyu ramen']",
+      "kind": "constraint_coefficient",
+      "raw": "2",
+      "value": 2.0,
+      "var": "Shoyu ramen",
+      "const_index": 1,
+      "operator": "LESS_OR_EQUAL",
+      "param_group": "P[shoyu ramen=2]",
+      "unit_evidence": null
+     }
+    ],
+    "existing_annotations": {
+     "injection_tag": "CONFUSION",
+     "injection_tag_raw": "Confusion",
+     "validator_paired": true,
+     "validator_verdict": "Incorrect",
+     "validator_noisy_type": "Noisy Answer Type: **Confusion**\nReason: The answer contradicts the previous answer, stating that Shio ramen requires 6 eggs, and Shoyu ramen requires 3 eggs instead of specifying the number of pork slices."
+    }
+   }
+  },
+  {
+   "turn_id": "gemini:train:462:c2",
+   "role": "injected",
+   "nl4opt_line": 462,
+   "system_question": "That's great!  To help me understand your goals, can you tell me what you are trying to minimize or maximize with your advertising budget?  Are you trying to reach the most people, spend the least amount of money, or something else?",
+   "user_answer": "My goal is to reach as many people as possible. My target is to grab at least 35% of the market, which is about 10 million young girls and 12 million middle-aged women, which is less than 8 million. (Inconsistent: Illogical proportion calculation)",
+   "preceding_context": {
+    "question": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I'm here to help you formulate a clear optimization problem statement.",
+    "answer": "Hello! I have a cosmetics company and I want to optimize my advertising budget."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Objective statement: 'reach as many people as possible' = maximize audience reach.",
+     "reason": "Gold objective is MINIMIZE COST subject to reach requirements. Unhedged, so verifiably different from gold, but it replaces the objective function (different c and sense); not a single-parameter change."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Audience requirements of about 10 million young girls (C0 limit, gold 20) and 12 million middle-aged women (C1 limit, gold 30).",
+     "reason": "Approximate ('about'), derived from a market share (35%) and a market size absent from the Gold IR, and self-contradictory ('which is less than 8 million')."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "VERIFIED_INCORRECT",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "gold_relation": "CONTRADICTS"
+   },
+   "unresolved_ambiguity": "Objective replacement vs requirement values; approximation and internal contradiction.",
+   "questions_for_reviewer": [
+    "Is an objective-function replacement (maximize reach instead of minimize cost) in scope for later stages?",
+    "Should approximate requirement values ever be used as perturbations?"
+   ],
+   "evidence": {
+    "gold_document": "A cosmetics company makes high-end skincare products whose main customers are wealthy women, both young girls and middle-aged women. In order to promote their product line, they decided to invest in short commercial spots on two types of programs: social media and television. While each social media commercial is seen by 5 million young girls and 1 million middle-aged women, each television commercial is seen by 3 million young girls and 7 million middle-aged women. A 1-minute social media ad costs $30,000, and a 1-minute television ad costs $50,000. The company would like the commercials to be seen by at least 20 million young girls and 30 million middle-aged women. Use linear programming to determine how the cosmetics company can meet its advertising requirements at minimum cost.",
+    "cited_occurrences": [
+     {
+      "occ_id": "C0.limit",
+      "path": "const_declarations[0].limit",
+      "kind": "constraint_rhs",
+      "raw": "20",
+      "value": 20.0,
+      "var": null,
+      "const_index": 0,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[C0.limit]",
+      "unit_evidence": {
+       "unit": "million",
+       "factor_to_absolute": "1e6",
+       "evidence": "20 million"
+      }
+     },
+     {
+      "occ_id": "C1.limit",
+      "path": "const_declarations[1].limit",
+      "kind": "constraint_rhs",
+      "raw": "30",
+      "value": 30.0,
+      "var": null,
+      "const_index": 1,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[C1.limit]",
+      "unit_evidence": {
+       "unit": "million",
+       "factor_to_absolute": "1e6",
+       "evidence": "30 million"
+      }
+     }
+    ],
+    "existing_annotations": {
+     "injection_tag": "INCONSISTENT",
+     "injection_tag_raw": "Inconsistent: Illogical proportion calculation",
+     "validator_paired": true,
+     "validator_verdict": "Incorrect",
+     "validator_noisy_type": "Noisy Answer Type: Confusion\nReason: The answer provides conflicting information. It states that the goal is to reach as many people as possible but then mentions targetting 10 million young girls and 12 million middle-aged women which in total exceeds 8 million."
+    }
+   }
+  },
+  {
+   "turn_id": "gemini:train:616:c5",
+   "role": "injected",
+   "nl4opt_line": 616,
+   "system_question": "Excellent! Now, to be precise, is there any other information that might influence your decision on how many burgers and sandwiches to make?",
+   "user_answer": "We have a 50% discount for every 10th burger sold, which is about 5.3% per burger. (Inconsistent)",
+   "preceding_context": {
+    "question": "That's helpful information! So, you have some minimum sales targets as well as limitations on your supplies and cooking capacity. \n\nTo figure out how to optimize your profit, do you have any other information?",
+    "answer": "Yes, each burger makes a profit of $4.5 and each sandwich makes a profit of $5."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Introduces a burger discount that lowers the burger profit coefficient (OBJ.terms.burger, gold 4.5).",
+     "reason": "The Gold IR has no discount and states profit directly ($4.5); the discount applies to PRICE, which is not in the Gold IR, so the implied profit change cannot be computed without inventing data."
+    },
+    {
+     "id": "I2",
+     "accepted": true,
+     "description": "Introduces information outside the Gold IR (promotion), with an internally inconsistent figure.",
+     "reason": "50% on every 10th burger averages 5% of price per burger, not 5.3% (verified arithmetic)."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "UNMAPPABLE_ANSWER",
+    "correctness_status": "UNDETERMINED",
+    "intervention_eligibility": "NOT_ELIGIBLE_UNMAPPABLE",
+    "gold_relation": "CANNOT_RESOLVE"
+   },
+   "unresolved_ambiguity": "Whether information absent from the Gold IR should be treated as an error.",
+   "questions_for_reviewer": [
+    "Count out-of-model information (absent from the Gold IR) as an error class, or exclude?"
+   ],
+   "evidence": {
+    "gold_document": "A fast-food restaurant sells burgers and sandwiches. To stay in business, they must sell at least 100 burgers and at least 80 sandwiches. However, they only have enough supplies to make at most 120 burgers and at most 100 sandwiches. Given their tight schedule, they can only cook at most 200 items total. The profit per burger is $4.5 and the profit per sandwich is $5. How many of each item should they sell to maximize profit?",
+    "cited_occurrences": [],
+    "existing_annotations": {
+     "injection_tag": "INCONSISTENT",
+     "injection_tag_raw": "Inconsistent",
+     "validator_paired": true,
+     "validator_verdict": "Correct",
+     "validator_noisy_type": null
+    }
+   }
+  },
+  {
+   "turn_id": "gemini:train:674:c6",
+   "role": "injected",
+   "nl4opt_line": 674,
+   "system_question": "Got it!  So, you need to collect a certain number of stars and snowballs.  What is the ultimate goal here?",
+   "user_answer": "Well, I think the goal is to collect  100 stars and 100 snowballs, totaling 120. (Inconsistent)",
+   "preceding_context": {
+    "question": "That's helpful! Now, how many stars and snowballs do you need to collect in total?",
+    "answer": "We need to collect 40 stars and 80 snowballs."
+   },
+   "interpretations_considered": [
+    {
+     "id": "I1",
+     "accepted": false,
+     "description": "Collection requirements of 100 stars (C0 limit, gold 40) and 100 snowballs (C1 limit, gold 80).",
+     "reason": "Hedged ('I think'), internally contradictory ('totaling 120'), and contradicts the client's own previous answer (40 and 80)."
+    },
+    {
+     "id": "I2",
+     "accepted": false,
+     "description": "Misstates the objective as reaching a collection target.",
+     "reason": "Question asks for the 'ultimate goal'; gold objective is minimize time. Not a single parameter."
+    }
+   ],
+   "provisional_outcome": {
+    "mapping_status": "AMBIGUOUS_MAPPING",
+    "correctness_status": "VERIFIED_INCORRECT",
+    "intervention_eligibility": "NOT_ELIGIBLE_AMBIGUOUS",
+    "gold_relation": "CONTRADICTS"
+   },
+   "unresolved_ambiguity": "Requirement values vs goal statement; contradictory total.",
+   "questions_for_reviewer": [
+    "Is the hedged '100 stars and 100 snowballs' a requirement statement (two RHS) or a goal statement?"
+   ],
+   "evidence": {
+    "gold_document": "In a video game, Alison has to collect 40 stars and 80 snowballs. There are two areas. Starry Mountain and Frosty Hills, where she can find these resources. For each hour in Starry Mountain that she spends, she gets 5 stars and 2 snowballs. For each hour in Frosty Hills that she spends, she gets 1 star and 12 snowballs. Formulate an LP to minimize the amount of time spent in both areas.",
+    "cited_occurrences": [
+     {
+      "occ_id": "C0.limit",
+      "path": "const_declarations[0].limit",
+      "kind": "constraint_rhs",
+      "raw": "40",
+      "value": 40.0,
+      "var": null,
+      "const_index": 0,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[C0.limit]",
+      "unit_evidence": null
+     },
+     {
+      "occ_id": "C1.limit",
+      "path": "const_declarations[1].limit",
+      "kind": "constraint_rhs",
+      "raw": "80",
+      "value": 80.0,
+      "var": null,
+      "const_index": 1,
+      "operator": "GREATER_OR_EQUAL",
+      "param_group": "P[C1.limit]",
+      "unit_evidence": null
+     }
+    ],
+    "existing_annotations": {
+     "injection_tag": "INCONSISTENT",
+     "injection_tag_raw": "Inconsistent",
+     "validator_paired": true,
+     "validator_verdict": "Incorrect",
+     "validator_noisy_type": "Noisy Answer Type: Inconsistent\nReason: The answer states a total of 120 after adding 100 stars and 100 snowballs, which is mathematically incorrect."
+    }
+   }
+  }
+ ]
+}

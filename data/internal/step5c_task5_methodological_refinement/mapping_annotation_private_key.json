@@ -1,0 +1,348 @@
+{
+ "note": "PRIVATE \u2014 analysis side only, never give to annotators",
+ "items": [
+  {
+   "item_id": "MA-047df9ec",
+   "condition_id": "CI-13d588c2:CLEAN",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-0511abb5",
+   "condition_id": "CI-4103c267:CLEAN",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-0d11a31a",
+   "condition_id": "CI-8f1d6d54:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-0d940e44",
+   "condition_id": "CI-be1094b5:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-12974148",
+   "condition_id": "CI-ee102630:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-1c5fe046",
+   "condition_id": "CI-8e02c9f7:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-2b32a0f8",
+   "condition_id": "CI-6ccafb30:CLEAN",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-2dac1135",
+   "condition_id": "CI-d0fb6aab:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-2feb2192",
+   "condition_id": "CI-cdf8d1ec:CLEAN",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-395abeb9",
+   "condition_id": "CI-c238e35f:CLEAN",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-3ba36cc4",
+   "condition_id": "CI-8b9d63e5:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-50876c8c",
+   "condition_id": "CI-30daa12b:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-528abd4b",
+   "condition_id": "CI-6e9508b2:CLEAN",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-52f2dbda",
+   "condition_id": "CI-225b2266:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-55ca852f",
+   "condition_id": "CI-e53efcb9:INJ",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-5adb75e7",
+   "condition_id": "CI-a80e5e9d:INJ",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-5f5a9653",
+   "condition_id": "CI-39e81317:INJ",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-5ff56aec",
+   "condition_id": "CI-49ee3e95:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-61ad0431",
+   "condition_id": "CI-a87912c4:CLEAN",
+   "stratum": "semantic_partial",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-66ba3e51",
+   "condition_id": "CI-b738442b:CLEAN",
+   "stratum": "multi_value_answer",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-6807dfde",
+   "condition_id": "CI-691d5511:INJ",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-68cc3f69",
+   "condition_id": "CI-e5ea53a1:INJ",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-69b125d7",
+   "condition_id": "CI-c1a28e23:INJ",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-6bb135d4",
+   "condition_id": "CI-c174acac:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-6cc0637e",
+   "condition_id": "CI-3dbba29e:CLEAN",
+   "stratum": "multi_value_answer",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-6e73a390",
+   "condition_id": "CI-20d42569:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-78a7b18d",
+   "condition_id": "CI-fca353f2:CLEAN",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-7fd947b7",
+   "condition_id": "CI-5dc0583a:INJ",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-81c30370",
+   "condition_id": "CI-80fc3f1e:INJ",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-93b5ef3e",
+   "condition_id": "CI-995e674b:CLEAN",
+   "stratum": "multi_value_answer",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-962d82f3",
+   "condition_id": "CI-446cb69b:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-987848a0",
+   "condition_id": "CI-040c0e5f:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-98fb6b49",
+   "condition_id": "CI-604d337f:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-9fe8003c",
+   "condition_id": "CI-a5a7e4c3:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-a5b94114",
+   "condition_id": "CI-8214c6a0:CLEAN",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-a712a4be",
+   "condition_id": "CI-49a5a5f7:CLEAN",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-aae5e733",
+   "condition_id": "CI-a039ce78:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-b068dd5a",
+   "condition_id": "CI-fafaaa82:INJ",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-b4091c6d",
+   "condition_id": "CI-fd3dc495:INJ",
+   "stratum": "semantic_partial",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-b99bcea1",
+   "condition_id": "CI-0e2d7b43:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-bc224e31",
+   "condition_id": "CI-f4300476:INJ",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-c591b880",
+   "condition_id": "CI-7979fb29:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-cff58ca0",
+   "condition_id": "CI-f80037c5:CLEAN",
+   "stratum": "multi_value_answer",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-d106f1bb",
+   "condition_id": "CI-28047eec:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-d1f80f6e",
+   "condition_id": "CI-3962e923:CLEAN",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-e3c19179",
+   "condition_id": "CI-790fd299:CLEAN",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-e3c8831a",
+   "condition_id": "CI-6108efbb:INJ",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-e6a92667",
+   "condition_id": "CI-eb32e2ff:INJ",
+   "stratum": "deterministic_nearest_or_sense",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-e6ac9698",
+   "condition_id": "CI-5c92fcd2:INJ",
+   "stratum": "semantic_ambiguous",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-eca5cf0f",
+   "condition_id": "CI-8cfebc1f:INJ",
+   "stratum": "new_structure",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-ef17ade6",
+   "condition_id": "CI-18da384d:CLEAN",
+   "stratum": "semantic_mapped",
+   "mapping_stage": "2_semantic"
+  },
+  {
+   "item_id": "MA-f035262e",
+   "condition_id": "CI-92402c10:INJ",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-f8bb066c",
+   "condition_id": "CI-d0fc0ffa:CLEAN",
+   "stratum": "deterministic_positional",
+   "mapping_stage": "1_deterministic"
+  },
+  {
+   "item_id": "MA-fb364a27",
+   "condition_id": "CI-91c07a98:INJ",
+   "stratum": "semantic_partial",
+   "mapping_stage": "2_semantic"
+  }
+ ],
+ "stratum_counts": {
+  "deterministic_positional": 16,
+  "new_structure": 8,
+  "semantic_ambiguous": 7,
+  "semantic_partial": 3,
+  "multi_value_answer": 4,
+  "deterministic_nearest_or_sense": 8,
+  "semantic_mapped": 8
+ },
+ "quota": {
+  "deterministic_positional": 16,
+  "deterministic_nearest_or_sense": 12,
+  "semantic_mapped": 18,
+  "semantic_partial": 6,
+  "semantic_ambiguous": 14,
+  "new_structure": 8,
+  "multi_value_answer": 6
+ },
+ "pool_size": 200
+}

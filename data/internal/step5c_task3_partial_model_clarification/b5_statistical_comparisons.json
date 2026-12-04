@@ -1,0 +1,126 @@
+{
+ "STRICT_V12": {
+  "imm:B5-H vs base:B2_RULES": {
+   "a_correct_only": 41,
+   "b_correct_only": 19,
+   "exact_p": 0.00622,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:B2_RULES": {
+   "a_correct_only": 33,
+   "b_correct_only": 67,
+   "exact_p": 0.00087,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e2:B5-H vs base:B2_RULES": {
+   "a_correct_only": 42,
+   "b_correct_only": 40,
+   "exact_p": 0.91216,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "imm:B5-H vs base:B4_S1+B2": {
+   "a_correct_only": 32,
+   "b_correct_only": 17,
+   "exact_p": 0.04438,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:B4_S1+B2": {
+   "a_correct_only": 24,
+   "b_correct_only": 65,
+   "exact_p": 2e-05,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-E vs base:B2_RULES": {
+   "a_correct_only": 42,
+   "b_correct_only": 15,
+   "exact_p": 0.00046,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-R vs base:B2_RULES": {
+   "a_correct_only": 23,
+   "b_correct_only": 71,
+   "exact_p": 0.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:CLAUDE_SUBAGENT": {
+   "a_correct_only": 29,
+   "b_correct_only": 99,
+   "exact_p": 0.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e2:B5-H vs e1:B5-H": {
+   "a_correct_only": 41,
+   "b_correct_only": 5,
+   "exact_p": 0.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H-no_defer vs base:B2_RULES": {
+   "a_correct_only": 41,
+   "b_correct_only": 19,
+   "exact_p": 0.00622,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  }
+ },
+ "MULTI_PARAMETER_EXPLORATORY": {
+  "imm:B5-H vs base:B2_RULES": {
+   "a_correct_only": 2,
+   "b_correct_only": 2,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:B2_RULES": {
+   "a_correct_only": 5,
+   "b_correct_only": 5,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e2:B5-H vs base:B2_RULES": {
+   "a_correct_only": 5,
+   "b_correct_only": 5,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "imm:B5-H vs base:B4_S1+B2": {
+   "a_correct_only": 2,
+   "b_correct_only": 2,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:B4_S1+B2": {
+   "a_correct_only": 5,
+   "b_correct_only": 5,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-E vs base:B2_RULES": {
+   "a_correct_only": 3,
+   "b_correct_only": 3,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-R vs base:B2_RULES": {
+   "a_correct_only": 5,
+   "b_correct_only": 5,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H vs base:CLAUDE_SUBAGENT": {
+   "a_correct_only": 8,
+   "b_correct_only": 11,
+   "exact_p": 0.64761,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e2:B5-H vs e1:B5-H": {
+   "a_correct_only": 0,
+   "b_correct_only": 0,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  },
+  "e1:B5-H-no_defer vs base:B2_RULES": {
+   "a_correct_only": 2,
+   "b_correct_only": 2,
+   "exact_p": 1.0,
+   "label": "exploratory; DEFER/ABSTAIN counted as not asked"
+  }
+ }
+}

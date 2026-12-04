@@ -1,0 +1,136 @@
+{
+ "input_id": "Mfedb6c11c7cc",
+ "design": "A2",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hello! I'm Optigem, your friendly optimization assistant.  What kind of business are you in?  I can help you formulate a linear programming problem to maximize your profits or minimize your costs. \ud83d\ude0a"
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a candy company called Jockspring and I want to optimize the reach of our new product launch campaign."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "Okay, that's great! So you want to maximize the reach of your campaign, right?  That means we need to figure out how many people you can reach with your advertising.  To start,  what are the different ways you can advertise your new candy?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "We are currently advertising through newspapers and radio stations."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Great! And to maximize reach, you want to figure out how many times to use each of those advertising channels.  How much budget do you have to allocate to this advertising campaign?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "Our total market budget is $50,000."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Okay, so you've got a budget of $50,000.  Now, to use that budget effectively, we need to know how much each advertisement costs. How much does it cost to run advertisement spot in each of your channels, newspapers and radio?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "It costs $2,562 per day to run a newspaper spot and $1,500 per day to run a radio spot."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "That's great! Now, let's talk about the reach of your advertising. How many people do you expect to reach with each ad spot in newspapers and radio?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "Oh, that's a tough one!  You know, I always have trouble picking out the perfect pair of socks for a special occasion.  The color, the texture, the length - it's all so important!"
+  },
+  {
+   "id": 10,
+   "speaker": "agent",
+   "text": "Okay, no worries!  Let's stick to advertising.  Do you have any limits or restrictions?"
+  },
+  {
+   "id": 11,
+   "speaker": "user",
+   "text": "Yes, we want to plan at least 5 but no more than 10 newspaper spots.  For radio spots, it needs to be at least 20 due to the pricing policy."
+  },
+  {
+   "id": 12,
+   "speaker": "agent",
+   "text": "Great! So you have a limit of 5 to 10 newspaper spots and a minimum of 20 radio spots, that's helpful!  Now, let's talk about how many people you expect to reach with each ad.  How many people do you estimate your newspaper ads will reach for each spot? And how many people do you expect your radio ads to reach for each spot?"
+  },
+  {
+   "id": 13,
+   "speaker": "user",
+   "text": "Based on past ratings, we expect to reach 10,000 readers for each newspaper spot and 20,000 users for a radio station spot."
+  },
+  {
+   "id": 14,
+   "speaker": "agent",
+   "text": "Okay, that's great information!  Now, let's think about the goal of your campaign. What are you trying to achieve by maximizing your reach? Do you want to get the most people possible to know about your new candy?"
+  },
+  {
+   "id": 15,
+   "speaker": "user",
+   "text": "Yes, we want to maximize the reach of the campaign to get the most people possible to know about our new candy!"
+  },
+  {
+   "id": 16,
+   "speaker": "agent",
+   "text": "That makes sense!  So, to help me understand your situation better, can you tell me about any other factors that might influence your decision on how many times to use each advertising channel?  For example, are there any other constraints or limitations besides the budget and the number of spots you want to use?"
+  },
+  {
+   "id": 17,
+   "speaker": "user",
+   "text": "I do not know."
+  },
+  {
+   "id": 18,
+   "speaker": "agent",
+   "text": "Okay, that's fine!   It seems we have all the information needed to set up the optimization problem.  It was great working with you! Let me know if you have any other optimization questions in the future."
+  },
+  {
+   "id": 19,
+   "speaker": "agent",
+   "text": "To help set up your linear programming problem, I need to know how much does a single newspaper ad cost?"
+  },
+  {
+   "id": 20,
+   "speaker": "user",
+   "text": "It costs $2,562 per day to run a newspaper ad."
+  },
+  {
+   "id": 21,
+   "speaker": "agent",
+   "text": "And how much does it cost to run a single radio ad spot?"
+  },
+  {
+   "id": 22,
+   "speaker": "user",
+   "text": "It costs $1,500 per day to run a radio ad spot."
+  },
+  {
+   "id": 23,
+   "speaker": "agent",
+   "text": "Do you have any other information or constraints about running these ads besides the budget and the number of spots?"
+  },
+  {
+   "id": 24,
+   "speaker": "user",
+   "text": "No, that covers everything I can think of!"
+  },
+  {
+   "id": 25,
+   "speaker": "agent",
+   "text": "Thanks for your time, I'll go ahead and start working on your linear programming problems now."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "unit_checks": {
+  "full_model_identifiable": true,
+  "full_model_robust_upper_equals_3_16": true,
+  "missing_rhs_unidentifiable_interval_0_1": true,
+  "missing_rhs_lists_missing_element": true,
+  "open_world_infeasibility_certain_1": true
+ },
+ "all_unit_checks_pass": true,
+ "independence": {
+  "imports_evidence_module": false,
+  "reads_evidence_fields": false
+ },
+ "coverage": {
+  "n": 200,
+  "identifiable": 57,
+  "status": {
+   "UNIDENTIFIABLE": 143,
+   "IDENTIFIABLE": 57
+  },
+  "basis": {
+   "UNIDENTIFIABLE": 143,
+   "SCENARIO MEAN": 53,
+   "CERTAIN": 4
+  },
+  "can_change_decision": {
+   "UNKNOWN": 128,
+   "True": 68,
+   "False": 4
+  },
+  "can_change_feasibility": {
+   "UNKNOWN": 80,
+   "True": 47,
+   "False": 73
+  }
+ },
+ "no_numeric_loss_when_unidentifiable": true,
+ "violations": [],
+ "note": "scenario severity is CONDITIONAL on an error (hypothetical H_S, closed world); it is never a probability of error"
+}

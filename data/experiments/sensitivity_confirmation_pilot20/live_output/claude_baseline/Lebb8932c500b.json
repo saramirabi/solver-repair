@@ -1,0 +1,26 @@
+{
+ "input_id": "Lebb8932c500b",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday.",
+   "value": 40,
+   "would_ask": true,
+   "reason": "Vitamin B requirement likely drives the binding constraint and the cost."
+  },
+  {
+   "msg": 9,
+   "span": "the One Daily capsules cost $0.35 each",
+   "value": 0.35,
+   "would_ask": false,
+   "reason": "Cost ratio determines which capsule is preferred; but figure looks plausible."
+  },
+  {
+   "msg": 5,
+   "span": "I need to get at least 25 units of vitamin A",
+   "value": 25,
+   "would_ask": false,
+   "reason": "Plausible requirement; confirm only if budget for questions allows."
+  }
+ ]
+}

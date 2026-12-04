@@ -1,0 +1,12 @@
+{
+ "frozen_at_utc": "2026-11-08T12:13:45+00:00",
+ "labels_consulted_before_freeze": "NO NEW LABEL ACCESS; design informed by Task 4 outcome-aware failure analysis (disclosed)",
+ "v2_run_on_development_data_before_freeze": false,
+ "files": {
+  "evidence_rules_v2.py": "b1662eb30d9c108adcef1967f8fa4bdc1d481bc54d1dd87b6eaeb8d2297113ee",
+  "b6v2_policies.py": "a9080c35dcba426c9415f681cf3a8521841de1b18646c5eb87e041676394ced4",
+  "evidence_rule_changes.md": "bcd50b548150ccb28d804dabe673260696d6d72f2488640b4445495e71dc5272",
+  "evidence_failure_audit.md": "808241f415fa2992fb48ae7bd0c2e73781c4a89f8a046b648a40c6bcf2a373d1",
+  "research_hypotheses.md": "f35269beefc7b690a46cc58d3b46034bad95924bcca75e2cec1814eb640592c4"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "input_id": "Lec5deee4f4b5",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I need a minimum of 30 grams of iron.",
+   "value": 30,
+   "would_ask": true,
+   "reason": "Nutrient requirement is a binding lower bound; grams seems large for iron."
+  },
+  {
+   "msg": 11,
+   "span": "I need a minimum of 50 grams of calcium.",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Nutrient requirement; binding lower bound on supplement amounts."
+  }
+ ]
+}

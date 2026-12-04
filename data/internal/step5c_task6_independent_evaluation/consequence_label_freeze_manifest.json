@@ -1,0 +1,26 @@
+{
+ "frozen_at_utc": "2026-11-09T09:38:52+00:00",
+ "stage": "consequence labels frozen BEFORE any join with policy predictions",
+ "files": {
+  "consequence_labels_300.jsonl": "c977622c12eeb07fbb0265acab0f0ce2f0e32ecdd4c8dd558ac8bef6fe22e032",
+  "label_validation_results.json": "c63cb1fe4f1154b2f17d434539acbd484069919deb3637cf3e293218c65529bd",
+  "mathematical_consequence_audit.json": "f1bf82862a01d1c4135643bc53770cccdbb5278a9277786353109c83b9678075",
+  "solver_provenance.json": "2c9bcedf2db45a2c3b7eb4b49409892a04ff86e242160eb2d0c298671d0c8625",
+  "unresolved_cases.md": "400b71b9fa98932621c20e1ce6e33f9a0b1b82551d32a134c255ef84b04a2db4",
+  "label_access_control_audit.json": "2acea7a3197068314d493acef50593149b61fa36f692998a254f06425aab177f",
+  "human_math_audit_package.csv": "4c00290b0486981ca96607bc53fb3bfc589cef2ae040bc93ecad048139fa84f0",
+  "labelling/output/consequence_labels_300.jsonl": "2bd7ac667f6fef4a950a04f0bbc291207921cefde99c81dcebba73cf1ff6f9e8",
+  "labelling/output/independent_check_300.jsonl": "35c07f53cc5cfdb3f3458b6689cd83581241ff26ba87425c17c90b1933ffffea",
+  "labelling/output/clean_controls_300.json": "08f0ad580d1479b81aced22e34ade7fe1466bf48f04918a0a6dbafba777b78ec",
+  "labelling/output/label_access_log.json": "fe307892b1634c218789d7f80ccdfe9e43cacbba7dbe386a5d646c71dda85ca4",
+  "labelling/output/solver_provenance.json": "2c9bcedf2db45a2c3b7eb4b49409892a04ff86e242160eb2d0c298671d0c8625"
+ },
+ "code": {
+  "labelling/label_generator.py": "3353e7be8f002a562e247313199d0ca62b49971bf28dba9fde6ab51cd8fbd651",
+  "labelling/independent_check.py": "f0f9aa2f76f12fbe2f639169e83aa5318e9719964821a124447b842ed2c60dd8",
+  "t3a_build_label_inputs.py": "e38a2327d4c57e033049d322068ca0809e2b24b1af493ec951a8d5314acbe74e",
+  "t4_validate_freeze_labels.py": "205125e2c86baa3495f8e60f6c6ab97e2dab91d340ecdc0f2eb5390a5aa5d810"
+ },
+ "unresolved_count": 3,
+ "human_math_audit": "PENDING (package prepared; no human audit performed)"
+}

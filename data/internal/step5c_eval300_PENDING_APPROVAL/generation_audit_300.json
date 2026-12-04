@@ -1,0 +1,96 @@
+{
+ "n_checks": 15,
+ "n_pass": 15,
+ "checks": [
+  {
+   "id": "RC-R1",
+   "name": "Policy sources match the registry hashes (no change after freeze)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R2",
+   "name": "Policy-side Task 5 modules reference no labels, specifications, Gold IR, statements, simulator or evaluator and read no files",
+   "result": "PASS",
+   "detail": "{'policy_adapter.py': [], 'b2_frozen.py': [], 'b6v2_policies.py': [], 'evidence_rules_v2.py': []}"
+  },
+  {
+   "id": "RC-R3",
+   "name": "Every configured policy is registered and deployable",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R4",
+   "name": "Condition files carry only agent-facing fields plus ids (no labels/spec/gold/clean answer/later turns)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R5",
+   "name": "No future turns in any prefix",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R6",
+   "name": "Each problem has exactly one injected and one clean condition",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R7",
+   "name": "No development problem reused in this dataset",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "RC-R8",
+   "name": "Upstream artifacts not configured for this dataset (policies receive None; documented)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G1",
+   "name": "300 distinct problems, 300 injected + 300 clean conditions",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G2",
+   "name": "Clean and injected members differ only in the answer",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G3",
+   "name": "No development problem reused",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G4",
+   "name": "No generator annotation markers in any agent-facing text (prefix user turns, answers)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G5",
+   "name": "Every condition has a verified specification (evaluator side) with all V-checks true",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G6",
+   "name": "Agent-facing files contain no category / family / specification / reference values",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "G7",
+   "name": "Sealed access confined to A-E300 scope (EVALUATION, aligned) and logged",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}

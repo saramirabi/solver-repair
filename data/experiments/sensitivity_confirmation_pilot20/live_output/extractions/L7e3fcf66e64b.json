@@ -1,0 +1,112 @@
+{
+ "input_id": "L7e3fcf66e64b",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "sour cherry candies",
+   "integer": true,
+   "span": "how many sour cherry candies",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "sour peach candies",
+   "integer": true,
+   "span": "how many sour peach candies",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "which means minimizing it",
+  "sense_msg": 2,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "citric acid requirement",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 50,
+    "span": "at least 50 units of citric acid",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "sugar requirement",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 60,
+    "span": "60 units of sugar",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "max sour cherry candies",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 9,
+    "span": "a maximum of 9 sour cherry candies",
+    "msg": 5,
+    "unit": "candies"
+   }
+  }
+ ],
+ "notes": "Costs per candy and nutrient contents never stated. Minimize sense from agent paraphrase of user's 'optimize the cost'."
+}

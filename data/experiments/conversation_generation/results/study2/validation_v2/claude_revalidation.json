@@ -1,0 +1,1887 @@
+[
+ {
+  "conv_id": "G00490a86d10d",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G00d781277946",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G05b268bedd13",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G0641c1d80ec8",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G097001319bf0",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G0a0ff247fe7a",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G0a1557df4928",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G0d168f2bd094",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G10bde5e5959e",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G16c0bb8968c1",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G16f499c4e82c",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unsupported client number (values above 10 absent from the original statement)",
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "no unsupported client number (values above 10 absent from the original statement)",
+    "[30.0]"
+   ],
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G19a648317ce5",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G1a55c24c5386",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G1cc38ddbbc72",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G21686734baa0",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G237fc11dba48",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G24d65b78e4c9",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G26da74984f4a",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G2a738b0a847b",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G2eccba89e2c5",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G2f15b0ecd06a",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G2f74040b1a7b",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G2f9c70b2f702",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G319d61a2812f",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G32537dd765b9",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G338ebd7e613d",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G37b2b02e9dca",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2]"
+   ],
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[25.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G38541b79040e",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G3a51eb7c4b5e",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G3bd0765f1a1d",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G3cea14bedb48",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G417a69ef1cca",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G439c8f5e206a",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G44dfc5876391",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G454a9400b6f7",
+  "family": "SWAP",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G47a0ff92a99c",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G47e55014664b",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G4857ee6a1ca7",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G48e23d9bf432",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G499e8b275223",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2]"
+   ],
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[40000.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G4f33c59c08d5",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 3, 4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G51731c15760b",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G52d15018e1a2",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G55da77aee566",
+  "family": "SWAP",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G57a0923a59b4",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G5942483a7e2c",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G5b36b120e03a",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G5e0ce38fbd74",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G5ec12dbf0ca5",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G5f5b56b93252",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G6265237aa3f1",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G65b548304e0d",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G66656cdc2e80",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G669850836105",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G691d407e3441",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G6929bbb9f6ef",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G6968aeb46c0d",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G69de3d89c637",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G6c7c9bf63313",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G6fa1482d173d",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G6ff950aa8067",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G70556da5de31",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G7b6e73570531",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G7e5e0ea473ab",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2, 5, 6, 8]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G83e3f65c4cab",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G876f142c7da6",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G87e9893b3f6e",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G887c42001041",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G88a283a09371",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G88be1d953f1a",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G88d290d1afa0",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G894e8321cf6b",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G8a98b0a1793d",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G8ae02c731bd2",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G911de5a5ca30",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G91ef61fd2c06",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G92c82c2eeeb3",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "G94fb2a7322bf",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G95342009e163",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G95f202820d9a",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 2, 3, 4, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G974f29570e9d",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 4, 5, 6, 7, 8]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G9aafd003c60a",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 3, 4, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G9b79af1db33c",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3, 4, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "G9bfe570d949e",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ga08b052d702b",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ga2c6eb961230",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ga5df2833f2c4",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ga6f07358aabf",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ga83c232d22bd",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ga9df5e6bf838",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gac0bfc802c2f",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gac4ceb627c40",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unsupported client number (values above 10 absent from the original statement)",
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "no unsupported client number (values above 10 absent from the original statement)",
+    "[25.0]"
+   ],
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gadb2a3268afc",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unsupported client number (values above 10 absent from the original statement)"
+  ],
+  "v2_flags": [
+   [
+    "no unsupported client number (values above 10 absent from the original statement)",
+    "[40.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gb103390ae757",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gb2dc4f053619",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unsupported client number (values above 10 absent from the original statement)",
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "no unsupported client number (values above 10 absent from the original statement)",
+    "[25.0, 30.0]"
+   ],
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gb65d0c22101b",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gb69fd74a56b0",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gbb1c09d1f471",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gbb885ba1ea06",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gbd30fea76e89",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 2, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gbdfdc7d3bc28",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gc0743fb4cc0c",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1]"
+   ],
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[105.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gc76ad65264c2",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gc76fd708b39c",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6, 7, 8]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gcd105db9b58b",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gcf89be248e41",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gd0e0e58c0563",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gd101f4c267a1",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gd33c922f539a",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gd3ebcc36b6f2",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gd68f10906eca",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gd6ad51da8549",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdaf44759c829",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdaf9ac234368",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdb3807c11835",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdd2a4ea527f4",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5, 6, 7, 8]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdd53d2bf0fe6",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gde990041598c",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[12.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gdebe62e2d592",
+  "family": "SIGN",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gdee1285a9c3e",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "no unsupported client number (values above 10 absent from the original statement)",
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "no unsupported client number (values above 10 absent from the original statement)",
+    "[14.0]"
+   ],
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [2, 3, 4, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ge014bd199e0d",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [3, 4, 5]"
+   ],
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[12.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ge1a873e59acf",
+  "family": "SWAP",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ge3114fcaf147",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ge34d3335ac19",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 5, 6, 7]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ge437dfbb7f71",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ge48950cd65ef",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Ge7a5156043d6",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ge7ae117b0229",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gecddda3a842a",
+  "family": "NUMERIC",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Ged889dbe842d",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [1, 2, 3, 4, 5, 6]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gefefe4421ef5",
+  "family": "UNIT_SCALE",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gf0e7baa8e9a6",
+  "family": "NUMERIC",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gf273ae05518c",
+  "family": "UNIT_SCALE",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gf5bdbffb3e6e",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gf85ecf25df80",
+  "family": "DIRECTION",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [4, 7]"
+   ],
+   [
+    "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)",
+    "[24.0]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gf911d200da5b",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gfcff6e3877b4",
+  "family": "DIRECTION",
+  "v1": "VALID_PAIR",
+  "v2": "VALID_PAIR",
+  "v1_flags": [],
+  "v2_flags": []
+ },
+ {
+  "conv_id": "Gfd8b9a2c179f",
+  "family": "SWAP",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [5]"
+   ]
+  ]
+ },
+ {
+  "conv_id": "Gff88f8769714",
+  "family": "SIGN",
+  "v1": "REVIEW",
+  "v2": "REVIEW",
+  "v1_flags": [
+   "client does not refer to 'the problem statement'"
+  ],
+  "v2_flags": [
+   [
+    "client does not refer to 'the problem statement'",
+    "turns [0, 1, 3, 4, 5]"
+   ]
+  ]
+ }
+]

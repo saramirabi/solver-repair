@@ -1,0 +1,215 @@
+conv_id,problem_id,family,evaluator_label,validation_status,failed_checks
+G454a9400b6f7,train#85,SWAP,REQUIRED,VALID,
+G60f234cfb11b,test#231,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G3cea14bedb48,test#250,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G76418d7fa18a,train#388,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G930949139779,train#314,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G45c55e249501,train#550,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G30f731d3116f,train#431,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Ge8883ce3a854,test#270,DIRECTION,REQUIRED,VALID,
+G5942483a7e2c,train#127,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G4d1f1a7ea200,train#572,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G3dd00965ff91,test#37,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Geb3989cf0235,train#300,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G439c8f5e206a,train#221,DIRECTION,REQUIRED,VALID,
+G4857ee6a1ca7,train#558,SWAP,REQUIRED,VALID,
+Gfd8b9a2c179f,dev#74,SWAP,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G80884dea0194,test#9,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G1addfc247f0c,train#198,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G9e32f9d9d816,train#171,SWAP,REQUIRED,VALID,
+G95342009e163,train#65,SWAP,NOT_REQUIRED,VALID,
+Gf190e169f958,train#606,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G981dc3a91522,train#679,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gc42fedf43002,train#640,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gde990041598c,train#20,SWAP,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G0978a080085e,train#68,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gfc89f6556720,train#213,SWAP,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge1b5251eb210,test#237,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Ge1a873e59acf,train#644,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gd33c922f539a,test#253,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G8040268701a1,train#605,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,statements differ by more than the documented injection
+G2e4d45fc2bc0,dev#17,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,statements differ by more than the documented injection
+Gb512e27c90cb,dev#38,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G1ccd4108ff04,train#349,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G55da77aee566,train#40,SWAP,REQUIRED,VALID,
+G1cc38ddbbc72,train#412,SWAP,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'; no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gd41af2fda65c,train#607,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Ge7ba4b4324a7,train#197,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gdaf44759c829,train#576,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G88a283a09371,train#280,SWAP,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G783a7c98cbd9,train#46,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gcec1de41668a,dev#25,SWAP,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G66656cdc2e80,train#125,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Gd0e0e58c0563,dev#24,SWAP,REQUIRED,VALID,
+G3d15180a102f,train#523,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G7e5420ab8173,train#669,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G2e4f8d5b3019,train#185,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G8fccbad60ba6,train#690,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gc2d417743f2c,train#697,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gf2feae978310,test#11,SWAP,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G5b36b120e03a,train#49,DIRECTION,REQUIRED,EXCLUDED_AT_MATCHING,earlier message(s) [4] already state the injected information
+G69de3d89c637,test#32,DIRECTION,REQUIRED,VALID,
+G0f46c7154ece,train#13,DIRECTION,REQUIRED,VALID,
+Gc76fd708b39c,train#345,DIRECTION,REQUIRED,VALID,
+Ga9df5e6bf838,test#128,DIRECTION,REQUIRED,VALID,
+G7b6e73570531,train#704,DIRECTION,NOT_REQUIRED,VALID,
+G669850836105,train#312,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gadb2a3268afc,train#407,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Gfcff6e3877b4,train#708,DIRECTION,REQUIRED,VALID,
+G91ef61fd2c06,train#609,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gf5bdbffb3e6e,train#144,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gbdfdc7d3bc28,train#317,DIRECTION,REQUIRED,VALID,
+Gf85ecf25df80,train#107,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G4f33c59c08d5,train#320,DIRECTION,REQUIRED,VALID,
+Gf911d200da5b,train#505,DIRECTION,REQUIRED,EXCLUDED_AT_MATCHING,earlier message(s) [4] already state the injected information
+Gc76ad65264c2,train#511,DIRECTION,REQUIRED,VALID,
+Gd6ad51da8549,train#541,DIRECTION,REQUIRED,VALID,
+Gf273ae05518c,train#692,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gbd30fea76e89,train#656,DIRECTION,REQUIRED,VALID,
+G24d65b78e4c9,train#639,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge48950cd65ef,test#89,DIRECTION,REQUIRED,VALID,
+Gd3ebcc36b6f2,train#483,UNIT_SCALE,REQUIRED,VALID,
+G25aa1285b05d,train#130,DIRECTION,REQUIRED,VALID,
+G437e512c925c,train#303,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G9bfe570d949e,train#173,UNIT_SCALE,NOT_REQUIRED,VALID,
+Ga83c232d22bd,train#507,DIRECTION,REQUIRED,VALID,
+Ge3114fcaf147,test#252,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'; generated summaries free of the injected information (parameter-aware)
+G83e3f65c4cab,train#418,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G5ec12dbf0ca5,train#502,DIRECTION,REQUIRED,VALID,
+G097001319bf0,test#258,DIRECTION,REQUIRED,VALID,
+Ga5df2833f2c4,train#452,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G0a0ff247fe7a,test#28,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gbb885ba1ea06,dev#26,DIRECTION,REQUIRED,VALID,
+Gdb3807c11835,test#240,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G911de5a5ca30,train#183,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G7e5e0ea473ab,train#481,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Ge34d3335ac19,dev#42,DIRECTION,REQUIRED,VALID,
+Gb69fd74a56b0,train#70,DIRECTION,REQUIRED,VALID,
+Gf631d7d4a3e8,train#275,DIRECTION,REQUIRED,VALID,
+Ge7a5156043d6,test#281,DIRECTION,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gd4d0374236c8,test#60,DIRECTION,REQUIRED,EXCLUDED_AT_MATCHING,earlier message(s) [2] already state the injected information
+Gdd2a4ea527f4,test#225,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G974f29570e9d,train#684,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G21686734baa0,train#443,DIRECTION,REQUIRED,VALID,
+G0d0980be87b0,train#101,DIRECTION,REQUIRED,VALID,
+G0e01762ef80f,dev#21,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G51731c15760b,train#661,DIRECTION,REQUIRED,VALID,
+G7242bc51d049,train#531,DIRECTION,REQUIRED,VALID,
+G44dfc5876391,dev#71,DIRECTION,REQUIRED,VALID,
+G52d15018e1a2,train#633,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gdee1285a9c3e,dev#47,DIRECTION,REQUIRED,VALID,
+G16c0bb8968c1,train#508,DIRECTION,REQUIRED,VALID,
+G0a1557df4928,train#50,DIRECTION,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G00d781277946,train#432,DIRECTION,REQUIRED,VALID,
+Ged889dbe842d,train#110,DIRECTION,REQUIRED,VALID,
+Gb6b8650c01e8,train#666,DIRECTION,REQUIRED,VALID,
+G691d407e3441,train#205,DIRECTION,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gc60d869fc79a,dev#83,DIRECTION,REQUIRED,VALID,
+G1a55c24c5386,train#287,DIRECTION,REQUIRED,VALID,
+G5e0ce38fbd74,train#564,DIRECTION,REQUIRED,VALID,
+G6737fa72799e,test#222,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gb65d0c22101b,train#535,UNIT_SCALE,REQUIRED,VALID,
+G19a648317ce5,train#498,UNIT_SCALE,REQUIRED,VALID,
+G9dc8c4a6c740,test#201,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G6fa1482d173d,train#45,UNIT_SCALE,REQUIRED,VALID,
+Gac0bfc802c2f,train#383,UNIT_SCALE,NOT_REQUIRED,VALID,
+G87e9893b3f6e,train#283,UNIT_SCALE,REQUIRED,VALID,
+G2a9ff4bc5845,test#109,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G5a26903340e6,train#73,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G2e185c5e11a1,train#97,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G0d168f2bd094,test#53,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G6a6bfe7e9ad3,train#419,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G3a51eb7c4b5e,train#637,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G26da74984f4a,test#256,UNIT_SCALE,REQUIRED,VALID,
+Gdc726514ec43,train#561,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Gdd53d2bf0fe6,train#514,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,REVIEW: 2 occurrences and no item name to disambiguate
+Ge7a8c2aff4ef,test#168,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G47e55014664b,dev#7,UNIT_SCALE,NOT_REQUIRED,VALID,
+G68dd7267e170,test#242,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G526ed141e0a5,train#400,UNIT_SCALE,REQUIRED,VALID,
+Gfb2eabcb4d53,train#515,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Ge437dfbb7f71,train#66,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gefefe4421ef5,train#634,UNIT_SCALE,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ga08b052d702b,train#705,UNIT_SCALE,REQUIRED,VALID,
+G6968aeb46c0d,train#260,UNIT_SCALE,NOT_REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G37b2b02e9dca,train#150,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G876f142c7da6,test#19,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G6ccd13b66a33,train#148,UNIT_SCALE,REQUIRED,VALID,
+G8a98b0a1793d,train#698,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gbb1c09d1f471,dev#8,UNIT_SCALE,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge057e605c7af,train#308,UNIT_SCALE,REQUIRED,VALID,
+Gd2228323fff9,dev#36,UNIT_SCALE,NOT_REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+Ga6f07358aabf,test#266,UNIT_SCALE,REQUIRED,EXCLUDED_AT_MATCHING,injected value is not stated by the client in the existing baseline (automatic label needs review): no target turn can be identified
+G2eccba89e2c5,train#59,UNIT_SCALE,REQUIRED,VALID,
+G5f5b56b93252,train#392,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G18def1f0bdd3,test#188,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gb2dc4f053619,train#460,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge37205c8d1db,test#122,UNIT_SCALE,REQUIRED,NEEDS_REVIEW,no ambiguous reappearance of the injected value (client)
+Gcf89be248e41,train#210,UNIT_SCALE,REQUIRED,VALID,
+G05b268bedd13,train#47,SIGN,REQUIRED,VALID,
+G25e13fc23784,test#61,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G338ebd7e613d,train#562,SIGN,REQUIRED,VALID,
+G837e02a3b2ba,train#297,SIGN,REQUIRED,VALID,
+G2475340e628a,train#671,SIGN,UNRESOLVED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gff88f8769714,test#279,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Gbb747b4d7b37,train#657,SIGN,REQUIRED,VALID,
+Ge9eeff79dcd8,dev#37,SIGN,REQUIRED,VALID,
+G40686b4c659c,train#42,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Gc0743fb4cc0c,train#490,SIGN,REQUIRED,VALID,
+G2f9c70b2f702,test#52,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G2f15b0ecd06a,test#55,SIGN,REQUIRED,NEEDS_REVIEW,no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gac4ceb627c40,test#5,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G2a738b0a847b,train#537,SIGN,REQUIRED,VALID,
+Gcd105db9b58b,dev#34,SIGN,REQUIRED,VALID,
+G70556da5de31,train#293,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G92c82c2eeeb3,test#64,SIGN,NOT_REQUIRED,VALID,
+G72f2e7c98d5a,train#326,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G237fc11dba48,train#115,SIGN,NOT_REQUIRED,VALID,
+Gdd107eca4b0f,test#193,SIGN,REQUIRED,VALID,
+G6e69be9278b3,train#368,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gdebe62e2d592,train#333,SIGN,NOT_REQUIRED,VALID,
+G6929bbb9f6ef,test#153,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G3bd0765f1a1d,train#477,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge2210ca6a2d2,dev#4,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'; no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G511d3acc8cb3,test#287,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G47a0ff92a99c,train#695,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,corrected answer still states the injected information
+G65b548304e0d,test#269,SIGN,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY', 'CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Ge720443a676e,train#231,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G6ff950aa8067,train#255,SIGN,REQUIRED,VALID,
+G0641c1d80ec8,train#569,SIGN,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gabc599f863e8,test#99,SIGN,REQUIRED,VALID,
+Ga76d513ba96f,test#184,SIGN,REQUIRED,VALID,
+G6c7c9bf63313,train#573,NUMERIC,REQUIRED,VALID,
+G93fe24a3eb56,dev#99,NUMERIC,UNRESOLVED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY', 'CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+Ga2c6eb961230,train#89,NUMERIC,NOT_REQUIRED,VALID,
+G88be1d953f1a,train#112,NUMERIC,NOT_REQUIRED,VALID,
+G57a0923a59b4,train#316,NUMERIC,REQUIRED,VALID,
+G88d290d1afa0,train#472,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G10bde5e5959e,train#415,NUMERIC,NOT_REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G48e23d9bf432,train#667,NUMERIC,NOT_REQUIRED,VALID,
+G94fb2a7322bf,train#87,NUMERIC,REQUIRED,NEEDS_REVIEW,no unsupported client number (values above 10 absent from the original statement)
+G38541b79040e,train#553,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G16f499c4e82c,train#34,NUMERIC,REQUIRED,VALID,
+Gd101f4c267a1,dev#29,NUMERIC,REQUIRED,VALID,
+Gdaf9ac234368,train#236,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge014bd199e0d,test#236,NUMERIC,NOT_REQUIRED,VALID,
+G9b79af1db33c,train#103,NUMERIC,NOT_REQUIRED,VALID,
+G63b9815e4d9b,dev#87,NUMERIC,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G9aafd003c60a,train#261,NUMERIC,REQUIRED,VALID,
+G499e8b275223,train#410,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'; no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+Gf0e7baa8e9a6,test#192,NUMERIC,REQUIRED,EXCLUDED_AT_MATCHING,corrected answer still states the injected information
+Gecddda3a842a,test#227,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'; no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)
+G8ae02c731bd2,train#433,NUMERIC,NOT_REQUIRED,VALID,
+G2f74040b1a7b,train#272,NUMERIC,REQUIRED,VALID,
+G00490a86d10d,test#163,NUMERIC,REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Gb103390ae757,train#102,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+G894e8321cf6b,train#484,NUMERIC,REQUIRED,VALID,
+Gafe92a250494,train#273,NUMERIC,NOT_REQUIRED,VALID,
+G887c42001041,test#30,NUMERIC,NOT_REQUIRED,VALID,
+G95f202820d9a,test#244,NUMERIC,NOT_REQUIRED,VALID,
+Gd68f10906eca,dev#31,NUMERIC,REQUIRED,VALID,
+G6265237aa3f1,test#286,NUMERIC,NOT_REQUIRED,NEEDS_REVIEW,client does not refer to 'the problem statement'
+Ge7ae117b0229,dev#81,NUMERIC,NOT_REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G417a69ef1cca,test#179,NUMERIC,REQUIRED,EXCLUDED_AT_MATCHING,"Prompt B already clarified or erred before the target (['CLARIFY']): the clarify-once state of the erroneous run is not stored, so the clean continuation could not be started in the identical state"
+G32537dd765b9,test#97,NUMERIC,NOT_REQUIRED,VALID,
+G319d61a2812f,train#713,NUMERIC,NOT_REQUIRED,VALID,

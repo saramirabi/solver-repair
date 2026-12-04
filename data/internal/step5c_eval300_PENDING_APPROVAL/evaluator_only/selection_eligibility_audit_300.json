@@ -1,0 +1,46 @@
+{
+ "protocol": "sample_selection_protocol.md P1-P6 (Task 5, frozen)",
+ "funnel": {
+  "P1_pass_conversations": 791,
+  "P2_excluded_overlap_with_authorised": 0,
+  "P4_excluded_gold_not_optimal": 35,
+  "P4_excluded_gold_conversion_failed": 4,
+  "problems_after_P1_P4": 738,
+  "P5_excluded_no_eligible_site": 15,
+  "eligible_problems_frame": 723
+ },
+ "site_rule_exclusions": {
+  "E2_opening_or_no_question": 486,
+  "E5_no_quantity_no_sense": 1769,
+  "E1_turn_carries_injection_annotation": 718,
+  "E4_quantity_unmatched_or_ambiguous": 866,
+  "E3_hedged_answer": 533,
+  "E6_two_quantities_same_occurrence": 3,
+  "E7_no_supported_single_occurrence_kind": 37
+ },
+ "near_duplicate": {
+  "method": "character 5-gram Jaccard vs the 100 development statements",
+  "threshold": 0.8,
+  "max_similarity_distribution": {
+   "max": 0.6838,
+   "n_ge_0.5": 20,
+   "n_ge_0.8": 0
+  }
+ },
+ "category_site_frequency": {
+  "OBJECTIVE_SENSE": 502,
+  "RHS_RESOURCE_LIMIT": 1342,
+  "MULTI_PARAMETER": 1177,
+  "OBJECTIVE_COEFFICIENT": 1033,
+  "CONSTRAINT_COEFFICIENT": 1018,
+  "VARIABLE_BOUND": 357
+ },
+ "problems_supporting_category": {
+  "OBJECTIVE_COEFFICIENT": 469,
+  "CONSTRAINT_COEFFICIENT": 317,
+  "RHS_RESOURCE_LIMIT": 609,
+  "VARIABLE_BOUND": 186,
+  "OBJECTIVE_SENSE": 434,
+  "MULTI_PARAMETER": 618
+ }
+}

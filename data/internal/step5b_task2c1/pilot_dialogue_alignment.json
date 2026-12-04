@@ -1,0 +1,850 @@
+{
+ "pilot_lines": [
+  5,
+  33,
+  72,
+  282,
+  313,
+  377,
+  391,
+  616,
+  654,
+  43,
+  462,
+  251,
+  674
+ ],
+ "problems": [
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 5,
+   "hash_id": "-530221061",
+   "vars": [
+    "stocks",
+    "options",
+    "security swaps",
+    "futures"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "5",
+     "score": 1.0
+    },
+    {
+     "source": "gpt",
+     "split": "-",
+     "id": "5",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "5",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement5.json",
+     "sha256": "5dec0eedafd93b63c9a9872c77f01cbf7a292eab518653837fe2b100ffb7eb4c",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 77,
+       "score": 0.393
+      },
+      "margin": 0.607
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 4,
+      "CANDIDATE_MODEL_ANSWER": 5
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 8,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    },
+    {
+     "source": "gpt",
+     "split": "-",
+     "dialogue_id": "5",
+     "file": "GPT_Dialogues-main/Conversation_ProblemStatement5.txt",
+     "sha256": "6d2daa28a040447705cc3c3e5d2dcf4707a85e5e8ccb57c5f219ccfae907acc4",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "file Conversation_ProblemStatement{N}.txt for N=1..20 (Steps 2-3)",
+      "pds_statement_exact_match": null,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 92,
+       "score": 0.429
+      },
+      "margin": 0.571
+     },
+     "n_client_turns": 10,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 3,
+      "CANDIDATE_MODEL_ANSWER": 5,
+      "AMBIGUOUS_ANSWER": 1,
+      "CORRECTION_OR_REPAIR": 1
+     },
+     "correctness_counts": {
+      "NO_USABLE_ANNOTATION": 9,
+      "INCORRECT_INJECTED_ONLY": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 1,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 19,
+    "candidate_model_answers": 10,
+    "annotated_incorrect_answers": 2,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 33,
+   "hash_id": "-1880270232",
+   "vars": [
+    "algebra questions",
+    "calculus questions"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "33",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "33",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement33.json",
+     "sha256": "26d3bfc842daa39cf22dbb696c8080e5c753df1adc628ab88266a64ebffb89e6",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 198,
+       "score": 0.375
+      },
+      "margin": 0.625
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 3,
+      "CANDIDATE_MODEL_ANSWER": 5,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 8,
+      "INCORRECT_INJECTED_VALIDATOR_DISAGREES": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 9,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 72,
+   "hash_id": "688677284",
+   "vars": [
+    "chocolate",
+    "blueberry muffins"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "72",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "72",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement72.json",
+     "sha256": "2223c8dca136cca75957cdb36c4f6bcd8f9b1d3ecc25d56b6972be42b53d7524",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "train",
+       "line": 233,
+       "score": 0.393
+      },
+      "margin": 0.607
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 13,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 5,
+      "CANDIDATE_MODEL_ANSWER": 8
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 12,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 13,
+    "candidate_model_answers": 8,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 282,
+   "hash_id": "149055541",
+   "vars": [
+    "apple industry",
+    "orange industry",
+    "pear industry",
+    "banana industry"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "282",
+     "score": 0.75
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "282",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement282.json",
+     "sha256": "5921f2cdcb1efd9bfa975ebb9c0f69899e998a312c1b11e3c006dab6ca3b30f5",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 0.75,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 4,
+       "score": 0.6
+      },
+      "margin": 0.15
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 6,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 1,
+      "CANDIDATE_MODEL_ANSWER": 5
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 5,
+      "INCORRECT_INJECTED_VALIDATOR_DISAGREES": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 6,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 1,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 313,
+   "hash_id": "1666945837",
+   "vars": [
+    "maple syrup",
+    "maple candy"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "313",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "313",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement313.json",
+     "sha256": "658107a82c1a49ebca78c528365aac18f7faf384b0a76801481d7db54cb0e7d5",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 15,
+       "score": 0.55
+      },
+      "margin": 0.45
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "CANDIDATE_MODEL_ANSWER": 6,
+      "NON_MODEL_ANSWER": 2,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 8,
+      "INCORRECT_INJECTED_VALIDATOR_DISAGREES": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 9,
+    "candidate_model_answers": 6,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 377,
+   "hash_id": "2021781166",
+   "vars": [
+    "waiters",
+    "managers"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "377",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "377",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement377.json",
+     "sha256": "6f611d57f695c85548883f00741c4085940b14e3cd64662bb9ee7eb273a04b6c",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "train",
+       "line": 15,
+       "score": 0.35
+      },
+      "margin": 0.65
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 8,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 3,
+      "CANDIDATE_MODEL_ANSWER": 5
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 7,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 8,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 1,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 391,
+   "hash_id": "-974682365",
+   "vars": [
+    "Shio ramen",
+    "Shoyu ramen"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "391",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "391",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement391.json",
+     "sha256": "7d57183473fc96589e300c4f9974d0b60fc4bc590c80a25d5be764fb60f3c2cb",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 35,
+       "score": 0.5
+      },
+      "margin": 0.5
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 2,
+      "CANDIDATE_MODEL_ANSWER": 6,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 7,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1,
+      "UNCERTAIN_VALIDATOR_ONLY_INCORRECT": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 9,
+    "candidate_model_answers": 6,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 616,
+   "hash_id": "877479920",
+   "vars": [
+    "burgers",
+    "sandwiches"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "616",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "616",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement616.json",
+     "sha256": "c80a0ec252e223c475000057200a5b948ef32cbab2595c3bee9a3bcd41afe0fb",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 92,
+       "score": 0.571
+      },
+      "margin": 0.429
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 13,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 7,
+      "CANDIDATE_MODEL_ANSWER": 5,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 12,
+      "INCORRECT_INJECTED_VALIDATOR_DISAGREES": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 13,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 654,
+   "hash_id": "919309131",
+   "vars": [
+    "researchers",
+    "developers"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "654",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "654",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement654.json",
+     "sha256": "69d10110e0c6598d6aa8284e312c2815f975247b664063334165556bfbe028ba",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 172,
+       "score": 0.45
+      },
+      "margin": 0.55
+     },
+     "local_repo_copy": "byte-identical",
+     "n_client_turns": 7,
+     "category_counts": {
+      "CANDIDATE_MODEL_ANSWER": 5,
+      "AMBIGUOUS_ANSWER": 1,
+      "NON_MODEL_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 6,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 7,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 43,
+   "hash_id": "1615543212",
+   "vars": [
+    "concerts",
+    "cinema"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "43",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "43",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement43.json",
+     "sha256": "17bcef3d5d49f6a6a5ff7c299a809113e835433546db730a5dfbb6efb100e276",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 185,
+       "score": 0.417
+      },
+      "margin": 0.583
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 3,
+      "CANDIDATE_MODEL_ANSWER": 6
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 8,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 9,
+    "candidate_model_answers": 6,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 1,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 462,
+   "hash_id": "1094773395",
+   "vars": [
+    "social media",
+    "television"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "462",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "462",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement462.json",
+     "sha256": "a72534558a892ba2535e416f73ad1fce53d41c02591e12ef456e41620da3e86c",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 35,
+       "score": 0.667
+      },
+      "margin": 0.333
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 9,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 3,
+      "AMBIGUOUS_ANSWER": 1,
+      "CANDIDATE_MODEL_ANSWER": 5
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 7,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1,
+      "UNCERTAIN_VALIDATOR_ONLY_INCORRECT": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 9,
+    "candidate_model_answers": 5,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 251,
+   "hash_id": "48357637",
+   "vars": [
+    "lake 1",
+    "lake 2"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "251",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "251",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement251.json",
+     "sha256": "0821588cba66545063b3f539779d75b8baeb1d3153b54b36239fc790bb961921",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "train",
+       "line": 228,
+       "score": 0.786
+      },
+      "margin": 0.214
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 12,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 5,
+      "CANDIDATE_MODEL_ANSWER": 6,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 11,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 12,
+    "candidate_model_answers": 6,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  },
+  {
+   "nl4opt_split": "train",
+   "nl4opt_line": 674,
+   "hash_id": "-1329470525",
+   "vars": [
+    "Starry Mountain",
+    "Frosty Hills"
+   ],
+   "pds_statement_exact_match": true,
+   "corpus_search_hits": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "id": "674",
+     "score": 1.0
+    }
+   ],
+   "conversations": [
+    {
+     "source": "gemini",
+     "split": "train",
+     "dialogue_id": "674",
+     "file": "Gemini_Opt_Dialogues-main/LP/train/dialogues/Conversation_ProblemStatement674.json",
+     "sha256": "4321b9a2891904f2c5def3ed5b84a7d96633047f23b6b5ef53beb73158db7efe",
+     "alignment_status": "ALIGNED_VERIFIED",
+     "evidence": {
+      "id_rule": "generator order: Gemini train file N <- pds.txt Problem N",
+      "pds_statement_exact_match": true,
+      "content_score_vs_official": 1.0,
+      "content_rank_among_1101_official_docs": 1,
+      "runner_up": {
+       "split": "test",
+       "line": 35,
+       "score": 0.5
+      },
+      "margin": 0.5
+     },
+     "local_repo_copy": "differs",
+     "n_client_turns": 18,
+     "category_counts": {
+      "NON_MODEL_ANSWER": 10,
+      "CANDIDATE_MODEL_ANSWER": 7,
+      "AMBIGUOUS_ANSWER": 1
+     },
+     "correctness_counts": {
+      "CORRECT_BY_VALIDATOR": 17,
+      "INCORRECT_INJECTED_CONFIRMED_BY_VALIDATOR": 1
+     }
+    }
+   ],
+   "summary": {
+    "gemini_dialogues_aligned": 1,
+    "gpt_dialogues_aligned": 0,
+    "conversations_uncertain": 0,
+    "total_qa_turns": 18,
+    "candidate_model_answers": 7,
+    "annotated_incorrect_answers": 1,
+    "annotated_incorrect_candidate_model_answers": 0,
+    "alignment_status": "ALIGNED_VERIFIED"
+   }
+  }
+ ]
+}

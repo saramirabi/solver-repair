@@ -1,0 +1,112 @@
+{
+ "input_id": "Le89d4038416e",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "sour cherry candies",
+   "integer": true,
+   "span": "how many sour cherry candies",
+   "msg": 3
+  },
+  {
+   "id": "x2",
+   "name": "sour peach candies",
+   "integer": true,
+   "span": "how many sour peach candies to use in the special mix",
+   "msg": 3
+  }
+ ],
+ "objective": {
+  "sense": "minimize",
+  "sense_span": "you mentioned you want to minimize cost",
+  "sense_msg": 4,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "minimum citric acid",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 50,
+    "span": "The special mix needs at least 50 units of citric acid",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "minimum sugar",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": ">=",
+   "rhs": {
+    "value": 60,
+    "span": "60 units of sugar",
+    "msg": 5,
+    "unit": "units"
+   }
+  },
+  {
+   "id": "c3",
+   "type": "bound",
+   "description": "maximum sour cherry candies",
+   "var": "x1",
+   "op": "<=",
+   "rhs": {
+    "value": 10,
+    "span": "we can only use a maximum of 10 sour cherry candies in the mixture",
+    "msg": 5,
+    "unit": "candies"
+   }
+  }
+ ],
+ "notes": "Cost per candy and citric acid/sugar content per candy not stated."
+}

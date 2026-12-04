@@ -1,0 +1,22 @@
+{
+ "runner_version": "evaluation_runner.1.0",
+ "dataset": "eval300",
+ "policies": [
+  "B0",
+  "B1",
+  "B2",
+  "CLAUDE",
+  "B4-S1",
+  "B4-S1+B2",
+  "B5-H",
+  "B6-E",
+  "B6-EC",
+  "B6-H",
+  "B6-E-v2",
+  "B6-EC-v2",
+  "B6-H-v2"
+ ],
+ "n_conditions": 600,
+ "registry_sha256": "afd55254279276fb0aad97fb2001d524ec58383e1bb0d4293380ac21b8960c72",
+ "config_sha256": "ac2db9e636e849fd10f7f8a516e5002be92f2044cb74aeab05b1b6d2a90f25c7"
+}

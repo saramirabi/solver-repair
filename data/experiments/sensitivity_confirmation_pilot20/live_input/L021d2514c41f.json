@@ -1,0 +1,56 @@
+{
+ "input_id": "L021d2514c41f",
+ "design": "A1",
+ "messages": [
+  {
+   "id": 0,
+   "speaker": "agent",
+   "text": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate an optimization problem you can use to make better decisions."
+  },
+  {
+   "id": 1,
+   "speaker": "user",
+   "text": "Hello! I have a vitamin supplementation business and I want to optimize my vitamin intake to minimize the cost."
+  },
+  {
+   "id": 2,
+   "speaker": "agent",
+   "text": "Okay, so you're trying to minimize the cost of your vitamin intake.  That's a great goal!  To help me understand how to set this up,  can you tell me what the different vitamin you can buy are?"
+  },
+  {
+   "id": 3,
+   "speaker": "user",
+   "text": "I can buy two different types of capsules: Special Formula and One Daily."
+  },
+  {
+   "id": 4,
+   "speaker": "agent",
+   "text": "Great!  And, how many of each capsule do you need to buy each day to meet your vitamin requirements?"
+  },
+  {
+   "id": 5,
+   "speaker": "user",
+   "text": "I need to get at least 25 units of vitamin A and 40 units of vitamin B everyday."
+  },
+  {
+   "id": 6,
+   "speaker": "agent",
+   "text": "Got it!  So, each capsule has a specific amount of vitamin A and vitamin B.  Can you tell me how much of each vitamin each type of capsule contains?"
+  },
+  {
+   "id": 7,
+   "speaker": "user",
+   "text": "Each Special Formula capsule has 4 units of vitamin A and 5 units of vitamin B.  One Daily capsules have 3 units of vitamin A and 7 units of vitamin B."
+  },
+  {
+   "id": 8,
+   "speaker": "agent",
+   "text": "Okay, and what are the costs of each capsule?"
+  },
+  {
+   "id": 9,
+   "speaker": "user",
+   "text": "The Special Formula capsules cost $0.50 each and the One Daily capsules cost $0.20 each."
+  }
+ ]
+}

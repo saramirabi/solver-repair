@@ -1,0 +1,57 @@
+{
+ "about": "share of conditions on which each method produces a mathematically supported result, by injection category (EVALUATION grouping only)",
+ "CONSTRAINT_COEFFICIENT": {
+  "n": 40,
+  "FULL": 14,
+  "SUBSYSTEM": 12,
+  "P_computed": 26,
+  "R_identifiable": 14,
+  "S_computed": 14,
+  "evidence": 3
+ },
+ "MULTI_PARAMETER": {
+  "n": 20,
+  "FULL": 4,
+  "SUBSYSTEM": 6,
+  "P_computed": 10,
+  "R_identifiable": 4,
+  "S_computed": 4,
+  "evidence": 4
+ },
+ "OBJECTIVE_COEFFICIENT": {
+  "n": 50,
+  "FULL": 14,
+  "SUBSYSTEM": 0,
+  "P_computed": 14,
+  "R_identifiable": 14,
+  "S_computed": 14,
+  "evidence": 1
+ },
+ "OBJECTIVE_SENSE": {
+  "n": 20,
+  "FULL": 4,
+  "SUBSYSTEM": 0,
+  "P_computed": 12,
+  "R_identifiable": 4,
+  "S_computed": 4,
+  "evidence": 5
+ },
+ "RHS_RESOURCE_LIMIT": {
+  "n": 50,
+  "FULL": 8,
+  "SUBSYSTEM": 16,
+  "P_computed": 24,
+  "R_identifiable": 8,
+  "S_computed": 8,
+  "evidence": 8
+ },
+ "VARIABLE_BOUND": {
+  "n": 20,
+  "FULL": 2,
+  "SUBSYSTEM": 8,
+  "P_computed": 10,
+  "R_identifiable": 2,
+  "S_computed": 2,
+  "evidence": 9
+ }
+}

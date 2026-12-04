@@ -1,0 +1,28 @@
+{
+ "coverage_before_task3_deterministic": {
+  "mapped": 138,
+  "of": 200
+ },
+ "coverage_after_b6": {
+  "with_any_answer_slot": 184,
+  "status_counts": {
+   "AMBIGUOUS": 16,
+   "MAPPED": 178,
+   "PARTIALLY_MAPPED": 6
+  },
+  "of": 200
+ },
+ "semantic_stage_cases": 62,
+ "semantic_validation_problems": 0,
+ "accuracy": "NOT ESTABLISHED: no independent human annotation exists. The role-agreement figure below compares the mapped parameter ROLE with the injection category of the problem (evaluator-side). It is a CONSISTENCY PROXY only, not mapping accuracy.",
+ "role_agreement_proxy": {
+  "1_deterministic|disagree": 4,
+  "1_deterministic|agree": 122,
+  "2_semantic|disagree": 2,
+  "2_semantic|agree": 41
+ },
+ "consequence_identifiable": {
+  "b6": 57,
+  "of": 200
+ }
+}

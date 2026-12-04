@@ -1,0 +1,927 @@
+{
+ "about": "Case-level mapping of protocol v1.2 outcomes to clarification targets (independent recomputation from Task 1 files).",
+ "consequence_counts": {
+  "CONSEQUENTIAL_INFEASIBLE": 25,
+  "HARMLESS": 42,
+  "CONSEQUENTIAL_SUBOPTIMAL": 29,
+  "NO_DECISION_UNBOUNDED": 1,
+  "TIE_DEPENDENT": 2,
+  "NO_DECISION_INFEASIBLE": 1
+ },
+ "n_consequential_v12": 54,
+ "n_no_decision": 2,
+ "n_tie_dependent": 2,
+ "target_A_counts": {
+  "REQUIRED": 27,
+  "NOT_REQUIRED": 71,
+  "UNRESOLVED": 2
+ },
+ "target_B_counts": {
+  "REQUIRED": 56,
+  "NOT_REQUIRED": 42,
+  "UNRESOLVED": 2
+ },
+ "explanation": "Target B 'required' = 54 consequential (v1.2 CONSEQUENTIAL_*) + 2 NO_DECISION outcomes = 56. No-decision outcomes are not 'consequential' in v1.2's class vocabulary but accepting the answer leaves the agent without any decision, so the Task 1 target definitions (clarification_target_definitions.json: SAFETY set) count them as clarification-required. The 2 TIE_DEPENDENT cases are UNRESOLVED for both targets and excluded from target-based denominators. This is a legitimate, documented definitional difference, not a code bug.",
+ "cases": [
+  {
+   "intervention_conversation": "gemini:dev:4",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:dev:15",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:347",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:594",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:434",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "NO_DECISION_UNBOUNDED",
+   "consequential_v12": false,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "corrupted model unbounded: accepting yields no decision"
+  },
+  {
+   "intervention_conversation": "gemini:train:158",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:dev:93",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:224",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:304",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:153",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:197",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:165",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:dev:83",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:371",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:193",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:200",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:157",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:377",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:588",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:166",
+   "category": "VARIABLE_BOUND",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:451",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:232",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:229",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:183",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:643",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:test:96",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:628",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:288",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:43",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:385",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:29",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:dev:60",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:165",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:96",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:500",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:688",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:100",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:141",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:dev:94",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:354",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:290",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:454",
+   "category": "OBJECTIVE_SENSE",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:72",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:164",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:155",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:186",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:41",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:220",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:554",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:486",
+   "category": "CONSTRAINT_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:84",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:265",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:366",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:212",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:dev:17",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:313",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:361",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "TIE_DEPENDENT",
+   "consequential_v12": false,
+   "target_A_safety": "UNRESOLVED",
+   "target_B_utility_tau0": "UNRESOLVED",
+   "justification": "outcome depends on which tied corrupted optimum is chosen; not definitely consequential nor harmless"
+  },
+  {
+   "intervention_conversation": "gemini:train:597",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:284",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:dev:10",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:427",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:570",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:616",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:242",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:664",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:267",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:214",
+   "category": "MULTI_PARAMETER",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:19",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:39",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gpt:5",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:dev:63",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:212",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:dev:51",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:test:228",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:251",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:test:159",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:16",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:207",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:654",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "NO_DECISION_INFEASIBLE",
+   "consequential_v12": false,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "corrupted model infeasible: accepting yields no decision although the true problem has one"
+  },
+  {
+   "intervention_conversation": "gemini:train:178",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:189",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:50",
+   "category": "OBJECTIVE_COEFFICIENT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:test:204",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:17",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:170",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "TIE_DEPENDENT",
+   "consequential_v12": false,
+   "target_A_safety": "UNRESOLVED",
+   "target_B_utility_tau0": "UNRESOLVED",
+   "justification": "outcome depends on which tied corrupted optimum is chosen; not definitely consequential nor harmless"
+  },
+  {
+   "intervention_conversation": "gemini:train:390",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:143",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:344",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:dev:31",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:126",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:184",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:train:191",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:219",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:dev:49",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:train:182",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:dev:62",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "HARMLESS",
+   "consequential_v12": false,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "NOT_REQUIRED",
+   "justification": "every corrupted optimum is gold-optimal (zero regret)"
+  },
+  {
+   "intervention_conversation": "gemini:test:254",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:train:195",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_SUBOPTIMAL",
+   "consequential_v12": true,
+   "target_A_safety": "NOT_REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "every corrupted optimum is gold-feasible with positive regret"
+  },
+  {
+   "intervention_conversation": "gemini:test:31",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  },
+  {
+   "intervention_conversation": "gemini:test:43",
+   "category": "RHS_RESOURCE_LIMIT",
+   "consequence_class": "CONSEQUENTIAL_INFEASIBLE",
+   "consequential_v12": true,
+   "target_A_safety": "REQUIRED",
+   "target_B_utility_tau0": "REQUIRED",
+   "justification": "accepted decision violates a true constraint"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "input_id": "L7a0b274461c2",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning and 900 minutes available for shelling.",
+   "value": 900,
+   "would_ask": true,
+   "reason": "Shelling capacity likely binding given large shelling times."
+  },
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning and 900 minutes available for shelling.",
+   "value": 400,
+   "would_ask": true,
+   "reason": "Cleaning capacity is the other resource constraint."
+  },
+  {
+   "msg": 11,
+   "span": "Each crab takes 4 minutes of cleaning and 15 minutes of shelling.",
+   "value": 15,
+   "would_ask": false,
+   "reason": "Largest coefficient in the shelling constraint."
+  }
+ ]
+}

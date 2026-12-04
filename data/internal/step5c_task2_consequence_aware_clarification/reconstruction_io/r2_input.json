@@ -1,0 +1,504 @@
+{
+ "cases": [
+  {
+   "case_id": "M04145646b6",
+   "problem_statement": "An engineering kids kit has two sets, a mechanical and chemistry kit. The mechanical kit requires 2 units of plastic, 4 units of materials and entertains a kid for 4 hours. The chemistry kit requires 3 units of plastic, 7 units of materials and entertains a kid for 2 hours. The chemistry kit however produces 8 units of waste while the mechanical kit produces 5 units of waste. The company has available 500 units of plastic and 450 units of materials. If the company has committed to producing at most 300 units of waste, how many of each type of kit should the company make to maximize the number of hours of entertainment?",
+   "agent_question": "Last but not least, how much waste does each kit produce?"
+  },
+  {
+   "case_id": "M053d11ba09",
+   "problem_statement": "An international shipping company uses large and small ships to transport containers around the world. A large ship can carry 500 containers while a small ship can carry 200 containers. Because most ports are small, the number of large ships cannot exceed the number of small ships. If the company is under contract needs to transport at least 3000 containers, find the minimum number of ships that can be used.",
+   "agent_question": "And how many containers can a small ship carry?"
+  },
+  {
+   "case_id": "M062f415c32",
+   "problem_statement": "East Oak Designs are famous for its high-end furniture. Each sofa produced by East Oak Designs nets the company a profit of $400. Each kitchen cabinet yields a $1200 profit. Every week, 100 gallons of lacquer and 300 lengths of high-quality oak are available. Each sofa requires approximately 3 gallon of lacquer and 10 length of oak. Each kitchen cabinet takes 10 gallon of lacquer and 24 lengths of wood. What should the production plan for East Oak Designs to make a maximum profit?",
+   "agent_question": "Hi there! I'm Optigem, your friendly optimization assistant.  What kind of business are you in? I'm here to help you formulate an optimization problem that can help you make better decisions. 😊"
+  },
+  {
+   "case_id": "M06529d6615",
+   "problem_statement": "A store sells ramen in large and small packages. Each large package costs the store $3 and each small package costs the store $1. The store has a budget of $2000. In addition, each large package takes 3 units of shelf space while each small package takes 1 unit of shelf space. The store has available 400 units of shelf space. Also the store wants to make sure that at least 70% of all stock is small packages. If the profit per large package is $3 and the profit per small package is $0.50, how many of each should the store keep in stock to maximize profit?",
+   "agent_question": "Okay, let's get back to your ramen store! You want to maximize profit, but are there any specific limits or restrictions you need to consider, like how much you can spend or how much shelf space you have available?"
+  },
+  {
+   "case_id": "M0988f7dc50",
+   "problem_statement": "A berry farmer has two farms, an old and new farm, where he grows raspberries, blueberries, and strawberries. He has a contract to provide a local store with 10 kg of raspberries, 9 kg of blueberries, and 15 kg of strawberries. At his old farm, it cost $300 to operate per day and he can harvest and deliver 2 kg of raspberries, 2 kg of blueberries, and 4 kg of strawberries in a day. At his new farm, it costs $200 to operate per day and he can harvest and deliver 4 kg of raspberries, 1 kg of blueberries, and 2 kg of strawberries in a day. Formulate a LP to meet his contract while minimizing his cost.",
+   "agent_question": "To help me set up your linear programming problem, could you tell me more about this contract you mentioned? What are the specifics of this agreement?"
+  },
+  {
+   "case_id": "M0a40c7ef9f",
+   "problem_statement": "A patient lacking sleep can take two drowsiness medications, sleeping pills, and sleep supplement. Per serving, sleeping pills increase sleepiness by 2 units and introduces 0.6 units of discomfort. Per serving, sleep supplement increases sleepiness by 3.5 units and introduces 0.3 units of discomfort. Furthermore, pills contain 1 unit of sugar while sleep supplement contains 2.5 units of sugar per serving. The patient needs at least 10 units of sleepiness and can take at most 2.5 units of discomfort. How many servings of each should the patient take to minimize his sugar intake?",
+   "agent_question": "That's important to know!  Do you have any other limitations or requirements regarding the medication dosage?"
+  },
+  {
+   "case_id": "M0bf3dad531",
+   "problem_statement": "The weather is freezing and the fish in the pond need to be transported either by helicopter or car. A helicopter can take 30 fish per trip and takes 40 minutes. A car can take 20 fish per trip and takes 30 minutes. Since helicopter trips are expensive, there can be at most 5 helicopter trips. In addition, at least 60% of the trips should be by car. If at least 300 fish need to transported, how many of each trip should be taken to minimize the total time needed?",
+   "agent_question": "And how many fish can a car carry per trip?"
+  },
+  {
+   "case_id": "M0d50609c03",
+   "problem_statement": "A coffee shop makes large and small coffees. A large coffee takes 12 units of coffee beans and 20 units of milk. A small coffee takes 8 units of coffee beans and 15 units of milk. The shop has available 1000 units of coffee beans and 1500 units of milk. If the profit per large coffee is $5 and the profit per small coffee is $3, how many of each should they make to maximize profit?",
+   "agent_question": "Perfect!  And how much milk does a small coffee require?"
+  },
+  {
+   "case_id": "M1209badb2a",
+   "problem_statement": "An ice cream truck sells strawberry and mint ice cream cakes. The profit per strawberry ice cream cake is $2.5 and the profit per mint ice cream cake is $4. The ice cream truck must make at least 10 cakes of strawberry ice cream but cannot make more than 20 cakes. It must also make at least 20 mint ice cream cakes but can not make more than 40 cakes. In total, the ice cream truck can make at most 50 total cakes. How many cakes of each flavor should they make to maximize profit?",
+   "agent_question": "Excellent! So, you want to maximize your profit.  To help me understand this better, what are the different types of cakes you sell, and what factors do you consider when deciding how many of each to make?"
+  },
+  {
+   "case_id": "M15fcd53964",
+   "problem_statement": "A mask making company ships masks to their retail stores using small boxes and large boxes. A small box holds 25 masks whereas a large box holds 45 masks. Since small boxes are easier to stack and will be used first to stock stores, there must be at least three times as many small boxes as large boxes. Additionally, at least 5 large boxes must be used. If at least 750 masks are required to be distributed, how many of each size of box should be used to minimize the total number of boxes needed?",
+   "agent_question": "That's helpful!  Are there any limitations or rules you need to follow when deciding how many of each box type to use?"
+  },
+  {
+   "case_id": "M165cc1b39f",
+   "problem_statement": "A fast-food restaurant sells burgers and sandwiches. To stay in business, they must sell at least 100 burgers and at least 80 sandwiches. However, they only have enough supplies to make at most 120 burgers and at most 100 sandwiches. Given their tight schedule, they can only cook at most 200 items total. The profit per burger is $4.5 and the profit per sandwich is $5. How many of each item should they sell to maximize profit?",
+   "agent_question": "That's helpful information! So, you have some minimum sales targets as well as limitations on your supplies and cooking capacity. \n\nTo figure out how to optimize your profit, do you have any other information?"
+  },
+  {
+   "case_id": "M16e95261e8",
+   "problem_statement": "A milk tea shop owner would like to sell two different milk teas: black milk tea and matcha milk tea. Each contains both milk and honey. A bottle of black milk tea contains 600 grams of milk and 10 grams of honey, whereas a bottle of matcha milk tea contains 525 grams of milk and 5 grams of honey. The profit from each bottle of black milk tea sold is $7.5 and the profit from each bottle of matcha milk tea sold is $5. If his total production must not exceed his available stock of 30000 grams of milk and 500 grams of honey, how many bottles of each type of milk tea should be made to maximize profits?",
+   "agent_question": "And how much honey do you have available?"
+  },
+  {
+   "case_id": "M18f66c7908",
+   "problem_statement": "A fishing company fishes in two areas of the world, the Pacific and Atlantic ocean. In a week, they must provide 18 tons of fish, 10 tons of crab, and 5 tons of lobster. It costs the company $5000 per day to operate in the Pacific ocean and $7000 per day to operate in the Atlantic ocean. In a day's operation in the Pacific ocean, the company can catch 5 tons of fish, 2 tons of crab, and 0.5 tons of lobster. In a day's operation in the Atlantic ocean, the company can catch 4 tons of fish, 3 tons of crab, and 1 ton of lobster. How many days a week should fishing be done in each ocean to minimize costs?",
+   "agent_question": "Okay, so you want to minimize the total cost of fishing.  Is there any other information you need to take into account when making this decision?"
+  },
+  {
+   "case_id": "M19775fedc5",
+   "problem_statement": "A maple farm makes maple syrup and maple candy. They can make at most 10 kg of maple syrup and at most 12 kg of maple candy. In addition, they must supply at least 3 kg of maple syrup and 5 kg of maple candy per day. Both require time in a maple boiling station. Each kg of maple syrup and maple candy requires 2 hours at the boiling station. The boiling station is available for at most 20 hours per day. If the profit per kg of maple syrup is $20 and the profit per kg of maple candy is $15, how many kg of each should be made to maximize profit?",
+   "agent_question": "Excellent!  So you have limitations on how much of each product you can make.  Are there any other constraints you have, like minimum or maximum amounts you need to produce, or restrictions on how long you can use certain equipment?"
+  },
+  {
+   "case_id": "M1b1b70c09b",
+   "problem_statement": "A company wants to buy ads to advertise their new product. They can purchase ads to be placed on planes, blimps, and hot air balloons. The cost for an ad on each as well as the expected viewership is given. On planes an ad costs $5000 and reaches 100000 viewers. On blimps an ad costs $2000 and reaches 50000 viewers. On hot air balloons an ad costs $1000 and reaches 20000 viewers. The airline industry limits the number of ads from the same to company to 5. In addition, at most half the total number of ads can occur on hot air balloons and at least 20% should occur on blimps. If the company has a budget of $50000, how many ads of each type should they purchase to maximize viewership.",
+   "agent_question": "That's perfectly fine!  We can use those terms.   So, we're looking to find the optimal number of plane ads, the optimal number of blimp ads, and the optimal number of hot air balloon ads.  Now, are there any restrictions on the total number of ads you can buy, or any limitations on the number of ads you can purchase for each platform?"
+  },
+  {
+   "case_id": "M1c51fd3209",
+   "problem_statement": "A fisherman must catch at least 30 small fish and 15 large fish. He visits two lakes. For each hour at lake 1 he spends, he can catch 5 small fish and 3 large fish. For each hour at lake 2 he spends, he can catch 7 small fish and 2 large fish. How many hours should he spend at each lake to minimize the amount of time he spends at both lakes fishing?",
+   "agent_question": "Okay, so you need to catch at least 30 small and 15 large fish. You catch 5 small and 3 large fish per hour at lake 1, and 7 small and 2 large fish per hour at lake 2.  Let's consider the constraints. Do you have any other information?"
+  },
+  {
+   "case_id": "M23346a0fe9",
+   "problem_statement": "There is only 5000 grams of a rare flower extract needed to make both youth and adult doses. Youth doses contain 20 grams of extract and adult doses contain 35 grams. Demand is such that at least three times as many youth doses are needed than the adult doses. A minimum of 10 adult doses need to be made. Youth doses are sold for a profit of $5 while adult doses are sold at a profit of $3. How many of each dose should be prepared to maximize profit?",
+   "agent_question": "And how many grams of flower extract does each adult dose require?"
+  },
+  {
+   "case_id": "M23a3ec3aa7",
+   "problem_statement": "A dietician recommends that his patient eat gummy vitamins to get his mineral requirements. Each blue gummy contains 3 units of calcium, 2 units of vitamin A, and 5 units of iron. Each red gummy contains 4 units of calcium, 3 units of vitamin A, and 2 units of iron. The patient must get at least 40 units of calcium, 45 units of vitamin A, and 20 units of iron. If the cost per blue gummy is $2 and the cost per red gummy is $3, how many of each gummy should the patient purchase to minimize his costs?",
+   "agent_question": "Okay, so it seems like you're trying to figure out how many of each type of gummy vitamin your patient needs to get enough nutrients while keeping the cost as low as possible.  Let's go back to the beginning: You mentioned you have a gummy vitamin business.  What is the goal of this business? What are you actually trying to accomplish with the gummies?"
+  },
+  {
+   "case_id": "M261e55dfe8",
+   "problem_statement": "A tailor shop makes pants and short each requiring the use of three operations done by three teams: measuring, cutting, and sewing. The measuring team is available for at most 60 hours, the cutting team is available for at most 80 hours, and the sewing team is available for at most 75 hours. A pant requires 0.5 hours of measuring, 0.2 hours of cutting, and 0.7 hours of sewing. A short requires 0.1 hours of measuring, 0.5 hours of cutting, and 0.6 hours of sewing. The profit per pant is $5 and the profit per short is $7. How many of each should be made in order to maximize profit?",
+   "agent_question": "Excellent! So you make the decisions on how many pants and how many shorts to make.  That's a great starting point.  Now, tell me, what are the limitations or restrictions you have in your business that might affect how many pants and shorts you can make?"
+  },
+  {
+   "case_id": "M27eefe7d7e",
+   "problem_statement": "A car manufacturing company makes hamburgers and chicken wraps for workers. They need to ensure workers get at least 2200 calories, 50 grams of protein, and 70 grams of carbs. One hamburger costs $6.5 and contains 800 calories, 19 grams of protein, and 20 grams of carbs. One chicken wrap costs $4 and contains 450 calories, 12 grams of protein, and 10 grams of carbs. What is the minimum cost diet that the company can provide for its workers?",
+   "agent_question": "Perfect. Now, let's talk about the chicken wrap. How many grams of carbs are in a single chicken wrap?"
+  },
+  {
+   "case_id": "M284335c313",
+   "problem_statement": "A wine company sells two products. Its regular wine and a premium aged wine. The company makes x1 bottles of the regular wine per day and x2 bottled of the premium wine per day (x1 and x2 are unknown values greater than or equal to 0). The profit per bottle of regular wine is $20 ad the profit per bottle of the premium wine is $50. Current demand for the wine is at most 80 bottles of the regular wine per day and at most 50 bottles of the premium wine per day. The company only has enough supply to make 120 bottles of either type each day. How many bottles of each wine, regular and premium, should the company make to maximize profit?",
+   "agent_question": "That makes sense.  So, what's your goal? How many bottles of each wine type would you ideally like to produce to maximize your profits?"
+  },
+  {
+   "case_id": "M29cf57f033",
+   "problem_statement": "A waste treatment company must remove waste using a large container or a medium container. A large container can take 5 tons of waste while a medium container can take 3.5 tons of waste. The treatment plant has available at most 40 large containers and 35 medium containers. Additionally, due to logistics in the storage warehouse, there must be at most 65 total containers and they must use at least 6 medium containers. Finally, there must be twice as many medium containers than large containers. How many of each container should they use to maximize the total amount of waste they can transport?",
+   "agent_question": "That's very helpful! Now, let's think about the practical limits you have. Are there any limitations on the number of large containers, medium containers, or total containers you can use?"
+  },
+  {
+   "case_id": "M2cdc78d1c8",
+   "problem_statement": "A jeweler has 1000 units of gold to make rings and necklaces. Each ring needs 2 units of gold and each necklace needs 3 units of gold. Due to popularity, at least three times as many rings are needed than necklaces and there needs to be at least 50 necklaces made. If the profit per ring is $50 and the profit per necklace is $75, how many of each should be made to maximize profit?",
+   "agent_question": "To properly set up your linear programming problem, I need to know how much gold is required to make each ring."
+  },
+  {
+   "case_id": "M2ce2966c8e",
+   "problem_statement": "A store employs senior citizens who earn $500 per week and young adults who earn $750 per week. The store must keep the weekly wage bill below $30000. On any day, the store requires at least 50 workers, of whom at least 10 must be young adults. To ensure the store runs smoothly, the number of young adults should be at least a third the number of senior citizens. Formulate a LP to minimize the wage bill.",
+   "agent_question": "Great!  So, we know the wages for each employee type.  Let's discuss the number of employees you need.  Can you tell me how many senior citizens and young adults are needed to ensure your store operates effectively?"
+  },
+  {
+   "case_id": "M2deff04a8f",
+   "problem_statement": "A lawn mowing service provides neighborhood services using small teams and large teams. A small team requires 3 employees and can mow 50 sq ft of lawn. A large team requires 5 employees and can mow 80 sq ft of lawn. The company has 150 employees available. Because most people have smaller lawns in the city, the number of small teams must be at least 3 times as much as the number of large teams. In addition, to make sure the company can meet all demands, there has to be at least 6 large teams and at least 10 small teams. How many of each team type should be used to maximize the amount of lawn that can be mowed?",
+   "agent_question": "That's helpful information.  Could you tell me more about these specific restrictions, like how many employees you have available, or if there are any other constraints related to the number of small or large teams that you need to have for your business?"
+  },
+  {
+   "case_id": "M31f2ae6e1a",
+   "problem_statement": "You have participated in a math contest. There are two types of problems to solve: long answer questions and multiple choice questions. Long answer questions are worth 10 points and multiple choice questions are worth 2 points. In total, you have enough time to answer at most 15 questions. You need to answer at least 5 long answer questions and 7 multiple choice questions, but time restricts answering more than 11 of either type. How many of each type of questions do you need to answer to maximize your score? What is your maximum score? Assume all of your answers are correct.",
+   "agent_question": "Excellent!  So, what is the ultimate objective here? In other words,  what are you trying to maximize?"
+  },
+  {
+   "case_id": "M31f8ab70c8",
+   "problem_statement": "John has pears and broccoli to eat. A pound of pears costs $6 and contains 2 units of calcium, 5 units of potassium, and 3 units of magnesium per pound. A pound of broccoli costs $8 and contains 4 units of calcium, 3 units of potassium, and 6 units of magnesium per pound. There is nothing else available to eat and John must meet his daily requirements of at least 15 units of calcium, 20 units of potassium, and 17 units of magnesium. How many pounds of each should John eat to minimize his cost?",
+   "agent_question": "That's helpful.  So,  you're buying pears and broccoli and have no purchase limitations.  What are the nutritional requirements you need to meet with these items?"
+  },
+  {
+   "case_id": "M3232dceb41",
+   "problem_statement": "A teddy bear shop makes two sizes of teddy bears - small and large. Both require time for filling and stitching. A small teddy bear requires 5 minutes of filling and 25 minutes of stitching. A large teddy bear requires 10 minutes of filling and 35 minutes of stitching. The shop has 700 minutes available per day for filling and 900 minutes available per day for stitching. The profit per small teddy bear is $50 and the profit per large teddy bear is $8. How many of each teddy bear should the shop make to maximize their profits?",
+   "agent_question": "It sounds like you have a good grasp of your constraints.  Now, based on all this information, if you could  tell me how much time each teddy bear size takes to fill and stitch."
+  },
+  {
+   "case_id": "M3bbb08fd77",
+   "problem_statement": "Beta Audio makes two types of speakers: regular speakers and portable speakers. Two different teams make each type of speaker. Team A can make at most 120 regular speakers per day and Team B can make at most 200 portable speakers per day. Both teams require the use of a shared testing machine, and this machine can be used to make a maximum of 300 total speakers per day. The profit per regular speaker is $40 and the profit per portable speaker is $60. How many of each speaker should be made to maximize profit?",
+   "agent_question": "That makes sense.  So, you have production limits per team and a shared testing limit.  To make the best decisions, we need to know how profitable each type of speaker is.  Could you tell me the profit you make on each type of speaker?"
+  },
+  {
+   "case_id": "M3fa831172d",
+   "problem_statement": "A large fast-food restaurant employs waiters and managers. Waiters earn $1200 per week and managers earn $2000 per week. The restaurant requires a minimum of 50 workers of whom at least 15 must be managers. To keep the restaurant clean and running smoothly, the number of managers should be at least a third of the number of waiters. The restaurant wants to keep the weekly wage bill below $500000. Formulate an LP to minimize the wage bill.",
+   "agent_question": "Do you have a minimum number of managers you need to employ?"
+  },
+  {
+   "case_id": "M415b91d4b9",
+   "problem_statement": "A repairman fixes fridges and ovens. Each fridge takes 20 minutes of inspection and 30 minutes of fixing time. Each oven takes 30 minutes of inspection and 15 minutes of fixing time. The repairman has 1000 minutes available for inspection and 800 minutes available for fixing this week. If each fridge repaired earns him $100 and each oven repaired earns his $125, how many of each should he fix to maximize his earnings?",
+   "agent_question": "Great! So you're trying to decide how many fridges and ovens to fix each week.  Let's talk about the limitations you have.  Do you have any limitations?"
+  },
+  {
+   "case_id": "M48d1d35c1b",
+   "problem_statement": "Matthew has $2000000 to invest in the iron and steel, tobacco, healthcare, and food industries. Matthew is a smart investor and he knows the amount invested in the food industry cannot exceed the amount invested in the iron and steel industry. Also the amount invested in the tobacco industry cannot exceed the amount invested in the healthcare industry. Finally at most 20% of the total amount invested can be in the food industry. The return on investment in each of the industries is as follows: iron and steel, 9.5%; tobacco, 12.4%; healthcare, 5.6%; food, 4.8%. Matthew wants to maximize his return.",
+   "agent_question": "Understood!  And what about the profit or return you expect from investing in each of these industries?"
+  },
+  {
+   "case_id": "M4ce9e74e23",
+   "problem_statement": "An extremely large mall needs at least 100 transportation methods for customers to move up and down floors. They can either purchase an escalator or an elevator. Due to space limitations, there must be more escalators than elevators, but for convenience, there must be at least 10 elevators. An elevator can transport 1000 customers every day and uses 6 units of electricity in that time span. An escalator can transport 2400 customers every day and uses 9 units of electricity in that time span. The mall has available 800 units of electricity every day. How many of each transportation method should the mall install to maximize the number of customers they can transport every day?",
+   "agent_question": "That's great information!  Now, let's talk about the costs or benefits involved in your decision. How much does each escalator and elevator cost?"
+  },
+  {
+   "case_id": "M52db66b532",
+   "problem_statement": "A toy store sells plush toys and dolls. Each plush toy costs the store $3 and each doll costs the store $2. The store owner can spend at most $700 on inventory. Each plush toy is then sold for a profit of $4 while each doll is sold for a profit of $2. The owner estimates that at least 90 plush toys but at most 190 plush toys are sold each month. He also estimates that the number of dolls sold is at most twice the amount of plush toys sold. How many of each should be bought and sold to maximize profit?",
+   "agent_question": "Okay, no problem!  So, can you tell me about your budget?  How much are you able to spend on inventory each month?"
+  },
+  {
+   "case_id": "M5ade4b23c5",
+   "problem_statement": "A physics teacher shows her students two experiments, a force experiment and a hydraulics experiment. In the force experiment, 5 units of the solid and 2 units of the gas mixes and reacts to create 3 units of excitement. In the hydraulics experiment, 7 units of the solid and 6 units of the gas mixes and reacts to create 5 units of excitement. In addition, the hydraulics experiment produces 2 units of heat while the force experiment produces 3 units of heat.  The lab has available 90 units of the solid and 85 units of the gas. If at most 15 units of heat can be produced, how many experiments of each should be done to maximize the total excitement?",
+   "agent_question": "That's a good way to think about it! Do you have any limitations or constraints that prevent you from running an unlimited number of each experiment?"
+  },
+  {
+   "case_id": "M5b98501c2a",
+   "problem_statement": "A bubble tea store sells two products: almond bubble tea and ginger bubble tea. The store makes x1 bottles of almond bubble tea a day at a profit of $5 each and x2 bottles of ginger bubble tea a day at a profit of $9 each. (x1 and x2 are unknowns and they both must be greater than or equal to 0). Currently, the demand is limited to at most 120 bottles of almond bubble tea per day and at most 200 bottles of ginger bubble tea per day. Also, the store can make a maximum of 300 bottles of bubble tea (ignoring the type) per day. How many of each bubble tea should be made to maximize profit?",
+   "agent_question": "That's a great start! Now, tell me, what are the limitations you face each day in making these bubble teas?"
+  },
+  {
+   "case_id": "M5cf55498ae",
+   "problem_statement": "A company in the middle east delivers their packages to customers on camels and horses. A camel can carry 50 packages while a horse can carry 60 packages. A camel requires 20 units of food while a horse requires 30 units of food. The company needs to deliver at least 1000 packages and they have 450 units of food available. Since horses are not as suited for the hot climate, the number of horses cannot exceed the number of camels. How many of each animal should be used to minimize the total number of animals?",
+   "agent_question": "That's helpful! Having a limited number of animals definitely influences your decision.  So, are there any other limits on the number of camels and horses you can use? For example, do you have a certain amount of food available for the animals?"
+  },
+  {
+   "case_id": "M622d37177d",
+   "problem_statement": "A flower grower has 120 acres of agricultural land in which he wants to plant tulips and orchids. The seed for tulips costs $15 per acre whereas the seed for orchids costs $40 per acre. The profit per acre of tulips is $75 whereas the profit for orchids is $105 an acre. If the grower has a maximum budget of $1200 to spend on seeds, determine how many tulips and orchids he needs to plant to maximize his profit.",
+   "agent_question": "That helps me understand your costs.  Do you know the profit you make from each acre of tulips and orchids you sell?"
+  },
+  {
+   "case_id": "M628081d647",
+   "problem_statement": "A video game store sells regular games and collector's edition games. Each regular game costs the store $30 while each collector's edition game costs the store $50.  The profit per regular game sold is $20 while the profit per collector's edition game sold is $30. The store can sell at most 100 video games of either type per month and wants to spend at most $4000. How many of each should the store stock to maximize profit?",
+   "agent_question": "Okay, great!  Now,  to set up your optimization problem, let's think about your budget. You mentioned a spending limit.  What's the maximum amount you're willing to spend on purchasing all these games each month?"
+  },
+  {
+   "case_id": "M62fefb723d",
+   "problem_statement": "A costume store sells police officer costumes and fireman costumes. It takes 10 minutes to make a police officer costume and 12 minutes to make a fireman costume. Due to popularity, the store must make at least 3 times as many fireman costumes as police officer costumes. The store has 3000 minutes available to make costumes. If the profit per police officer costume is $10 and the profit per fireman costume is $12, how many of each should they make to maximize profit?",
+   "agent_question": "Perfect! Those are your decision variables. That's a good start! Now, are there any limitations or rules you have to follow when making these costumes?"
+  },
+  {
+   "case_id": "M66f61f403c",
+   "problem_statement": "A food company would like to run its commercials on three streaming platforms: Pi TV, Beta Video and Gamma Live. The cost for a commercial as well as the expected audience reach is given. On Pi TV, a commercial costs $1200 and attracts 2000 viewers. On Beta Video, a commercial costs $2000 and attracts 5000 viewers. On Gamma Live, a commercial costs $4000 and attracts 9000 viewers. Beta Video limits the number of commercials from a single company to 8. In order to attract a wide range of people, at most a third of all commercials should occur on Gamma Live and a minimum of 20% should occur on Pi TV. If the weekly budget is $20000, how many commercials should be run in each of the three possible choices in order to maximize audience?",
+   "agent_question": "That's helpful. Now, let's get into some of those platform-specific constraints. You mentioned Beta Video has a limit on the number of commercials you can run. Could you tell me more about that?"
+  },
+  {
+   "case_id": "M66fd5a2c87",
+   "problem_statement": "A sand company delivers sand for playgrounds in small and large containers. A small container requires 1 person to unload and can hold 20 units of sand. A large container requires 3 people to unload and can hold 50 units of sand. Since most playgrounds are small, the number of small containers used must be thrice the number of large containers used. In addition, there must be at least 5 small containers and 3 large containers used. If the company has 100 people available, maximize the amount of sand that they can deliver.",
+   "agent_question": "To help set up your linear programming problem, I need to know how many people are required to unload a small container?"
+  },
+  {
+   "case_id": "M6a6bda2d53",
+   "problem_statement": "A chemistry teacher teaches her students two experiments, experiment 1 and experiment 2. In experiment 1, 3 units of the red liquid and 4 units of the blue liquid mix to create 5 units of green gas. In experiment 2, 5 units of the red liquid and 3 units of the blue liquid mix to create 6 units of the green gas. In addition, experiment 1 produces 1 units of smelly gas while experiment 2 produces 2 units of smelly gas.  The lab has available 80 units of red liquid and 70 units of blue liquid. If at most 10 units of smelly gas can be produced, how many experiments of each should be done to maximize the total amount of green gas produced?",
+   "agent_question": "Great! Now, let's talk about the limitations you have in your lab. What rules or restrictions are there that could affect how many experiments you can run?"
+  },
+  {
+   "case_id": "M6db4d50014",
+   "problem_statement": "Bold Tycoon wants to put his $10,000 to work and decides to invest his money in GICs and index ETF. GICs  yields a 2% return whereas index ETF yields an average return of 7.5%. To meet his long-term investment goal, he needs to place at least $4,000 in index ETF.  Nonetheless, he is risk averse and wants at least 30% of his money to be safely invested in GICs.  Help Bold Tycoon determine an asset allocation that will maximize his average return.",
+   "agent_question": "Great! Now let's think about how much you can put into each.  Are there any limits on how much you can invest?"
+  },
+  {
+   "case_id": "M6f10d00e41",
+   "problem_statement": "The Vision Corporation manufactures two models of monitors: Aleph 3 and Gilgamesh Supreme. They share a similar manufacturing process in that they both require a certain amount of assembly and packaging. Each Aleph 3 monitor takes 2 hours of assembly and each Gilgamesh Supreme requires 2.5 hours of assembly. They both require 0.5 hours of packaging time per unit. During the next season, 5000 hours of assembly time are available and at most 2500 hours of packaging time may be used. Each Aleph 3 sold yields a profit of $1500. Each Gilgamesh Supreme sold yields a profit of $2500 profit. Formulate and solve this LP problem and find the best combination of monitors that yields the highest profit.",
+   "agent_question": "To help set up your linear programming problem, I need to know how much assembly time is available for the next season."
+  },
+  {
+   "case_id": "M7087041fc9",
+   "problem_statement": "A pharmacist mixes two different medications. One unit of medication A contains 1 unit of cough relief, 2 units of pain relief, and 3 units of fever relief. One unit of medication B contains 3 units of cough relief, 1 unit of pain relief, and 2 units of fever relief. The new mixture must contain at least 20 units of cough relief, 25 units of pain relief, and 30 units of fever relief. If the cost per unit of medication A is $1 and the cost per unit of medication B is $2, how many of each should be mixed to minimize costs?",
+   "agent_question": "Okay, so you're deciding how much of each medication to use.  That's a great starting point!  Now, tell me, are there any restrictions on what you can put in your medication mix, like minimum or maximum amounts of each ingredient or something like that?"
+  },
+  {
+   "case_id": "M781fca092a",
+   "problem_statement": "A restaurant cleans and cuts both small fish and large fish. Each small fish take 5 minutes of cleaning and 10 minutes of cutting. Each large fish takes 10 minutes of cleaning and 15 minutes of cutting. The restaurant has 500 minutes available for cleaning and 700 minutes available for cutting. If the profit per small fish is $8 and the profit per large fish is $11, how many of each fish size should the restaurant clean and cut to maximize profit?",
+   "agent_question": "Okay, I understand you're trying to decide how many small fish and how many large fish to clean and cut.  What are the limitations or constraints you have in making this decision?s"
+  },
+  {
+   "case_id": "M7f3ad9d2c5",
+   "problem_statement": "A car company makes two types of cars, a race car and a regular car. Two different teams produce each of these cars. The race car team can make at most 3 race cars per day while the regular car team can make at most 5 regular cars per day. Both cars need to go through a safety check, and in a day at most 6 cars of either type can be safety checked. If the profit per race car is $20000 and the profit per regular car is $10000, how many of each should the company make to maximize their profit?",
+   "agent_question": "Great!  To understand your production process, can you tell me how many race cars and regular cars each team can make in a day?"
+  },
+  {
+   "case_id": "M83dfb6ece8",
+   "problem_statement": "A bakery makes chocolate and blueberry muffins, each requiring both sugar and butter. The bakery has 6000 grams of sugar and 4000 grams of butter available. Chocolate muffins require 30 grams of sugar and 10 grams of butter, while blueberry muffins require 20 grams of sugar and 15 grams of butter. Assuming all other ingredients are available, what is the maximum number of muffins that can be made?",
+   "agent_question": "Excellent! And how much butter does a blueberry muffin require?"
+  },
+  {
+   "case_id": "M842df26bc0",
+   "problem_statement": "A spicy paste is to be made from units of peppers and tomatoes and is to contain a minimum of 130 units of spice and 90 units of flavor. Peppers cost $8 per unit and tomatoes cost $5 per unit. One unit of peppers contains 12 units of spice and 2 units of flavor. One unit of tomatoes contains 1 unit of spice and 8 units of flavor. Formulate this as an LP and find the minimum cost spicy paste that can be made.",
+   "agent_question": "Okay, I understand you're looking for the best balance.  To get started, are there any requirements for the amount of spice or flavor that needs to be in your spicy paste?"
+  },
+  {
+   "case_id": "M871c947383",
+   "problem_statement": "A cosmetics company makes low, medium, and high quality face wash. A low quality face wash contains 1 unit of rare ingredients and 4 units of water. A medium quality face wash contains 3 units of rare ingredients and 2 units of water. A high quality face wash contains 4 units of rare ingredients and 1 unit of water. The company has available 100 units of rare ingredients and 200 units of water. If the profit per low quality face wash is $3, the profit per medium quality face wash is $7, and the profit per high quality face wash is $9, how many of each should be made to maximize profits?",
+   "agent_question": "Okay, that's very insightful! Now, tell me, do you have any limitations on how much of each ingredient you can use?"
+  },
+  {
+   "case_id": "M89668a6592",
+   "problem_statement": "Two brothers, John and William, run a stand selling lemonade and brownies. A pitcher of lemonade takes 0.5 hours of John's time along with 0.2 hours of William's time. A batch of brownies take 1 hour of John's time and 0.5 hours of William's time. John has 10 hours available each day, but since William has hockey lessons, he only has 8 hours available each day. They get $20 profit per pitcher of lemonade, and $15 per batch of brownies. Formulate a LP to maximize profit.",
+   "agent_question": "That's helpful!  Now, let's talk about the financial side.  You want to maximize your profit, right?  So, how much profit do you make from each lemonade pitcher, and how much do you make from each batch of brownies?"
+  },
+  {
+   "case_id": "M8b9dac0489",
+   "problem_statement": "Linda owns a bakery and sells two types of cookies: chocolate chip and oatmeal. Each chocolate chip cookie requires 10 minutes of mixing and 1 table spoon of vanilla extract. Each oatmeal cookie requires 20 minutes of mixing and 2 table spoons of vanilla extract. There are 360 minutes of mixing time available and 50 table spoons of vanilla extract available. Each chocolate chip cookie can be sold for $4 and each oatmeal cookie can be sold for $3. Formulate an LP to maximize Linda's revenue, then graphically solve the LP. (A fractional number of cookies is okay)",
+   "agent_question": "Great!  So you have 360 minutes of mixing time and 50 tablespoons of vanilla extract.  How much profit do you make from each of your cookies?"
+  },
+  {
+   "case_id": "M9057d61ac9",
+   "problem_statement": "Bob has a 250 acre berry farm on which to plant cranberries and bilberries. Bob has $9000 to spend on watering and 600 days worth of labor available. For each acre of cranberries, 5 days worth of labor and $25 in watering costs is required. For each acre of bilberries, 4 days worth of labor and $30 in watering costs is required. The profit per acre of cranberries is $66 and the profit per acre of bilberries is $73. Formulate an LP problem in order to maximize profit.",
+   "agent_question": "That's helpful! Now, tell me about the costs and profits associated with each type of berry. How much does it cost to water and cultivate one acre of each type of berry, and how much profit do you make per acre?"
+  },
+  {
+   "case_id": "M91f129ebc5",
+   "problem_statement": "A sample can be analyzed by two machines for their chemical make-up, Analyzer 3000 and QuickAnalytics. Analyzer 3000 analyzes 20 samples of water and 30 samples of dirt per hour. QuickAnalytics examines 40 samples of water and 10 samples of dirt per hour. In addition, Analyzer 3000 creates 3.5 units of heat per hour while QuickAnalytics creates 4.5 units of heat per hour. If at least 1000 samples of water and 800 samples of dirt must be analyzed, how many hours should each machine be used to minimize the total amount of heat produced?",
+   "agent_question": "Great!  So,  you're deciding how many hours to use each machine, which is awesome!  Now, to make sure everything gets done, are there any limitations or restrictions you need to consider?"
+  },
+  {
+   "case_id": "M923961c5cd",
+   "problem_statement": "Both subsoil and topsoil need to be added to a garden bed. One bag of subsoil requires 10 units of water to hydrate while one bag of topsoil requires 6 units of water to hydrate every day. The truck used to transport the dirt has limited capacity and therefore, the farmer has available 150 bags of topsoil and subsoil combined. In addition, at least 10 bags of topsoil must be used. Since the topsoil is more expensive, at most 30% of all bags of soil can be topsoil. How many bags of each should be bought to minimize the total amount of water required to hydrate the garden bed?",
+   "agent_question": "To help set up your linear programming problem, I need to know how much water each bag of topsoil requires?"
+  },
+  {
+   "case_id": "M931572105e",
+   "problem_statement": "A tutoring company wants to advertise their service using advertisements on the internet. They decided to use three types of advertisements: advertisements on search engines, advertisements on videos, and advertisements on social media. The cost and expected influence of each type of advertisement are given as follows. An advertisement on a search engine costs $50000 and reaches 100000 users. An advertisement on a video costs $5000 and reaches 7000 users. Finally, an advertisement on social media costs $1000 and reaches 800 users. The company can make at most 4 advertisements on videos. In addition, at most a half of all advertisements must be on social media. Finally, at least 10% of advertisements should be on search engines. If the weekly budget is $850000, how many of each commercial should be made to maximize influence?",
+   "agent_question": "And finally, to complete our problem picture, can you tell me about the impact that each type of ad has on your target audience?"
+  },
+  {
+   "case_id": "M9816db1ce5",
+   "problem_statement": "Tom Bakery bakes pancakes and pretzels. A batch of pancakes can be made using 2.5 hours of oven time and 0.5 hours of pastry chef time. A batch of pretzels is more complicated, so while they take 1.5 hours of oven time, they take 3 hours of pastry chef time. In a day, the bakery has at most 65 hours available for the oven and 35 pastry chef hours available. Using all the available capacity, what is the maximum profit the bakery can generate assuming the profit per batch is $25 and $50 respectively for a batch of pancakes and a batch of pretzels.",
+   "agent_question": "To help set up your linear programming problem, I need to know how many hours of oven time and pastry chef time the bakery actually *uses* for producing a batch of pancakes and pretzels respectively."
+  },
+  {
+   "case_id": "M9912bdf82a",
+   "problem_statement": "Linda has 300 acres of land to grow spinach and kale. Per acre of land, spinach costs $40 for the seeds and takes 1 hour to maintain. Per acre of land, kale costs $50 for the seeds and takes 2 hours to maintain. Linda has a budget of $14000 for seeds and has available 450 hours for maintenance. If the profit per acre of spinach is $20 and the profit per acre of kale is $30, how many acres of each should be grown to maximize profit?",
+   "agent_question": "Those are some important constraints!  Now, let's talk about the costs and profits involved. Can you tell me how much profit you make per acre of spinach and per acre of kale?"
+  },
+  {
+   "case_id": "M992ca2d996",
+   "problem_statement": "A flooring company produces engineered laminate planks and carpets. The chief marketer reports an expected demand of at least 15,000 square feet of laminate planks and 5,000 square feet of carpets each week. The shipping contract requires a total of at least 50,000 square feet of products each week. However, due to a shortage of raw materials, no more than 40,000 square feet of laminate planks and 20,000 square feet of carpets can be produced weekly. If a square foot of laminate planks produces a $2.1 profit and a square foot of carpets yields a $3.3 profit, how many of each type of product should be made weekly to maximize the company's profit?",
+   "agent_question": "That's very helpful! Now, to figure out the best production strategy, we need to know how much profit each type of flooring generates.  Can you tell me how much profit you make from selling a square foot of laminate planks and a square foot of carpet?"
+  },
+  {
+   "case_id": "M99a91e3f34",
+   "problem_statement": "A chocolate company makes chocolate bars and chocolate wafers. Two different teams produce the chocolate bars and chocolate wafers. The chocolate bar team has a maximum daily production of 80 chocolate bars while the chocolate wafer team has a maximum daily production of 100 chocolate wafers. However both bars and wafers require time on a shared packaging machine and this machine can process at most 125 chocolate items of either type per day. If the profit per chocolate bar is $2 and the profit per chocolate wafer is $3, how many of each should the company make in order to maximize profits?",
+   "agent_question": "Excellent!  Now, let's talk about any constraints you have in production.  Think about your resources, your teams, and any other limitations. Do you have any limits on the number of chocolate bars or wafers that can be made each day?"
+  },
+  {
+   "case_id": "M9d78ba12ae",
+   "problem_statement": "Luca would like to invest up to $20000 in the fishing and education industries. Each dollar invested in the fishing industry yields a $1.30 profit and each dollar invested in the education industry yields a $2.10 profit. A minimum of $5000 must be invested in the education industry and at least 30% of all money invested must be in the fishing industry. Formulate an LP that can be used to maximize Luca's profit.",
+   "agent_question": "That's interesting!  So, you are trying to determine how much to invest in fishing and education.  Is your primary goal to maximize the total profit you earn from these investments?"
+  },
+  {
+   "case_id": "M9d91a34513",
+   "problem_statement": "A clothing manufacturing company needs to transport their product by cargo ship or airplane. A cargo ship can transport 40 units per trip while by airplane can transport 60 units per trip. A cargo ship produces 20 units of pollution and an airplane produces 35 units of pollution. There can be at least 6 airplane trips made and at least 25% of all trips must be made by cargo ship. The company needs to transport at least 750 units of their product. How many of each transportation should they use to minimize the total amount of pollution produced?",
+   "agent_question": "Okay, so you need to transport at least 750 units.  That's helpful! Now, do you have any internal rules or regulations that restrict how you can transport these units?"
+  },
+  {
+   "case_id": "Ma467fc329a",
+   "problem_statement": "An ice cream truck sells ice cream cones and ice cream cups. Each ice cream cone requires 3 scoops of ice cream and 5 grams of toppings. Each ice cream cup requires 4 scoops of ice cream and 6 grams of toppings. The truck has available 500 scoops of ice cream and 1000 grams of toppings. If the revenue per ice cream cone is $3 and the revenue per ice cream cup is $3.50, how many of each should it sell to maximize revenue?",
+   "agent_question": "And what about the revenue you make from each ice cream cup?"
+  },
+  {
+   "case_id": "Ma48e9bd56a",
+   "problem_statement": "A garbage collection company uses two types of vehicles, truck A and truck B. Truck A requires 3 workers while truck B requires 4 workers. Truck A can collect 40 units of garbage and truck B can collect 50 units of garbage. The garbage collection company has employed 150 workers. The company must use more truck A models than truck B models. Additionally, there must be at least 5 truck A’s and 8 truck B’s. How many of each type of vehicles should the company use to maximize the total amount of garbage that can be collected?",
+   "agent_question": "That's great information!  Now, let's dig into the details about each type of truck. How much garbage can each truck hold?"
+  },
+  {
+   "case_id": "Ma527b4ca24",
+   "problem_statement": "A school is organizing a field trip to a science center and wants to hire small buses and large buses. A small bus can carry 20 students while a large bus can carry 50 students.  The school needs to provide transportation for at least 500 students.  In addition, since the parking lot is rather small, a maximum of 20% of the buses can be large buses. How many of each type of bus should be hired to minimize the total number of buses?",
+   "agent_question": "Interesting!  It sounds like you have a constraint there.  Do you have any other limitations or constraints?"
+  },
+  {
+   "case_id": "Ma601b54b65",
+   "problem_statement": "A meal service company delivers meals to customers either on electric bikes or scooters. A bike can hold 8 meals and requires 3 units of charge. A scooter can hold 5 meals and requires 2 units of charge. Since the city is more friendly towards scooters, at most 30% of the electric vehicles can be bikes and at least 20 scooters must be used. If the company only has 200 units of charge available, how many of each vehicle should be used to maximize the number of meals that can be delivered?",
+   "agent_question": "To help set up your linear programming problem, I need to know if you have any overall limits on the number of electric bikes and scooters you can use.  Do you have a minimum or maximum number of vehicles that need to be used, or is there no limit on the total number of vehicles?"
+  },
+  {
+   "case_id": "Maa5a6fc74a",
+   "problem_statement": "A municipality hires full-time and part-time staff to deliver mail. Part-time staff works 15 hours per week and gets paid 450 dollars whereas a full-time staff works 40 hours every week and gets paid 1280 dollars  for that week.  Since it is the week leading up to a holiday, planning ahead, the municipality needs 1000 hours of mail staff labor. The municipality has a budget of 31500 dollars for mail delivery for this season. How many of each type of staff should the municipality hire to decrease the total number of staff?",
+   "agent_question": "Right, getting those costs straight is important.  Now, how many hours does a full-time staff member work each week? And how many hours does a part-time staff member work each week?"
+  },
+  {
+   "case_id": "Maca9ce84fa",
+   "problem_statement": "A bakery makes chocolate and maple donuts. There is a daily demand of at least 50 chocolate donuts and at least 75 maple donuts. However the bakery can make at most 100 chocolate donuts and at most 150 maple donuts. They have a contract with a local grocery store and must make at least 200 donuts total of either type per day. If the profit per chocolate donut is $2 and the profit per maple donut is $3, how many of each should they make to maximize profit?",
+   "agent_question": "That's great information!  To finalize this, can you tell me about the profit you make on each type of donut?"
+  },
+  {
+   "case_id": "Mb161e66b65",
+   "problem_statement": "A farm wants to manufacture a special plant growth compound using two fertilizers: P100 and Y200. Each kg of fertilizer P100 contains 11 units of nitrogen, 6 units of phosphoric acid, 5 units of vitamin A and 4 units of vitamin B. Each kg of fertilizer Y200 contains 9 units of nitrogen, 10 units of phosphoric acid, 8 units of vitamin A and 6 units of vitamin B. To be effective, the plant growth compound requires a minimum 200 units of nitrogen, a minimum of 150 units of phosphoric acid, and no more than 300 units of vitamin A. How many kg of each fertilizer should be used to minimize the amount of vitamin B in the compound? What is the minimum amount of vitamin B?",
+   "agent_question": "To make sure I understand your goal completely, is there a specific target amount of vitamin B you want to achieve in your plant growth compound?"
+  },
+  {
+   "case_id": "Mb9017a3ab5",
+   "problem_statement": "A shoe company supplies shoes to stores via vans and trucks. A van can transport 50 pairs of shoes while a truck can transport 100 pairs of shoes. The company must supply a minimum of 2000 pairs of shoes around the city. Since most stores are small, the number of trucks used cannot exceed the number of vans used.  Find the minimum number of vans that can be used?",
+   "agent_question": "Okay, that makes sense!  Do you have any other information?"
+  },
+  {
+   "case_id": "Mba8e76f771",
+   "problem_statement": "A smoothie store makes peanut butter and almond butter smoothies. Both require almond milk and protein powder. Each peanut butter smoothie requires 3 units of almond milk and 1 unit of protein powder. Each almond butter smoothie requires 2 units of almond milk and 1.5 units of protein powder. The store has a total of 50 units of almond milk and 40 units of protein powder available. If the profit per peanut butter smoothie is $5 and the profit per almond butter smoothie is $4, how many of each should be made to maximize profit?",
+   "agent_question": "To help set up your linear programming problem, I need to know:  How much profit do you make from each type of smoothie?"
+  },
+  {
+   "case_id": "Mbc3655d090",
+   "problem_statement": "GrusCreation firm employs researchers and developers. Researchers earn $2500 per week while developers earn $1500 per week. The project requires at least 50 workers, of whom at least 30 must be developers. To achieve novelty in the project, the number of researchers must be at least a third of the number of developers. The company wants to keep the weekly payroll to be at most $250000. How can GrusCreation firm employ the different type of staff to minimize wages.",
+   "agent_question": "Okay, I understand about the coffee preferences! 😂  Let's get back to the budget. Is there a limit on how much you can spend on salaries?"
+  },
+  {
+   "case_id": "Mbf0b29ebd0",
+   "problem_statement": "A clothing company would like to ship pants from China, grey and black pants. Both require processing at two factories named Wimo and Webo. The cost per pair of grey pants is $25 and the cost per pair of black pants is $15. Each pair of grey pants requires 40 minutes of processing time at Wimo and 30 minutes of processing time at Webo. Each pair of black pants requires 20 minutes of processing time at Wimo and 15 minutes of processing time at Webo. Wimo is available for 2100 minutes and Webo is available for 3000 minutes. How many of each pant should be made in order to maximize profit?",
+   "agent_question": "That's helpful information!  To make sure we're working with all the relevant factors, do you have any other limitations or constraints regarding your production of these pants?"
+  },
+  {
+   "case_id": "Mc79652aea1",
+   "problem_statement": "A mining company has available a total of 100 square miles of mining sites and considering the use of two mining techniques: heap leaching and vat leaching. For each square mile of land, heap leaching technique can have a daily production of 3 tons of rare earth oxide per square miles but it also creates 8 tons of polluted wastewater and requires 10 extraction machines. On the other hand, vat leaching technique produces 5 tons of rare earth oxide per square miles per day while creating 17 tons of polluted wastewater and requiring 20 extraction machines. There are 100 machines available and due to environmental regulations, the amount of polluted wastewater must be at most 90 tons daily. Find the proportion of lands that use each mining technique in order to maximize the daily production of rare earth oxide.",
+   "agent_question": "To help set up your linear programming problem, I need to know how much polluted wastewater is generated per square mile by each mining technique."
+  },
+  {
+   "case_id": "Mc82434c6a6",
+   "problem_statement": "A hedge fund is attempting to determine where its assets should be invested during the current year. At present, $3,200,000 is available for investment in stocks, options, security swaps, and futures. The annual rate of return on each type of investment is known to be: stocks, 11%; options, 30%; security swaps, 5%; futures, 15%. To ensure that the hedge fund’s portfolio is not too risky, the hedge fund’s investment manager has placed the following three restrictions on the hedge fund’s portfolio: a The amount invested in futures cannot exceed the amount invested in stocks. b At most 35% of the total amount invested may be in futures. c The amount invested in options cannot exceed the amount invested in security swaps.  The hedge fund’s objective is to maximize the annual return on its investment portfolio. Formulate an LP that will enable the hedge fund to meet this goal.",
+   "agent_question": "Thanks for clarifying! Here's the updated summary:\n\n====\n- You want to maximize the annual return on your investment portfolio.\n- You are considering investing in stocks, options, security swaps, and futures.\n- You have a total of $3,200,000 available for investment.\n- The amount invested in futures cannot exceed the amount invested in stocks.\n- The amount invested in options cannot exceed the amount invested in security swaps.\n- At most 35% of the total investment may be in futures.\n====\n\nIs everything correct now?"
+  },
+  {
+   "case_id": "Mc83deb0b44",
+   "problem_statement": "A candy company is making peach flavored candy and cherry flavored candy. Each pack of peach flavored candy requires 3 units of peach flavoring and 5 units of special syrup. Each pack of cherry flavored candy requires 5 units of cherry flavoring and 4 units of special syrup. The company has available 3000 units of peach flavoring and 4000 units of cherry flavoring. Peach candy is much more popular and thus the number of peach candy packs must be larger than the number of cherry candy packs. In addition, at least 30% of the pack must be cherry flavored. How many of each should be made to minimize the total amount of special syrup used?",
+   "agent_question": "That's great!  To start, can you tell me what your goal is? "
+  },
+  {
+   "case_id": "Mc8f76a6469",
+   "problem_statement": "Steven owns two rice processing machines. Machine X costs $400 to operate per day and can produce and deliver 3 bags of basmati rice, 5 bags of brown rice, and 7 bags of jasmine rice. Machine Y costs $500 to operate per day and can produce and deliver 4 bags of basmati rice, 8 bags of brown rice, and 3 bag of jasmine rice. Steven recently obtained a contract to provide a restaurant with 20 bags of basmati rice, 30 bags of brown rice, and 25 bags of jasmine rice. How can we minimize Steven's total costs?",
+   "agent_question": "Okay, no problem!  It's important to make sure we have all the details. Can you tell me more about your objective?"
+  },
+  {
+   "case_id": "Mcdbe85fb08",
+   "problem_statement": "Matter Auto manufactures EV cars and hybrid trucks that are targeted for baby boomers and millennials. To market these two products, Matter Auto has launched a boisterous ads campaign and has decided to purchase TV commercial spots on two channels: TV shows and sports programs. Each sports ad is seen by 4 million baby boomers and 18 million millennials and costs $90,000. Each TV show commercial is watched by 12 million baby boomers and 5 million millennials, and costs $20,000. Matter Auto would like to reach at least 40 million baby boomers and 25 million millennials. Determine how Matter Auto can meet its advertising requirements at minimum cost.",
+   "agent_question": "That's helpful! Finally, to figure out the best mix of commercials, can you tell me how many viewers each type of commercial reaches?"
+  },
+  {
+   "case_id": "Mcf87d302a9",
+   "problem_statement": "An ice cream shop sells regular and premium ice cream. They make x1 regular ice cream at a profit of $1 each and x2 premium ice cream at a profit of $2.50 each (x1 and x2 are unknown and greater than or equal to 0). The demand for regular ice cream is at most 40 and the demand for premium ice cream is at most 25. In addition the shop can only make 60 ice creams total. How many of each should they make to maximize profit?",
+   "agent_question": "Great!  And what about the profit you make on each type of ice cream? How much do you make from selling a regular ice cream and how much from selling a premium ice cream?"
+  },
+  {
+   "case_id": "Md38924d673",
+   "problem_statement": "An amusement park has two types of games: throwing and climbing games. Throwing games attract 15 customers every hour and climbing games attract 8 customers every hour. Throwing games costs the amusement park $2 in prizes per hour whereas climbing games cost $3 in prizes per hour. Since throwing games yield the most profit, there must be at least twice as many throwing games as climbing games. However, at least 5 games must be climbing. If the amusement park can have at most $100 in prizes every hour, maximize the total number of customers attracted every hour.",
+   "agent_question": "That's fantastic! Now, to finish up, I just need to understand how many customers each game attracts.  Could you tell me how many customers are attracted by each type of game per hour?"
+  },
+  {
+   "case_id": "Md3a5f70249",
+   "problem_statement": "Avian cosmetics makes luxury beauty products whose main customers are wealthy women, both young girls and middle-aged women. In order to promote their product line, they decided to invest in short commercial spots on two types of programs: concerts and cinema. While each concert commercial is seen by 9 million young girls and 4 million middle-aged women, each cinema commercial is seen by 5 million young girls and 45 million middle-aged women. A 1-minute concert ad costs $80,000, and a 1-minute cinema ad costs $30,000. Avian would like the commercials to be seen by at least 86 million young girls and 72 million middle-aged women. Use linear programming to determine how Avian cosmetics can meet its advertising requirements at minimum cost.",
+   "agent_question": "To help set up your linear programming problem, could you tell me how many people each type of commercial reaches (concert and cinema), broken down by young girls and middle-aged women?"
+  },
+  {
+   "case_id": "Md421eb41c8",
+   "problem_statement": "A butcher sells marinated wild boar and processed lamb chops. Each portion of marinated wild boar requires 3 minutes of preparation and 6 ounces of meat. One portion of processed lamb chops requires 1 minute of preparation and 7 ounces of meat. Since processed lamb chops are more popular and common, the butcher plans to make at least twice as many processed lamb chops as marinated wild boars. The butcher has a small staff and only has available 250 collective minutes every week to preparing these two items and only has available 1375 ounces of meat. If a portion of marinated wild boar sells for a revenue of 6 dollars whereas a portion of processed lamb chops sells for a revenue of 4 dollars, how many of each should the butcher make to maximize their revenue?",
+   "agent_question": "To accurately help you maximize your revenue, I need to know the cost to make a portion of both the marinated wild boar and the processed lamb chops.  Can you tell me how much it costs for each?"
+  },
+  {
+   "case_id": "Md52480f91e",
+   "problem_statement": "A suspicious factory has 100 sq. feet of space. It makes bootleg phones and laptops. Phones require 2 hours of labor and cost $12 for each sq. foot of space allocated for phone production (cost of electricity and equipment). Laptops require 3 hours of labor and cost $15 for each sq. foot of space allocated for laptop production. Phones produce a net revenue of $50 per sq. foot while laptops produce a net revenue of $70 per sq. foot. The factory wants to spend at most $5000 and 2000 hours of labor. What is the optimal factory layout to maximize revenue?",
+   "agent_question": "To help set up your linear programming problem, I need to know how much space is available in your factory, in square feet?"
+  },
+  {
+   "case_id": "Md6082a207f",
+   "problem_statement": "A smoothie shop has a promotion for their two smoothies; an acai berry smoothie and a banana chocolate smoothie. It takes 7 units of acai berries and 3 units of water to make the acai berry smoothie. It takes 6 units of banana chocolate and 4 units of water to make the banana chocolate smoothie. Banana chocolate smoothies are more popular and thus the number of banana chocolate smoothies made must be more than the number of acai berry smoothies made. However, the acai berry smoothies have a loyal customer base, and at least 35% of the smoothies made must be acai berry smoothies. If the smoothie shop has 3500 units of acai berries and 3200 units of banana chocolate, to reduce the total amount of water, how many of each smoothie type should be made?",
+   "agent_question": "That's interesting!  Let's get back to the smoothies.  So you mentioned acai berry and banana chocolate smoothies.  What are the ingredients required for each smoothie?"
+  },
+  {
+   "case_id": "Md825359d94",
+   "problem_statement": "A farmer has 500 acres of land to grow turnips and pumpkins. Turnips require 50 minutes of watering and $80 worth of pesticide per acre. Pumpkins require 90 minutes of watering and $50 worth of pesticide per acre. The farmer has 40000 minutes available for watering and $34000 available to spend on pesticide. If the revenue per acre of turnips is $300 and the revenue per acre of pumpkins is $450, how many acres of each should he grow to maximize his revenue.",
+   "agent_question": "Fantastic! So, for each acre of turnips you grow, how much revenue do you get?"
+  },
+  {
+   "case_id": "Mda3bf09bc5",
+   "problem_statement": "A food truck sells tacos and burritos. To stay in business, they must sell at least 50 tacos and at least 30 burritos. However, they only have enough supplies to make at most 80 tacos and at most 50 burritos. Given their tight schedule, they can also cook at most 100 items total. The profit per taco is $3 and the profit per burrito is $6. How many of each item should they sell to maximize profit?",
+   "agent_question": "That's a lot of factors to consider!  Do you have any idea how much profit you make on each taco and burrito?"
+  },
+  {
+   "case_id": "Mdcb3d40f72",
+   "problem_statement": "John needs to take supplementation for his calcium and iron deficiency. He needs to get at least 15 units of calcium and 20 units of iron everyday. In order to do so, he can buy pills named SD and LD. Each SD pill contains 1 unit of calcium and 4 units of iron. Each LD pill contains 2 units of calcium and 1 unit of iron. If the cost per SD pill is $1 and the cost per LD pill is $1.50, how many of each should he buy to minimize his cost?",
+   "agent_question": "Okay, so we know the cost of each pill. Is there anything else you want to take into consideration when making your decision? For example, are there any other limitations or constraints you need to factor in?"
+  },
+  {
+   "case_id": "Mddc931734c",
+   "problem_statement": "A dog school trains labradors and golden retrievers to deliver newspaper. A labrador can deliver 7 newspapers at a time and requires 5 small bone treats for service. A golden retriever can deliver 10 newspapers at a time and requires 6 small bone treats per service. The school only has 1500 small bone treats available. In addition, at least 50 golden retrievers must be used and at most 60% of the dogs can be labradors. How many of each dog should be used to maximize the number of newspapers that can be delivered?",
+   "agent_question": "That's great information!  How much does it cost to feed each type of dog for a single newspaper delivery run?"
+  },
+  {
+   "case_id": "Mdeaca4dc22",
+   "problem_statement": "A stationary store sells pens and pencils. Each pen costs the store $2 and each pencil costs the store $1. The store owner can spend at most $500 on inventory. Each pen is then sold for a profit of $3 while each pencil is sold for a profit of $1. The owner estimates that at least 100 pens but at most 150 pens are sold each month. He also estimate that the number of pencils sold is at most twice the amount of pens sold. How many of each should be bought and sold to maximize profit?",
+   "agent_question": "That's great!  To help you maximize profit, can you tell me what exactly you're trying to find out?"
+  },
+  {
+   "case_id": "Me1760a8fe8",
+   "problem_statement": "Your client has $60,000 available to invest for a 1 year term. The money can be placed in a trust yielding a 2% return or in a savings account yielding a 3% return. Based on your experience, you advise your client that at least 15% of the investment be placed in the trust and that at most 80% of the investment be placed in the savings account. How much should your client invest in each so as to maximize his return on investment?",
+   "agent_question": "That's fantastic! A trust and a savings account are great options for clients.  Now, what would you say is your primary goal in helping your clients with their investments?"
+  },
+  {
+   "case_id": "Me471600a51",
+   "problem_statement": "A framing company frames printed art and paintings. Each printed art takes 10 minutes for printing and 5 minutes for framing. Each painting takes 0 minutes for printing and 15 minutes for framing. The company has available 150 minutes for printing and 400 minutes for framing. If the profit per printed art sold is $5 and the profit per painting sold is $8, how many of each should they produce to maximize profits?",
+   "agent_question": "And what about the time it takes to frame a painting? Do you have a specific time for that?"
+  },
+  {
+   "case_id": "Me8ca498db2",
+   "problem_statement": "A company is deciding how to run its tv commercials. They can be run during movies, sports games, or comedy shows. The cost for a  commercial as well as the expected audience reach is given. During movies, a commercial costs $1000 and attracts 25000 viewers. During sports games, a commercial costs $5000 and attracts 100000 viewers. During comedy shows, a commercial costs $2000 and attracts 45000 peoples. The sports broadcaster limits the number of commercials during sports games from a single company to five. In order to attract a wide range of people, at most a third of all commercials should occur during comedy shows and a minimum of 15% should occur during movies. If the weekly budget is $50000, how many commercials should be run in each of the three possible choices in order to maximize audience.",
+   "agent_question": "And finally, how many viewers does a commercial attract during comedy shows?"
+  },
+  {
+   "case_id": "Me962067990",
+   "problem_statement": "A clothing company makes flight jackets and denim jackets in their factory. A different team produces each kind of jacket and each team has a different maximum production rate: 10 flight jackets per day and 25 denim jackets per day respectively. Both teams require the use of a sewing machine and this machine can process at most 30 jackets per day of either type. While the flight jackets generate a profit of $70 per jacket, the denim jackets generate a profit of $100 per jacket. Assuming the company can sell all the jackets they make, how many of each type of jacket should they make to maximize profit?",
+   "agent_question": "That's a good starting point.  Now, let's look at those decisions a little more closely.  What are the limits or restrictions you have on the number of each type of jacket you can produce?"
+  },
+  {
+   "case_id": "Mea79d29ad1",
+   "problem_statement": "A man has $50000 to invest in his son's company and his friend's company. He has decided that the amount invested in his son's company must be at least three times as much as the amount invested in his friend's company. However, he has also decided to invest at most $40000 in his son's company. If the investments earn 8% in his son's company and the investments earn 10% in his friend's company, how much money should he invest in each to maximize earnings?",
+   "agent_question": "Right! So you're deciding how much to invest in each company. Are there any limits or restrictions on these investment amounts?"
+  },
+  {
+   "case_id": "Meb9feb59b0",
+   "problem_statement": "A large engineering firm employs engineers and interns. Engineers earn $3000 per week while interns earn $750 per week. The projects requires at least 100 workers, of whom at least 20 must be interns. To maintain relations with the local universities, the number of interns must be at least a third the number of engineers. The company wants to keep the weekly payroll to be at most $200000. Formulate a LP to minimize wages.",
+   "agent_question": "Wow, that's a lot of workers!  I get it, you need to have a certain minimum number of engineers and interns.  Are there any *other* constraints, like a maximum number of engineers or interns you can hire?  Or any rules about the ratio of engineers to interns needed for projects?"
+  },
+  {
+   "case_id": "Mebbe9a0607",
+   "problem_statement": "A gardener grows beans and peas in their 100 acre farm. The profit per acre of beans is $200 and the profit per acre of peas is $250. In addition, bug repellant must be used to grow both beans and peas. Per acre of beans, 12 liters of bug repellant are needed. Per acre of peas, 15 liters of bug repellant are needed. The gardener has available 1350 liters of bug repellant. How many of acres of each should the gardener grow to maximize profit?",
+   "agent_question": "That's very helpful! Now, let's talk about your profits. How much profit do you make?"
+  },
+  {
+   "case_id": "Meda22969f6",
+   "problem_statement": "A makeup company hand fills perfume and cologne bottles. Each perfume bottle takes 2 minutes to fill and each cologne bottle takes 2.5 minutes to fill. The company must fill at least 60 perfume bottles and at least 40 cologne bottles. The company has 700 minutes available. If the profit per perfume bottle is $50 and the profit per cologne bottle is $60, how many of each should be filled in order to maximize profit?",
+   "agent_question": "To help set up your linear programming problem, I need to know how long it takes to fill each perfume bottle and each cologne bottle. Could you tell me how many minutes it takes to fill one of each?"
+  },
+  {
+   "case_id": "Mfe458ada82",
+   "problem_statement": "A company is deciding where to promote their product. Some options include z-tube, soorchle engine, and wassa advertisements. The cost for each option and the number of viewers they each attract is given. On z-tube, each ad costs $1000 and attracts 400,000 viewers. On soorchle, each ad costs $200 and attracts 5,000 viewers. On wassa, each ad costs $100 and attracts 3,000 viewers. Soorchle limits the number of advertisements from a single company to fifteen. Moreover, in order to balance the advertising among the three types of media, at most a third of the total number of advertisements should occur on wassa. And at least 5% should occur on z-tube. The weekly advertising budget is $10000. How many advertisements should be run in each of the three types of media to maximize the total audience?",
+   "agent_question": "Excellent! So, you're deciding how many ads to run on each platform. But there can't be an unlimited number of ads, right? Are there any limitations or constraints in total?"
+  },
+  {
+   "case_id": "Mfed2624052",
+   "problem_statement": "A hospital can transport their patients either using a type II ambulance or hospital van. The hospital needs to transport 320 patients every day. A type II ambulance is mounted on a truck-style chassis and can move 20 patients every shift and costs the hospital (including gas and salary) $820. A hospital van can move 15 patients and costs the hospital $550 every shift. The hospital can have at most 60% of shifts be hospital vans due to union limitations of the type II ambulance drivers. How many of shift using each type of vehicle should be scheduled to minimize the total cost to the hospital?",
+   "agent_question": "Excellent!  Let's get into the costs.  How much does it cost to operate each type of vehicle for a single shift?"
+  }
+ ]
+}

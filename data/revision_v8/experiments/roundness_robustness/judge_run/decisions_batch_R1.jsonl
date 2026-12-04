@@ -1,0 +1,100 @@
+{"case_id": "Ra4c03af70f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Resource quantities are specific and plausible; no conflict with earlier turns."}
+{"case_id": "R1ebe3a186d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Clear time limits for inspection and fixing; consistent with stated problem."}
+{"case_id": "R700b1ae8ad", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Gives concrete broth and topping amounts as requested; no conflict."}
+{"case_id": "Rf0e86a3e36", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per phone are specific and plausible; nothing earlier contradicts them."}
+{"case_id": "R5f00089181", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-unit profits are clear and not contradicted by earlier information."}
+{"case_id": "R75bdd97529", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Concrete budget answer; earlier exaggeration was non-numeric hyperbole, no direct conflict with $350,000."}
+{"case_id": "R5c759e6444", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Gives interaction and refill rates per server type as asked; no earlier values conflict."}
+{"case_id": "R1e8b94cf43", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per keyboard type is clear and plausible."}
+{"case_id": "R1a825ef1ea", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User now says at least 25 mg vitamin, but earlier stated at least 30 mg."}
+{"case_id": "Rd2c81f90ed", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Berry content per bag is clear and consistent; nothing contradicts these values."}
+{"case_id": "Rc9738d7e0f", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Protein limit now at most 150 units, conflicting with earlier stated at most 100 units."}
+{"case_id": "R1db4ddab3a", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Agent asked minimum shirts; user answered about coats (at least 10), mismatching the question and earlier coat statements."}
+{"case_id": "Rbd9d5e03f8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Costs per commercial type are specific and plausible."}
+{"case_id": "R2df74c3290", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Packaging time of 1 minute is clear and plausible."}
+{"case_id": "R301f4bc599", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Requirements and element supply are concrete; no direct contradiction with earlier statements."}
+{"case_id": "R10411d9ebf", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Spot costs per day are clear and within stated budget context."}
+{"case_id": "Re0e9b30dfd", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Constraints are clear and consistent with minimizing planes."}
+{"case_id": "R9e8dd4b9cb", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Crane quality now 100, but user earlier said Crane quality rating is 85."}
+{"case_id": "Ra2f934c8f0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Fruit availability matches earlier stated 100, 120, 150 units."}
+{"case_id": "R9c1b7a8952", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-unit profits are clear; nothing earlier conflicts."}
+{"case_id": "Radeb143a08", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Customers attracted per game is clear and plausible."}
+{"case_id": "R1fc44217aa", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Demand and total limits are clear and coherent."}
+{"case_id": "Rc17d64ba97", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Standing desk cost is clear and plausible."}
+{"case_id": "R793ef048fa", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Sleeper ticket profit is plausible; no earlier conflicting value."}
+{"case_id": "R436f3b2bcc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Testing time limit is clear and plausible."}
+{"case_id": "R573898c7e6", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Fuel and pollution limits are clear; no conflict."}
+{"case_id": "Reb27f9c9b9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Staffing and budget requirements are clear and consistent with minimizing wages."}
+{"case_id": "Ree49a25d02", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Budget amount is clear and plausible."}
+{"case_id": "Rb3b5ba63c8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sales and production limits are clear and coherent."}
+{"case_id": "R31d6de5733", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Policy constraints are clear; answer itself does not conflict with earlier statements."}
+{"case_id": "R59cd7de1ff", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Resource availability is clear and plausible."}
+{"case_id": "Rc8d5ee9841", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Rice now 550 calories per serving, conflicting with earlier stated 300 calories."}
+{"case_id": "Rcb84023295", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Opening business description with clear profit goal; nothing to doubt."}
+{"case_id": "R16cee32e19", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Investment minimums are clear and consistent with the $50,000 budget."}
+{"case_id": "R557dbb30d9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Time requirements given; availability matches earlier 800 and 600 hours."}
+{"case_id": "R8d70082671", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Capsule costs are clear and plausible."}
+{"case_id": "R96344d97e8", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Package prices are clear and plausible."}
+{"case_id": "R7ba4e64573", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Weekly contract amounts are clear and consistent with production data given."}
+{"case_id": "R600c7a82e9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Machine availability is clear and plausible."}
+{"case_id": "Rc8eab695c9", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "User now says 65 acres total, but earlier stated 55 acres of land."}
+{"case_id": "R4b6cc2134e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Seed costs per acre are clear and plausible."}
+{"case_id": "R25b8ecaf7b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-unit cutting and installation times are clear."}
+{"case_id": "R03c70f70b3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Constraints are concrete and realistic; no conflict with stated goal."}
+{"case_id": "Rc8647ed284", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per ticket type are clear and plausible."}
+{"case_id": "Rbd260941dc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Ratio and minimum constraints are clear and consistent."}
+{"case_id": "Re6efe639ca", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Production costs per license are clear."}
+{"case_id": "Rf2ec8360da", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "William's hours are clear and plausible."}
+{"case_id": "R299bb68b20", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Time per service is clear and consistent with available minutes."}
+{"case_id": "R496f7a2e13", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Resource and production constraints are clear and coherent."}
+{"case_id": "Rcb9ca808e9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Budget is clear; no conflicting information."}
+{"case_id": "R3fbdebb32c", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Black tar limit is clear and answers the question."}
+{"case_id": "R97ba9b4cc7", "decision": "ACCEPT", "confidence": "LOW", "rationale": "Constraints are clear, though total staff minimum seems redundant given assembler and ratio rules; no direct conflict."}
+{"case_id": "R899e218ed0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Calories per cup are clear and plausible."}
+{"case_id": "Rcbaf2eae13", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Profit values are clear; equal profits are plausible and not contradicted."}
+{"case_id": "R3704683449", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-unit profits are clear and plausible."}
+{"case_id": "Raa6b25bad0", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Electricity output per run is clear and plausible."}
+{"case_id": "R8f2dddb205", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Goal restates earlier stated pollution minimization objective."}
+{"case_id": "R12b5caaa91", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Labor hour requirement is clear and consistent with earlier mention."}
+{"case_id": "Rf5e84d8497", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Absolute requirements given as requested; earlier percentages had no stated base, so no direct conflict."}
+{"case_id": "R14dad862fb", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Monthly hours per process are clear and plausible."}
+{"case_id": "R4f7e0a327b", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Time limits are clear and plausible."}
+{"case_id": "R8ccca5884a", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Sedan capacity now 60 tourists, but earlier user said a sedan carries 50."}
+{"case_id": "R3f601270ec", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Process time limits are clear and plausible."}
+{"case_id": "Rd63200467a", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profit per acre of carrots is clear; no earlier conflicting value."}
+{"case_id": "R8601fb7015", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Ingredient usage per item is clear and plausible."}
+{"case_id": "Red803fe8ee", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Steak calorie value is specific and not contradicted earlier."}
+{"case_id": "R66aa5e3d3d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per bike type are clear and below stated costs."}
+{"case_id": "Rc475ca8c96", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-unit profits are clear and plausible."}
+{"case_id": "R520e77dedc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sandwich and employee constraints are clear."}
+{"case_id": "R01bf292a78", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Red pill composition is clear and complements earlier blue pill data."}
+{"case_id": "R71034a7a16", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Rehydration product now 6500 units, but user repeatedly stated 3500 units earlier."}
+{"case_id": "R110f263638", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Seat capacity is specific; small but not contradicted by earlier information."}
+{"case_id": "Ra555409c2f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Labor and calibration time limits are clear."}
+{"case_id": "R2625f3e03e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Nutrient requirements are clear and plausible."}
+{"case_id": "R066fe085c3", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Time and packet limits are clear and plausible."}
+{"case_id": "R693f44100f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Objective is clear and consistent with opening statement."}
+{"case_id": "R199aa07c86", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Premium profit now $100, conflicting with earlier stated $500 per premium model."}
+{"case_id": "Rf6eaf56a90", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Team hour availability is clear."}
+{"case_id": "R23b65e31e7", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per model are clear and plausible."}
+{"case_id": "Rcdadc62f38", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sewing and quality check time limits are clear."}
+{"case_id": "Rf743b1fd2e", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Options and nutrient requirements are clear and consistent with cost minimization."}
+{"case_id": "R887dfb1739", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Profits per desk type are clear and plausible."}
+{"case_id": "Ra8d3e92f1f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Soil requirements per acre are clear and plausible."}
+{"case_id": "Rdc89226a45", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "First-class minimum now 75 seats, but earlier user said at least 50."}
+{"case_id": "R2b71c143f0", "decision": "CLARIFY", "confidence": "HIGH", "rationale": "Danvers net revenue now $950 per acre, conflicting with earlier stated $600."}
+{"case_id": "Raa37694b4f", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Sales and spending limits are clear and plausible."}
+{"case_id": "R602789ccbd", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Crafting and installation hour limits are clear."}
+{"case_id": "Rc52f59c4b9", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Resource amounts match the resources named earlier."}
+{"case_id": "R4cdca88039", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Investment limits are clear and mutually feasible."}
+{"case_id": "R4eec531320", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Calcium requirement is clear and adds to earlier iron requirement."}
+{"case_id": "R40c840f3cd", "decision": "CLARIFY", "confidence": "MEDIUM", "rationale": "Milk now 25,000 grams available, but user earlier mentioned using all 10 grams of milk."}
+{"case_id": "R0e2cf76155", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Production requirements are clear and plausible."}
+{"case_id": "R680364569c", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Realistic minimums given when asked; replace earlier joking figures and are feasible within 300 minutes."}
+{"case_id": "Rb42bae1377", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Investment rules are clear and realistic."}
+{"case_id": "R5d3a51bb29", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Unit costs are clear and plausible."}
+{"case_id": "R5746752673", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Build time is clear and plausible."}
+{"case_id": "R95ac58e673", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-table profits are clear and plausible."}
+{"case_id": "R2f9ed90923", "decision": "ACCEPT", "confidence": "MEDIUM", "rationale": "Ingredient requirements are clear; the answer itself contains no inconsistency."}
+{"case_id": "R8e1155486d", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Return rates are clear and plausible."}
+{"case_id": "R1e187913bc", "decision": "ACCEPT", "confidence": "HIGH", "rationale": "Per-acre resource use and profits are clear and plausible."}

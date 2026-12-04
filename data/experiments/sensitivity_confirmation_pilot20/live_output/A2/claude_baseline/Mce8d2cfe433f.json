@@ -1,0 +1,26 @@
+{
+ "input_id": "Mce8d2cfe433f",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I only have $500,000  to invest.",
+   "value": 500000,
+   "would_ask": false,
+   "reason": "Budget scales everything but repeated consistently twice."
+  },
+  {
+   "msg": 9,
+   "span": "limit my investment in green energy to a maximum of 35% of my total investment",
+   "value": 35,
+   "would_ask": true,
+   "reason": "Caps the highest-return asset; determines optimum directly."
+  },
+  {
+   "msg": 11,
+   "span": "green energy, 11.4%",
+   "value": 11.4,
+   "would_ask": true,
+   "reason": "Highest return rate; drives allocation and objective value."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "input_id": "L2cde995242bf",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "at least 25% of the delivery trips need to be by bike",
+   "value": 25,
+   "would_ask": true,
+   "reason": "Ratio constraint shapes the mix; confirm it is a share of trips."
+  },
+  {
+   "msg": 5,
+   "span": "We need to deliver at least 850 orders of milk.",
+   "value": 850,
+   "would_ask": true,
+   "reason": "Demand requirement drives total trips and time."
+  }
+ ]
+}

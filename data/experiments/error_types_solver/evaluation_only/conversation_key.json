@@ -1,0 +1,3950 @@
+{
+ "G970487bed5cc": {
+  "problem_id": "test#217",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "200",
+    "new_raw": "350",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "350",
+    "new_raw": "200",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G114b8ca14262": {
+  "problem_id": "test#216",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "30",
+    "new_raw": "20",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "30",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G454a9400b6f7": {
+  "problem_id": "train#85",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "67",
+    "new_raw": "52",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "52",
+    "new_raw": "67",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G60f234cfb11b": {
+  "problem_id": "test#231",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "6",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6",
+    "new_raw": "5",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G3cea14bedb48": {
+  "problem_id": "test#250",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "80",
+    "new_raw": "200",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "200",
+    "new_raw": "80",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gd454b4cc0d08": {
+  "problem_id": "train#359",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3000",
+    "new_raw": "3500",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3500",
+    "new_raw": "3000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G4772825c6901": {
+  "problem_id": "train#420",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6",
+    "new_raw": "3",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3",
+    "new_raw": "6",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G76418d7fa18a": {
+  "problem_id": "train#388",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.30",
+    "new_raw": "0.25",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.25",
+    "new_raw": "0.30",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G930949139779": {
+  "problem_id": "train#314",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "12",
+    "new_raw": "20",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "20",
+    "new_raw": "12",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G72622363e8b3": {
+  "problem_id": "dev#45",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "50",
+    "new_raw": "12",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "12",
+    "new_raw": "50",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gd367d0f2d311": {
+  "problem_id": "train#568",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3",
+    "new_raw": "3.50",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3.50",
+    "new_raw": "3",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G45c55e249501": {
+  "problem_id": "train#550",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "100",
+    "new_raw": "30",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "30",
+    "new_raw": "100",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G30f731d3116f": {
+  "problem_id": "train#431",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "900",
+    "new_raw": "1100",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "1100",
+    "new_raw": "900",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Ge8883ce3a854": {
+  "problem_id": "test#270",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf819d02145f7": {
+  "problem_id": "train#209",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "3",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3",
+    "new_raw": "5",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G5942483a7e2c": {
+  "problem_id": "train#127",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "50",
+    "new_raw": "90",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "90",
+    "new_raw": "50",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G4d1f1a7ea200": {
+  "problem_id": "train#572",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4%",
+    "new_raw": "6%",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6%",
+    "new_raw": "4%",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G3dd00965ff91": {
+  "problem_id": "test#37",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "346",
+    "new_raw": "1643",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1643",
+    "new_raw": "346",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Geb3989cf0235": {
+  "problem_id": "train#300",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "25",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "25",
+    "new_raw": "20",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G439c8f5e206a": {
+  "problem_id": "train#221",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G4857ee6a1ca7": {
+  "problem_id": "train#558",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "150",
+    "new_raw": "80",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "80",
+    "new_raw": "150",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gfd8b9a2c179f": {
+  "problem_id": "dev#74",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.2",
+    "new_raw": "0.15",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.15",
+    "new_raw": "0.2",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G80884dea0194": {
+  "problem_id": "test#9",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7%",
+    "new_raw": "10%",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "10%",
+    "new_raw": "7%",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G1addfc247f0c": {
+  "problem_id": "train#198",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3000",
+    "new_raw": "2000",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "2000",
+    "new_raw": "3000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G9e32f9d9d816": {
+  "problem_id": "train#171",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "2231",
+    "new_raw": "3434",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3434",
+    "new_raw": "2231",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G5c5fc62be1d9": {
+  "problem_id": "test#90",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1500",
+    "new_raw": "2000",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "2000",
+    "new_raw": "1500",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G95342009e163": {
+  "problem_id": "train#65",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "50",
+    "new_raw": "75",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "75",
+    "new_raw": "50",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G51df7642189c": {
+  "problem_id": "train#430",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4",
+    "new_raw": "4.50",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4.50",
+    "new_raw": "4",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gf190e169f958": {
+  "problem_id": "train#606",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "1.50",
+    "new_raw": "1",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "1",
+    "new_raw": "1.50",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G981dc3a91522": {
+  "problem_id": "train#679",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "12",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "12",
+    "new_raw": "15",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gc42fedf43002": {
+  "problem_id": "train#640",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1000",
+    "new_raw": "1200",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1200",
+    "new_raw": "1000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gde990041598c": {
+  "problem_id": "train#20",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "30",
+    "new_raw": "60",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "60",
+    "new_raw": "30",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G0978a080085e": {
+  "problem_id": "train#68",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "150",
+    "new_raw": "250",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "250",
+    "new_raw": "150",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gfc89f6556720": {
+  "problem_id": "train#213",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "300",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "300",
+    "new_raw": "200",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Ge1b5251eb210": {
+  "problem_id": "test#237",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "230",
+    "new_raw": "320",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "320",
+    "new_raw": "230",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G644c8d1db1b5": {
+  "problem_id": "train#512",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "15",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "20",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Ge1a873e59acf": {
+  "problem_id": "train#644",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "80",
+    "new_raw": "50",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "50",
+    "new_raw": "80",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G9ba45e6c846a": {
+  "problem_id": "train#416",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5000",
+    "new_raw": "3000",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3000",
+    "new_raw": "5000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gd33c922f539a": {
+  "problem_id": "test#253",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G8040268701a1": {
+  "problem_id": "train#605",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "2000",
+    "new_raw": "4500",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4500",
+    "new_raw": "2000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G2e4d45fc2bc0": {
+  "problem_id": "dev#17",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "100",
+    "new_raw": "230",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "230",
+    "new_raw": "100",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gb512e27c90cb": {
+  "problem_id": "dev#38",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "180",
+    "new_raw": "30",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "30",
+    "new_raw": "180",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G1ccd4108ff04": {
+  "problem_id": "train#349",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2",
+    "new_raw": "0.75",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "0.75",
+    "new_raw": "2",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G5e9fbf54e4d2": {
+  "problem_id": "test#105",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "10",
+    "new_raw": "12",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "12",
+    "new_raw": "10",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G55da77aee566": {
+  "problem_id": "train#40",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "500",
+    "new_raw": "400",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "400",
+    "new_raw": "500",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G1cc38ddbbc72": {
+  "problem_id": "train#412",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "75",
+    "new_raw": "90",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "90",
+    "new_raw": "75",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gd41af2fda65c": {
+  "problem_id": "train#607",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.15",
+    "new_raw": "0.14",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.14",
+    "new_raw": "0.15",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Ge7ba4b4324a7": {
+  "problem_id": "train#197",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.08",
+    "new_raw": "0.04",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.04",
+    "new_raw": "0.08",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gdaf44759c829": {
+  "problem_id": "train#576",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G88a283a09371": {
+  "problem_id": "train#280",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "50",
+    "new_raw": "60",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "60",
+    "new_raw": "50",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G783a7c98cbd9": {
+  "problem_id": "train#46",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3000",
+    "new_raw": "4500",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "4500",
+    "new_raw": "3000",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gcec1de41668a": {
+  "problem_id": "dev#25",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "2",
+    "new_raw": "3",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3",
+    "new_raw": "2",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G66656cdc2e80": {
+  "problem_id": "train#125",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "8",
+    "new_raw": "5",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "8",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gd0e0e58c0563": {
+  "problem_id": "dev#24",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "12",
+    "new_raw": "7",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7",
+    "new_raw": "12",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G3d15180a102f": {
+  "problem_id": "train#523",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6%",
+    "new_raw": "5%",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5%",
+    "new_raw": "6%",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G7e5420ab8173": {
+  "problem_id": "train#669",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7.5%",
+    "new_raw": "12%",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "12%",
+    "new_raw": "7.5%",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Ge683d982e5e9": {
+  "problem_id": "dev#80",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "12",
+    "new_raw": "24",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "24",
+    "new_raw": "12",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G8a5140be17aa": {
+  "problem_id": "train#663",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "500",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "500",
+    "new_raw": "200",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G2e4f8d5b3019": {
+  "problem_id": "train#185",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "200",
+    "new_raw": "300",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "300",
+    "new_raw": "200",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G8fccbad60ba6": {
+  "problem_id": "train#690",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "150",
+    "new_raw": "125",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "125",
+    "new_raw": "150",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gc2d417743f2c": {
+  "problem_id": "train#697",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "32%",
+    "new_raw": "20%",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "20%",
+    "new_raw": "32%",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "Gf2feae978310": {
+  "problem_id": "test#11",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "160",
+    "new_raw": "350",
+    "family": "SWAP"
+   },
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "350",
+    "new_raw": "160",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G470ec31fab02": {
+  "problem_id": "train#672",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.80",
+    "new_raw": "1.2",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "1.2",
+    "new_raw": "0.80",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G4d7adf072107": {
+  "problem_id": "train#295",
+  "family": "SWAP",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "175",
+    "family": "SWAP"
+   },
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "175",
+    "new_raw": "200",
+    "family": "SWAP"
+   }
+  ]
+ },
+ "G5b36b120e03a": {
+  "problem_id": "train#49",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G69de3d89c637": {
+  "problem_id": "test#32",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G0f46c7154ece": {
+  "problem_id": "train#13",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gc76fd708b39c": {
+  "problem_id": "train#345",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ga9df5e6bf838": {
+  "problem_id": "test#128",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G7b6e73570531": {
+  "problem_id": "train#704",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G669850836105": {
+  "problem_id": "train#312",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gadb2a3268afc": {
+  "problem_id": "train#407",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4",
+    "new_raw": "0.004",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gfcff6e3877b4": {
+  "problem_id": "train#708",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G91ef61fd2c06": {
+  "problem_id": "train#609",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf5bdbffb3e6e": {
+  "problem_id": "train#144",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gbdfdc7d3bc28": {
+  "problem_id": "train#317",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf85ecf25df80": {
+  "problem_id": "train#107",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G4f33c59c08d5": {
+  "problem_id": "train#320",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf911d200da5b": {
+  "problem_id": "train#505",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gc76ad65264c2": {
+  "problem_id": "train#511",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gd6ad51da8549": {
+  "problem_id": "train#541",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf273ae05518c": {
+  "problem_id": "train#692",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "80",
+    "new_raw": "800",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gbd30fea76e89": {
+  "problem_id": "train#656",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G24d65b78e4c9": {
+  "problem_id": "train#639",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ge48950cd65ef": {
+  "problem_id": "test#89",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gd3ebcc36b6f2": {
+  "problem_id": "train#483",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "5",
+    "new_raw": "5000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G01b1b339729c": {
+  "problem_id": "train#163",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "200",
+    "new_raw": "20000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G25aa1285b05d": {
+  "problem_id": "train#130",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G437e512c925c": {
+  "problem_id": "train#303",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "40",
+    "new_raw": "40000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G9bfe570d949e": {
+  "problem_id": "train#173",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "0.03",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ga83c232d22bd": {
+  "problem_id": "train#507",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ge3114fcaf147": {
+  "problem_id": "test#252",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G83e3f65c4cab": {
+  "problem_id": "train#418",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G5ec12dbf0ca5": {
+  "problem_id": "train#502",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ged27dfaf2d41": {
+  "problem_id": "test#44",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G097001319bf0": {
+  "problem_id": "test#258",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ga5df2833f2c4": {
+  "problem_id": "train#452",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G0a0ff247fe7a": {
+  "problem_id": "test#28",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gbb885ba1ea06": {
+  "problem_id": "dev#26",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gdb3807c11835": {
+  "problem_id": "test#240",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G911de5a5ca30": {
+  "problem_id": "train#183",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G7e5e0ea473ab": {
+  "problem_id": "train#481",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ge34d3335ac19": {
+  "problem_id": "dev#42",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gb69fd74a56b0": {
+  "problem_id": "train#70",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gf631d7d4a3e8": {
+  "problem_id": "train#275",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ge7a5156043d6": {
+  "problem_id": "test#281",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gd4d0374236c8": {
+  "problem_id": "test#60",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gdd2a4ea527f4": {
+  "problem_id": "test#225",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G974f29570e9d": {
+  "problem_id": "train#684",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G21686734baa0": {
+  "problem_id": "train#443",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G0d0980be87b0": {
+  "problem_id": "train#101",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G0e01762ef80f": {
+  "problem_id": "dev#21",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G51731c15760b": {
+  "problem_id": "train#661",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G7242bc51d049": {
+  "problem_id": "train#531",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G44dfc5876391": {
+  "problem_id": "dev#71",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G52d15018e1a2": {
+  "problem_id": "train#633",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gdee1285a9c3e": {
+  "problem_id": "dev#47",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G16c0bb8968c1": {
+  "problem_id": "train#508",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G0a1557df4928": {
+  "problem_id": "train#50",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G00d781277946": {
+  "problem_id": "train#432",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Ged889dbe842d": {
+  "problem_id": "train#110",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gb6b8650c01e8": {
+  "problem_id": "train#666",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G691d407e3441": {
+  "problem_id": "train#205",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "Gc60d869fc79a": {
+  "problem_id": "dev#83",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "minimize",
+    "new_raw": "maximize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G71bfc28925d1": {
+  "problem_id": "test#48",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "70",
+    "new_raw": "0.07",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G1a55c24c5386": {
+  "problem_id": "train#287",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G5e0ce38fbd74": {
+  "problem_id": "train#564",
+  "family": "DIRECTION",
+  "edits": [
+   {
+    "kind": "objective_sense",
+    "old_raw": "maximize",
+    "new_raw": "minimize",
+    "family": "DIRECTION"
+   }
+  ]
+ },
+ "G6737fa72799e": {
+  "problem_id": "test#222",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2000",
+    "new_raw": "20000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gb65d0c22101b": {
+  "problem_id": "train#535",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5.5%",
+    "new_raw": "0.00055",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G6a3bb11f1436": {
+  "problem_id": "train#459",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "4.1",
+    "new_raw": "0.068333",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G19a648317ce5": {
+  "problem_id": "train#498",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "6",
+    "new_raw": "360",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G9dc8c4a6c740": {
+  "problem_id": "test#201",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "300",
+    "new_raw": "30000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G6fa1482d173d": {
+  "problem_id": "train#45",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "23",
+    "new_raw": "230",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gac0bfc802c2f": {
+  "problem_id": "train#383",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "700",
+    "new_raw": "70",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G87e9893b3f6e": {
+  "problem_id": "train#283",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "2000",
+    "new_raw": "20",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G2a9ff4bc5845": {
+  "problem_id": "test#109",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3000",
+    "new_raw": "3000000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G5a26903340e6": {
+  "problem_id": "train#73",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "100",
+    "new_raw": "0.1",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G2e185c5e11a1": {
+  "problem_id": "train#97",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "20000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G0d168f2bd094": {
+  "problem_id": "test#53",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "35",
+    "new_raw": "3.5",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G6a6bfe7e9ad3": {
+  "problem_id": "train#419",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "1,500",
+    "new_raw": "15000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G3a51eb7c4b5e": {
+  "problem_id": "train#637",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6.5",
+    "new_raw": "6500",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G3efa6ce8d783": {
+  "problem_id": "train#192",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.14",
+    "new_raw": "140",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ge8c017842b49": {
+  "problem_id": "dev#76",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "55",
+    "new_raw": "550",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G26da74984f4a": {
+  "problem_id": "test#256",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "50",
+    "new_raw": "0.5",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G3121cf0d924f": {
+  "problem_id": "train#248",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "8%",
+    "new_raw": "8",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gdc726514ec43": {
+  "problem_id": "train#561",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "120",
+    "new_raw": "7200",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gdbe3172abcd1": {
+  "problem_id": "train#262",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "120",
+    "new_raw": "2",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gdd53d2bf0fe6": {
+  "problem_id": "train#514",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "900",
+    "new_raw": "15",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ge7a8c2aff4ef": {
+  "problem_id": "test#168",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "2000",
+    "new_raw": "200000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gbd1eff8cdfc2": {
+  "problem_id": "train#571",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "9.5%",
+    "new_raw": "9.5",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G47e55014664b": {
+  "problem_id": "dev#7",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "0.05",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G2e05b87009e1": {
+  "problem_id": "dev#15",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "300",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G68dd7267e170": {
+  "problem_id": "test#242",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "4000",
+    "new_raw": "4000000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G69c223e558a5": {
+  "problem_id": "train#100",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "150",
+    "new_raw": "15000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G526ed141e0a5": {
+  "problem_id": "train#400",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "90",
+    "new_raw": "0.9",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gfb2eabcb4d53": {
+  "problem_id": "train#515",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "124",
+    "new_raw": "1240",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ge437dfbb7f71": {
+  "problem_id": "train#66",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "10%",
+    "new_raw": "0.001",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G60f138e41cd7": {
+  "problem_id": "train#155",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "25",
+    "new_raw": "0.25",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gefefe4421ef5": {
+  "problem_id": "train#634",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "10",
+    "new_raw": "0.166667",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ga08b052d702b": {
+  "problem_id": "train#705",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "30",
+    "new_raw": "300",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G6968aeb46c0d": {
+  "problem_id": "train#260",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "15",
+    "new_raw": "0.015",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G7d5826b607eb": {
+  "problem_id": "train#328",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "30",
+    "new_raw": "0.3",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G030ab728b90d": {
+  "problem_id": "train#519",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "20",
+    "new_raw": "2000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G37b2b02e9dca": {
+  "problem_id": "train#150",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3",
+    "new_raw": "0.05",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G876f142c7da6": {
+  "problem_id": "test#19",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "30",
+    "new_raw": "0.3",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G6ccd13b66a33": {
+  "problem_id": "train#148",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4",
+    "new_raw": "240",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gfcc75c7b241a": {
+  "problem_id": "train#259",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "50",
+    "new_raw": "0.833333",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G8a98b0a1793d": {
+  "problem_id": "train#698",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7.6%",
+    "new_raw": "4.56",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gbb1c09d1f471": {
+  "problem_id": "dev#8",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "60",
+    "new_raw": "1",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ge057e605c7af": {
+  "problem_id": "train#308",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "100",
+    "new_raw": "1",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gd2228323fff9": {
+  "problem_id": "dev#36",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "435",
+    "new_raw": "26100",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ga6f07358aabf": {
+  "problem_id": "test#266",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "1",
+    "new_raw": "1000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G2eccba89e2c5": {
+  "problem_id": "train#59",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "120",
+    "new_raw": "12",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G5f5b56b93252": {
+  "problem_id": "train#392",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "180",
+    "new_raw": "0.18",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G18def1f0bdd3": {
+  "problem_id": "test#188",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "500",
+    "new_raw": "5000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gb2dc4f053619": {
+  "problem_id": "train#460",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "150",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Ge37205c8d1db": {
+  "problem_id": "test#122",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "300",
+    "new_raw": "3000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G00b55169983d": {
+  "problem_id": "train#2",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.30",
+    "new_raw": "18",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gcf89be248e41": {
+  "problem_id": "train#210",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "500",
+    "new_raw": "5000",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "G5267db76f497": {
+  "problem_id": "train#403",
+  "family": "UNIT_SCALE",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3.5",
+    "new_raw": "35",
+    "family": "UNIT_SCALE"
+   }
+  ]
+ },
+ "Gb161426d4e20": {
+  "problem_id": "train#369",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "150",
+    "new_raw": "-150",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G6b4cdb0853d0": {
+  "problem_id": "train#253",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "20000",
+    "new_raw": "-20000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gc7a54b9212ec": {
+  "problem_id": "train#556",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "400",
+    "new_raw": "-400",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G05b268bedd13": {
+  "problem_id": "train#47",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "-3",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G25e13fc23784": {
+  "problem_id": "test#61",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "300",
+    "new_raw": "-300",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G338ebd7e613d": {
+  "problem_id": "train#562",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "350",
+    "new_raw": "-350",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G837e02a3b2ba": {
+  "problem_id": "train#297",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "8",
+    "new_raw": "-8",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2475340e628a": {
+  "problem_id": "train#671",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "25",
+    "new_raw": "-25",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gff88f8769714": {
+  "problem_id": "test#279",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "250",
+    "new_raw": "-250",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G93b04edf85ce": {
+  "problem_id": "dev#75",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "7",
+    "new_raw": "-7",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gbb747b4d7b37": {
+  "problem_id": "train#657",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "-20",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Ge9eeff79dcd8": {
+  "problem_id": "dev#37",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "3200",
+    "new_raw": "-3200",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G40686b4c659c": {
+  "problem_id": "train#42",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "6",
+    "new_raw": "-6",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gc0743fb4cc0c": {
+  "problem_id": "train#490",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Ga4af384152ed": {
+  "problem_id": "train#307",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "12",
+    "new_raw": "-12",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2f9c70b2f702": {
+  "problem_id": "test#52",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "800",
+    "new_raw": "-800",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G76aac430310c": {
+  "problem_id": "test#241",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "-15",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G52e1af838cc2": {
+  "problem_id": "train#143",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "-200",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G50add9142df2": {
+  "problem_id": "test#29",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "100",
+    "new_raw": "-100",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G25786ac7c255": {
+  "problem_id": "train#27",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3%",
+    "new_raw": "-3%",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2f15b0ecd06a": {
+  "problem_id": "test#55",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1500",
+    "new_raw": "-1500",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G81bfc264e1e5": {
+  "problem_id": "train#619",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7.5%",
+    "new_raw": "-7.5%",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gac4ceb627c40": {
+  "problem_id": "test#5",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gef6e9993c026": {
+  "problem_id": "train#675",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G9055a23982c3": {
+  "problem_id": "train#75",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3000",
+    "new_raw": "-3000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2a738b0a847b": {
+  "problem_id": "train#537",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1500",
+    "new_raw": "-1500",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2b9117cf14af": {
+  "problem_id": "train#596",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2",
+    "new_raw": "-2",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G241d85ccd901": {
+  "problem_id": "test#3",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "150000",
+    "new_raw": "-150000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G223cb43c9bfb": {
+  "problem_id": "dev#10",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "10",
+    "new_raw": "-10",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gcd105db9b58b": {
+  "problem_id": "dev#34",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G5563e577d810": {
+  "problem_id": "train#604",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "75",
+    "new_raw": "-75",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G576aff2132f8": {
+  "problem_id": "train#513",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "120",
+    "new_raw": "-120",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gd141cf119377": {
+  "problem_id": "test#123",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2",
+    "new_raw": "-2",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G70556da5de31": {
+  "problem_id": "train#293",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "8",
+    "new_raw": "-8",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gba2eee89e705": {
+  "problem_id": "train#449",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "1.5",
+    "new_raw": "-1.5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G020290c77e5d": {
+  "problem_id": "test#148",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "50",
+    "new_raw": "-50",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G92c82c2eeeb3": {
+  "problem_id": "test#64",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "80",
+    "new_raw": "-80",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G72f2e7c98d5a": {
+  "problem_id": "train#326",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2b25774f034b": {
+  "problem_id": "train#463",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G237fc11dba48": {
+  "problem_id": "train#115",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "25",
+    "new_raw": "-25",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gdd107eca4b0f": {
+  "problem_id": "test#193",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "120",
+    "new_raw": "-120",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G6e69be9278b3": {
+  "problem_id": "train#368",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1250",
+    "new_raw": "-1250",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gdebe62e2d592": {
+  "problem_id": "train#333",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "0.75",
+    "new_raw": "-0.75",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G6929bbb9f6ef": {
+  "problem_id": "test#153",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "40",
+    "new_raw": "-40",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gb23770247a39": {
+  "problem_id": "test#103",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "100",
+    "new_raw": "-100",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G3bd0765f1a1d": {
+  "problem_id": "train#477",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "4",
+    "new_raw": "-4",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Ge2210ca6a2d2": {
+  "problem_id": "dev#4",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "7000",
+    "new_raw": "-7000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G511d3acc8cb3": {
+  "problem_id": "test#287",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "7000",
+    "new_raw": "-7000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G47a0ff92a99c": {
+  "problem_id": "train#695",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "25",
+    "new_raw": "-25",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G65b548304e0d": {
+  "problem_id": "test#269",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "2",
+    "new_raw": "-2",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gdf4a52eba973": {
+  "problem_id": "train#289",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "350",
+    "new_raw": "-350",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G25335ba1a546": {
+  "problem_id": "train#224",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "10000",
+    "new_raw": "-10000",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Ge720443a676e": {
+  "problem_id": "train#231",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7",
+    "new_raw": "-7",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G6ff950aa8067": {
+  "problem_id": "train#255",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "500",
+    "new_raw": "-500",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G0641c1d80ec8": {
+  "problem_id": "train#569",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4",
+    "new_raw": "-4",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gabc599f863e8": {
+  "problem_id": "test#99",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "750",
+    "new_raw": "-750",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G2d7703fc641a": {
+  "problem_id": "test#285",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "12",
+    "new_raw": "-12",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G28f208e2ca3c": {
+  "problem_id": "test#85",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "800",
+    "new_raw": "-800",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Ga76d513ba96f": {
+  "problem_id": "test#184",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "4",
+    "new_raw": "-4",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "Gb36063a32232": {
+  "problem_id": "test#125",
+  "family": "SIGN",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "-5",
+    "family": "SIGN"
+   }
+  ]
+ },
+ "G475c42a9a6e7": {
+  "problem_id": "train#335",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "2.6",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G0c606415e64e": {
+  "problem_id": "train#649",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "180",
+    "new_raw": "150",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G6c7c9bf63313": {
+  "problem_id": "train#573",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4500",
+    "new_raw": "7163",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G93fe24a3eb56": {
+  "problem_id": "dev#99",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "18",
+    "new_raw": "18.2",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ga2c6eb961230": {
+  "problem_id": "train#89",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "100",
+    "new_raw": "97",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G88be1d953f1a": {
+  "problem_id": "train#112",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "300",
+    "new_raw": "485",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ga1295dc2a714": {
+  "problem_id": "train#424",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3.2%",
+    "new_raw": "6.3%",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G57a0923a59b4": {
+  "problem_id": "train#316",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "250",
+    "new_raw": "260",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G3c646d0eaa01": {
+  "problem_id": "train#492",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "8",
+    "new_raw": "7.8",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G88d290d1afa0": {
+  "problem_id": "train#472",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "3%",
+    "new_raw": "3.4%",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G10bde5e5959e": {
+  "problem_id": "train#415",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "36",
+    "new_raw": "44",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G48e23d9bf432": {
+  "problem_id": "train#667",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "16.5",
+    "new_raw": "18.7",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G94fb2a7322bf": {
+  "problem_id": "train#87",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1000",
+    "new_raw": "815",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G38541b79040e": {
+  "problem_id": "train#553",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "25",
+    "new_raw": "38",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G16f499c4e82c": {
+  "problem_id": "train#34",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "10",
+    "new_raw": "18",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G6252d701dbfe": {
+  "problem_id": "test#261",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "1400",
+    "new_raw": "1385",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ga5d5f81ec349": {
+  "problem_id": "test#113",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "3.4",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gd101f4c267a1": {
+  "problem_id": "dev#29",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "130",
+    "new_raw": "28",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G673abd7099c1": {
+  "problem_id": "train#51",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "40000",
+    "new_raw": "39206",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gdaf9ac234368": {
+  "problem_id": "train#236",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "5.2",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ge014bd199e0d": {
+  "problem_id": "test#236",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "18",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G9b79af1db33c": {
+  "problem_id": "train#103",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "2.9",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G63b9815e4d9b": {
+  "problem_id": "dev#87",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2000",
+    "new_raw": "2331",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gdef1399fb951": {
+  "problem_id": "train#15",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "17,600",
+    "new_raw": "13642",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G9aafd003c60a": {
+  "problem_id": "train#261",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "45",
+    "new_raw": "11",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G499e8b275223": {
+  "problem_id": "train#410",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5%",
+    "new_raw": "4.9%",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gf0e7baa8e9a6": {
+  "problem_id": "test#192",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "50",
+    "new_raw": "5",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gecddda3a842a": {
+  "problem_id": "test#227",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "6",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G4352863addad": {
+  "problem_id": "train#436",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7%",
+    "new_raw": "8%",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G8ae02c731bd2": {
+  "problem_id": "train#433",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "700",
+    "new_raw": "873",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G2f74040b1a7b": {
+  "problem_id": "train#272",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "15",
+    "new_raw": "16",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gfd6f2f42f22e": {
+  "problem_id": "train#305",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "30",
+    "new_raw": "53",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G00490a86d10d": {
+  "problem_id": "test#163",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "21",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gb103390ae757": {
+  "problem_id": "train#102",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "200",
+    "new_raw": "206",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G894e8321cf6b": {
+  "problem_id": "train#484",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "6000",
+    "new_raw": "6188",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gafe92a250494": {
+  "problem_id": "train#273",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.30",
+    "new_raw": "0.48",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G887c42001041": {
+  "problem_id": "test#30",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "10",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G95f202820d9a": {
+  "problem_id": "test#244",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "24",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gd68f10906eca": {
+  "problem_id": "dev#31",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "5",
+    "new_raw": "1",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G6265237aa3f1": {
+  "problem_id": "test#286",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "50",
+    "new_raw": "14",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G7c8a13b59e46": {
+  "problem_id": "train#274",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "20",
+    "new_raw": "21",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gb4fea3760a89": {
+  "problem_id": "test#202",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "400",
+    "new_raw": "350",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G1a38db8ee8ad": {
+  "problem_id": "test#18",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "2",
+    "new_raw": "2.4",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ge7ae117b0229": {
+  "problem_id": "dev#81",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "900",
+    "new_raw": "334",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G417a69ef1cca": {
+  "problem_id": "test#179",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "3",
+    "new_raw": "4",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G5ef4a7c93811": {
+  "problem_id": "train#134",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "1000",
+    "new_raw": "313",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gcbf9333afbe8": {
+  "problem_id": "train#270",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "4",
+    "new_raw": "6",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G377b3e15937f": {
+  "problem_id": "train#318",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "5",
+    "new_raw": "4.9",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gdc671525a6e0": {
+  "problem_id": "test#78",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "15",
+    "new_raw": "15.3",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G32537dd765b9": {
+  "problem_id": "test#97",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "2000",
+    "new_raw": "3554",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G6cdb45e74a2d": {
+  "problem_id": "train#518",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "10",
+    "new_raw": "10.3",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gad1dd4e0dc43": {
+  "problem_id": "train#329",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "25",
+    "new_raw": "24.6",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G892051751647": {
+  "problem_id": "test#174",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7",
+    "new_raw": "13",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G3b4d8839f6fe": {
+  "problem_id": "train#301",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "60",
+    "new_raw": "13",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Gfe0880e4e4cd": {
+  "problem_id": "test#10",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "0.80",
+    "new_raw": "0.1",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G92971a6c6abc": {
+  "problem_id": "train#175",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "60%",
+    "new_raw": "59%",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G5b1b7871daf9": {
+  "problem_id": "train#360",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "objective_coefficient",
+    "old_raw": "7",
+    "new_raw": "3",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "Ga33e9f376a0b": {
+  "problem_id": "train#399",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_rhs",
+    "old_raw": "90",
+    "new_raw": "107",
+    "family": "NUMERIC"
+   }
+  ]
+ },
+ "G319d61a2812f": {
+  "problem_id": "train#713",
+  "family": "NUMERIC",
+  "edits": [
+   {
+    "kind": "constraint_coefficient",
+    "old_raw": "250",
+    "new_raw": "238",
+    "family": "NUMERIC"
+   }
+  ]
+ }
+}

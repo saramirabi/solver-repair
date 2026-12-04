@@ -1,0 +1,278 @@
+{"event": "start", "conv_id": "G454a9400b6f7", "t": "2026-11-13T23:14:11"}
+{"event": "completed", "conv_id": "G454a9400b6f7", "calls": null, "seconds": 13.6, "t": "2026-11-13T23:14:25"}
+{"event": "start", "conv_id": "G3cea14bedb48", "t": "2026-11-13T23:14:25"}
+{"event": "start", "conv_id": "G5942483a7e2c", "t": "2026-11-13T23:14:25"}
+{"event": "start", "conv_id": "G4857ee6a1ca7", "t": "2026-11-13T23:14:25"}
+{"event": "start", "conv_id": "G439c8f5e206a", "t": "2026-11-13T23:14:25"}
+{"event": "completed", "conv_id": "G5942483a7e2c", "calls": null, "seconds": 12.4, "t": "2026-11-13T23:14:37"}
+{"event": "start", "conv_id": "Gfd8b9a2c179f", "t": "2026-11-13T23:14:37"}
+{"event": "completed", "conv_id": "G3cea14bedb48", "calls": null, "seconds": 13.8, "t": "2026-11-13T23:14:38"}
+{"event": "start", "conv_id": "G95342009e163", "t": "2026-11-13T23:14:38"}
+{"event": "completed", "conv_id": "G4857ee6a1ca7", "calls": null, "seconds": 29.1, "t": "2026-11-13T23:14:54"}
+{"event": "start", "conv_id": "Gde990041598c", "t": "2026-11-13T23:14:54"}
+{"event": "completed", "conv_id": "G439c8f5e206a", "calls": null, "seconds": 48.1, "t": "2026-11-13T23:15:13"}
+{"event": "start", "conv_id": "Ge1a873e59acf", "t": "2026-11-13T23:15:13"}
+{"event": "completed", "conv_id": "Gfd8b9a2c179f", "calls": null, "seconds": 44.8, "t": "2026-11-13T23:15:22"}
+{"event": "start", "conv_id": "Gd33c922f539a", "t": "2026-11-13T23:15:22"}
+{"event": "completed", "conv_id": "Gde990041598c", "calls": null, "seconds": 34.1, "t": "2026-11-13T23:15:28"}
+{"event": "start", "conv_id": "G55da77aee566", "t": "2026-11-13T23:15:28"}
+{"event": "completed", "conv_id": "G95342009e163", "calls": null, "seconds": 49.7, "t": "2026-11-13T23:15:28"}
+{"event": "start", "conv_id": "G1cc38ddbbc72", "t": "2026-11-13T23:15:28"}
+{"event": "completed", "conv_id": "Ge1a873e59acf", "calls": null, "seconds": 17.4, "t": "2026-11-13T23:15:30"}
+{"event": "start", "conv_id": "Gdaf44759c829", "t": "2026-11-13T23:15:30"}
+{"event": "completed", "conv_id": "G1cc38ddbbc72", "calls": null, "seconds": 30.1, "t": "2026-11-13T23:15:58"}
+{"event": "start", "conv_id": "G88a283a09371", "t": "2026-11-13T23:15:58"}
+{"event": "completed", "conv_id": "Gd33c922f539a", "calls": null, "seconds": 39.3, "t": "2026-11-13T23:16:01"}
+{"event": "start", "conv_id": "G66656cdc2e80", "t": "2026-11-13T23:16:01"}
+{"event": "completed", "conv_id": "G55da77aee566", "calls": null, "seconds": 51.5, "t": "2026-11-13T23:16:19"}
+{"event": "start", "conv_id": "Gd0e0e58c0563", "t": "2026-11-13T23:16:19"}
+{"event": "completed", "conv_id": "Gdaf44759c829", "calls": null, "seconds": 49.8, "t": "2026-11-13T23:16:20"}
+{"event": "start", "conv_id": "G5b36b120e03a", "t": "2026-11-13T23:16:20"}
+{"event": "completed", "conv_id": "G66656cdc2e80", "calls": null, "seconds": 19.7, "t": "2026-11-13T23:16:21"}
+{"event": "start", "conv_id": "G69de3d89c637", "t": "2026-11-13T23:16:21"}
+{"event": "completed", "conv_id": "G88a283a09371", "calls": null, "seconds": 24.4, "t": "2026-11-13T23:16:23"}
+{"event": "start", "conv_id": "Gc76fd708b39c", "t": "2026-11-13T23:16:23"}
+{"event": "completed", "conv_id": "Gd0e0e58c0563", "calls": null, "seconds": 25.0, "t": "2026-11-13T23:16:44"}
+{"event": "start", "conv_id": "Ga9df5e6bf838", "t": "2026-11-13T23:16:44"}
+{"event": "completed", "conv_id": "G69de3d89c637", "calls": null, "seconds": 26.8, "t": "2026-11-13T23:16:48"}
+{"event": "start", "conv_id": "G7b6e73570531", "t": "2026-11-13T23:16:48"}
+{"event": "completed", "conv_id": "Gc76fd708b39c", "calls": null, "seconds": 34.3, "t": "2026-11-13T23:16:57"}
+{"event": "start", "conv_id": "G669850836105", "t": "2026-11-13T23:16:57"}
+{"event": "completed", "conv_id": "G5b36b120e03a", "calls": null, "seconds": 43.5, "t": "2026-11-13T23:17:03"}
+{"event": "start", "conv_id": "Gadb2a3268afc", "t": "2026-11-13T23:17:03"}
+{"event": "completed", "conv_id": "Ga9df5e6bf838", "calls": null, "seconds": 47.2, "t": "2026-11-13T23:17:32"}
+{"event": "start", "conv_id": "Gfcff6e3877b4", "t": "2026-11-13T23:17:32"}
+{"event": "completed", "conv_id": "G669850836105", "calls": null, "seconds": 41.7, "t": "2026-11-13T23:17:39"}
+{"event": "start", "conv_id": "G91ef61fd2c06", "t": "2026-11-13T23:17:39"}
+{"event": "completed", "conv_id": "G7b6e73570531", "calls": null, "seconds": 54.4, "t": "2026-11-13T23:17:42"}
+{"event": "start", "conv_id": "Gf5bdbffb3e6e", "t": "2026-11-13T23:17:42"}
+{"event": "completed", "conv_id": "Gadb2a3268afc", "calls": null, "seconds": 39.5, "t": "2026-11-13T23:17:43"}
+{"event": "start", "conv_id": "Gbdfdc7d3bc28", "t": "2026-11-13T23:17:43"}
+{"event": "completed", "conv_id": "Gf5bdbffb3e6e", "calls": null, "seconds": 28.6, "t": "2026-11-13T23:18:11"}
+{"event": "start", "conv_id": "Gf85ecf25df80", "t": "2026-11-13T23:18:11"}
+{"event": "completed", "conv_id": "Gfcff6e3877b4", "calls": null, "seconds": 43.8, "t": "2026-11-13T23:18:15"}
+{"event": "start", "conv_id": "G4f33c59c08d5", "t": "2026-11-13T23:18:15"}
+{"event": "completed", "conv_id": "Gbdfdc7d3bc28", "calls": null, "seconds": 35.1, "t": "2026-11-13T23:18:18"}
+{"event": "start", "conv_id": "Gf911d200da5b", "t": "2026-11-13T23:18:18"}
+{"event": "completed", "conv_id": "G91ef61fd2c06", "calls": null, "seconds": 46.3, "t": "2026-11-13T23:18:25"}
+{"event": "start", "conv_id": "Gc76ad65264c2", "t": "2026-11-13T23:18:25"}
+{"event": "completed", "conv_id": "Gf85ecf25df80", "calls": null, "seconds": 47.8, "t": "2026-11-13T23:18:59"}
+{"event": "start", "conv_id": "Gd6ad51da8549", "t": "2026-11-13T23:18:59"}
+{"event": "completed", "conv_id": "Gc76ad65264c2", "calls": null, "seconds": 41.7, "t": "2026-11-13T23:19:07"}
+{"event": "start", "conv_id": "Gf273ae05518c", "t": "2026-11-13T23:19:07"}
+{"event": "completed", "conv_id": "G4f33c59c08d5", "calls": null, "seconds": 51.5, "t": "2026-11-13T23:19:07"}
+{"event": "start", "conv_id": "Gbd30fea76e89", "t": "2026-11-13T23:19:07"}
+{"event": "completed", "conv_id": "Gf911d200da5b", "calls": null, "seconds": 57.2, "t": "2026-11-13T23:19:15"}
+{"event": "start", "conv_id": "G24d65b78e4c9", "t": "2026-11-13T23:19:15"}
+{"event": "completed", "conv_id": "Gf273ae05518c", "calls": null, "seconds": 39.1, "t": "2026-11-13T23:19:46"}
+{"event": "start", "conv_id": "Ge48950cd65ef", "t": "2026-11-13T23:19:46"}
+{"event": "completed", "conv_id": "Gd6ad51da8549", "calls": null, "seconds": 52.3, "t": "2026-11-13T23:19:51"}
+{"event": "start", "conv_id": "Gd3ebcc36b6f2", "t": "2026-11-13T23:19:51"}
+{"event": "completed", "conv_id": "G24d65b78e4c9", "calls": null, "seconds": 50.7, "t": "2026-11-13T23:20:06"}
+{"event": "start", "conv_id": "G9bfe570d949e", "t": "2026-11-13T23:20:06"}
+{"event": "completed", "conv_id": "Gbd30fea76e89", "calls": null, "seconds": 66.1, "t": "2026-11-13T23:20:13"}
+{"event": "start", "conv_id": "Ga83c232d22bd", "t": "2026-11-13T23:20:13"}
+{"event": "completed", "conv_id": "Ge48950cd65ef", "calls": null, "seconds": 34.7, "t": "2026-11-13T23:20:21"}
+{"event": "start", "conv_id": "Ge3114fcaf147", "t": "2026-11-13T23:20:21"}
+{"event": "completed", "conv_id": "Gd3ebcc36b6f2", "calls": null, "seconds": 40.1, "t": "2026-11-13T23:20:31"}
+{"event": "start", "conv_id": "G83e3f65c4cab", "t": "2026-11-13T23:20:31"}
+{"event": "completed", "conv_id": "G9bfe570d949e", "calls": null, "seconds": 36.5, "t": "2026-11-13T23:20:42"}
+{"event": "start", "conv_id": "G5ec12dbf0ca5", "t": "2026-11-13T23:20:42"}
+{"event": "completed", "conv_id": "Ge3114fcaf147", "calls": null, "seconds": 27.2, "t": "2026-11-13T23:20:48"}
+{"event": "start", "conv_id": "G097001319bf0", "t": "2026-11-13T23:20:48"}
+{"event": "completed", "conv_id": "Ga83c232d22bd", "calls": null, "seconds": 48.9, "t": "2026-11-13T23:21:02"}
+{"event": "start", "conv_id": "Ga5df2833f2c4", "t": "2026-11-13T23:21:02"}
+{"event": "completed", "conv_id": "G5ec12dbf0ca5", "calls": null, "seconds": 31.0, "t": "2026-11-13T23:21:14"}
+{"event": "start", "conv_id": "G0a0ff247fe7a", "t": "2026-11-13T23:21:14"}
+{"event": "completed", "conv_id": "G83e3f65c4cab", "calls": null, "seconds": 53.1, "t": "2026-11-13T23:21:24"}
+{"event": "start", "conv_id": "Gbb885ba1ea06", "t": "2026-11-13T23:21:24"}
+{"event": "completed", "conv_id": "G097001319bf0", "calls": null, "seconds": 40.2, "t": "2026-11-13T23:21:28"}
+{"event": "start", "conv_id": "Gdb3807c11835", "t": "2026-11-13T23:21:28"}
+{"event": "completed", "conv_id": "Ga5df2833f2c4", "calls": null, "seconds": 40.6, "t": "2026-11-13T23:21:43"}
+{"event": "start", "conv_id": "G911de5a5ca30", "t": "2026-11-13T23:21:43"}
+{"event": "completed", "conv_id": "Gdb3807c11835", "calls": null, "seconds": 31.1, "t": "2026-11-13T23:21:59"}
+{"event": "start", "conv_id": "G7e5e0ea473ab", "t": "2026-11-13T23:21:59"}
+{"event": "completed", "conv_id": "Gbb885ba1ea06", "calls": null, "seconds": 35.6, "t": "2026-11-13T23:22:00"}
+{"event": "start", "conv_id": "Ge34d3335ac19", "t": "2026-11-13T23:22:00"}
+{"event": "completed", "conv_id": "G0a0ff247fe7a", "calls": null, "seconds": 49.8, "t": "2026-11-13T23:22:03"}
+{"event": "start", "conv_id": "Gb69fd74a56b0", "t": "2026-11-13T23:22:03"}
+{"event": "completed", "conv_id": "Ge34d3335ac19", "calls": null, "seconds": 31.2, "t": "2026-11-13T23:22:31"}
+{"event": "completed", "conv_id": "G911de5a5ca30", "calls": null, "seconds": 52.0, "t": "2026-11-13T23:22:35"}
+{"event": "completed", "conv_id": "G7e5e0ea473ab", "calls": null, "seconds": 37.5, "t": "2026-11-13T23:22:37"}
+{"event": "completed", "conv_id": "Gb69fd74a56b0", "calls": null, "seconds": 47.0, "t": "2026-11-13T23:22:50"}
+{"event": "start", "conv_id": "Ge7a5156043d6", "t": "2026-11-13T23:22:50"}
+{"event": "start", "conv_id": "Gdd2a4ea527f4", "t": "2026-11-13T23:22:50"}
+{"event": "start", "conv_id": "G974f29570e9d", "t": "2026-11-13T23:22:50"}
+{"event": "start", "conv_id": "G21686734baa0", "t": "2026-11-13T23:22:50"}
+{"event": "completed", "conv_id": "G21686734baa0", "calls": null, "seconds": 33.6, "t": "2026-11-13T23:23:24"}
+{"event": "start", "conv_id": "G51731c15760b", "t": "2026-11-13T23:23:24"}
+{"event": "completed", "conv_id": "G974f29570e9d", "calls": null, "seconds": 36.0, "t": "2026-11-13T23:23:26"}
+{"event": "start", "conv_id": "G44dfc5876391", "t": "2026-11-13T23:23:26"}
+{"event": "completed", "conv_id": "Ge7a5156043d6", "calls": null, "seconds": 36.0, "t": "2026-11-13T23:23:26"}
+{"event": "start", "conv_id": "G52d15018e1a2", "t": "2026-11-13T23:23:26"}
+{"event": "completed", "conv_id": "Gdd2a4ea527f4", "calls": null, "seconds": 40.4, "t": "2026-11-13T23:23:31"}
+{"event": "start", "conv_id": "Gdee1285a9c3e", "t": "2026-11-13T23:23:31"}
+{"event": "completed", "conv_id": "G51731c15760b", "calls": null, "seconds": 33.7, "t": "2026-11-13T23:23:58"}
+{"event": "start", "conv_id": "G16c0bb8968c1", "t": "2026-11-13T23:23:58"}
+{"event": "completed", "conv_id": "Gdee1285a9c3e", "calls": null, "seconds": 28.8, "t": "2026-11-13T23:24:00"}
+{"event": "start", "conv_id": "G0a1557df4928", "t": "2026-11-13T23:24:00"}
+{"event": "completed", "conv_id": "G52d15018e1a2", "calls": null, "seconds": 33.6, "t": "2026-11-13T23:24:00"}
+{"event": "start", "conv_id": "G00d781277946", "t": "2026-11-13T23:24:00"}
+{"event": "completed", "conv_id": "G0a1557df4928", "calls": null, "seconds": 22.9, "t": "2026-11-13T23:24:22"}
+{"event": "start", "conv_id": "Ged889dbe842d", "t": "2026-11-13T23:24:22"}
+{"event": "completed", "conv_id": "G16c0bb8968c1", "calls": null, "seconds": 25.0, "t": "2026-11-13T23:24:23"}
+{"event": "start", "conv_id": "G691d407e3441", "t": "2026-11-13T23:24:23"}
+{"event": "completed", "conv_id": "G44dfc5876391", "calls": null, "seconds": 63.0, "t": "2026-11-13T23:24:29"}
+{"event": "start", "conv_id": "G1a55c24c5386", "t": "2026-11-13T23:24:29"}
+{"event": "completed", "conv_id": "G00d781277946", "calls": null, "seconds": 33.5, "t": "2026-11-13T23:24:33"}
+{"event": "start", "conv_id": "G5e0ce38fbd74", "t": "2026-11-13T23:24:34"}
+{"event": "completed", "conv_id": "G691d407e3441", "calls": null, "seconds": 47.7, "t": "2026-11-13T23:25:10"}
+{"event": "start", "conv_id": "Gb65d0c22101b", "t": "2026-11-13T23:25:10"}
+{"event": "completed", "conv_id": "G1a55c24c5386", "calls": null, "seconds": 49.2, "t": "2026-11-13T23:25:19"}
+{"event": "start", "conv_id": "G19a648317ce5", "t": "2026-11-13T23:25:19"}
+{"event": "completed", "conv_id": "G5e0ce38fbd74", "calls": null, "seconds": 45.6, "t": "2026-11-13T23:25:19"}
+{"event": "start", "conv_id": "G6fa1482d173d", "t": "2026-11-13T23:25:19"}
+{"event": "completed", "conv_id": "Ged889dbe842d", "calls": null, "seconds": 57.4, "t": "2026-11-13T23:25:20"}
+{"event": "start", "conv_id": "Gac0bfc802c2f", "t": "2026-11-13T23:25:20"}
+{"event": "completed", "conv_id": "Gac0bfc802c2f", "calls": null, "seconds": 3.3, "t": "2026-11-13T23:25:23"}
+{"event": "start", "conv_id": "G87e9893b3f6e", "t": "2026-11-13T23:25:23"}
+{"event": "completed", "conv_id": "Gb65d0c22101b", "calls": null, "seconds": 35.6, "t": "2026-11-13T23:25:46"}
+{"event": "start", "conv_id": "G0d168f2bd094", "t": "2026-11-13T23:25:46"}
+{"event": "completed", "conv_id": "G6fa1482d173d", "calls": null, "seconds": 32.0, "t": "2026-11-13T23:25:51"}
+{"event": "start", "conv_id": "G3a51eb7c4b5e", "t": "2026-11-13T23:25:51"}
+{"event": "completed", "conv_id": "G3a51eb7c4b5e", "calls": null, "seconds": 0.0, "t": "2026-11-13T23:25:51"}
+{"event": "start", "conv_id": "G26da74984f4a", "t": "2026-11-13T23:25:51"}
+{"event": "completed", "conv_id": "G87e9893b3f6e", "calls": null, "seconds": 31.3, "t": "2026-11-13T23:25:55"}
+{"event": "start", "conv_id": "Gdd53d2bf0fe6", "t": "2026-11-13T23:25:55"}
+{"event": "completed", "conv_id": "G19a648317ce5", "calls": null, "seconds": 40.4, "t": "2026-11-13T23:25:59"}
+{"event": "start", "conv_id": "G47e55014664b", "t": "2026-11-13T23:25:59"}
+{"event": "completed", "conv_id": "G0d168f2bd094", "calls": null, "seconds": 15.6, "t": "2026-11-13T23:26:02"}
+{"event": "start", "conv_id": "Ge437dfbb7f71", "t": "2026-11-13T23:26:02"}
+{"event": "completed", "conv_id": "G47e55014664b", "calls": null, "seconds": 15.8, "t": "2026-11-13T23:26:15"}
+{"event": "start", "conv_id": "Gefefe4421ef5", "t": "2026-11-13T23:26:15"}
+{"event": "completed", "conv_id": "G26da74984f4a", "calls": null, "seconds": 23.9, "t": "2026-11-13T23:26:15"}
+{"event": "start", "conv_id": "Ga08b052d702b", "t": "2026-11-13T23:26:15"}
+{"event": "completed", "conv_id": "Gefefe4421ef5", "calls": null, "seconds": 2.7, "t": "2026-11-13T23:26:18"}
+{"event": "start", "conv_id": "G6968aeb46c0d", "t": "2026-11-13T23:26:18"}
+{"event": "completed", "conv_id": "Gdd53d2bf0fe6", "calls": null, "seconds": 25.7, "t": "2026-11-13T23:26:20"}
+{"event": "start", "conv_id": "G37b2b02e9dca", "t": "2026-11-13T23:26:20"}
+{"event": "completed", "conv_id": "Ge437dfbb7f71", "calls": null, "seconds": 24.9, "t": "2026-11-13T23:26:27"}
+{"event": "start", "conv_id": "G876f142c7da6", "t": "2026-11-13T23:26:27"}
+{"event": "completed", "conv_id": "G6968aeb46c0d", "calls": null, "seconds": 16.0, "t": "2026-11-13T23:26:34"}
+{"event": "start", "conv_id": "G8a98b0a1793d", "t": "2026-11-13T23:26:34"}
+{"event": "completed", "conv_id": "G8a98b0a1793d", "calls": null, "seconds": 15.1, "t": "2026-11-13T23:26:49"}
+{"event": "start", "conv_id": "Gbb1c09d1f471", "t": "2026-11-13T23:26:49"}
+{"event": "completed", "conv_id": "G876f142c7da6", "calls": null, "seconds": 29.4, "t": "2026-11-13T23:26:56"}
+{"event": "start", "conv_id": "Ga6f07358aabf", "t": "2026-11-13T23:26:56"}
+{"event": "completed", "conv_id": "G37b2b02e9dca", "calls": null, "seconds": 37.5, "t": "2026-11-13T23:26:58"}
+{"event": "start", "conv_id": "G2eccba89e2c5", "t": "2026-11-13T23:26:58"}
+{"event": "completed", "conv_id": "Ga08b052d702b", "calls": null, "seconds": 52.3, "t": "2026-11-13T23:27:07"}
+{"event": "start", "conv_id": "G5f5b56b93252", "t": "2026-11-13T23:27:07"}
+{"event": "completed", "conv_id": "Gbb1c09d1f471", "calls": null, "seconds": 36.0, "t": "2026-11-13T23:27:25"}
+{"event": "start", "conv_id": "Gb2dc4f053619", "t": "2026-11-13T23:27:25"}
+{"event": "completed", "conv_id": "G5f5b56b93252", "calls": null, "seconds": 19.0, "t": "2026-11-13T23:27:26"}
+{"event": "start", "conv_id": "Gcf89be248e41", "t": "2026-11-13T23:27:26"}
+{"event": "completed", "conv_id": "Ga6f07358aabf", "calls": null, "seconds": 31.4, "t": "2026-11-13T23:27:27"}
+{"event": "start", "conv_id": "G05b268bedd13", "t": "2026-11-13T23:27:27"}
+{"event": "completed", "conv_id": "G2eccba89e2c5", "calls": null, "seconds": 47.2, "t": "2026-11-13T23:27:45"}
+{"event": "start", "conv_id": "G338ebd7e613d", "t": "2026-11-13T23:27:45"}
+{"event": "completed", "conv_id": "Gb2dc4f053619", "calls": null, "seconds": 27.7, "t": "2026-11-13T23:27:52"}
+{"event": "start", "conv_id": "Gff88f8769714", "t": "2026-11-13T23:27:52"}
+{"event": "completed", "conv_id": "G338ebd7e613d", "calls": null, "seconds": 12.7, "t": "2026-11-13T23:27:58"}
+{"event": "start", "conv_id": "Gc0743fb4cc0c", "t": "2026-11-13T23:27:58"}
+{"event": "completed", "conv_id": "G05b268bedd13", "calls": null, "seconds": 33.6, "t": "2026-11-13T23:28:01"}
+{"event": "start", "conv_id": "G2f9c70b2f702", "t": "2026-11-13T23:28:01"}
+{"event": "completed", "conv_id": "Gff88f8769714", "calls": null, "seconds": 21.0, "t": "2026-11-13T23:28:13"}
+{"event": "start", "conv_id": "G2f15b0ecd06a", "t": "2026-11-13T23:28:13"}
+{"event": "completed", "conv_id": "Gcf89be248e41", "calls": null, "seconds": 50.8, "t": "2026-11-13T23:28:17"}
+{"event": "start", "conv_id": "Gac4ceb627c40", "t": "2026-11-13T23:28:17"}
+{"event": "completed", "conv_id": "Gc0743fb4cc0c", "calls": null, "seconds": 36.7, "t": "2026-11-13T23:28:34"}
+{"event": "start", "conv_id": "G2a738b0a847b", "t": "2026-11-13T23:28:34"}
+{"event": "completed", "conv_id": "Gac4ceb627c40", "calls": null, "seconds": 21.0, "t": "2026-11-13T23:28:38"}
+{"event": "start", "conv_id": "Gcd105db9b58b", "t": "2026-11-13T23:28:38"}
+{"event": "completed", "conv_id": "G2f15b0ecd06a", "calls": null, "seconds": 25.9, "t": "2026-11-13T23:28:39"}
+{"event": "start", "conv_id": "G70556da5de31", "t": "2026-11-13T23:28:39"}
+{"event": "completed", "conv_id": "G2f9c70b2f702", "calls": null, "seconds": 40.4, "t": "2026-11-13T23:28:41"}
+{"event": "start", "conv_id": "G92c82c2eeeb3", "t": "2026-11-13T23:28:41"}
+{"event": "completed", "conv_id": "Gcd105db9b58b", "calls": null, "seconds": 14.1, "t": "2026-11-13T23:28:52"}
+{"event": "start", "conv_id": "G237fc11dba48", "t": "2026-11-13T23:28:52"}
+{"event": "completed", "conv_id": "G70556da5de31", "calls": null, "seconds": 15.2, "t": "2026-11-13T23:28:55"}
+{"event": "completed", "conv_id": "G92c82c2eeeb3", "calls": null, "seconds": 18.2, "t": "2026-11-13T23:29:00"}
+{"event": "completed", "conv_id": "G2a738b0a847b", "calls": null, "seconds": 44.0, "t": "2026-11-13T23:29:19"}
+{"event": "completed", "conv_id": "G237fc11dba48", "calls": null, "seconds": 32.4, "t": "2026-11-13T23:29:25"}
+{"event": "start", "conv_id": "G3bd0765f1a1d", "t": "2026-11-13T23:29:25"}
+{"event": "start", "conv_id": "Gdebe62e2d592", "t": "2026-11-13T23:29:25"}
+{"event": "start", "conv_id": "G47a0ff92a99c", "t": "2026-11-13T23:29:25"}
+{"event": "start", "conv_id": "G6929bbb9f6ef", "t": "2026-11-13T23:29:25"}
+{"event": "completed", "conv_id": "Gdebe62e2d592", "calls": null, "seconds": 10.0, "t": "2026-11-13T23:29:35"}
+{"event": "start", "conv_id": "G65b548304e0d", "t": "2026-11-13T23:29:35"}
+{"event": "completed", "conv_id": "G3bd0765f1a1d", "calls": null, "seconds": 18.5, "t": "2026-11-13T23:29:43"}
+{"event": "start", "conv_id": "G6ff950aa8067", "t": "2026-11-13T23:29:43"}
+{"event": "completed", "conv_id": "G6ff950aa8067", "calls": null, "seconds": 19.7, "t": "2026-11-13T23:30:03"}
+{"event": "start", "conv_id": "G0641c1d80ec8", "t": "2026-11-13T23:30:03"}
+{"event": "completed", "conv_id": "G47a0ff92a99c", "calls": null, "seconds": 42.3, "t": "2026-11-13T23:30:07"}
+{"event": "start", "conv_id": "G6c7c9bf63313", "t": "2026-11-13T23:30:07"}
+{"event": "completed", "conv_id": "G65b548304e0d", "calls": null, "seconds": 39.9, "t": "2026-11-13T23:30:15"}
+{"event": "start", "conv_id": "Ga2c6eb961230", "t": "2026-11-13T23:30:15"}
+{"event": "completed", "conv_id": "G6929bbb9f6ef", "calls": null, "seconds": 54.2, "t": "2026-11-13T23:30:19"}
+{"event": "start", "conv_id": "G88be1d953f1a", "t": "2026-11-13T23:30:19"}
+{"event": "completed", "conv_id": "G88be1d953f1a", "calls": null, "seconds": 12.7, "t": "2026-11-13T23:30:32"}
+{"event": "start", "conv_id": "G57a0923a59b4", "t": "2026-11-13T23:30:32"}
+{"event": "completed", "conv_id": "G0641c1d80ec8", "calls": null, "seconds": 37.0, "t": "2026-11-13T23:30:40"}
+{"event": "start", "conv_id": "G88d290d1afa0", "t": "2026-11-13T23:30:40"}
+{"event": "completed", "conv_id": "G88d290d1afa0", "calls": null, "seconds": 7.3, "t": "2026-11-13T23:30:47"}
+{"event": "start", "conv_id": "G10bde5e5959e", "t": "2026-11-13T23:30:47"}
+{"event": "completed", "conv_id": "G57a0923a59b4", "calls": null, "seconds": 17.5, "t": "2026-11-13T23:30:49"}
+{"event": "start", "conv_id": "G48e23d9bf432", "t": "2026-11-13T23:30:49"}
+{"event": "completed", "conv_id": "G48e23d9bf432", "calls": null, "seconds": 3.1, "t": "2026-11-13T23:30:52"}
+{"event": "start", "conv_id": "G94fb2a7322bf", "t": "2026-11-13T23:30:52"}
+{"event": "completed", "conv_id": "Ga2c6eb961230", "calls": null, "seconds": 38.0, "t": "2026-11-13T23:30:53"}
+{"event": "start", "conv_id": "G38541b79040e", "t": "2026-11-13T23:30:53"}
+{"event": "completed", "conv_id": "G6c7c9bf63313", "calls": null, "seconds": 55.0, "t": "2026-11-13T23:31:02"}
+{"event": "start", "conv_id": "G16f499c4e82c", "t": "2026-11-13T23:31:02"}
+{"event": "completed", "conv_id": "G94fb2a7322bf", "calls": null, "seconds": 15.1, "t": "2026-11-13T23:31:07"}
+{"event": "start", "conv_id": "Gd101f4c267a1", "t": "2026-11-13T23:31:07"}
+{"event": "completed", "conv_id": "G38541b79040e", "calls": null, "seconds": 23.9, "t": "2026-11-13T23:31:16"}
+{"event": "start", "conv_id": "Gdaf9ac234368", "t": "2026-11-13T23:31:16"}
+{"event": "completed", "conv_id": "Gd101f4c267a1", "calls": null, "seconds": 14.0, "t": "2026-11-13T23:31:21"}
+{"event": "start", "conv_id": "Ge014bd199e0d", "t": "2026-11-13T23:31:21"}
+{"event": "completed", "conv_id": "G16f499c4e82c", "calls": null, "seconds": 26.4, "t": "2026-11-13T23:31:28"}
+{"event": "start", "conv_id": "G9b79af1db33c", "t": "2026-11-13T23:31:28"}
+{"event": "completed", "conv_id": "G10bde5e5959e", "calls": null, "seconds": 43.7, "t": "2026-11-13T23:31:31"}
+{"event": "start", "conv_id": "G9aafd003c60a", "t": "2026-11-13T23:31:31"}
+{"event": "completed", "conv_id": "Gdaf9ac234368", "calls": null, "seconds": 24.7, "t": "2026-11-13T23:31:41"}
+{"event": "start", "conv_id": "G499e8b275223", "t": "2026-11-13T23:31:41"}
+{"event": "completed", "conv_id": "G9b79af1db33c", "calls": null, "seconds": 39.6, "t": "2026-11-13T23:32:08"}
+{"event": "start", "conv_id": "Gf0e7baa8e9a6", "t": "2026-11-13T23:32:08"}
+{"event": "completed", "conv_id": "G499e8b275223", "calls": null, "seconds": 32.5, "t": "2026-11-13T23:32:14"}
+{"event": "start", "conv_id": "Gecddda3a842a", "t": "2026-11-13T23:32:14"}
+{"event": "completed", "conv_id": "G9aafd003c60a", "calls": null, "seconds": 44.9, "t": "2026-11-13T23:32:16"}
+{"event": "start", "conv_id": "G8ae02c731bd2", "t": "2026-11-13T23:32:16"}
+{"event": "completed", "conv_id": "Ge014bd199e0d", "calls": null, "seconds": 58.5, "t": "2026-11-13T23:32:20"}
+{"event": "start", "conv_id": "G2f74040b1a7b", "t": "2026-11-13T23:32:20"}
+{"event": "completed", "conv_id": "Gf0e7baa8e9a6", "calls": null, "seconds": 21.2, "t": "2026-11-13T23:32:29"}
+{"event": "start", "conv_id": "G00490a86d10d", "t": "2026-11-13T23:32:29"}
+{"event": "completed", "conv_id": "Gecddda3a842a", "calls": null, "seconds": 29.3, "t": "2026-11-13T23:32:43"}
+{"event": "start", "conv_id": "Gb103390ae757", "t": "2026-11-13T23:32:43"}
+{"event": "completed", "conv_id": "G8ae02c731bd2", "calls": null, "seconds": 27.9, "t": "2026-11-13T23:32:44"}
+{"event": "start", "conv_id": "G894e8321cf6b", "t": "2026-11-13T23:32:44"}
+{"event": "completed", "conv_id": "Gb103390ae757", "calls": null, "seconds": 9.4, "t": "2026-11-13T23:32:52"}
+{"event": "start", "conv_id": "G887c42001041", "t": "2026-11-13T23:32:52"}
+{"event": "completed", "conv_id": "G00490a86d10d", "calls": null, "seconds": 27.4, "t": "2026-11-13T23:32:57"}
+{"event": "start", "conv_id": "G95f202820d9a", "t": "2026-11-13T23:32:57"}
+{"event": "completed", "conv_id": "G2f74040b1a7b", "calls": null, "seconds": 38.9, "t": "2026-11-13T23:32:59"}
+{"event": "start", "conv_id": "Gd68f10906eca", "t": "2026-11-13T23:32:59"}
+{"event": "completed", "conv_id": "Gd68f10906eca", "calls": null, "seconds": 15.7, "t": "2026-11-13T23:33:14"}
+{"event": "start", "conv_id": "G6265237aa3f1", "t": "2026-11-13T23:33:14"}
+{"event": "completed", "conv_id": "G887c42001041", "calls": null, "seconds": 30.2, "t": "2026-11-13T23:33:23"}
+{"event": "start", "conv_id": "Ge7ae117b0229", "t": "2026-11-13T23:33:23"}
+{"event": "completed", "conv_id": "G6265237aa3f1", "calls": null, "seconds": 11.8, "t": "2026-11-13T23:33:26"}
+{"event": "start", "conv_id": "G417a69ef1cca", "t": "2026-11-13T23:33:26"}
+{"event": "completed", "conv_id": "G95f202820d9a", "calls": null, "seconds": 29.4, "t": "2026-11-13T23:33:26"}
+{"event": "start", "conv_id": "G32537dd765b9", "t": "2026-11-13T23:33:26"}
+{"event": "completed", "conv_id": "G894e8321cf6b", "calls": null, "seconds": 43.4, "t": "2026-11-13T23:33:27"}
+{"event": "start", "conv_id": "G319d61a2812f", "t": "2026-11-13T23:33:27"}
+{"event": "completed", "conv_id": "G417a69ef1cca", "calls": null, "seconds": 20.5, "t": "2026-11-13T23:33:47"}
+{"event": "completed", "conv_id": "G32537dd765b9", "calls": null, "seconds": 23.6, "t": "2026-11-13T23:33:50"}
+{"event": "completed", "conv_id": "G319d61a2812f", "calls": null, "seconds": 30.4, "t": "2026-11-13T23:33:58"}
+{"event": "completed", "conv_id": "Ge7ae117b0229", "calls": null, "seconds": 40.7, "t": "2026-11-13T23:34:03"}

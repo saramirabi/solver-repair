@@ -1,0 +1,123 @@
+{
+ "n_checks": 16,
+ "n_pass": 16,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "C1",
+   "name": "Canonical inventory reconciles (1,121 = authorised + EVALUATION + UNALIGNED; partitions recompute)",
+   "result": "PASS",
+   "detail": "{'DEVELOPMENT': 273, 'EVALUATION': 791, 'UNALIGNED': 43, 'PILOT_DEVELOPMENT': 14}"
+  },
+  {
+   "id": "C2",
+   "name": "Detector v3 correct on every observed authorised format and synthetic case; identical to 2C-5 targets",
+   "result": "PASS",
+   "detail": "{'true_positive': 28, 'false_negative': 0, 'true_negative': 21, 'false_positive': 0, 'distinct_contents': 49, 'all_pass': True}"
+  },
+  {
+   "id": "C3",
+   "name": "No validator-based target selection (detector has no validator input; every reassessed target located by v3)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "name": "No arbitrary substitution: ZERO conversations have no target; MULTIPLE lists every annotation",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "name": "No EVALUATION / UNALIGNED content in any content-bearing output",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C6",
+   "name": "No future-turn leakage (prefixes end before the target; reassessment uses no later turn)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "C7",
+   "name": "No duplicate ids (reassessment, review manifest, templates)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C8",
+   "name": "No cross-partition problem overlap",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C9",
+   "name": "Original Task 2C-5 adjudications not overwritten (reassessment echoes them; changes only in new layer)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C10",
+   "name": "No unapproved protocol change (D1\u2013D7 all PENDING_USER_APPROVAL; reassessment proposed only)",
+   "result": "PASS",
+   "detail": "['PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL', 'PENDING_USER_APPROVAL']"
+  },
+  {
+   "id": "C11",
+   "name": "No invented numerical values (every stated span verbatim in the canonical answer)",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "C12",
+   "name": "No fabricated human annotations (templates and adjudication form blank; no decisions/agreement)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "C13",
+   "name": "Every unique mapping is supported by existing Gold-IR occurrences",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "C14",
+   "name": "Every funnel count reconciles with its denominator and the per-label breakdown",
+   "result": "PASS",
+   "detail": "{1: 287, 2: 280, 3: 281, 4: 75, 5: 34, 6: 14, 7: 23, 8: 9, 9: 14, 10: 0}"
+  },
+  {
+   "id": "C15",
+   "name": "Protected artifacts unchanged vs baseline",
+   "result": "PASS",
+   "detail": "n=180 changed=[]"
+  },
+  {
+   "id": "C16",
+   "name": "No solver / LLM / classifier use; templates blind (no annotation, AI label, validator or priority)",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "determinism_rerun": {
+  "exit_codes": [
+   0,
+   0
+  ],
+  "byte_identical": true,
+  "changed": [],
+  "output_sha256": {
+   "injection_detector_test_cases.json": "1848ec6e5f805ba57beb17b18628134b8fe732ac3b1e398d10448cd313c56465",
+   "injection_detector_validation.json": "d90584c6ce5e1637f8722f1741b7c6ba728194b8eaece93f5a8881951c4c8cb0",
+   "partition_integrity_v3.json": "1c9e1a4bea119778d3df10f3bc2eb9780a30470357b36c2160c83ce5386f293d",
+   "development_error_reassessment.jsonl": "caea73c38ca34ceb830b9183daeefd43cca6c6fae40709c36aed53739bb64ee6",
+   "development_intervention_funnel.json": "aeabeaafd34955abc689f42424de45ea6730a2ffedd1e6abf734a376f3b9f510",
+   "human_review_master_manifest.json": "593120a8e4275d2895c8ce6b53f2c50637b1e0695bf4f79e2405ace9fb4ae80e",
+   "consolidated_reviewer_A_template.csv": "03b3eaf1f0a99ed1710a6e478ef2c6a45350b04eb05922be4aaaafb752419501",
+   "consolidated_reviewer_B_template.csv": "16defd140ecd25fd7b5760760bc88396b77cc7415d80671b805abbc56a9dd113",
+   "adjudication_form_template.csv": "f2525a7876c2e2b6ff75cc5c8658d443bfe5e60a0ec9e783ea875dadcec1a129"
+  },
+  "detector_v3_sha256": "67863787ea1d5ea718a84c0d42cc472631e15ea1312791fa360587b14f7a4cf6"
+ }
+}

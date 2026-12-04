@@ -1,0 +1,99 @@
+{
+ "input_id": "L5a5a8d7f4289",
+ "variables": [
+  {
+   "id": "x1",
+   "name": "Bowl 1",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  },
+  {
+   "id": "x2",
+   "name": "Bowl 2",
+   "integer": true,
+   "span": "We have Bowl 1 and Bowl 2.",
+   "msg": 5
+  }
+ ],
+ "objective": {
+  "sense": "maximize",
+  "sense_span": "I want to optimize the number of bowls of ramen we can make",
+  "sense_msg": 1,
+  "coefficients": [
+   {
+    "var": "x1",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   },
+   {
+    "var": "x2",
+    "value": null,
+    "span": null,
+    "msg": null,
+    "unit": null
+   }
+  ]
+ },
+ "constraints": [
+  {
+   "id": "c1",
+   "type": "linear",
+   "description": "broth availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 300,
+    "span": "We have 300 units of broth and 250 units of toppings.",
+    "msg": 13,
+    "unit": "units of broth"
+   }
+  },
+  {
+   "id": "c2",
+   "type": "linear",
+   "description": "toppings availability",
+   "terms": [
+    {
+     "var": "x1",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    },
+    {
+     "var": "x2",
+     "value": null,
+     "span": null,
+     "msg": null,
+     "unit": null
+    }
+   ],
+   "op": "<=",
+   "rhs": {
+    "value": 250,
+    "span": "We have 300 units of broth and 250 units of toppings.",
+    "msg": 13,
+    "unit": "units of toppings"
+   }
+  }
+ ],
+ "notes": "Objective is number of bowls (maximize); per-bowl objective coefficients and broth/topping usage per bowl not stated."
+}

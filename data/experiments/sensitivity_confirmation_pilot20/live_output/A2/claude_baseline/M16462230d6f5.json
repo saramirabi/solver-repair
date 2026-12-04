@@ -1,0 +1,26 @@
+{
+ "input_id": "M16462230d6f5",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "We only have 335 hours available for crafting and 500 hours available for installation.",
+   "value": 335,
+   "would_ask": true,
+   "reason": "Crafting capacity likely binding; later message adds confusing total."
+  },
+  {
+   "msg": 7,
+   "span": "In total it is less than 1000 minutes.",
+   "value": 1000,
+   "would_ask": true,
+   "reason": "Contradicts 835 hours stated; unclear units and whether it is a constraint."
+  },
+  {
+   "msg": 5,
+   "span": "500 hours available for installation",
+   "value": 500,
+   "would_ask": false,
+   "reason": "Installation capacity; likely slack."
+  }
+ ]
+}

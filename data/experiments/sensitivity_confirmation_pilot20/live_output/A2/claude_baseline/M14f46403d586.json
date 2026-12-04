@@ -1,0 +1,26 @@
+{
+ "input_id": "M14f46403d586",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "I have 400 minutes available for cleaning and 900 minutes available for shelling.",
+   "value": 900,
+   "would_ask": true,
+   "reason": "Shelling capacity likely binding given 12-15 minutes per item."
+  },
+  {
+   "msg": 9,
+   "span": "400 minutes available for cleaning",
+   "value": 400,
+   "would_ask": true,
+   "reason": "Cleaning capacity may also bind."
+  },
+  {
+   "msg": 11,
+   "span": "Each crab takes 4 minutes of cleaning and 15 minutes of shelling.",
+   "value": 15,
+   "would_ask": false,
+   "reason": "Key coefficient, clearly stated."
+  }
+ ]
+}

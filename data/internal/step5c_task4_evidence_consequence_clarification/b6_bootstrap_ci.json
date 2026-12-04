@@ -1,0 +1,213 @@
+{
+ "about": "problem-cluster bootstrap, 1000 resamples, seed 2027, strict v1.2",
+ "immediate": {
+  "B2_RULES": {
+   "recall": [
+    0.366,
+    0.644
+   ],
+   "precision": [
+    0.242,
+    0.411
+   ],
+   "fcr_clean": [
+    0.278,
+    0.478
+   ]
+  },
+  "B4_S1+B2": {
+   "recall": [
+    0.333,
+    0.61
+   ],
+   "precision": [
+    0.254,
+    0.441
+   ],
+   "fcr_clean": [
+    0.222,
+    0.422
+   ]
+  },
+  "B5-H": {
+   "recall": [
+    0.25,
+    0.526
+   ],
+   "precision": [
+    0.315,
+    0.586
+   ],
+   "fcr_clean": [
+    0.1,
+    0.256
+   ]
+  },
+  "CLAUDE_SUBAGENT": {
+   "recall": [
+    0.256,
+    0.545
+   ],
+   "precision": [
+    0.484,
+    0.839
+   ],
+   "fcr_clean": [
+    0.011,
+    0.089
+   ]
+  },
+  "B6-E": {
+   "recall": [
+    0.44,
+    0.702
+   ],
+   "precision": [
+    0.257,
+    0.423
+   ],
+   "fcr_clean": [
+    0.3,
+    0.5
+   ]
+  },
+  "B6-C": {
+   "recall": [
+    0.106,
+    0.34
+   ],
+   "precision": [
+    0.385,
+    0.75
+   ],
+   "fcr_clean": [
+    0.033,
+    0.133
+   ]
+  },
+  "B6-EC": {
+   "recall": [
+    0.413,
+    0.688
+   ],
+   "precision": [
+    0.247,
+    0.415
+   ],
+   "fcr_clean": [
+    0.3,
+    0.5
+   ]
+  },
+  "B6-A": {
+   "recall": [
+    0.255,
+    0.545
+   ],
+   "precision": [
+    0.261,
+    0.5
+   ],
+   "fcr_clean": [
+    0.144,
+    0.322
+   ]
+  },
+  "B6-H": {
+   "recall": [
+    0.255,
+    0.545
+   ],
+   "precision": [
+    0.261,
+    0.5
+   ],
+   "fcr_clean": [
+    0.144,
+    0.322
+   ]
+  }
+ },
+ "eventual_F2": {
+  "B2_RULES": {
+   "eventual_recall": [
+    0.366,
+    0.644
+   ],
+   "loss_r1_c0.05": [
+    0.07,
+    0.137
+   ]
+  },
+  "CLAUDE_SUBAGENT": {
+   "eventual_recall": [
+    0.256,
+    0.545
+   ],
+   "loss_r1_c0.05": [
+    0.066,
+    0.143
+   ]
+  },
+  "B5-H (E2, counterfactual)": {
+   "eventual_recall": [
+    0.739,
+    0.944
+   ],
+   "loss_r1_c0.05": [
+    0.032,
+    0.067
+   ]
+  },
+  "B6-E": {
+   "eventual_recall": [
+    0.44,
+    0.702
+   ],
+   "loss_r1_c0.05": [
+    0.059,
+    0.12
+   ]
+  },
+  "B6-C": {
+   "eventual_recall": [
+    0.72,
+    0.935
+   ],
+   "loss_r1_c0.05": [
+    0.029,
+    0.06
+   ]
+  },
+  "B6-EC": {
+   "eventual_recall": [
+    0.413,
+    0.688
+   ],
+   "loss_r1_c0.05": [
+    0.059,
+    0.12
+   ]
+  },
+  "B6-A": {
+   "eventual_recall": [
+    0.413,
+    0.688
+   ],
+   "loss_r1_c0.05": [
+    0.071,
+    0.132
+   ]
+  },
+  "B6-H": {
+   "eventual_recall": [
+    0.413,
+    0.688
+   ],
+   "loss_r1_c0.05": [
+    0.064,
+    0.126
+   ]
+  }
+ }
+}

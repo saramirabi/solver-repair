@@ -1,0 +1,723 @@
+{
+ "GPT|baseline": {
+  "reasons": {
+   "matching: injected value not identifiable in the client's words": 63,
+   "VALID (strict)": 144,
+   "matching: statements differ beyond the injection": 1,
+   "generated: wording only (client mentions 'the problem statement')": 1,
+   "generated: injected error reappears in the clean dialogue (genuinely invalid)": 4,
+   "generated: summary contains the injected or an unrelated number": 1
+  },
+  "compare": {
+   "n_strict": 144,
+   "n_other": 70,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     56,
+     14,
+     31,
+     12,
+     31
+    ],
+    "other": [
+     3,
+     19,
+     13,
+     32,
+     3
+    ],
+    "chi2_p": 1.5743980039301117e-14
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     109,
+     34,
+     1
+    ],
+    "other": [
+     51,
+     18,
+     1
+    ],
+    "chi2_p": 0.8154262630092615
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 10.0,
+    "n": [
+     144,
+     70
+    ],
+    "mw_p": 0.5994212615663594
+   },
+   "target_position": {
+    "strict_median": 0.4444444444444444,
+    "other_median": 0.5,
+    "n": [
+     144,
+     39
+    ],
+    "mw_p": 0.06623352097415389
+   },
+   "asked_keyword": {
+    "strict": [
+     62,
+     144
+    ],
+    "other": [
+     1,
+     7
+    ],
+    "fisher_p": 0.23971236962623488
+   },
+   "asked_judge": {
+    "strict": [
+     0,
+     0
+    ],
+    "other": [
+     0,
+     0
+    ],
+    "fisher_p": null
+   },
+   "normal_end": {
+    "strict": [
+     130,
+     144
+    ],
+    "other": [
+     65,
+     70
+    ],
+    "fisher_p": 0.616912675126309
+   },
+   "client_mentions_statement": {
+    "strict": [
+     4,
+     144
+    ],
+    "other": [
+     4,
+     70
+    ],
+    "fisher_p": 0.4428643821547875
+   }
+  }
+ },
+ "GPT|policy": {
+  "reasons": {
+   "matching: injected value not identifiable in the client's words": 56,
+   "VALID (strict)": 146,
+   "matching: judge clarified before the target (clarify-once state unknown)": 3,
+   "matching: statements differ beyond the injection": 2,
+   "generated: wording only (client mentions 'the problem statement')": 3,
+   "generated: client states an unsupported number": 1,
+   "generated: summary contains the injected or an unrelated number": 1,
+   "matching: correction ambiguous": 2
+  },
+  "compare": {
+   "n_strict": 146,
+   "n_other": 68,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     58,
+     20,
+     29,
+     10,
+     29
+    ],
+    "other": [
+     1,
+     13,
+     15,
+     34,
+     5
+    ],
+    "chi2_p": 7.781528309832778e-15
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     112,
+     33,
+     1
+    ],
+    "other": [
+     48,
+     19,
+     1
+    ],
+    "chi2_p": 0.5818074153237478
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 10.0,
+    "n": [
+     146,
+     68
+    ],
+    "mw_p": 0.9484250938359183
+   },
+   "target_position": {
+    "strict_median": 0.4444444444444444,
+    "other_median": 0.5555555555555556,
+    "n": [
+     146,
+     43
+    ],
+    "mw_p": 0.00022542314506551623
+   },
+   "asked_keyword": {
+    "strict": [
+     96,
+     146
+    ],
+    "other": [
+     8,
+     13
+    ],
+    "fisher_p": 0.7673309445423933
+   },
+   "asked_judge": {
+    "strict": [
+     99,
+     146
+    ],
+    "other": [
+     8,
+     13
+    ],
+    "fisher_p": 0.7589803411741686
+   },
+   "normal_end": {
+    "strict": [
+     140,
+     146
+    ],
+    "other": [
+     62,
+     68
+    ],
+    "fisher_p": 0.20306358008550496
+   },
+   "client_mentions_statement": {
+    "strict": [
+     5,
+     146
+    ],
+    "other": [
+     3,
+     68
+    ],
+    "fisher_p": 0.7110267535065363
+   }
+  }
+ },
+ "Gemini|baseline": {
+  "reasons": {
+   "VALID (strict)": 103,
+   "matching: injected value not identifiable in the client's words": 58,
+   "matching: injected value already stated earlier in the prefix": 2,
+   "generated: wording only (client mentions 'the problem statement')": 27,
+   "matching: statements differ beyond the injection": 2,
+   "generated: phase-continuation defect (baseline restart of phase 1)": 11,
+   "generated: summary contains the injected or an unrelated number": 7,
+   "matching: correction ambiguous": 3,
+   "generated: client states an unsupported number": 1
+  },
+  "compare": {
+   "n_strict": 103,
+   "n_other": 111,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     36,
+     19,
+     22,
+     6,
+     20
+    ],
+    "other": [
+     23,
+     14,
+     22,
+     38,
+     14
+    ],
+    "chi2_p": 1.4392335589304615e-05
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     83,
+     19,
+     1
+    ],
+    "other": [
+     77,
+     33,
+     1
+    ],
+    "chi2_p": 0.15721070738763632
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 9.0,
+    "n": [
+     103,
+     111
+    ],
+    "mw_p": 0.005286982065885599
+   },
+   "target_position": {
+    "strict_median": 0.4444444444444444,
+    "other_median": 0.6,
+    "n": [
+     103,
+     79
+    ],
+    "mw_p": 6.993320225335696e-07
+   },
+   "asked_keyword": {
+    "strict": [
+     44,
+     103
+    ],
+    "other": [
+     18,
+     53
+    ],
+    "fisher_p": 0.3060192408393246
+   },
+   "asked_judge": {
+    "strict": [
+     0,
+     0
+    ],
+    "other": [
+     0,
+     0
+    ],
+    "fisher_p": null
+   },
+   "normal_end": {
+    "strict": [
+     102,
+     103
+    ],
+    "other": [
+     111,
+     111
+    ],
+    "fisher_p": 0.4813084112149532
+   },
+   "client_mentions_statement": {
+    "strict": [
+     14,
+     103
+    ],
+    "other": [
+     20,
+     111
+    ],
+    "fisher_p": 0.4552098970844209
+   }
+  }
+ },
+ "Gemini|policy": {
+  "reasons": {
+   "VALID (strict)": 90,
+   "matching: injected value not identifiable in the client's words": 43,
+   "generated: wording only (client mentions 'the problem statement')": 41,
+   "matching: statements differ beyond the injection": 2,
+   "generated: summary contains the injected or an unrelated number": 15,
+   "matching: judge clarified before the target (clarify-once state unknown)": 15,
+   "matching: injected value already stated earlier in the prefix": 3,
+   "matching: correction ambiguous": 3,
+   "generated: injected error reappears in the clean dialogue (genuinely invalid)": 1,
+   "generated: client states an unsupported number": 1
+  },
+  "compare": {
+   "n_strict": 90,
+   "n_other": 124,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     35,
+     15,
+     15,
+     6,
+     19
+    ],
+    "other": [
+     24,
+     18,
+     29,
+     38,
+     15
+    ],
+    "chi2_p": 3.520858195027791e-05
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     71,
+     19,
+     0
+    ],
+    "other": [
+     89,
+     33,
+     2
+    ],
+    "chi2_p": 0.29312469745893666
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 10.0,
+    "n": [
+     90,
+     124
+    ],
+    "mw_p": 0.22782772555086528
+   },
+   "target_position": {
+    "strict_median": 0.4444444444444444,
+    "other_median": 0.5555555555555556,
+    "n": [
+     90,
+     109
+    ],
+    "mw_p": 0.012875011651415818
+   },
+   "asked_keyword": {
+    "strict": [
+     57,
+     90
+    ],
+    "other": [
+     57,
+     81
+    ],
+    "fisher_p": 0.4167902072202099
+   },
+   "asked_judge": {
+    "strict": [
+     66,
+     90
+    ],
+    "other": [
+     64,
+     81
+    ],
+    "fisher_p": 0.4736085028082784
+   },
+   "normal_end": {
+    "strict": [
+     89,
+     90
+    ],
+    "other": [
+     120,
+     124
+    ],
+    "fisher_p": 0.4008333673602504
+   },
+   "client_mentions_statement": {
+    "strict": [
+     18,
+     90
+    ],
+    "other": [
+     42,
+     124
+    ],
+    "fisher_p": 0.03091129147584227
+   }
+  }
+ },
+ "Claude|baseline": {
+  "reasons": {
+   "VALID (strict)": 35,
+   "matching: injected value not identifiable in the client's words": 70,
+   "generated: wording only (client mentions 'the problem statement')": 93,
+   "matching: injected value already stated earlier in the prefix": 4,
+   "generated: summary contains the injected or an unrelated number": 6,
+   "no dialogue exists": 1,
+   "generated: client states an unsupported number": 5
+  },
+  "compare": {
+   "n_strict": 35,
+   "n_other": 179,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     11,
+     6,
+     7,
+     3,
+     8
+    ],
+    "other": [
+     48,
+     27,
+     37,
+     41,
+     26
+    ],
+    "chi2_p": 0.34048811033189247
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     24,
+     11,
+     0
+    ],
+    "other": [
+     136,
+     41,
+     2
+    ],
+    "chi2_p": 0.47684100559340725
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 10.0,
+    "n": [
+     35,
+     178
+    ],
+    "mw_p": 0.49603997435547875
+   },
+   "target_position": {
+    "strict_median": 0.4,
+    "other_median": 0.4,
+    "n": [
+     35,
+     147
+    ],
+    "mw_p": 0.22754641353065197
+   },
+   "asked_keyword": {
+    "strict": [
+     21,
+     35
+    ],
+    "other": [
+     60,
+     108
+    ],
+    "fisher_p": 0.6978756500498793
+   },
+   "asked_judge": {
+    "strict": [
+     0,
+     0
+    ],
+    "other": [
+     0,
+     0
+    ],
+    "fisher_p": null
+   },
+   "normal_end": {
+    "strict": [
+     8,
+     35
+    ],
+    "other": [
+     63,
+     178
+    ],
+    "fisher_p": 0.17345245271810533
+   },
+   "client_mentions_statement": {
+    "strict": [
+     28,
+     35
+    ],
+    "other": [
+     138,
+     178
+    ],
+    "fisher_p": 0.8272111059490347
+   }
+  }
+ },
+ "Claude|policy": {
+  "reasons": {
+   "matching: injected value not identifiable in the client's words": 54,
+   "generated: wording only (client mentions 'the problem statement')": 111,
+   "generated: summary contains the injected or an unrelated number": 9,
+   "VALID (strict)": 27,
+   "matching: judge clarified before the target (clarify-once state unknown)": 8,
+   "generated: injected error reappears in the clean dialogue (genuinely invalid)": 1,
+   "no dialogue exists": 1,
+   "generated: client states an unsupported number": 2,
+   "generated: other check needs review": 1
+  },
+  "compare": {
+   "n_strict": 27,
+   "n_other": 187,
+   "family": {
+    "values": [
+     "DIRECTION",
+     "SIGN",
+     "UNIT_SCALE",
+     "SWAP",
+     "NUMERIC"
+    ],
+    "strict": [
+     10,
+     3,
+     6,
+     3,
+     5
+    ],
+    "other": [
+     49,
+     30,
+     38,
+     41,
+     29
+    ],
+    "chi2_p": 0.575627079078217
+   },
+   "label": {
+    "values": [
+     "REQUIRED",
+     "NOT_REQUIRED",
+     "UNRESOLVED"
+    ],
+    "strict": [
+     22,
+     4,
+     1
+    ],
+    "other": [
+     138,
+     48,
+     1
+    ],
+    "chi2_p": 0.14476295790016214
+   },
+   "agent_turns": {
+    "strict_median": 10.0,
+    "other_median": 10.0,
+    "n": [
+     27,
+     186
+    ],
+    "mw_p": null
+   },
+   "target_position": {
+    "strict_median": 0.4,
+    "other_median": 0.4,
+    "n": [
+     27,
+     169
+    ],
+    "mw_p": 0.6482388584025343
+   },
+   "asked_keyword": {
+    "strict": [
+     18,
+     27
+    ],
+    "other": [
+     86,
+     135
+    ],
+    "fisher_p": 0.8292264272996264
+   },
+   "asked_judge": {
+    "strict": [
+     20,
+     27
+    ],
+    "other": [
+     102,
+     135
+    ],
+    "fisher_p": 1.0
+   },
+   "normal_end": {
+    "strict": [
+     9,
+     27
+    ],
+    "other": [
+     52,
+     186
+    ],
+    "fisher_p": 0.6491128572477195
+   },
+   "client_mentions_statement": {
+    "strict": [
+     25,
+     27
+    ],
+    "other": [
+     155,
+     186
+    ],
+    "fisher_p": 0.26776388963790193
+   }
+  }
+ }
+}

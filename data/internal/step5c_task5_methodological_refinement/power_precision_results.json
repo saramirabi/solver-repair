@@ -1,0 +1,104 @@
+{
+ "n_planned_problems": 300,
+ "expected_problems_entering_primary": 157,
+ "primary_outcome": "paired net discrimination (amendment A1)",
+ "pilot": "90 strict development problems (exploratory; v2 rules designed after Task 4 failure analysis -> pilot v2 effect is optimistic)",
+ "contrasts": {
+  "B6-E-v2 vs B2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.0638,
+   "pilot_sd": 0.4847,
+   "expected_ci95_halfwidth_n300": 0.0758,
+   "minimum_detectable_effect_80pct_power": 0.1084,
+   "power_normal_approx": {
+    "delta=0.025": 0.094,
+    "delta=0.05": 0.252,
+    "delta=0.1": 0.734,
+    "delta=0.15": 0.972,
+    "delta=0.2": 0.999
+   },
+   "assurance_if_pilot_effect_true": 0.384
+  },
+  "B6-E vs B2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.0213,
+   "pilot_sd": 0.2545,
+   "expected_ci95_halfwidth_n300": 0.0398,
+   "minimum_detectable_effect_80pct_power": 0.0569,
+   "power_normal_approx": {
+    "delta=0.025": 0.233,
+    "delta=0.05": 0.692,
+    "delta=0.1": 0.998,
+    "delta=0.15": 1.0,
+    "delta=0.2": 1.0
+   },
+   "assurance_if_pilot_effect_true": 0.165
+  },
+  "B6-H vs B2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.0426,
+   "pilot_sd": 0.3586,
+   "expected_ci95_halfwidth_n300": 0.0561,
+   "minimum_detectable_effect_80pct_power": 0.0802,
+   "power_normal_approx": {
+    "delta=0.025": 0.139,
+    "delta=0.05": 0.416,
+    "delta=0.1": 0.938,
+    "delta=0.15": 0.999,
+    "delta=0.2": 1.0
+   },
+   "assurance_if_pilot_effect_true": 0.347
+  },
+  "B6-H-v2 vs B2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.0638,
+   "pilot_sd": 0.4847,
+   "expected_ci95_halfwidth_n300": 0.0758,
+   "minimum_detectable_effect_80pct_power": 0.1084,
+   "power_normal_approx": {
+    "delta=0.025": 0.094,
+    "delta=0.05": 0.252,
+    "delta=0.1": 0.734,
+    "delta=0.15": 0.972,
+    "delta=0.2": 0.999
+   },
+   "assurance_if_pilot_effect_true": 0.39
+  },
+  "CLAUDE vs B2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.234,
+   "pilot_sd": 0.5197,
+   "expected_ci95_halfwidth_n300": 0.0813,
+   "minimum_detectable_effect_80pct_power": 0.1162,
+   "power_normal_approx": {
+    "delta=0.025": 0.087,
+    "delta=0.05": 0.225,
+    "delta=0.1": 0.674,
+    "delta=0.15": 0.951,
+    "delta=0.2": 0.998
+   },
+   "assurance_if_pilot_effect_true": 1.0
+  },
+  "B6-EC-v2 vs B6-E-v2": {
+   "pilot_n": 47,
+   "pilot_mean_difference": 0.0,
+   "pilot_sd": 0.0,
+   "expected_ci95_halfwidth_n300": 0.0,
+   "minimum_detectable_effect_80pct_power": 0.0,
+   "power_normal_approx": {
+    "delta=0.025": null,
+    "delta=0.05": null,
+    "delta=0.1": null,
+    "delta=0.15": null,
+    "delta=0.2": null
+   },
+   "assurance_if_pilot_effect_true": 0.0
+  }
+ },
+ "proportion_precision": {
+  "expected_required_errors": 157,
+  "recall_ci95_halfwidth_at_p0.5": 0.0782,
+  "clean_fcr_ci95_halfwidth_at_p0.2": 0.0453,
+  "note": "binomial approximation; cluster bootstrap will be close because each problem contributes one condition per arm"
+ }
+}

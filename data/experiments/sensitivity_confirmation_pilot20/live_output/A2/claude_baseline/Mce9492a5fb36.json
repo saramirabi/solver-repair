@@ -1,0 +1,26 @@
+{
+ "input_id": "Mce9492a5fb36",
+ "ranked": [
+  {
+   "msg": 11,
+   "span": "We must fill at least 50 shampoo bottles and at least 23 conditioner bottles each day.",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Contradicts earlier 10,000 shampoo minimum; must confirm which applies."
+  },
+  {
+   "msg": 11,
+   "span": "We must fill at least 50 shampoo bottles and at least 23 conditioner bottles each day.",
+   "value": 23,
+   "would_ask": true,
+   "reason": "Contradicts earlier 1 million conditioner claim; feasibility depends on it."
+  },
+  {
+   "msg": 7,
+   "span": "We only have 300 minutes available each day for filling bottles.",
+   "value": 300,
+   "would_ask": false,
+   "reason": "Time capacity binding; stated clearly."
+  }
+ ]
+}

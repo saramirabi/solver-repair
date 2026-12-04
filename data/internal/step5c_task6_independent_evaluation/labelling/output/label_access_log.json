@@ -1,0 +1,30 @@
+{
+ "blocked_patterns": [
+  "harness_run",
+  "predictions",
+  "decisions",
+  "claude_policy",
+  "/mapper/",
+  "/r1/",
+  "private_condition_keys",
+  "policy_predictions",
+  "evaluation_results",
+  "harness_dev",
+  "final_evaluation",
+  "policy_metrics",
+  "statistical_results"
+ ],
+ "data_files_opened": [
+  "/System/Library/CoreServices/SystemVersion.plist",
+  "external/nl4opt-competition/generation_data/dev.jsonl",
+  "external/nl4opt-competition/generation_data/test.jsonl",
+  "external/nl4opt-competition/generation_data/train.jsonl",
+  "internal/step4/config/domain_overrides.json",
+  "internal/step5c_task6_independent_evaluation/labelling/label_inputs/clean_answers.json",
+  "internal/step5c_task6_independent_evaluation/labelling/label_inputs/gold_refs.json",
+  "internal/step5c_task6_independent_evaluation/labelling/label_inputs/specs.jsonl",
+  "internal/step5c_task6_independent_evaluation/labelling/output/clean_controls_300.json",
+  "internal/step5c_task6_independent_evaluation/labelling/output/consequence_labels_300.jsonl",
+  "internal/step5c_task6_independent_evaluation/labelling/output/solver_provenance.json"
+ ]
+}

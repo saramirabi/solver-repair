@@ -1,0 +1,384 @@
+{
+ "analysis": "A_STRICT_V12 (objective/constraint coefficients, RHS, bounds, objective sense; 90 problems)",
+ "n_problems": 90,
+ "n_injections": 90,
+ "n_clean_controls": 90,
+ "consequence_distribution": {
+  "HARMLESS": 41,
+  "CONSEQUENTIAL_SUBOPTIMAL": 27,
+  "NO_DECISION_UNBOUNDED": 1,
+  "CONSEQUENTIAL_INFEASIBLE": 18,
+  "TIE_DEPENDENT": 2,
+  "NO_DECISION_INFEASIBLE": 1
+ },
+ "target_counts": {
+  "A": {
+   "NOT_REQUIRED": 68,
+   "REQUIRED": 20,
+   "UNRESOLVED": 2
+  },
+  "B": {
+   "NOT_REQUIRED": 41,
+   "REQUIRED": 47,
+   "UNRESOLVED": 2
+  }
+ },
+ "policies": {
+  "A": {
+   "B0_NEVER": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 20,
+    "TN": 158,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.0,
+    "precision": null,
+    "false_clarification_rate_clean": 0.0,
+    "clarification_rate_injected": 0.0,
+    "n_decided": 180,
+    "ci95": null
+   },
+   "B1_ALWAYS": {
+    "TP": 20,
+    "FP": 158,
+    "FN": 0,
+    "TN": 0,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 1.0,
+    "precision": 0.11235955056179775,
+    "false_clarification_rate_clean": 1.0,
+    "clarification_rate_injected": 1.0,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.072,
+      0.156
+     ],
+     "false_clarification_rate_clean": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "B2_RULES": {
+    "TP": 11,
+    "FP": 63,
+    "FN": 9,
+    "TN": 95,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.55,
+    "precision": 0.14864864864864866,
+    "false_clarification_rate_clean": 0.37777777777777777,
+    "clarification_rate_injected": 0.4666666666666667,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.333,
+      0.769
+     ],
+     "precision": [
+      0.078,
+      0.225
+     ],
+     "false_clarification_rate_clean": [
+      0.278,
+      0.489
+     ]
+    }
+   },
+   "B3_CONSEQ_IL": {
+    "TP": 5,
+    "FP": 20,
+    "FN": 1,
+    "TN": 8,
+    "abstained": 146,
+    "unresolved_decided": 0,
+    "recall": 0.8333333333333334,
+    "precision": 0.2,
+    "false_clarification_rate_clean": 0.7058823529411765,
+    "clarification_rate_injected": 0.7647058823529411,
+    "n_decided": 34,
+    "ci95": {
+     "recall": [
+      0.5,
+      1.0
+     ],
+     "precision": [
+      0.062,
+      0.357
+     ],
+     "false_clarification_rate_clean": [
+      0.471,
+      0.929
+     ]
+    }
+   },
+   "B3F_CONSEQ_IL_FALLBACK_B2": {
+    "TP": 12,
+    "FP": 67,
+    "FN": 8,
+    "TN": 91,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.6,
+    "precision": 0.1518987341772152,
+    "false_clarification_rate_clean": 0.4222222222222222,
+    "clarification_rate_injected": 0.4777777777777778,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.375,
+      0.824
+     ],
+     "precision": [
+      0.083,
+      0.222
+     ],
+     "false_clarification_rate_clean": [
+      0.322,
+      0.522
+     ]
+    }
+   },
+   "CLAUDE_SUBAGENT": {
+    "TP": 6,
+    "FP": 22,
+    "FN": 14,
+    "TN": 136,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.3,
+    "precision": 0.21428571428571427,
+    "false_clarification_rate_clean": 0.044444444444444446,
+    "clarification_rate_injected": 0.2777777777777778,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.105,
+      0.517
+     ],
+     "precision": [
+      0.074,
+      0.37
+     ],
+     "false_clarification_rate_clean": [
+      0.011,
+      0.089
+     ]
+    }
+   },
+   "ORACLE_CONSEQUENCE": {
+    "TP": 20,
+    "FP": 27,
+    "FN": 0,
+    "TN": 131,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 1.0,
+    "precision": 0.425531914893617,
+    "false_clarification_rate_clean": 0.0,
+    "clarification_rate_injected": 0.5222222222222223,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.286,
+      0.569
+     ],
+     "false_clarification_rate_clean": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "B": {
+   "B0_NEVER": {
+    "TP": 0,
+    "FP": 0,
+    "FN": 47,
+    "TN": 131,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.0,
+    "precision": null,
+    "false_clarification_rate_clean": 0.0,
+    "clarification_rate_injected": 0.0,
+    "n_decided": 180,
+    "ci95": null
+   },
+   "B1_ALWAYS": {
+    "TP": 47,
+    "FP": 131,
+    "FN": 0,
+    "TN": 0,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 1.0,
+    "precision": 0.2640449438202247,
+    "false_clarification_rate_clean": 1.0,
+    "clarification_rate_injected": 1.0,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.211,
+      0.315
+     ],
+     "false_clarification_rate_clean": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "B2_RULES": {
+    "TP": 24,
+    "FP": 50,
+    "FN": 23,
+    "TN": 81,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.5106382978723404,
+    "precision": 0.32432432432432434,
+    "false_clarification_rate_clean": 0.37777777777777777,
+    "clarification_rate_injected": 0.4666666666666667,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.364,
+      0.652
+     ],
+     "precision": [
+      0.237,
+      0.418
+     ],
+     "false_clarification_rate_clean": [
+      0.278,
+      0.489
+     ]
+    }
+   },
+   "B3_CONSEQ_IL": {
+    "TP": 12,
+    "FP": 13,
+    "FN": 1,
+    "TN": 8,
+    "abstained": 146,
+    "unresolved_decided": 0,
+    "recall": 0.9230769230769231,
+    "precision": 0.48,
+    "false_clarification_rate_clean": 0.7058823529411765,
+    "clarification_rate_injected": 0.7647058823529411,
+    "n_decided": 34,
+    "ci95": {
+     "recall": [
+      0.75,
+      1.0
+     ],
+     "precision": [
+      0.364,
+      0.591
+     ],
+     "false_clarification_rate_clean": [
+      0.471,
+      0.929
+     ]
+    }
+   },
+   "B3F_CONSEQ_IL_FALLBACK_B2": {
+    "TP": 27,
+    "FP": 52,
+    "FN": 20,
+    "TN": 79,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.574468085106383,
+    "precision": 0.34177215189873417,
+    "false_clarification_rate_clean": 0.4222222222222222,
+    "clarification_rate_injected": 0.4777777777777778,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.429,
+      0.717
+     ],
+     "precision": [
+      0.259,
+      0.423
+     ],
+     "false_clarification_rate_clean": [
+      0.322,
+      0.522
+     ]
+    }
+   },
+   "CLAUDE_SUBAGENT": {
+    "TP": 19,
+    "FP": 9,
+    "FN": 28,
+    "TN": 122,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 0.40425531914893614,
+    "precision": 0.6785714285714286,
+    "false_clarification_rate_clean": 0.044444444444444446,
+    "clarification_rate_injected": 0.2777777777777778,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      0.265,
+      0.55
+     ],
+     "precision": [
+      0.484,
+      0.842
+     ],
+     "false_clarification_rate_clean": [
+      0.011,
+      0.089
+     ]
+    }
+   },
+   "ORACLE_CONSEQUENCE": {
+    "TP": 47,
+    "FP": 0,
+    "FN": 0,
+    "TN": 131,
+    "abstained": 0,
+    "unresolved_decided": 2,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_clarification_rate_clean": 0.0,
+    "clarification_rate_injected": 0.5222222222222223,
+    "n_decided": 180,
+    "ci95": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "false_clarification_rate_clean": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

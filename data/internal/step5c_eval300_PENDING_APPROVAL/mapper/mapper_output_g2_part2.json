@@ -1,0 +1,3207 @@
+{
+ "cases": [
+  {
+   "case_id": "Q68369a652c",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "maximize",
+    "span": "maximize my profit"
+   },
+   "new_variables": [],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "States objective sense only; no numbers."
+  },
+  {
+   "case_id": "Q68af9b8f3b",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "$20",
+     "value": 20,
+     "is_percent": false,
+     "answer_span": "The seeds for daisies cost $20 per acre",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "The seeds for daisies cost $20 per acre",
+      "I have a limited budget for seeds"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$28",
+     "value": 28,
+     "is_percent": false,
+     "answer_span": "the seeds for peonies cost $28 per acre",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "the seeds for peonies cost $28 per acre",
+      "I have a limited budget for seeds"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Seed costs per acre map to seed budget constraint c1; c1 rhs still unknown."
+  },
+  {
+   "case_id": "Q6b7af48f66",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [
+    {
+     "id": "NV1",
+     "name": "cream lipsticks",
+     "span": "cream lipsticks"
+    },
+    {
+     "id": "NV2",
+     "name": "matte lipsticks",
+     "span": "matte lipsticks"
+    }
+   ],
+   "quantities": [
+    {
+     "raw": "$70",
+     "value": 70,
+     "is_percent": false,
+     "answer_span": "a profit of $70 per cream lipstick",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "NV1",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "NV1",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "a profit of $70 per cream lipstick"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$100",
+     "value": 100,
+     "is_percent": false,
+     "answer_span": "$100 per matte lipstick",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "NV2",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "NV2",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "$100 per matte lipstick"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Partial model was empty; two product variables introduced with per-unit profits. Answer does not state sense."
+  },
+  {
+   "case_id": "Q6c0b1bfbff",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "a third",
+     "value": 0.333333,
+     "is_percent": false,
+     "answer_span": "at most a third of our total ads should be billboards",
+     "parameter_role": "ratio_fraction",
+     "variable_reference": "x3",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "ratio_fraction",
+       "variable_reference": "x3",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at most a third of our total ads should be billboards"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "15%",
+     "value": 15,
+     "is_percent": true,
+     "answer_span": "at least 15% of our ads need to be magazine ads",
+     "parameter_role": "ratio_fraction",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "ratio_fraction",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 15% of our ads need to be magazine ads"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "ratio",
+     "description": "billboards at most a third of total ads",
+     "op": "<=",
+     "terms": [],
+     "rhs": null,
+     "var": "x3",
+     "fraction": "quantity:a third",
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at most a third of our total ads should be billboards"
+    },
+    {
+     "id": "NEW2",
+     "type": "ratio",
+     "description": "magazine ads at least 15% of total ads",
+     "op": ">=",
+     "terms": [],
+     "rhs": null,
+     "var": "x1",
+     "fraction": "quantity:15%",
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 15% of our ads need to be magazine ads"
+    }
+   ],
+   "notes": "Two proportion constraints."
+  },
+  {
+   "case_id": "Q6d2a1ff472",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "$80",
+     "value": 80,
+     "is_percent": false,
+     "answer_span": "each acre of mangoes costs $80 for nutrients",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "each acre of mangoes costs $80 for nutrients"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "2",
+     "value": 2,
+     "is_percent": false,
+     "answer_span": "takes 2 hours for picking",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "each acre of mangoes costs $80 for nutrients and takes 2 hours for picking"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$100",
+     "value": 100,
+     "is_percent": false,
+     "answer_span": "Each acre of pineapples costs $100 for nutrients",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "Each acre of pineapples costs $100 for nutrients"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "0.4",
+     "value": 0.4,
+     "is_percent": false,
+     "answer_span": "takes 0.4 hours for picking",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "Each acre of pineapples costs $100 for nutrients and takes 0.4 hours for picking"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$18,000",
+     "value": 18000,
+     "is_percent": false,
+     "answer_span": "a total of $18,000 to spend on nutrients",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "a total of $18,000 to spend on nutrients"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "350",
+     "value": 350,
+     "is_percent": false,
+     "answer_span": "350 hours available for picking",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "350 hours available for picking"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Fills nutrient (c2) and picking (c3) coefficients; restates their rhs."
+  },
+  {
+   "case_id": "Q7118b937d9",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "minimize",
+    "span": "to minimize our profit"
+   },
+   "new_variables": [
+    {
+     "id": "NV1",
+     "name": "bikes",
+     "span": "bikes"
+    },
+    {
+     "id": "NV2",
+     "name": "cars",
+     "span": "cars"
+    }
+   ],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "Sense stated as minimize (of profit) as written; no numbers."
+  },
+  {
+   "case_id": "Q74281f1be3",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "500",
+     "value": 500,
+     "is_percent": false,
+     "answer_span": "we need to transport at least 500 people",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need to transport at least 500 people"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "40%",
+     "value": 40,
+     "is_percent": true,
+     "answer_span": "we can't use more than 40% of the vehicles as cars",
+     "parameter_role": "ratio_fraction",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "ratio_fraction",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we can't use more than 40% of the vehicles as cars"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "people transported at least 500 (per-vehicle capacities not given)",
+     "op": ">=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:500",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we need to transport at least 500 people"
+    },
+    {
+     "id": "NEW2",
+     "type": "ratio",
+     "description": "cars at most 40% of vehicles",
+     "op": "<=",
+     "terms": [],
+     "rhs": null,
+     "var": "x2",
+     "fraction": "quantity:40%",
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we can't use more than 40% of the vehicles as cars"
+    }
+   ],
+   "notes": "Capacity coefficients for NEW1 not given."
+  },
+  {
+   "case_id": "Q787a492a27",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "$101,956",
+     "value": 101956,
+     "is_percent": false,
+     "answer_span": "The total weekly wage bill can't exceed $101,956",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "The total weekly wage bill can't exceed $101,956"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "50",
+     "value": 50,
+     "is_percent": false,
+     "answer_span": "we need at least 50 engineers total",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need at least 50 engineers total"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "10",
+     "value": 10,
+     "is_percent": false,
+     "answer_span": "at least 10 of them being senior engineers",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 10 of them being senior engineers"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "a third",
+     "value": 0.333333,
+     "is_percent": false,
+     "answer_span": "we need at least a third as many senior engineers as new grad engineers",
+     "parameter_role": "multiple_factor",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "multiple_factor",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need at least a third as many senior engineers as new grad engineers"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "weekly wage bill cap",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:$101,956",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "The total weekly wage bill can't exceed $101,956"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "at least 10 senior engineers",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:10",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 10 of them being senior engineers"
+    },
+    {
+     "id": "NEW3",
+     "type": "multiple",
+     "description": "senior at least a third of new grad",
+     "op": ">=",
+     "terms": [],
+     "rhs": null,
+     "var": null,
+     "fraction": null,
+     "lhs_var": "x2",
+     "rhs_var": "x1",
+     "factor": "quantity:a third",
+     "span": "we need at least a third as many senior engineers as new grad engineers"
+    }
+   ],
+   "notes": "50 mapped to existing placeholder c1 (linear >= over x1,x2) with implicit unit coefficients (total count). NEW1 wage coefficients are the weekly wages in dialogue ($1000, $3000) but those are not numbers in this answer, so marked unknown."
+  },
+  {
+   "case_id": "Q7d9719a083",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "four times",
+     "value": 4,
+     "is_percent": false,
+     "answer_span": "we need to make at least four times as many small pods as large pods",
+     "parameter_role": "multiple_factor",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "multiple_factor",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need to make at least four times as many small pods as large pods"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "12",
+     "value": 12,
+     "is_percent": false,
+     "answer_span": "at least 12 large coffee pods",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 12 large coffee pods"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "multiple",
+     "description": "small at least four times large",
+     "op": ">=",
+     "terms": [],
+     "rhs": null,
+     "var": null,
+     "fraction": null,
+     "lhs_var": "x1",
+     "rhs_var": "x2",
+     "factor": "quantity:four times",
+     "span": "we need to make at least four times as many small pods as large pods"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "at least 12 large pods",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:12",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 12 large coffee pods"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Q802ebecc8c",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "356",
+     "value": 356,
+     "is_percent": false,
+     "answer_span": "we can't sell more than 356 desktops each month",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we can't sell more than 356 desktops each month"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$300,000",
+     "value": 300000,
+     "is_percent": false,
+     "answer_span": "spend no more than $300,000 on making the desktops",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "spend no more than $300,000 on making the desktops"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "total desktops sold per month",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "implicit_1"
+      },
+      {
+       "var": "x2",
+       "coefficient": "implicit_1"
+      }
+     ],
+     "rhs": "quantity:356",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we can't sell more than 356 desktops each month"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "production spending cap (unit costs not given)",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:$300,000",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we want to spend no more than $300,000 on making the desktops"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Q80665ba91f",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "1",
+     "value": 1,
+     "is_percent": false,
+     "answer_span": "It takes 1 hour of cutting",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "It takes 1 hour of cutting and 3 hours of installation for hardwood flooring"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "3",
+     "value": 3,
+     "is_percent": false,
+     "answer_span": "3 hours of installation for hardwood flooring",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "3 hours of installation for hardwood flooring"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "0.5",
+     "value": 0.5,
+     "is_percent": false,
+     "answer_span": "It takes 0.5 hours of cutting",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "It takes 0.5 hours of cutting and 4 hours of installation for carpet"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "4",
+     "value": 4,
+     "is_percent": false,
+     "answer_span": "4 hours of installation for carpet",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "4 hours of installation for carpet"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": ""
+  },
+  {
+   "case_id": "Q848314e42a",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "300",
+     "value": 300,
+     "is_percent": false,
+     "answer_span": "I can't consume more than 300 units of vitamin C",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "I can't consume more than 300 units of vitamin C",
+      "my vitamin C intake, which cannot exceed 300 units."
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Restates c3 rhs; vitamin C coefficients still unknown."
+  },
+  {
+   "case_id": "Q85218ee4c4",
+   "mapping_status": "AMBIGUOUS",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "$20",
+     "value": 20,
+     "is_percent": false,
+     "answer_span": "Piano A costs $20 to buy",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": null
+      },
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "Each unit of Piano A costs $20 to buy",
+      "to minimize my costs",
+      "I have a limited daily budget of $450"
+     ],
+     "ambiguity_reason": "'cost to buy' and 'cost to sell' could each be the minimized cost objective coefficient or the daily budget (c1) coefficient; text does not say which."
+    },
+    {
+     "raw": "$12",
+     "value": 12,
+     "is_percent": false,
+     "answer_span": "$12 to sell",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": null
+      },
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "Each unit of Piano A costs $20 to buy and $12 to sell",
+      "to minimize my costs",
+      "I have a limited daily budget of $450"
+     ],
+     "ambiguity_reason": "'cost to buy' and 'cost to sell' could each be the minimized cost objective coefficient or the daily budget (c1) coefficient; text does not say which."
+    },
+    {
+     "raw": "$15",
+     "value": 15,
+     "is_percent": false,
+     "answer_span": "Piano B costs $15 to buy",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": null
+      },
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "Piano B costs $15 to buy",
+      "to minimize my costs",
+      "I have a limited daily budget of $450"
+     ],
+     "ambiguity_reason": "'cost to buy' and 'cost to sell' could each be the minimized cost objective coefficient or the daily budget (c1) coefficient; text does not say which."
+    },
+    {
+     "raw": "$4",
+     "value": 4,
+     "is_percent": false,
+     "answer_span": "$4 to sell",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": null
+      },
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "Piano B costs $15 to buy and $4 to sell",
+      "to minimize my costs",
+      "I have a limited daily budget of $450"
+     ],
+     "ambiguity_reason": "'cost to buy' and 'cost to sell' could each be the minimized cost objective coefficient or the daily budget (c1) coefficient; text does not say which."
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Two cost figures per piano; unclear which feeds objective vs budget c1 (or whether they combine). Customer constraint c2 coefficients not given."
+  },
+  {
+   "case_id": "Q87b6e0fe48",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "150",
+     "value": 150,
+     "is_percent": false,
+     "answer_span": "at least 150 digital watches",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 150 digital watches"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "120",
+     "value": 120,
+     "is_percent": false,
+     "answer_span": "120 analog watches to meet demand",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "We need to make at least 150 digital watches and 120 analog watches to meet demand"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "200",
+     "value": 200,
+     "is_percent": false,
+     "answer_span": "a maximum of 200 digital watches",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "a maximum of 200 digital watches"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "275",
+     "value": 275,
+     "is_percent": false,
+     "answer_span": "275 analog watches per day",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW4",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW4"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "We can only make a maximum of 200 digital watches and 275 analog watches per day"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "300",
+     "value": 300,
+     "is_percent": false,
+     "answer_span": "ship at least 300 watches in total",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW5",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW5"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "ship at least 300 watches in total"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "bound",
+     "description": "digital demand minimum",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:150",
+     "var": "x1",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 150 digital watches"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "analog demand minimum",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:120",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "120 analog watches to meet demand"
+    },
+    {
+     "id": "NEW3",
+     "type": "bound",
+     "description": "digital capacity",
+     "op": "<=",
+     "terms": [],
+     "rhs": "quantity:200",
+     "var": "x1",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "a maximum of 200 digital watches"
+    },
+    {
+     "id": "NEW4",
+     "type": "bound",
+     "description": "analog capacity",
+     "op": "<=",
+     "terms": [],
+     "rhs": "quantity:275",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "275 analog watches per day"
+    },
+    {
+     "id": "NEW5",
+     "type": "linear",
+     "description": "total shipped minimum",
+     "op": ">=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "implicit_1"
+      },
+      {
+       "var": "x2",
+       "coefficient": "implicit_1"
+      }
+     ],
+     "rhs": "quantity:300",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "ship at least 300 watches in total"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Q891a6f7a01",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "102",
+     "value": 102,
+     "is_percent": false,
+     "answer_span": "We have to pick up at least 102 children",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "We have to pick up at least 102 children"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "4",
+     "value": 4,
+     "is_percent": false,
+     "answer_span": "we need at least 4 personal cars",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need at least 4 personal cars"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "more buses than personal cars (x1 > x2); no number given",
+     "op": ">=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "unknown",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we need to have more buses than personal cars"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "at least 4 personal cars",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:4",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we need at least 4 personal cars"
+    }
+   ],
+   "notes": "102 fills c1 rhs; per-vehicle capacities still unknown. NEW1 is a strict comparison stated without numbers."
+  },
+  {
+   "case_id": "Q8bafa94a99",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "minimize",
+    "span": "to minimize the amount of mail we can deliver"
+   },
+   "new_variables": [
+    {
+     "id": "NV1",
+     "name": "runners",
+     "span": "runners"
+    },
+    {
+     "id": "NV2",
+     "name": "canoers",
+     "span": "canoers"
+    }
+   ],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "Sense stated as written; no numbers."
+  },
+  {
+   "case_id": "Q8e0aa6ae16",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "maximize",
+    "span": "to maximize profit"
+   },
+   "new_variables": [],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "No numbers; products not named."
+  },
+  {
+   "case_id": "Q8f527305db",
+   "mapping_status": "AMBIGUOUS",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "450",
+     "value": 450,
+     "is_percent": false,
+     "answer_span": "a total of 450 hours of engineering time available each week",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "a total of 450 hours of engineering time available each week"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    },
+    {
+     "raw": "1200",
+     "value": 1200,
+     "is_percent": false,
+     "answer_span": "receive 1200 kg of steel weekly",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "receive 1200 kg of steel weekly"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "engineering time",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:450",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "We have a total of 450 hours of engineering time available each week"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "steel",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:1200",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "receive 1200 kg of steel weekly"
+    }
+   ],
+   "notes": "Per-vehicle resource usage not given."
+  },
+  {
+   "case_id": "Q8faab4cfc2",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "14",
+     "value": 14,
+     "is_percent": false,
+     "answer_span": "at least 14 patients have their eye pressure checked using the \"puff of air\" test",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 14 patients have their eye pressure checked using the \"puff of air\" test"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "bound",
+     "description": "at least 14 puff of air tests",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:14",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 14 patients have their eye pressure checked using the \"puff of air\" test"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "tonometer tests greater than puff of air tests (x1 > x2); no number given",
+     "op": ">=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "unknown",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "the number of tonometer tests should be greater than the number of \"puff of air\" tests"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Q9156df559d",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "25,000",
+     "value": 25000,
+     "is_percent": false,
+     "answer_span": "I only have 25,000 grams of milk available",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "I only have 25,000 grams of milk available"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "twice",
+     "value": 2,
+     "is_percent": false,
+     "answer_span": "at least twice as many milk cakes as muffins",
+     "parameter_role": "multiple_factor",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "multiple_factor",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least twice as many milk cakes as muffins"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "50",
+     "value": 50,
+     "is_percent": false,
+     "answer_span": "at least 50 muffins",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 50 muffins"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "multiple",
+     "description": "milk cakes at least twice muffins",
+     "op": ">=",
+     "terms": [],
+     "rhs": null,
+     "var": null,
+     "fraction": null,
+     "lhs_var": "x2",
+     "rhs_var": "x1",
+     "factor": "quantity:twice",
+     "span": "I need to make at least twice as many milk cakes as muffins"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "at least 50 muffins",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:50",
+     "var": "x1",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "I need to make at least 50 muffins"
+    }
+   ],
+   "notes": "25,000 maps to milk constraint c1 rhs (c1 currently holds 10 from dialogue). Milk per item not given."
+  },
+  {
+   "case_id": "Q929c4d6379",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "150",
+     "value": 150,
+     "is_percent": false,
+     "answer_span": "150 tons of iron ore",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "150 tons of iron ore"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "10",
+     "value": 10,
+     "is_percent": false,
+     "answer_span": "10 tons of zinc ore available each month",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "10 tons of zinc ore available each month"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "iron ore",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x3",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:150",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "I only have 150 tons of iron ore"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "zinc ore",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x3",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:10",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "10 tons of zinc ore available each month"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Q92caf323c0",
+   "mapping_status": "AMBIGUOUS",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "4000",
+     "value": 4000,
+     "is_percent": false,
+     "answer_span": "4000 minutes of sewing time",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "4000 minutes of sewing time"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    },
+    {
+     "raw": "3000",
+     "value": 3000,
+     "is_percent": false,
+     "answer_span": "3000 minutes of quality checking time",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "3000 minutes of quality checking time"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "sewing time",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:4000",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "We only have 4000 minutes of sewing time"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "quality checking time",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:3000",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "3000 minutes of quality checking time"
+    }
+   ],
+   "notes": "Per-item times not given."
+  },
+  {
+   "case_id": "Q9651af6fb6",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "5",
+     "value": 5,
+     "is_percent": false,
+     "answer_span": "we need at least 5 small mobile production units",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": "x2",
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": "x2",
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we need at least 5 small mobile production units"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Fills bound c3 (min small units) rhs; c2 still unknown."
+  },
+  {
+   "case_id": "Q96825be11d",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "200",
+     "value": 200,
+     "is_percent": false,
+     "answer_span": "200 units of metal",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "200 units of metal"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "300",
+     "value": 300,
+     "is_percent": false,
+     "answer_span": "300 units of acid available",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "300 units of acid available"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "50",
+     "value": 50,
+     "is_percent": false,
+     "answer_span": "we can't give off more than 50 units of heat",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "we can't give off more than 50 units of heat"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "heat limit (per-box heat not given)",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:50",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we can't give off more than 50 units of heat"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Qa11c9bf69a",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "220",
+     "value": 220,
+     "is_percent": false,
+     "answer_span": "at least 220 units of nitrogen",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 220 units of nitrogen"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "160",
+     "value": 160,
+     "is_percent": false,
+     "answer_span": "at least 160 units of phosphoric acid",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 160 units of phosphoric acid"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "350",
+     "value": 350,
+     "is_percent": false,
+     "answer_span": "it can't have more than 350 units of vitamin A",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "it can't have more than 350 units of vitamin A"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Restates existing rhs values; no content for placeholder c4."
+  },
+  {
+   "case_id": "Qa36d770ee3",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "minimize",
+    "span": "minimize the total number of machines I need"
+   },
+   "new_variables": [],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "No numbers."
+  },
+  {
+   "case_id": "Qa3c743205c",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "minimize",
+    "span": "minimize the total cost of creating the detergent mixture"
+   },
+   "new_variables": [],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "No numbers."
+  },
+  {
+   "case_id": "Qa556918455",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "8%",
+     "value": 8,
+     "is_percent": true,
+     "answer_span": "Investments in the milk industry earn 8%",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "Investments in the milk industry earn 8%"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "6%",
+     "value": 6,
+     "is_percent": true,
+     "answer_span": "investments in the cheese industry earn 6%",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "investments in the cheese industry earn 6%"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": ""
+  },
+  {
+   "case_id": "Qa8ca458b8a",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "90",
+     "value": 90,
+     "is_percent": false,
+     "answer_span": "make at least 90 refrigerators each day",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "make at least 90 refrigerators each day"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "contract minimum total production",
+     "op": ">=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "implicit_1"
+      },
+      {
+       "var": "x2",
+       "coefficient": "implicit_1"
+      }
+     ],
+     "rhs": "quantity:90",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we have a contract that requires us to make at least 90 refrigerators each day"
+    }
+   ],
+   "notes": "Placeholder c3 has op <=, so this >= total is recorded as new."
+  },
+  {
+   "case_id": "Qab058c38b4",
+   "mapping_status": "AMBIGUOUS",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "100",
+     "value": 100,
+     "is_percent": false,
+     "answer_span": "100 hours of woodworking per day total",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "100 hours of woodworking per day total"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    },
+    {
+     "raw": "118",
+     "value": 118,
+     "is_percent": false,
+     "answer_span": "118 hours of assembling per day total",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "118 hours of assembling per day total"
+     ],
+     "ambiguity_reason": "Existing placeholder c1 (unspecified <= over x1,x2) could correspond to either resource limit."
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "woodworking hours",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:100",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "They can only do 100 hours of woodworking per day total"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "assembling hours",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:118",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "118 hours of assembling per day total"
+    }
+   ],
+   "notes": "Per-instrument hours not given."
+  },
+  {
+   "case_id": "Qac3d44f4eb",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": "minimize",
+    "span": "minimize my sodium intake"
+   },
+   "new_variables": [],
+   "quantities": [],
+   "new_constraints": [],
+   "notes": "No numbers."
+  },
+  {
+   "case_id": "Qacf793ea3e",
+   "mapping_status": "AMBIGUOUS",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "12",
+     "value": 12,
+     "is_percent": false,
+     "answer_span": "at least 12 units of keratin",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "at least 12 units of keratin"
+     ],
+     "ambiguity_reason": "Placeholder c1 (unspecified >= nutritional goal) could correspond to either requirement."
+    },
+    {
+     "raw": "20",
+     "value": 20,
+     "is_percent": false,
+     "answer_span": "20 units of calcium",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      },
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "AMBIGUOUS",
+     "source_spans": [
+      "20 units of calcium"
+     ],
+     "ambiguity_reason": "Placeholder c1 (unspecified >= nutritional goal) could correspond to either requirement."
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "keratin requirement",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:12",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "I need at least 12 units of keratin"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "calcium requirement",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:20",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "20 units of calcium"
+    }
+   ],
+   "notes": "No supplement variables defined yet, so terms are empty."
+  },
+  {
+   "case_id": "Qae1836828b",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "3",
+     "value": 3,
+     "is_percent": false,
+     "answer_span": "at least 3 acres of carrots",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 3 acres of carrots"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "9",
+     "value": 9,
+     "is_percent": false,
+     "answer_span": "at least 9 acres of beets",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 9 acres of beets"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "bound",
+     "description": "min carrots acres",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:3",
+     "var": "x1",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 3 acres of carrots"
+    },
+    {
+     "id": "NEW2",
+     "type": "bound",
+     "description": "min beets acres",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:9",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 9 acres of beets"
+    }
+   ],
+   "notes": "Placeholder c2 is a linear <=, does not match these >= bounds."
+  },
+  {
+   "case_id": "Qb316d47b96",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "0.3",
+     "value": 0.3,
+     "is_percent": false,
+     "answer_span": "A raincoat takes 0.3 hours of printing time",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "A raincoat takes 0.3 hours of printing time"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "0.5",
+     "value": 0.5,
+     "is_percent": false,
+     "answer_span": "an umbrella takes 0.5 hours",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "an umbrella takes 0.5 hours"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "printing time",
+     "op": null,
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "quantity:0.3"
+      },
+      {
+       "var": "x2",
+       "coefficient": "quantity:0.5"
+      }
+     ],
+     "rhs": "unknown",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "A raincoat takes 0.3 hours of printing time and an umbrella takes 0.5 hours."
+    }
+   ],
+   "notes": "Printing-time usage given; available printing time and direction (op) not stated, so op left null."
+  },
+  {
+   "case_id": "Qb34d8f0fb8",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "23%",
+     "value": 23,
+     "is_percent": true,
+     "answer_span": "it can be at most 23% of the total investment",
+     "parameter_role": "ratio_fraction",
+     "variable_reference": "x4",
+     "constraint_reference": "NEW3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "ratio_fraction",
+       "variable_reference": "x4",
+       "constraint_reference": "NEW3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "there's a limit on the indie industry investment – it can be at most 23% of the total investment"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "indie investment not exceeding pop (x4 <= x1); no number given",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x4",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "unknown",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "The amount I invest in the indie industry can't exceed the amount I invest in the pop industry"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "rap investment not exceeding country (x2 <= x3); no number given",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x3",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "unknown",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "I can't invest more in rap than I do in country"
+    },
+    {
+     "id": "NEW3",
+     "type": "ratio",
+     "description": "indie at most 23% of total",
+     "op": "<=",
+     "terms": [],
+     "rhs": null,
+     "var": "x4",
+     "fraction": "quantity:23%",
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "it can be at most 23% of the total investment"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "case_id": "Qb5ba565527",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "3200",
+     "value": 3200,
+     "is_percent": false,
+     "answer_span": "a limit of 3200 units of gasoline",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "a limit of 3200 units of gasoline"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "5200",
+     "value": 5200,
+     "is_percent": false,
+     "answer_span": "limit pollution to 5200 units of carbon dioxide",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "limit pollution to 5200 units of carbon dioxide"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "linear",
+     "description": "gasoline limit",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:3200",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we have a limit of 3200 units of gasoline"
+    },
+    {
+     "id": "NEW2",
+     "type": "linear",
+     "description": "carbon dioxide limit",
+     "op": "<=",
+     "terms": [
+      {
+       "var": "x1",
+       "coefficient": "unknown"
+      },
+      {
+       "var": "x2",
+       "coefficient": "unknown"
+      }
+     ],
+     "rhs": "quantity:5200",
+     "var": null,
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "we've vowed to limit pollution to 5200 units of carbon dioxide"
+    }
+   ],
+   "notes": "Per-truck gasoline and CO2 not given."
+  },
+  {
+   "case_id": "Qb86706e186",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "15",
+     "value": 15,
+     "is_percent": false,
+     "answer_span": "Each acre of carrots requires 15 hours of tractor time",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "Each acre of carrots requires 15 hours of tractor time"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$12",
+     "value": 12,
+     "is_percent": false,
+     "answer_span": "$12 of capital",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "Each acre of carrots requires 15 hours of tractor time and $12 of capital"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$123",
+     "value": 123,
+     "is_percent": false,
+     "answer_span": "I make a profit of $123 per acre",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x1",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x1",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "I make a profit of $123 per acre"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "20",
+     "value": 20,
+     "is_percent": false,
+     "answer_span": "For pumpkins, it's 20 hours of tractor time",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "For pumpkins, it's 20 hours of tractor time"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$55",
+     "value": 55,
+     "is_percent": false,
+     "answer_span": "$55 of capital",
+     "parameter_role": "constraint_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "For pumpkins, it's 20 hours of tractor time, $55 of capital"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "$124",
+     "value": 124,
+     "is_percent": false,
+     "answer_span": "a profit of $124 per acre",
+     "parameter_role": "objective_coefficient",
+     "variable_reference": "x2",
+     "constraint_reference": null,
+     "mapping_candidates": [
+      {
+       "parameter_role": "objective_coefficient",
+       "variable_reference": "x2",
+       "constraint_reference": null
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "a profit of $124 per acre"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Answer mentions profit but does not state the sense."
+  },
+  {
+   "case_id": "Qb877c32789",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "12.5",
+     "value": 12.5,
+     "is_percent": false,
+     "answer_span": "at least 12.5 units of meat",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 12.5 units of meat"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "7.8",
+     "value": 7.8,
+     "is_percent": false,
+     "answer_span": "7.8 units of micronutrients",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "7.8 units of micronutrients"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Updates c1/c2 rhs (previously 12 and 8)."
+  },
+  {
+   "case_id": "Qbefc2513c1",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "20",
+     "value": 20,
+     "is_percent": false,
+     "answer_span": "keep our total staff at least 20 people",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "keep our total staff at least 20 people"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "19",
+     "value": 19,
+     "is_percent": false,
+     "answer_span": "at least 19 of them need to be assemblers",
+     "parameter_role": "variable_bound",
+     "variable_reference": "x2",
+     "constraint_reference": "NEW1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "variable_bound",
+       "variable_reference": "x2",
+       "constraint_reference": "NEW1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least 19 of them need to be assemblers"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "one-third",
+     "value": 0.333333,
+     "is_percent": false,
+     "answer_span": "at least one-third as many designers as assemblers",
+     "parameter_role": "multiple_factor",
+     "variable_reference": "x1",
+     "constraint_reference": "NEW2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "multiple_factor",
+       "variable_reference": "x1",
+       "constraint_reference": "NEW2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "at least one-third as many designers as assemblers"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [
+    {
+     "id": "NEW1",
+     "type": "bound",
+     "description": "at least 19 assemblers",
+     "op": ">=",
+     "terms": [],
+     "rhs": "quantity:19",
+     "var": "x2",
+     "fraction": null,
+     "lhs_var": null,
+     "rhs_var": null,
+     "factor": null,
+     "span": "at least 19 of them need to be assemblers"
+    },
+    {
+     "id": "NEW2",
+     "type": "multiple",
+     "description": "designers at least one-third of assemblers",
+     "op": ">=",
+     "terms": [],
+     "rhs": null,
+     "var": null,
+     "fraction": null,
+     "lhs_var": "x1",
+     "rhs_var": "x2",
+     "factor": "quantity:one-third",
+     "span": "we need to have at least one-third as many designers as assemblers"
+    }
+   ],
+   "notes": "20 maps to placeholder c1 (linear >= over x1,x2) with implicit unit coefficients (total staff)."
+  },
+  {
+   "case_id": "Qc113ce45eb",
+   "mapping_status": "MAPPED",
+   "objective_sense": {
+    "value": null,
+    "span": null
+   },
+   "new_variables": [],
+   "quantities": [
+    {
+     "raw": "80",
+     "value": 80,
+     "is_percent": false,
+     "answer_span": "80 hours of woodworking available",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c1",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c1"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "80 hours of woodworking available"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "26",
+     "value": 26,
+     "is_percent": false,
+     "answer_span": "26 boxes of nails",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c2",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c2"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "26 boxes of nails"
+     ],
+     "ambiguity_reason": null
+    },
+    {
+     "raw": "90",
+     "value": 90,
+     "is_percent": false,
+     "answer_span": "90 units of varnish",
+     "parameter_role": "constraint_rhs",
+     "variable_reference": null,
+     "constraint_reference": "c3",
+     "mapping_candidates": [
+      {
+       "parameter_role": "constraint_rhs",
+       "variable_reference": null,
+       "constraint_reference": "c3"
+      }
+     ],
+     "mapping_confidence_type": "UNIQUE_TEXTUAL_SUPPORT",
+     "source_spans": [
+      "90 units of varnish"
+     ],
+     "ambiguity_reason": null
+    }
+   ],
+   "new_constraints": [],
+   "notes": "Per-product usage still unknown."
+  }
+ ]
+}

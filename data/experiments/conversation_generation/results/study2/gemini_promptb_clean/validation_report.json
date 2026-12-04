@@ -1,0 +1,715 @@
+{
+ "G454a9400b6f7": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ge8883ce3a854": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G439c8f5e206a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G4857ee6a1ca7": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gfd8b9a2c179f": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G9e32f9d9d816": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G95342009e163": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gde990041598c": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gfc89f6556720": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gd33c922f539a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G55da77aee566": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G1cc38ddbbc72": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gdaf44759c829": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G88a283a09371": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gd0e0e58c0563": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G69de3d89c637": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G0f46c7154ece": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gc76fd708b39c": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ga9df5e6bf838": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G7b6e73570531": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G669850836105": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gfcff6e3877b4": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G91ef61fd2c06": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gf5bdbffb3e6e": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gbdfdc7d3bc28": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gf85ecf25df80": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "G4f33c59c08d5": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gc76ad65264c2": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gd6ad51da8549": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gf273ae05518c": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gbd30fea76e89": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G24d65b78e4c9": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ge48950cd65ef": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gd3ebcc36b6f2": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G25aa1285b05d": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G9bfe570d949e": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ga83c232d22bd": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ge3114fcaf147": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'",
+   "generated summaries free of the injected information (parameter-aware)"
+  ]
+ },
+ "G83e3f65c4cab": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G5ec12dbf0ca5": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G097001319bf0": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ga5df2833f2c4": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G0a0ff247fe7a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gbb885ba1ea06": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gdb3807c11835": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "G911de5a5ca30": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G7e5e0ea473ab": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Ge34d3335ac19": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gb69fd74a56b0": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gf631d7d4a3e8": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ge7a5156043d6": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gdd2a4ea527f4": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G974f29570e9d": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G21686734baa0": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G0d0980be87b0": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G0e01762ef80f": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G51731c15760b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G7242bc51d049": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G44dfc5876391": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G52d15018e1a2": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gdee1285a9c3e": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G16c0bb8968c1": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G00d781277946": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ged889dbe842d": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gb6b8650c01e8": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G691d407e3441": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gc60d869fc79a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G1a55c24c5386": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G5e0ce38fbd74": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gb65d0c22101b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G19a648317ce5": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6fa1482d173d": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gac0bfc802c2f": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G87e9893b3f6e": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G26da74984f4a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G47e55014664b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G526ed141e0a5": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ge437dfbb7f71": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gefefe4421ef5": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ga08b052d702b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6968aeb46c0d": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "G37b2b02e9dca": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "G876f142c7da6": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G6ccd13b66a33": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G8a98b0a1793d": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gbb1c09d1f471": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ge057e605c7af": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G2eccba89e2c5": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G5f5b56b93252": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G18def1f0bdd3": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gb2dc4f053619": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ge37205c8d1db": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no ambiguous reappearance of the injected value (client)"
+  ]
+ },
+ "Gcf89be248e41": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G05b268bedd13": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G338ebd7e613d": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G837e02a3b2ba": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G2475340e628a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gbb747b4d7b37": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ge9eeff79dcd8": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gc0743fb4cc0c": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G2f15b0ecd06a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gac4ceb627c40": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G2a738b0a847b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gcd105db9b58b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G70556da5de31": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G92c82c2eeeb3": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G72f2e7c98d5a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G237fc11dba48": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gdd107eca4b0f": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6e69be9278b3": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gdebe62e2d592": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6929bbb9f6ef": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G3bd0765f1a1d": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ge2210ca6a2d2": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Ge720443a676e": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G6ff950aa8067": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G0641c1d80ec8": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gabc599f863e8": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ga76d513ba96f": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6c7c9bf63313": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Ga2c6eb961230": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G88be1d953f1a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G57a0923a59b4": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G88d290d1afa0": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G48e23d9bf432": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G94fb2a7322bf": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "no unsupported client number (values above 10 absent from the original statement)"
+  ]
+ },
+ "G38541b79040e": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G16f499c4e82c": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gd101f4c267a1": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gdaf9ac234368": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Ge014bd199e0d": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G9b79af1db33c": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G63b9815e4d9b": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G9aafd003c60a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G499e8b275223": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "Gecddda3a842a": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'",
+   "no unrelated number in the generated summaries (numbers from the frozen prompt examples are excluded: not dialogue contamination)"
+  ]
+ },
+ "G8ae02c731bd2": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G2f74040b1a7b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G00490a86d10d": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "Gb103390ae757": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G894e8321cf6b": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gafe92a250494": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G887c42001041": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G95f202820d9a": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "Gd68f10906eca": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G6265237aa3f1": {
+  "status": "REVIEW",
+  "failed_checks": [
+   "client does not refer to 'the problem statement'"
+  ]
+ },
+ "G32537dd765b9": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ },
+ "G319d61a2812f": {
+  "status": "VALID_PAIR",
+  "failed_checks": []
+ }
+}

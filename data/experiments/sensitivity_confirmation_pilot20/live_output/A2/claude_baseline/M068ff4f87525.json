@@ -1,0 +1,26 @@
+{
+ "input_id": "M068ff4f87525",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "Each machine can only be used for 450 minutes.",
+   "value": 450,
+   "would_ask": true,
+   "reason": "Capacity for both machines; ambiguity whether each or combined."
+  },
+  {
+   "msg": 11,
+   "span": "For plasticizers, the automatic device takes 8 minutes per package",
+   "value": 8,
+   "would_ask": false,
+   "reason": "Largest time coefficient, likely binding on automatic device."
+  },
+  {
+   "msg": 13,
+   "span": "We can sell a package of adhesives for $8.5 and plasticizers for $11.5.",
+   "value": 11.5,
+   "would_ask": false,
+   "reason": "Objective coefficient; clearly stated."
+  }
+ ]
+}

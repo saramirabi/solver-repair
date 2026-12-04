@@ -1,0 +1,18 @@
+{
+ "status": "HYPOTHETICAL BEHAVIOURAL MODELS — not grounded in independent user data; never to be reported as observed behaviour",
+ "user_types": {
+  "U1_accurate_cooperative": {"r_verification": 0.9, "r_risk_confirmation": 0.9, "q_model_completion": 1.0, "q_disambiguation": 1.0},
+  "U2_uncertain":            {"r_verification": 0.5, "r_risk_confirmation": 0.4, "q_model_completion": 0.6, "q_disambiguation": 0.6, "adds_hedge_prob": 0.5},
+  "U3_repeater":             {"r_verification": 0.0, "r_risk_confirmation": 0.0, "q_model_completion": 1.0, "q_disambiguation": 1.0},
+  "U4_partially_informed":   {"r_verification": 0.7, "r_risk_confirmation": 0.6, "q_model_completion": 0.5, "q_disambiguation": 0.7},
+  "U5_corrects_after_verification_only": {"r_verification": 0.9, "r_risk_confirmation": 0.0, "q_model_completion": 1.0, "q_disambiguation": 1.0},
+  "U6_incomplete_informer":  {"r_verification": 0.75, "r_risk_confirmation": 0.75, "q_model_completion": 1.0, "elements_per_question": 1, "q_disambiguation": 0.8}
+ },
+ "mixture_weights_central": {"U1_accurate_cooperative": 0.35, "U2_uncertain": 0.15, "U3_repeater": 0.10, "U4_partially_informed": 0.15,
+                              "U5_corrects_after_verification_only": 0.15, "U6_incomplete_informer": 0.10},
+ "correct_answer_behaviour": "all types repeat a correct value when asked to verify (no spurious corrections), except U2 which may add a hedge",
+ "max_questions_per_condition": 3,
+ "cost_per_question": "c from cost_and_recovery_assumptions.json (grid)",
+ "seed": 20270302,
+ "declared_before_any_interactive_run": true
+}

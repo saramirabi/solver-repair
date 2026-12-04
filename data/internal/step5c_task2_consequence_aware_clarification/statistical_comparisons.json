@@ -1,0 +1,80 @@
+{
+ "about": "Paired exact McNemar on target-B correctness, problem-level pairs not modelled beyond pairing; exploratory only.",
+ "STRICT_V12": {
+  "B4_S1+B2 vs B2_RULES": {
+   "a_correct_only": 12,
+   "b_correct_only": 5,
+   "exact_p": 0.143463134765625,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs B2_RULES": {
+   "a_correct_only": 40,
+   "b_correct_only": 13,
+   "exact_p": 0.0002685401188191605,
+   "label": "exploratory"
+  },
+  "B4_S1 vs B3_CONSEQ_IL": {
+   "a_correct_only": 3,
+   "b_correct_only": 3,
+   "exact_p": 1.0,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs CLAUDE_SUBAGENT": {
+   "a_correct_only": 29,
+   "b_correct_only": 38,
+   "exact_p": 0.3284320626971899,
+   "label": "exploratory"
+  },
+  "B4_S1+B2 vs CLAUDE_SUBAGENT": {
+   "a_correct_only": 13,
+   "b_correct_only": 42,
+   "exact_p": 0.00011361060320691507,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs B4_S1+B2": {
+   "a_correct_only": 35,
+   "b_correct_only": 15,
+   "exact_p": 0.006600447966810918,
+   "label": "exploratory"
+  }
+ },
+ "COMBINED_EXPLORATORY": {
+  "B4_S1+B2 vs B2_RULES": {
+   "a_correct_only": 12,
+   "b_correct_only": 5,
+   "exact_p": 0.143463134765625,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs B2_RULES": {
+   "a_correct_only": 45,
+   "b_correct_only": 15,
+   "exact_p": 0.00013451408092849532,
+   "label": "exploratory"
+  },
+  "B4_S1 vs B3_CONSEQ_IL": {
+   "a_correct_only": 3,
+   "b_correct_only": 3,
+   "exact_p": 1.0,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs CLAUDE_SUBAGENT": {
+   "a_correct_only": 37,
+   "b_correct_only": 46,
+   "exact_p": 0.379999396411918,
+   "label": "exploratory"
+  },
+  "B4_S1+B2 vs CLAUDE_SUBAGENT": {
+   "a_correct_only": 16,
+   "b_correct_only": 48,
+   "exact_p": 7.733076881287027e-05,
+   "label": "exploratory"
+  },
+  "B4_S2+B2 vs B4_S1+B2": {
+   "a_correct_only": 40,
+   "b_correct_only": 17,
+   "exact_p": 0.003201543767450382,
+   "label": "exploratory"
+  }
+ },
+ "bootstrap": "problem-cluster bootstrap (1000 resamples, seed 2027) for recall / precision / false clarification in comparative_policy_results.json"
+}

@@ -1,0 +1,26 @@
+{
+ "input_id": "M27c0cfddee0f",
+ "ranked": [
+  {
+   "msg": 9,
+   "span": "The special mix needs at least 90 cashews and at least 80 peanuts.",
+   "value": 90,
+   "would_ask": true,
+   "reason": "Cashew requirement likely binding given low cashew content of mix B."
+  },
+  {
+   "msg": 9,
+   "span": "Also, I can use at most 12 of snack mix A.",
+   "value": 12,
+   "would_ask": true,
+   "reason": "Upper bound on cheaper mix A directly limits cost minimization."
+  },
+  {
+   "msg": 16,
+   "span": "Each snack mix A contains 20 cashews and 30 peanuts.",
+   "value": 20,
+   "would_ask": false,
+   "reason": "Key coefficient but given in response to direct question; low doubt."
+  }
+ ]
+}

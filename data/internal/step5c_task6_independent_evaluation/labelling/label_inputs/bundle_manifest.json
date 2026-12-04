@@ -1,0 +1,13 @@
+{
+ "sources": [
+  "evaluator_only/injection_specifications_300.jsonl",
+  "evaluator_only/selected_300.jsonl",
+  "evaluator_only/reserve_300.jsonl",
+  "clean_control_conversations.jsonl (answers only)"
+ ],
+ "files": {
+  "clean_answers.json": "c70c5c678e8923946cc2a26265d9c6cb751f3f6c7596f27e0e066acd42590aef",
+  "gold_refs.json": "dc5da9ba06e96030b286c2af893eae99047fcccc74be9f2e89ce853cdaa38654",
+  "specs.jsonl": "394566b6ed0f7b185d132de7bd5b5df5a2cd6223209f66f16c73be9fbc7543ca"
+ }
+}

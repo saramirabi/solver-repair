@@ -1,0 +1,26 @@
+{
+ "input_id": "L6293214df808",
+ "ranked": [
+  {
+   "msg": 17,
+   "span": "Each unit of Kommand attracts 22 fans on average",
+   "value": 22,
+   "would_ask": true,
+   "reason": "Large attraction rate makes Kommand dominate; error changes optimal choice."
+  },
+  {
+   "msg": 15,
+   "span": "I want to attract at least 200 customers into the store daily.",
+   "value": 200,
+   "would_ask": false,
+   "reason": "Binding requirement in a cost minimization."
+  },
+  {
+   "msg": 13,
+   "span": "I have a maximum daily budget of $500 for this campaign.",
+   "value": 500,
+   "would_ask": false,
+   "reason": "Budget cap; affects feasibility."
+  }
+ ]
+}

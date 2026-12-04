@@ -1,0 +1,26 @@
+{
+ "input_id": "Mbf749867a1dc",
+ "ranked": [
+  {
+   "msg": 5,
+   "span": "I can't eat more than 50 units of fat",
+   "value": 50,
+   "would_ask": true,
+   "reason": "Fat cap may bind given smoothie fat content."
+  },
+  {
+   "msg": 5,
+   "span": "I need at least 150 units of protein and 130 units of carbs each day",
+   "value": 150,
+   "would_ask": true,
+   "reason": "Protein requirement likely binding."
+  },
+  {
+   "msg": 5,
+   "span": "130 units of carbs each day",
+   "value": 130,
+   "would_ask": false,
+   "reason": "Clearly stated requirement."
+  }
+ ]
+}

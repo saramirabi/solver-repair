@@ -1,0 +1,8 @@
+{
+ "ok": 299,
+ "family:SWAP:ok": 60,
+ "family:DIRECTION:ok": 60,
+ "family:UNIT_SCALE:ok": 60,
+ "family:SIGN:ok": 60,
+ "family:NUMERIC:ok": 59
+}
